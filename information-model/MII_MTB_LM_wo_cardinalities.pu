@@ -1,374 +1,694 @@
 @startuml MII_MTB_LM_wo_cardinalities
 skinparam Linetype ortho
-skinparam Nodesep 150
-skinparam Ranksep 80
+skinparam Nodesep 40
+skinparam Ranksep 50
 skinparam legendBackgroundColor #white
+hide circle
+hide methods
+left to right direction
+
+' Abgleich mit dem Logical Model (StructureDefinition mii-lm-mtb):
+' unter jedem Attribut steht "' lm: <pfad>" (wird nicht gezeichnet),
+' geprueft mit check-lm-uml.py (Skill mii-lm-uml).
+'   ' lm: -   = bewusst ohne LM-Element (Profil-Detail, anderes Modul)
+'
+' Typangaben bewusst weggelassen (Stil wie Modul Seltene Erkrankungen).
+' Farben: #FFEE22 MTB-eigen, #33CCFF erbt von Onkologie,
+'         #CC99FF erbt von MolGen, #00DD00 referenziertes Modul
 
 package EpisodeOfCare {
-    class MTB_EpisodeOfCare {
-        + Anmeldedatum: Datum
-        + MTB_Einwilligung: MTB_Einwilligung
-        + Diagnose: Diagnose
-        + Vortherapie: Vortherapie
-        + ECOG: ECOG
-        + Probe: Probe
-        + Molekular_Pathologie_Befund: Molekular_Pathologie_Befund
-        + NGS_Bericht: NGS_Bericht
-        + MTB_Beschluss_Therapieplan: MTB_Beschluss_Therapieplan
+    class "Behandlungsepisode" as MTB_EpisodeOfCare #FFEE22 {
+        + Zeitraum
+        ' lm: Behandlungsepisode.Zeitraum
+        + MTB_Einwilligung
+        ' lm: Behandlungsepisode.Einwilligung
+        + Diagnose
+        ' lm: Behandlungsepisode.Diagnose
+        + Leitlinienbehandlung_Status
+        ' lm: Behandlungsepisode.LeitlinienbehandlungStatus
+        + Leitlinie_Dokumentation
+        ' lm: Behandlungsepisode.LeitlinieDokumentation
+        + Krankengeschichte_Familie
+        ' lm: Behandlungsepisode.KrankengeschichteFamilie
+        + Vorbefund
+        ' lm: Behandlungsepisode.Vorbefund
+        + Vortherapie
+        ' lm: Behandlungsepisode.Vortherapie
+        + ECOG
+        ' lm: Behandlungsepisode.ECOG
+        + Molekular_Pathologie_Befund
+        ' lm: Behandlungsepisode.MolekularPathologieBefund
+        + NGS_Bericht
+        ' lm: Behandlungsepisode.NGSBericht
+        + MTB_Beschluss_Therapieplan
+        ' lm: Behandlungsepisode.BeschlussTherapieplan
     }
 
-    class MTB_Einwilligung {
-        + Status: Kode
+    class MTB_Einwilligung #FFEE22 {
+        + Status
+        ' lm: Behandlungsepisode.Einwilligung.Status
     }
 
-    class Diagnose {
-        + Leitlinienbehandlung_Status: Kode
-        + WHO_Grad_ZNS: Kode
-        + Tumorausbreitung_ED_Wert: Kode
-        + Tumorausbreitung_ED_Zeitpunkt: Datum
-        + Tumorausbreitung_MTB_Wert: Kode
-        + Tumorausbreitung_MTB_Zeitpunkt: Datum
+    class "Diagnose (Onko Primärtumor)" as Diagnose #33CCFF {
+        + WHO_Grad_ZNS
+        ' lm: Behandlungsepisode.Diagnose.WHOGradZNS
+        + OncoTree
+        ' lm: Behandlungsepisode.Diagnose.OncoTree
+        + Tumorausbreitung_ED_Wert
+        ' lm: Behandlungsepisode.Diagnose.TumorausbreitungED.Wert
+        + Tumorausbreitung_ED_Zeitpunkt
+        ' lm: Behandlungsepisode.Diagnose.TumorausbreitungED.Zeitpunkt
+        + Tumorausbreitung_MTB_Wert
+        ' lm: Behandlungsepisode.Diagnose.TumorausbreitungMTB.Wert
+        + Tumorausbreitung_MTB_Zeitpunkt
+        ' lm: Behandlungsepisode.Diagnose.TumorausbreitungMTB.Zeitpunkt
     }
 
-    class Vortherapie {
-        + Zulassungsstatus: Kode
-        + Therapielinie: Zähler
-        + Startdatum: Datum
-        + Enddatum: Datum
-        + Wirkstoffe: Zeichenkette
-        + Systematische_Therapie_Ende_Grund: Kode
-        + Typ_Kategorie: Zeichenkette
+    class "Vortherapie (Onko Systemische Therapie)" as Vortherapie #33CCFF {
+        + Kategorie
+        ' lm: Behandlungsepisode.Vortherapie.Kategorie
+        + Startdatum
+        ' lm: Behandlungsepisode.Vortherapie.Startdatum
+        + Enddatum
+        ' lm: Behandlungsepisode.Vortherapie.Enddatum
+        + Diagnose
+        ' lm: Behandlungsepisode.Vortherapie.Diagnose
+        + Therapiestatusgrund
+        ' lm: Behandlungsepisode.Vortherapie.Therapiestatusgrund
+        + Therapieplan
+        ' lm: Behandlungsepisode.Vortherapie.Therapieplan
+        + Therapielinie
+        ' lm: Behandlungsepisode.Vortherapie.Therapielinie
+        + Zulassungsstatus
+        ' lm: Behandlungsepisode.Vortherapie.Zulassungsstatus
     }
 
-    class ECOG {
-        + Datum: Datum
+    class "ECOG (Onko)" as ECOG #00DD00 {
+        + Datum
+        ' lm: Behandlungsepisode.ECOG.Datum
+        + Allgemeiner_Leistungszustand
+        ' lm: Behandlungsepisode.ECOG.AllgemeinerLeistungszustand
     }
 
-    class Probe {
-        + Tumorzellgehalt_Methode: Kode
-        + Tumorzellgehalt_Wert: Dezimalzahl
-    }
+    class "Probe (Onko/Patho/Biobank Specimen)" as Probe #00DD00
 
     package MolekularPathologieBefund {
-        class Molekular_Pathologie_Befund {
-            + Art_Diagnostik: Kode
-            + IHC_Befund: IHC_Befund
-            + ISH_Befund: ISH_Befund
+        class Molekular_Pathologie_Befund #FFEE22 {
+            + Erstellungsdatum
+            ' lm: -
+            + Probe
+            ' lm: -
+            + IHC_Befund
+            ' lm: MolelularpathologischerBefund.IHCBefund
+            + ISH_Befund
+            ' lm: MolelularpathologischerBefund.ISHBefund
         }
 
-        class IHC_Befund {
-            + Erstellungsdatum: Datum
-            + Block_Material_Nr: Zeichenkette
-            + Klon: Zeichenkette
+        class IHC_Befund #CC99FF {
+            + Code
+            ' lm: MolelularpathologischerBefund.IHCBefund.Code
+            + Untersuchtes_Protein
+            ' lm: MolelularpathologischerBefund.IHCBefund.UntersuchtesProtein
+            + Ergebnis
+            ' lm: MolelularpathologischerBefund.IHCBefund.Wert
+            + Interpretation
+            ' lm: MolelularpathologischerBefund.IHCBefund.Interpretation
+            + Probe
+            ' lm: -
         }
 
-        class Protein_Befunde {
-            + Protein: Kode
-            + Ergebnis: IHC_Ergebnis
+        class "IHC_PD-L1" as IHC_PDL1 #CC99FF {
+            + TPS_Score
+            ' lm: -
+            + CPS_Score
+            ' lm: -
+            + IC_Score
+            ' lm: -
+            + TC_Score
+            ' lm: -
         }
 
-        class IHC_Ergebnis {
-            + Ergebnis: Kode
-            + Prozent: Dezimalzahl
-            + Score: Kode
-            + TPS_Score: Dezimalzahl
-            + CPS_Score: Dezimalzahl
-            + IC_Score: Dezimalzahl
-            + TC_Score: Dezimalzahl
-            + Interpretation: Zeichenkette
-            + MSI_MMR: MSI_MMR_Ergebnis
+        class IHC_HER2 #CC99FF {
+            + HER2_Ergebnis
+            ' lm: -
         }
 
-        class MSI_MMR_Ergebnis {
-            + Wert: Kode
-            + Interpretation: Zeichenkette
+        class IHC_Phosphorylierung #CC99FF {
+            + Phosphorylierungsort
+            ' lm: -
+            + Protein_Isoform
+            ' lm: -
         }
 
-        class ISH_Befund {
-            + Erstellungsdatum: Datum
-            + Block_Material_Nr: Zeichenkette
-            + Gen_Sonde: Zeichenkette
-            + Wert: Dezimalzahl
-            + Ergebnis: ISH_Ergebnis
+        class IHC_MMR #CC99FF {
+            + MLH1
+            ' lm: -
+            + MSH2
+            ' lm: -
+            + MSH6
+            ' lm: -
+            + PMS2
+            ' lm: -
+            + MMR_Status
+            ' lm: -
         }
 
-        class ISH_Ergebnis {
-            + Wert: Kode
-            + Interpration: Zeichenkette
+        class IHC_MSI #CC99FF {
+            + MSI_Status
+            ' lm: -
         }
+
+        class ISH_Befund #CC99FF {
+            + Code
+            ' lm: MolelularpathologischerBefund.ISHBefund.Code
+            + Methode
+            ' lm: -
+            + Untersuchtes_Gen
+            ' lm: MolelularpathologischerBefund.ISHBefund.UntersuchtesGen
+            + Wert
+            ' lm: MolelularpathologischerBefund.ISHBefund.Wert
+            + Interpretation
+            ' lm: MolelularpathologischerBefund.ISHBefund.Interpretation
+        }
+
+        class ISH_HER2 #CC99FF {
+            + Ratio
+            ' lm: -
+            + Zielsignale
+            ' lm: -
+            + Referenzsignale
+            ' lm: -
+        }
+
+        note "basiert auf DNPM:\nIHC-Befund, Proteinexpression" as N_DNPM_IHC
+        note "basiert auf DNPM:\nIHC-Befund, MSI/MMR" as N_DNPM_MMR
+        note "basiert auf DNPM:\nMSI-Befund" as N_DNPM_MSI
     }
 
     package NGSBericht {
-        class NGS_Bericht {
-            + Erstellungsdatum: Datum
-            + NGS_QC: NGS_QC
-            + NGS_Metadaten: NGS_Metadaten
-            + TMB: TMB
-            + HRD_Score: HRD_Score
-            + BRCAness: BRCAness
-            + MSI: MSI
-            + Einfache_Variante: Einfache_Variante
-            + RNA_Seq: RNA_Seq
-            + RNA_Fusion: RNA_Fusion
-            + DNA_Fusion: DNA_Fusion
-            + Ploidie: Ploidie
-            + CNV: Copy_Number_Variante
+        class NGS_Bericht #FFEE22 {
+            + Erstellungsdatum
+            ' lm: NGSBericht.Erstellungsdatum
+            + Probe
+            ' lm: NGSBericht.Probe
+            + NGS_QC
+            ' lm: -
+            + NGS_Metadaten
+            ' lm: -
+            + TMB
+            ' lm: NGSBericht.TumorMutationalBurden
+            + HRD_Score
+            ' lm: NGSBericht.HRDScore
+            + BRCAness
+            ' lm: NGSBericht.BRCAness
+            + MSI
+            ' lm: NGSBericht.MicroSatelliteInstabilities
+            + Einfache_Variante
+            ' lm: NGSBericht.EinfacheVariante
+            + RNA_Seq
+            ' lm: NGSBericht.RNASeq
+            + RNA_Fusion
+            ' lm: NGSBericht.RNAFusion
+            + DNA_Fusion
+            ' lm: NGSBericht.DNAFusion
+            + Ploidie
+            ' lm: -
+            + CNV
+            ' lm: NGSBericht.CopyNumberVariant
         }
 
         package NGSMetadaten {
 
-            class NGS_QC {
-                + Sequencing_Read_Type: Zeichenkette
-                + Lueckenstatistik: Dezimalzahl
-                + Read_Laenge: Zähler
+            class NGS_QC #CC99FF {
+                + Sequencing_Read_Type
+                ' lm: -
+                + Lueckenstatistik
+                ' lm: -
+                + Read_Laenge
+                ' lm: -
             }
 
-            class NGS_Metadaten {
-                + Fragmentierung: Zeichenkette
-                + Sequenzierkit: Sequenzierkit
-                + Librarykit_Praeperationskit: Library_Praeperationskit
-                + Sequenziergeraet: Sequenziergeraet
-                + Art_Sequenzierung: Kode
-                + Erstellungsdatum: Datum
-                + Referenzgenom: Zeichenkette
-                + Probe: Probe
-                + Pipeline: Zeichenkette
+            class NGS_Metadaten #CC99FF {
+                + Fragmentierung
+                ' lm: -
+                + Sequenzierkit
+                ' lm: -
+                + Librarykit_Praeparationskit
+                ' lm: -
+                + Sequenziergeraet
+                ' lm: -
+                + Panel
+                ' lm: -
+                + Art_Sequenzierung
+                ' lm: -
+                + Erstellungsdatum
+                ' lm: -
+                + Referenzgenom
+                ' lm: -
+                + Probe
+                ' lm: -
+                + Pipeline
+                ' lm: -
             }
 
-            class Sequenzierkit {
-                Hersteller: Zeichenkette
-                Bezeichnung: Zeichenkette
+            class "Sequenzierkit (Device)" as Sequenzierkit #FFEE22 {
+                + Hersteller
+                ' lm: -
+                + Bezeichnung
+                ' lm: -
             }
 
-            class Library_Praeperationskit {
-                Hersteller: Zeichenkette
-                Bezeichnung: Zeichenkette
+            class "Library_Praeparationskit (Device)" as Library_Praeparationskit #FFEE22 {
+                + Hersteller
+                ' lm: -
+                + Bezeichnung
+                ' lm: -
             }
 
-            class Sequenziergeraet {
-                Modell: Zeichenkette
-                Hersteller: Zeichenkette
+            class "Sequenziergeraet (Device)" as Sequenziergeraet #FFEE22 {
+                + Modell
+                ' lm: -
+                + Hersteller
+                ' lm: -
             }
+
+            class "Panel_Katalog (DeviceDefinition)" as Panel_Katalog #FFEE22 {
+                + Hersteller
+                ' lm: -
+                + Produktname
+                ' lm: -
+                + Version
+                ' lm: -
+                + Faehigkeit
+                ' lm: -
+                + Genliste
+                ' lm: -
+                + Genliste_Scope
+                ' lm: -
+                + Herstellerseite
+                ' lm: -
+            }
+
+            note bottom of Panel_Katalog
+              Katalog-Templates für 11 Panels
+              (u. a. OFA, OFA+, TSO 500, MH600plus,
+              Archer Lung v2, WGS). Konkrete Kits
+              verweisen über Device.definition darauf.
+              Fähigkeit: SNV, Fusion, Deletion,
+              Amplifikation, Überexpression, Signatur
+            end note
         }
 
-        class Gen_Kodierung{
-            + ENSEMBL_ID: Zeichenkette
-            + HGNC_ID: Zeichenkette
-            + Symbol: Zeichenkette
-            + Name_Gen: Zeichenkette
+        class Gen_Kodierung #CC99FF {
+            + ENSEMBL_ID
+            ' lm: -
+            + HGNC_ID
+            ' lm: -
+            + Symbol
+            ' lm: -
+            + Name_Gen
+            ' lm: -
         }
 
         package KomplexeBiomarker {
-            class TMB {
-                Wert: Dezimalzahl
-                Interpretation: Zeichenkette
+            class TMB #CC99FF {
+                + Wert
+                ' lm: NGSBericht.TumorMutationalBurden.Wert
+                + Interpretation
+                ' lm: NGSBericht.TumorMutationalBurden.Interpretation
+                + Metadaten
+                ' lm: NGSBericht.TumorMutationalBurden.Metadaten
             }
 
-            class HRD_Score {
-                Wert: Dezimalzahl
-                Interpretation: Zeichenkette
+            class HRD_Score #CC99FF {
+                + Wert
+                ' lm: NGSBericht.HRDScore.Wert
+                + Interpretation
+                ' lm: NGSBericht.HRDScore.Interpretation
+                + Metadaten
+                ' lm: NGSBericht.HRDScore.Metadaten
             }
 
-            class BRCAness {
-                Wert: Dezimalzahl
-                Interpretation: Zeichenkette
+            class BRCAness #CC99FF {
+                + Wert
+                ' lm: NGSBericht.BRCAness.Wert
+                + Interpretation
+                ' lm: NGSBericht.BRCAness.Interpretation
+                + Metadaten
+                ' lm: NGSBericht.BRCAness.Metadaten
             }
 
-            class MSI {
-                Wert: Dezimalzahl
-                Interpretation: Zeichenkette
+            class MSI #CC99FF {
+                + Wert
+                ' lm: NGSBericht.MicroSatelliteInstabilities.Wert
+                + Interpretation
+                ' lm: NGSBericht.MicroSatelliteInstabilities.Interpretation
             }
         }
 
-        class Positionsbereich {
-            + Start: Zähler
-            + Ende: Zähler
-        } 
-
-        class Einfache_Variante {
-            + Gen: Gen_Kodierung
-            + Positionsbereich: Positionsbereich
-            + Interpretation: Zeichenkette
+        class Positionsbereich #CC99FF {
+            + Start
+            ' lm: -
+            + Ende
+            ' lm: -
         }
 
-        class RNA_Seq {
-            + Transcripts_Per_Million: Dezimalzahl
-            + Cohort_Ranking: Zähler
-            + Library_size: Zähler
-            + Raw_counts: Zähler
-            + Tissue_Corrected_Expression: Bool
-            + Transcript_ID: Zeichenkette
-            + Gen: Zeichenkette
-            + Ensemble_ID: Zeichenkette
-            + Entrez_ID: Zeichenkette
-            + Varianten_ID: Zeichenkette
+        class Einfache_Variante #CC99FF {
+            + Chromosom
+            ' lm: NGSBericht.EinfacheVariante.Chromosom
+            + Gen
+            ' lm: NGSBericht.EinfacheVariante.Gen
+            + Transkript_ID
+            ' lm: NGSBericht.EinfacheVariante.TranskriptID
+            + Exon
+            ' lm: NGSBericht.EinfacheVariante.Exon
+            + Positionsbereich
+            ' lm: NGSBericht.EinfacheVariante.Position
+            + Ref
+            ' lm: NGSBericht.EinfacheVariante.Ref
+            + Alt
+            ' lm: NGSBericht.EinfacheVariante.Alt
+            + cDNA_Aenderung
+            ' lm: NGSBericht.EinfacheVariante.cDNAChange
+            + Aminosaeure_Aenderung
+            ' lm: NGSBericht.EinfacheVariante.AminoAcidChange
+            + Read_Depth
+            ' lm: NGSBericht.EinfacheVariante.ReadDepth
+            + Allel_Frequenz
+            ' lm: NGSBericht.EinfacheVariante.AllelicFrequency
+            + COSMIC_ID
+            ' lm: NGSBericht.EinfacheVariante.COSMICID
+            + dbSNP_ID
+            ' lm: NGSBericht.EinfacheVariante.dbSNPID
+            + Interpretation
+            ' lm: NGSBericht.EinfacheVariante.Interpretation
+        }
+
+        class RNA_Seq #CC99FF {
+            + Transcripts_Per_Million
+            ' lm: NGSBericht.RNASeq.TranscriptsPerMillion
+            + Cohort_Ranking
+            ' lm: NGSBericht.RNASeq.CohortRanking
+            + Library_Size
+            ' lm: NGSBericht.RNASeq.LibrarySize
+            + Raw_Counts
+            ' lm: NGSBericht.RNASeq.RawCounts
+            + Tissue_Corrected_Expression
+            ' lm: NGSBericht.RNASeq.TissueCorrectedExpression
+            + Transcript_ID
+            ' lm: NGSBericht.RNASeq.TranscriptID
+            + Gen
+            ' lm: NGSBericht.RNASeq.Gen
+            + Ensembl_ID
+            ' lm: NGSBericht.RNASeq.EnsembleID
+            + Entrez_ID
+            ' lm: NGSBericht.RNASeq.EntrezID
+            + Varianten_ID
+            ' lm: NGSBericht.RNASeq.VariantenId
         }
 
         package StrukturelleVeraenderungen {
-            class RNA_Fusion {
-                + RNA_Fusion_Partner: RNA_Fusion_Partner
-                + Number_Reported_Reads: Zähler
-                + COSMIC_ID: Zeichenkette
-                + Effect: Zeichenkette
-                + 3'FusionPartner: Zeichenkette
-                + 5'FusionPartner: Zeichenkette
-                + Varianten_ID: Zeichenkette
+            class RNA_Fusion #CC99FF {
+                + 5'Fusionspartner
+                ' lm: NGSBericht.RNAFusion.FivePrimeFusionPartner
+                + 3'Fusionspartner
+                ' lm: NGSBericht.RNAFusion.ThreePrimeFusionPartner
+                + Number_Reported_Reads
+                ' lm: NGSBericht.RNAFusion.NumberReportedReads
+                + COSMIC_ID
+                ' lm: NGSBericht.RNAFusion.COSMICID
+                + Effect
+                ' lm: NGSBericht.RNAFusion.Effect
+                + Varianten_ID
+                ' lm: -
             }
 
-            class RNA_Fusion_Partner {
-                + RNA_Fusion_Partner_Strand: Kode
-                + RNA_Fusion_Partner_Transcript_Position: Zähler
-                + RNA_Fusion_Partner_Exon_ID: Zeichenkette
-                + RNA_Fusion_Partner_Transcript_ID: Zeichenkette
-                + RNA_Fusion_Partner_Gen: Zeichenkette
+            class RNA_Fusion_Partner #CC99FF {
+                + Strand
+                ' lm: -
+                + Transcript_Position
+                ' lm: -
+                + Exon_ID
+                ' lm: -
+                + Transcript_ID
+                ' lm: -
+                + Gen
+                ' lm: -
             }
 
-            class DNA_Fusion {
-                + DNA_Fusion_Partner: DNA_Fusion_Partner
-                + Number_reported_reads: Zähler
-                + 3'Domain: Zeichenkette
-                + 5'Domain: Zeichenkette
-                + Varianten_ID: Zeichenkette
+            class DNA_Fusion #CC99FF {
+                + 5'Domain
+                ' lm: NGSBericht.DNAFusion.FivePrimeDomain
+                + 3'Domain
+                ' lm: NGSBericht.DNAFusion.ThreePrimeDomain
+                + Number_Reported_Reads
+                ' lm: NGSBericht.DNAFusion.NumberReportedReads
+                + Varianten_ID
+                ' lm: -
             }
 
-            class DNA_Fusion_Partner {
-                + Fusion_Partner_Chromosom: Zeichenkette
-                + Fusion_Partner_Position: Zähler
-                + Fusion_Partner_Gen: Zähler
+            class DNA_Fusion_Partner #CC99FF {
+                + Chromosom
+                ' lm: -
+                + Position
+                ' lm: -
+                + Gen
+                ' lm: -
             }
 
-            class Copy_Number_Variante {
-                + Positionsbereich: Positionsbereich
-                + Copy_Number_Neutral_LoH: Zeichenkette
-                + Type: Zeichenkette
-                + Reported_Focality: Zeichenkette
-                + Reported_Affected_Genes: Gen_Kodierung
-                + CNB: Zeichenkette
-                + CNA: Zeichenkette
-                + Relative_CN: Dezimalzahl
-                + Total_CN: Zähler
-                + Chromosom: Zeichenkette
-                + Varianten_ID: Zeichenkette
+            class Copy_Number_Variante #CC99FF {
+                + Chromosom
+                ' lm: NGSBericht.CopyNumberVariant.Chromosom
+                + Positionsbereich
+                ' lm: NGSBericht.CopyNumberVariant.StartPositionsbereich, NGSBericht.CopyNumberVariant.EndePositionsbereich
+                + Total_CN
+                ' lm: NGSBericht.CopyNumberVariant.TotalCN
+                + Relative_CN
+                ' lm: NGSBericht.CopyNumberVariant.RelativeCN
+                + CNA
+                ' lm: NGSBericht.CopyNumberVariant.CNA
+                + CNB
+                ' lm: NGSBericht.CopyNumberVariant.CNB
+                + Reported_Affected_Genes
+                ' lm: NGSBericht.CopyNumberVariant.ReportedAffectedGenes
+                + Reported_Focality
+                ' lm: NGSBericht.CopyNumberVariant.ReportedFocality
+                + Type
+                ' lm: NGSBericht.CopyNumberVariant.Type
+                + Copy_Number_Neutral_LoH
+                ' lm: NGSBericht.CopyNumberVariant.CopyNumberNeutralLoH
+                + Varianten_ID
+                ' lm: -
+            }
 
-            } 
-            
-            class Ploidie {
-                + Kopienanzahl: Zähler
+            class Ploidie #CC99FF {
+                + Kopienanzahl
+                ' lm: -
             }
         }
 
     }
 
     package MTBBeschlussTherapieplan {
-        class MTB_Beschluss_Therapieplan {
-            + Erstellungsdatum: Datum
-            + Protokollauszug: Zeichenkette
-            + Status_Begründung: Zeichenkette
-            + Therapie_Empfehlung: Therapie_Empfehlung
-            + Rebiopsie_Auftrag: Zeichenkette
-            + Humangenetische_Beratung_Auftrag: Humagenetische_Beratung_Auftrag
-            + Histologie_Reevaluation_Auftrag: Histologie_Reevaluation_Auftrag
+        class "MTB_Beschluss_Therapieplan (Onko Tumorkonferenz)" as MTB_Beschluss_Therapieplan #33CCFF {
+            + Erstellungsdatum
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.Erstellungsdatum
+            + Protokollauszug
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.Protokollauszug
+            + Status_Begründung
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.StatusBegruendung
+            + Umgesetzte_Empfehlung
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.UmgesetzteEmpfehlung
+            + Behandlungsepisode
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.Behandlungsepisode
+            + Therapie_Empfehlung
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.Therapieempfehlungen
+            + Studien_Einschluss_Empfehlung
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.Studieneinschlussempfehlung
+            + Rebiopsie_Auftrag
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.RebiopsieAuftrag
+            + Humangenetische_Beratung_Auftrag
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.HumangenetischeBeratungAuftrag
+            + Histologie_Reevaluation_Auftrag
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.HistologieReevaluationAuftrag
         }
 
-        class Therapie_Empfehlung {
-            + Stützende_Molekulare_Alterationen: Zeichenkette
-            + Stützende_Entität: Zeichenkette
-            + Evidenz_Level: Evidenz_Level
-            + Wirkstoffe: Zeichenkette
-            + Priorität: Kode
-            + Studien_Einschluss_Empfehlung: Studien_Einschluss_Empfehlung
+        class "Therapie_Empfehlung (Onko Therapieempfehlung)" as Therapie_Empfehlung #33CCFF {
+            + Stützende_Molekulare_Alterationen
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.Therapieempfehlungen.StuetzendeMolekularAlterationen
+            + Stützende_Entität
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.Therapieempfehlungen.StuetzendeEntitaet
+            + Evidenz_Level
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.Therapieempfehlungen.EvidenzLevel
+            + Wirkstoffe
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.Therapieempfehlungen.Wirkstoffe
+            + Priorität
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.Therapieempfehlungen.Prioritaet
         }
 
-        class Evidenz_Level {
-            + Graduierung: Kode
-            + Zusatz: Zeichenkette
-            + Publikation: Publikation
+        class Evidenz_Level #FFEE22 {
+            + Graduierung
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.Therapieempfehlungen.EvidenzLevel.Graduierung
+            + Zusatz
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.Therapieempfehlungen.EvidenzLevel.Zusatz
+            + Publikation
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.Therapieempfehlungen.EvidenzLevel.Publikationen
         }
 
-        class Publikation {
-            + Digital_class_Identifier: Zeichenkette
-            + Pub_Med_Identifier: Zeichenkette
+        class Publikation #FFEE22 {
+            + Digital_Object_Identifier
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.Therapieempfehlungen.EvidenzLevel.Publikationen.DigitalObjectIdentifier, Behandlungsepisode.BeschlussTherapieplan.Studieneinschlussempfehlung.Publikationen.DigitalObjectIdentifier
+            + PubMed_Identifier
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.Therapieempfehlungen.EvidenzLevel.Publikationen.PubMedIdentifier, Behandlungsepisode.BeschlussTherapieplan.Studieneinschlussempfehlung.Publikationen.PubMedIdentifier
         }
 
-        class Studien_Einschluss_Empfehlung{
-            + Stützende_Entität: Zeichenkette
-            + NCT_Nummer: Zeichenkette
-            + Eudra_CT_Cummer: Zeichenkette
-            + DRKS_Nummer: Zeichenkette
+        class Studien_Einschluss_Empfehlung #FFEE22 {
+            + Stützende_Entität
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.Studieneinschlussempfehlung.StuetzendeEntitaet
+            + NCT_Nummer
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.Studieneinschlussempfehlung.NctNummer
+            + EudraCT_Nummer
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.Studieneinschlussempfehlung.EudraCtNummer
+            + DRKS_Nummer
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.Studieneinschlussempfehlung.DrksNummer
+            + Priorität
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.Studieneinschlussempfehlung.Prioritaet
+            + Publikation
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.Studieneinschlussempfehlung.Publikationen
         }
 
-        class Rebiopsie_Auftrag {
-            + Begründung: Zeichenkette
+        class Rebiopsie_Auftrag #FFEE22 {
+            + Probe
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.RebiopsieAuftrag.Probe
+            + Histologie
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.RebiopsieAuftrag.Histologie
+            + Tumorzellgehalt
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.RebiopsieAuftrag.Tumorzellgehalt
         }
 
-        class Humagenetische_Beratung_Auftrag {
-            + Begründung: Zeichenkette
+        class Humangenetische_Beratung_Auftrag #FFEE22 {
+            + Probe
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.HumangenetischeBeratungAuftrag.Probe
+            + Begründung
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.HumangenetischeBeratungAuftrag.Begruendung
         }
 
-        class Histologie_Reevaluation_Auftrag {
-            + Begründung: Zeichenkette
+        class Histologie_Reevaluation_Auftrag #FFEE22 {
+            + Probe
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.HistologieReevaluationAuftrag.Probe
+            + Histologie
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.HistologieReevaluationAuftrag.Histologie
+            + Tumorzellgehalt
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.HistologieReevaluationAuftrag.Tumorzellgehalt
+        }
+
+        class Tumorzellgehalt #FFEE22 {
+            + Methode
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.RebiopsieAuftrag.Tumorzellgehalt.Methode, Behandlungsepisode.BeschlussTherapieplan.HistologieReevaluationAuftrag.Tumorzellgehalt.Methode
+            + Wert
+            ' lm: Behandlungsepisode.BeschlussTherapieplan.RebiopsieAuftrag.Tumorzellgehalt.Wert, Behandlungsepisode.BeschlussTherapieplan.HistologieReevaluationAuftrag.Tumorzellgehalt.Wert
         }
     }
 }
 
 package FollowUp {
-    class MTB_Followup {
-        + Erfassungsdatum: Datum
-        + Follow_up_Status: Kode
-        + Grund_Nicht_Umsetzung: Kode
-        + Systemische_Therapie: Kode
+    class MTB_Followup #FFEE22 {
+        + Erfassungsdatum
+        ' lm: FollowUp.Erfassungsdatum
+        + Follow_up_Status
+        ' lm: FollowUp.FollowUpStatus
+        + Grund_Nicht_Umsetzung
+        ' lm: FollowUp.GrundNichtUmsetzung
+        + Systemische_Therapie
+        ' lm: FollowUp.SystemischeTherapie
+        + Antrag_Kostenuebernahme
+        ' lm: FollowUp.AntragKostenuebernahme
+        + Antwort_Kostenuebernahme
+        ' lm: FollowUp.AntwortKostenuebernahme
     }
 
-    class MTB_Systemische_Vortherapie {
-        + Therapie_Startdatum: Datum
-        + Therapie_Enddatum: Datum
-        + Systemische_Therapie_Ende_Grund: Kode
-        + Therapie_Empfehlung: Zeichenkette
-        + Bemerkungen : Zeichenkette
-        + Status: Kode
-        + Wirkstoffe: Zeichenkette
-        + Dosisdichte: Kode
-        + Response_Befund: Response_Befund
+    class "MTB_Systemische_Therapie (Onko Systemische Therapie)" as MTB_Systemische_Therapie #33CCFF {
+        + Therapie_Startdatum
+        ' lm: FollowUp.SystemischeTherapie.MTBTherapieStartdatum
+        + Therapie_Enddatum
+        ' lm: FollowUp.SystemischeTherapie.MTBTherapieEnddatum
+        + Systemische_Therapie_Ende_Grund
+        ' lm: FollowUp.SystemischeTherapie.SystemischeTherapieEndeGrund
+        + Therapie_Empfehlung
+        ' lm: FollowUp.SystemischeTherapie.TherapieEmpfehlung
+        + Bemerkungen
+        ' lm: FollowUp.SystemischeTherapie.Bemerkungen
+        + Status
+        ' lm: FollowUp.SystemischeTherapie.Status
+        + Wirkstoffe
+        ' lm: FollowUp.SystemischeTherapie.Wirkstoffe
+        + Dosisdichte
+        ' lm: FollowUp.SystemischeTherapie.Dosisdichte
+        + Response_Befund
+        ' lm: FollowUp.SystemischeTherapie.ResponseBefund
     }
 
-    class Response_Befund {
-        + Response_Beurteilung: Kode
-        + Beurteilungsmethode: Kode
-        + Zeitpunkt: Datum
+    class "Response_Befund (Onko Verlauf)" as Response_Befund #33CCFF {
+        + Response_Beurteilung
+        ' lm: FollowUp.SystemischeTherapie.ResponseBefund.ResponseBeurteilung
+        + Beurteilungsmethode
+        ' lm: FollowUp.SystemischeTherapie.ResponseBefund.Beurteilungsmethode
+        + Zeitpunkt
+        ' lm: FollowUp.SystemischeTherapie.ResponseBefund.Zeitpunkt
     }
 
-
-    class MTB_Antrag_Kostenuebernahme {
-        + Ausstellungsdatum: Datum
-        + Therapieempfehlung: Zeichenkette
-        + Antragsstadium: Kode
-        + Antragstellung_ZPM_Geschaeftstelle: Zeichenkette
+    class MTB_Antrag_Kostenuebernahme #FFEE22 {
+        + Ausstellungsdatum
+        ' lm: FollowUp.AntragKostenuebernahme.Ausstellungsdatum
+        + Therapieempfehlung
+        ' lm: FollowUp.AntragKostenuebernahme.TherapieEmpfehlung
+        + Antragsstadium
+        ' lm: FollowUp.AntragKostenuebernahme.Antragsstadium
+        + Antragstellung_ZPM_Geschaeftsstelle
+        ' lm: FollowUp.AntragKostenuebernahme.AntragsstellerZPMGeschaeftsstelle
     }
 
-    class MTB_Antwort_Kostenuebernahme {
-        + Datum: Datum
-        + Antrag: Zeichenkette
-        + Status: Kode
-        + Grund: Kode
+    class MTB_Antwort_Kostenuebernahme #FFEE22 {
+        + Datum
+        ' lm: FollowUp.AntwortKostenuebernahme.Datum
+        + Antrag
+        ' lm: FollowUp.AntwortKostenuebernahme.Antrag
+        + Status
+        ' lm: FollowUp.AntwortKostenuebernahme.Status
+        + Grund
+        ' lm: FollowUp.AntwortKostenuebernahme.Grund
     }
 }
+
+legend right
+  |<#FFEE22>     | MTB-eigenes Profil |
+  |<#33CCFF>     | erbt von Onkologie |
+  |<#CC99FF>     | erbt von MolGen |
+  |<#00DD00>     | referenziertes Profil (Onkologie, Patho, Biobank) |
+endlegend
 
 
 MTB_EpisodeOfCare o-u- MTB_Einwilligung
 MTB_EpisodeOfCare o-u- Diagnose
 MTB_EpisodeOfCare o-l- Vortherapie
 MTB_EpisodeOfCare o-u- ECOG
-MTB_EpisodeOfCare o-r- Probe
 MTB_EpisodeOfCare o-- Molekular_Pathologie_Befund
 MTB_EpisodeOfCare o-d- NGS_Bericht
 MTB_EpisodeOfCare o-l- MTB_Beschluss_Therapieplan
 
+NGS_Bericht o-r- Probe
+
 Molekular_Pathologie_Befund o-- IHC_Befund
-IHC_Befund o-- Protein_Befunde
-Protein_Befunde o-- IHC_Ergebnis
-IHC_Ergebnis o-- MSI_MMR_Ergebnis
+Molekular_Pathologie_Befund o-- IHC_MMR
+Molekular_Pathologie_Befund o-- IHC_MSI
 Molekular_Pathologie_Befund o-- ISH_Befund
-ISH_Befund o-- ISH_Ergebnis
+IHC_Befund <|-- IHC_PDL1
+IHC_Befund <|-- IHC_HER2
+IHC_Befund <|-- IHC_Phosphorylierung
+ISH_Befund <|-- ISH_HER2
+IHC_PDL1 .. N_DNPM_IHC
+IHC_MMR .. N_DNPM_MMR
+IHC_MSI .. N_DNPM_MSI
 
 
 NGS_Bericht o-u- NGS_QC
@@ -386,8 +706,9 @@ NGS_Bericht o-- DNA_Fusion
 RNA_Fusion o-- RNA_Fusion_Partner
 DNA_Fusion o-- DNA_Fusion_Partner
 NGS_Metadaten o-- Sequenzierkit
-NGS_Metadaten o-- Library_Praeperationskit
+NGS_Metadaten o-- Library_Praeparationskit
 NGS_Metadaten o-- Sequenziergeraet
+NGS_Metadaten o-- Panel_Katalog
 Einfache_Variante o-d- Positionsbereich
 Copy_Number_Variante o-l- Positionsbereich
 Einfache_Variante o-- Gen_Kodierung
@@ -396,22 +717,18 @@ Copy_Number_Variante o-- Gen_Kodierung
 MTB_Beschluss_Therapieplan o-- Therapie_Empfehlung
 Therapie_Empfehlung o-- Evidenz_Level
 Evidenz_Level o-- Publikation
-Therapie_Empfehlung o-- Studien_Einschluss_Empfehlung
+MTB_Beschluss_Therapieplan o-- Studien_Einschluss_Empfehlung
+Studien_Einschluss_Empfehlung o-- Publikation
 MTB_Beschluss_Therapieplan o-- Rebiopsie_Auftrag
-MTB_Beschluss_Therapieplan o-- Humagenetische_Beratung_Auftrag
+MTB_Beschluss_Therapieplan o-- Humangenetische_Beratung_Auftrag
 MTB_Beschluss_Therapieplan o-- Histologie_Reevaluation_Auftrag
+Rebiopsie_Auftrag o-- Tumorzellgehalt
+Histologie_Reevaluation_Auftrag o-- Tumorzellgehalt
 
-MTB_Followup o-- MTB_Systemische_Vortherapie
-MTB_Systemische_Vortherapie o-- Response_Befund
+MTB_Followup o-- MTB_Systemische_Therapie
+MTB_Systemische_Therapie o-- Response_Befund
 MTB_Followup o-- MTB_Antrag_Kostenuebernahme
 MTB_Followup o-- MTB_Antwort_Kostenuebernahme
 
-Ploidie -[hidden]- Copy_Number_Variante
-DNA_Fusion_Partner -[hidden]- Copy_Number_Variante
-RNA_Seq -[hidden]- Einfache_Variante
-NGS_QC -[hidden]- Sequenziergeraet
-FollowUp -[hidden]r- MolekularPathologieBefund
-FollowUp -[hidden]l- MTB_Beschluss_Therapieplan
-FollowUp -[hidden]d- MolekularPathologieBefund
-Gen_Kodierung -[hidden]u- Positionsbereich
+EpisodeOfCare -[hidden]d- FollowUp
 @enduml
