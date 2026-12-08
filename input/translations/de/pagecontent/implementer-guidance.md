@@ -12,9 +12,9 @@ Die folgende Übersicht zeigt die Profile des Moduls, ihre Inhalte und ihre Vere
 
 ### Profile: Beziehungen und Referenzen
 
-Die folgende Übersicht stellt die Referenzen der Ressourcen untereinander dar. Die Bilddatei kann zur besseren Darstellung [einzeln](MII-Kerndatensatz-Molekulares-Tumorboard-Beziehungen-und-Referenzen.svg) betrachtet und heruntergeladen werden (Bereitstellung als `.svg`).
+Die folgende Übersicht zeigt, welches Profil auf welches andere Profil verweist (die in den Profilen eingeschränkten Referenzziele), eingefärbt nach Herkunftsmodul wie das Diagramm des logischen Modells. Die Bilddatei kann zur besseren Darstellung [einzeln](MII_MTB_References.svg) betrachtet und heruntergeladen werden (Bereitstellung als `.svg`).
 
-<a target="_blank" href="MII-Kerndatensatz-Molekulares-Tumorboard-Beziehungen-und-Referenzen.svg"><img alt="MTB Beziehungen und Referenzen" src="MII-Kerndatensatz-Molekulares-Tumorboard-Beziehungen-und-Referenzen.svg" width="100%"/></a>
+<a target="_blank" href="MII_MTB_References.svg"><img alt="MTB Beziehungen und Referenzen" src="MII_MTB_References.svg" width="100%"/></a>
 
 ### QA und Validierung
 
