@@ -18,7 +18,7 @@ Stellt einen gefundenden Biomarker dar. Das Profil ist auf Basis von https://bui
 
 ### Content
 
-This abstract profile describes a molecular biomarker in the NGS-Bericht (NGS report). In terms of content, it is based on the molecular biomarker definition of the Clinical Genomic Reporting Implementation Guide STU3, without directly inheriting from it in the commenting version. It is the basis both for the gene-spanning biomarkers such as HRD, MSI, TMB and BRCAness, and for immunohistochemistry and in-situ hybridization.
+This abstract profile describes a molecular biomarker in the NGS report. In terms of content, it is based on the molecular biomarker definition of the Clinical Genomic Reporting Implementation Guide STU3, without directly inheriting from it in the commenting version. It is the basis both for the gene-spanning biomarkers such as HRD, MSI, TMB and BRCAness, and for immunohistochemistry and in-situ hybridization.
 
 -------
 
@@ -155,7 +155,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-moleku
   "name" : "MII_PR_MTB_Molekularer_Biomarker",
   "title" : "MII PR MTB Molekularer Biomarker",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

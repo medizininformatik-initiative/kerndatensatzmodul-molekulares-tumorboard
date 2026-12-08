@@ -19,7 +19,7 @@ Ablehnungsgrund des Antrags auf Kostenuebernahme
 
 Diese Erweiterung beschreibt den Grund, weshalb eine Kostenübernahme vom Versicherungsträger abgelehnt wurde.
 
-### Inhalt
+### Terminologie
 
 [mii-cs-mtb-antwort-kostenuebernahme-ablehnungsgrund](CodeSystem-mii-cs-mtb-antwort-kostenuebernahme-ablehnungsgrund.md)
 
@@ -90,7 +90,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-a
   "name" : "MII_EX_MTB_Antwort_Kostenuebernahme_Ablehnungsgrund",
   "title" : "MII EX MTB Antwort Kostenuebernahme Ablehnungsgrund",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

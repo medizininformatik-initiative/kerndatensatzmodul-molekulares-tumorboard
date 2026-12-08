@@ -18,7 +18,7 @@ Systemische Therapie im Follow-Up nach Abschluss des MTB
 
 ### Inhalt
 
-Dieses Profil beschreibt eine Systemische Therapie, die im Prozess des Follow-Ups (Follow-Up ClinicalImpression) erfasst wurde. Diese tatsächlich umgesetzte Therapie ist mit den Empfehlungen des Molekulaten Tumorboards abzugleichen, sodass man erkennen kann, ob die empfohlenen Therapien umgesetzt wurden. Wie die Systemischen Therapien aus dem Onkologiemodul bildet die Prozedur-Ressource den Überbau für einzelne Medikamentengaben, die in einzelnen MedicationStatements
+Dieses Profil beschreibt eine Systemische Therapie, die im Prozess des Follow-Ups (Follow-Up ClinicalImpression) erfasst wurde. Diese tatsächlich umgesetzte Therapie ist mit den Empfehlungen des Molekularen Tumorboards abzugleichen, sodass man erkennen kann, ob die empfohlenen Therapien umgesetzt wurden. Wie die Systemischen Therapien aus dem Onkologiemodul bildet die Prozedur-Ressource den Überbau für einzelne Medikamentengaben, die in einzelnen MedicationStatements abgebildet werden.
 
 ### Verknüpfungen zu anderen Ressourcen
 
@@ -237,7 +237,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-s
   "name" : "MII_PR_MTB_Systemische_Therapie",
   "title" : "MII PR MTB Systemische Therapie",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

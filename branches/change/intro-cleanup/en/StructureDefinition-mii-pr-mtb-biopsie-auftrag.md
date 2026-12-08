@@ -22,7 +22,7 @@ This profile describes a recommendation for a rebiopsy.
 
 A frequent reason is a tumor cell content that is too low in the original sample, or the age of the sample. This new biopsy can subsequently be examined again by molecular pathology and/or by next generation sequencing. Each of these results in an additional `DiagnosticReport`.
 
-It is open for discussion whether a rebiopsy that is performed during the diagnostic process within the scope of the Molekulares Tumorboard (molecular tumor board) is part of the final therapy recommendations, or is merely tracked as an additional rebiopsy request on the Behandlungsepisode (treatment episode).
+It is open for discussion whether a rebiopsy that is performed during the diagnostic process within the scope of the molecular tumor board (MTB) is part of the final therapy recommendations, or is merely tracked as an additional rebiopsy request on the treatment episode.
 
 ### Status
 
@@ -34,7 +34,7 @@ The status of a rebiopsy request refers to its state of implementation. It is re
 | `active` | Biopsy |
 | `completed` | Completed |
 
-**Note: The status should be semantically aligned with that of the decided Therapieplan (therapy plan) (see [Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md)).**
+**Note: The status should be semantically aligned with that of the decided therapy plan (see [Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md)).**
 
 **Examples**
 
@@ -71,7 +71,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-biopsi
   "name" : "MII_PR_MTB_Biopsie_Auftrag",
   "title" : "MII PR MTB Biopsie Auftrag",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

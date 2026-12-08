@@ -43,7 +43,7 @@ Einschränkung der Status für Systemtherapie
   "title" : "MII VS MTB Systemtherapie Status",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

@@ -18,9 +18,9 @@ Systemische Vortherapie zum Molekularen Tumorboard
 
 ### Content
 
-This profile describes a systemic (medication-based) prior therapy from the perspective of the Molekulares Tumorboard (molecular tumor board).
+This profile describes a systemic (medication-based) prior therapy from the perspective of the molecular tumor board (MTB).
 
-It is based on the profile for systemic therapy from the Oncology module, whereby supplementary information on guideline therapy, i.e. the **therapy line** and the **approval status**, can be provided. Beyond that
+It is based on the profile for systemic therapy from the Oncology module, whereby supplementary information on guideline therapy, i.e. the **therapy line** and the **approval status**, can be provided.
 
 ### Links to other resources
 
@@ -166,7 +166,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-system
   "name" : "MII_PR_MTB_Systemische_Vortherapie",
   "title" : "MII PR MTB Systemische Vortherapie",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

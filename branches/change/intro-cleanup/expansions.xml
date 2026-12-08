@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <Bundle xmlns="http://hl7.org/fhir">
-  <id value="ce758c6c-547d-46f2-b379-f878c60c7aa0"/>
+  <id value="4058d297-d55c-428b-9b65-ef5298093957"/>
   <meta>
-    <lastUpdated value="2026-12-08T11:25:16.154+00:00"/>
+    <lastUpdated value="2026-12-08T12:35:40.226+00:00"/>
   </meta>
   <type value="collection"/>
   <entry>
@@ -129,7 +129,7 @@
         <title value="MII VS Antrag Kostenuebernahme Antragsstadium"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -138,8 +138,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c73baa1f-7b1b-4410-9ae0-fc60f1307016"/>
-          <timestamp value="2026-12-08T11:39:16+00:00"/>
+          <identifier value="urn:uuid:e751d574-3897-4ccb-bcfd-9a2e688df466"/>
+          <timestamp value="2026-12-08T12:49:13+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -313,7 +313,7 @@
         <title value="MII VS Antrag Kostenuebernahme Antragsstadium"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -322,8 +322,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c73baa1f-7b1b-4410-9ae0-fc60f1307016"/>
-          <timestamp value="2026-12-08T11:39:16+00:00"/>
+          <identifier value="urn:uuid:e751d574-3897-4ccb-bcfd-9a2e688df466"/>
+          <timestamp value="2026-12-08T12:49:13+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -497,7 +497,7 @@
         <title value="MII VS Antrag Kostenuebernahme Antragsstadium"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -506,8 +506,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:1b4175b1-ea53-466d-88a1-a5e41b5459b3"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:46434673-2eae-49ca-a668-b1d31740a8e1"/>
+          <timestamp value="2026-12-08T12:49:13+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -667,7 +667,7 @@
         <title value="MII VS MTB Antrag Kostenuebernahme"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -676,8 +676,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c059f5c0-5816-4218-8307-613047377fe5"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:f389544f-680f-4574-8541-8e37559debf4"/>
+          <timestamp value="2026-12-08T12:49:13+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -832,7 +832,7 @@
         <title value="MII VS MTB Antrag Kostenuebernahme"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -841,8 +841,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c059f5c0-5816-4218-8307-613047377fe5"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:f389544f-680f-4574-8541-8e37559debf4"/>
+          <timestamp value="2026-12-08T12:49:13+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -997,7 +997,7 @@
         <title value="MII VS MTB Antrag Kostenuebernahme"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -1006,8 +1006,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:325f8dcd-7381-4aeb-b7d9-fd9f0e5709b8"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:d58650f4-0e9a-4eee-9374-98879f231648"/>
+          <timestamp value="2026-12-08T12:49:13+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -1276,7 +1276,7 @@
         <title value="MII VS Kostenuebernahme Ablehnungsgrund"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -1285,8 +1285,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:763f1649-36b0-4dba-9a75-09950943a47d"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:b9041c3d-0fc7-4f0f-adda-d91739abe6e4"/>
+          <timestamp value="2026-12-08T12:49:13+00:00"/>
           <total value="9"/>
           <offset value="0"/>
           <parameter>
@@ -1585,7 +1585,7 @@
         <title value="MII VS Kostenuebernahme Ablehnungsgrund"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -1594,8 +1594,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:763f1649-36b0-4dba-9a75-09950943a47d"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:b9041c3d-0fc7-4f0f-adda-d91739abe6e4"/>
+          <timestamp value="2026-12-08T12:49:13+00:00"/>
           <total value="9"/>
           <offset value="0"/>
           <parameter>
@@ -1894,7 +1894,7 @@
         <title value="MII VS Kostenuebernahme Ablehnungsgrund"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -1903,8 +1903,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:1cee1e20-e90d-4c16-8913-1f40c4615d5a"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:3fe1d136-21d3-4248-a00d-a0f4f0430d3b"/>
+          <timestamp value="2026-12-08T12:49:13+00:00"/>
           <total value="9"/>
           <offset value="0"/>
           <parameter>
@@ -2083,7 +2083,7 @@
         <title value="MII VS Antwort Kostenuebernahme Entscheidung"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -2092,8 +2092,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:3a172440-ab82-4c13-9c55-a573135d7c14"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:0b1dd4c6-5524-4d93-a8e4-3d3a03c68be1"/>
+          <timestamp value="2026-12-08T12:49:13+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -2242,7 +2242,7 @@
         <title value="MII VS Antwort Kostenuebernahme Entscheidung"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -2251,8 +2251,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:3a172440-ab82-4c13-9c55-a573135d7c14"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:0b1dd4c6-5524-4d93-a8e4-3d3a03c68be1"/>
+          <timestamp value="2026-12-08T12:49:13+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -2401,7 +2401,7 @@
         <title value="MII VS Antwort Kostenuebernahme Entscheidung"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -2410,8 +2410,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:a78d71d4-1353-4f20-8629-cbb48bc38769"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:ff3560a0-9e61-4624-8654-066a59561d26"/>
+          <timestamp value="2026-12-08T12:49:13+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -2608,7 +2608,7 @@
         <title value="MII VS Auftrag Begründung"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -2617,8 +2617,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:acc1594f-6549-4748-9fba-d87196b8299c"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:ad3893af-e7f3-4bce-97cc-4a9c32a8f3a7"/>
+          <timestamp value="2026-12-08T12:49:13+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -2825,7 +2825,7 @@
         <title value="MII VS Auftrag Begründung"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -2834,8 +2834,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:acc1594f-6549-4748-9fba-d87196b8299c"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:ad3893af-e7f3-4bce-97cc-4a9c32a8f3a7"/>
+          <timestamp value="2026-12-08T12:49:13+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -3042,7 +3042,7 @@
         <title value="MII VS Auftrag Begründung"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -3051,8 +3051,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9b24bdcb-c3c4-4c9d-9714-6c6ff741a677"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:845e7889-6675-40a0-997c-b34366ddbdc8"/>
+          <timestamp value="2026-12-08T12:49:14+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -3196,7 +3196,7 @@
         <title value="MII VS Bestimmungsmethode Tumorzellgehalt"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -3205,8 +3205,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:1392da85-8071-4b11-be69-f250f52b1407"/>
-          <timestamp value="2026-12-08T11:39:15+00:00"/>
+          <identifier value="urn:uuid:41b595f7-c5a6-4fca-866f-68bee6362507"/>
+          <timestamp value="2026-12-08T12:49:11+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -3335,7 +3335,7 @@
         <title value="MII VS Bestimmungsmethode Tumorzellgehalt"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -3344,8 +3344,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:1392da85-8071-4b11-be69-f250f52b1407"/>
-          <timestamp value="2026-12-08T11:39:15+00:00"/>
+          <identifier value="urn:uuid:41b595f7-c5a6-4fca-866f-68bee6362507"/>
+          <timestamp value="2026-12-08T12:49:11+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -3474,7 +3474,7 @@
         <title value="MII VS Bestimmungsmethode Tumorzellgehalt"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -3483,8 +3483,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:d82dfab7-d920-41b9-b99b-691cb9746766"/>
-          <timestamp value="2026-12-08T11:39:15+00:00"/>
+          <identifier value="urn:uuid:d6dccee5-1217-43d9-8c77-f93724a92e50"/>
+          <timestamp value="2026-12-08T12:49:12+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -3648,7 +3648,7 @@
         <title value="MII VS Dosisdichte"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -3657,8 +3657,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:acca2657-57aa-4c31-a92f-eb1ac6d4fe65"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:eb65f99f-d421-42e5-a324-fec82845d809"/>
+          <timestamp value="2026-12-08T12:49:14+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -3832,7 +3832,7 @@
         <title value="MII VS Dosisdichte"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -3841,8 +3841,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:acca2657-57aa-4c31-a92f-eb1ac6d4fe65"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:eb65f99f-d421-42e5-a324-fec82845d809"/>
+          <timestamp value="2026-12-08T12:49:14+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -4016,7 +4016,7 @@
         <title value="MII VS Dosisdichte"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -4025,8 +4025,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:53b36ee5-db14-4daf-bdd2-6913ddec86de"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:ad43996a-0cf1-43c5-8aef-c3c857ed0249"/>
+          <timestamp value="2026-12-08T12:49:14+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -4207,7 +4207,7 @@
         <title value="MII VS Empfehlung Evidenzgrad Zusatzverweis"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -4216,8 +4216,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:70b7fcdd-1f66-4d4d-89e8-9a8cf4699128"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:d283d109-6b93-49c4-b407-e3a4b1e7c048"/>
+          <timestamp value="2026-12-08T12:49:14+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -4398,7 +4398,7 @@
         <title value="MII VS Empfehlung Evidenzgrad Zusatzverweis"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -4407,8 +4407,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:70b7fcdd-1f66-4d4d-89e8-9a8cf4699128"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:d283d109-6b93-49c4-b407-e3a4b1e7c048"/>
+          <timestamp value="2026-12-08T12:49:14+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -4589,7 +4589,7 @@
         <title value="MII VS Empfehlung Evidenzgrad Zusatzverweis"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -4598,8 +4598,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:3fd02ac7-0f36-47af-8b44-85f199ab23c8"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:b4647d6a-a767-49c5-8ad0-cb32884af6b0"/>
+          <timestamp value="2026-12-08T12:49:14+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -4885,7 +4885,7 @@
         <title value="MII VS Empfehlung Evidenzgrad"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -4894,8 +4894,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:780a1054-627b-4edc-ab43-6fa73771dffd"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:41aa4ce2-94ab-4a3f-8712-f75dc6f817d7"/>
+          <timestamp value="2026-12-08T12:49:14+00:00"/>
           <total value="9"/>
           <offset value="0"/>
           <parameter>
@@ -5206,7 +5206,7 @@
         <title value="MII VS Empfehlung Evidenzgrad"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -5215,8 +5215,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:780a1054-627b-4edc-ab43-6fa73771dffd"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:41aa4ce2-94ab-4a3f-8712-f75dc6f817d7"/>
+          <timestamp value="2026-12-08T12:49:14+00:00"/>
           <total value="9"/>
           <offset value="0"/>
           <parameter>
@@ -5527,7 +5527,7 @@
         <title value="MII VS Empfehlung Evidenzgrad"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -5536,8 +5536,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9f629069-ba27-41e7-893f-e3c431c85a39"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:a43cb922-ea5e-4b82-b799-b421d0814d1b"/>
+          <timestamp value="2026-12-08T12:49:14+00:00"/>
           <total value="9"/>
           <offset value="0"/>
           <parameter>
@@ -5680,7 +5680,7 @@
         <title value="MII VS Empfehlung Status Begründung"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -5689,8 +5689,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c2e4c9bb-2354-4338-bf23-3ae82265a730"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:636572cd-4e75-4d45-801b-8f63d97d3750"/>
+          <timestamp value="2026-12-08T12:49:14+00:00"/>
           <total value="1"/>
           <offset value="0"/>
           <parameter>
@@ -5793,7 +5793,7 @@
         <title value="MII VS Empfehlung Status Begründung"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -5802,8 +5802,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c2e4c9bb-2354-4338-bf23-3ae82265a730"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:636572cd-4e75-4d45-801b-8f63d97d3750"/>
+          <timestamp value="2026-12-08T12:49:14+00:00"/>
           <total value="1"/>
           <offset value="0"/>
           <parameter>
@@ -5906,7 +5906,7 @@
         <title value="MII VS Empfehlung Status Begründung"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -5915,8 +5915,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:efb7f2c4-271d-40d8-98ea-c1bc1b880333"/>
-          <timestamp value="2026-12-08T11:39:17+00:00"/>
+          <identifier value="urn:uuid:1dd2b097-ec69-46e6-a118-f34317e8a565"/>
+          <timestamp value="2026-12-08T12:49:14+00:00"/>
           <total value="1"/>
           <offset value="0"/>
           <parameter>
@@ -6055,7 +6055,7 @@
         <title value="MII VS Follow-Up Status"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -6064,8 +6064,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:01f3b655-aa62-4738-99f4-53198d53f4b7"/>
-          <timestamp value="2026-12-08T11:39:18+00:00"/>
+          <identifier value="urn:uuid:7815477c-b22a-4188-b02b-eeb4a298d291"/>
+          <timestamp value="2026-12-08T12:49:15+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -6214,7 +6214,7 @@
         <title value="MII VS Follow-Up Status"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -6223,8 +6223,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:01f3b655-aa62-4738-99f4-53198d53f4b7"/>
-          <timestamp value="2026-12-08T11:39:18+00:00"/>
+          <identifier value="urn:uuid:7815477c-b22a-4188-b02b-eeb4a298d291"/>
+          <timestamp value="2026-12-08T12:49:15+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -6373,7 +6373,7 @@
         <title value="MII VS Follow-Up Status"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -6382,8 +6382,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:b8701e2c-1b6f-4c82-aa58-ddd431041f16"/>
-          <timestamp value="2026-12-08T11:39:18+00:00"/>
+          <identifier value="urn:uuid:81fee22a-fd7c-492d-9394-30d95da188f4"/>
+          <timestamp value="2026-12-08T12:49:15+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -8223,7 +8223,7 @@
         <title value="MII VS Genomic Analysis Method Type"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -8232,8 +8232,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:f1eed54d-cc7b-4bc5-a93f-bccae421457d"/>
-          <timestamp value="2026-12-08T11:39:18+00:00"/>
+          <identifier value="urn:uuid:acc7f749-d83f-477d-a9ae-4fb047768e0d"/>
+          <timestamp value="2026-12-08T12:49:15+00:00"/>
           <total value="87"/>
           <offset value="0"/>
           <parameter>
@@ -10505,7 +10505,7 @@
         <title value="MII VS Genomic Analysis Method Type"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -10514,8 +10514,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:f1eed54d-cc7b-4bc5-a93f-bccae421457d"/>
-          <timestamp value="2026-12-08T11:39:18+00:00"/>
+          <identifier value="urn:uuid:acc7f749-d83f-477d-a9ae-4fb047768e0d"/>
+          <timestamp value="2026-12-08T12:49:15+00:00"/>
           <total value="87"/>
           <offset value="0"/>
           <parameter>
@@ -12787,7 +12787,7 @@
         <title value="MII VS Genomic Analysis Method Type"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -12796,8 +12796,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:92c93a79-0704-447b-a4e8-b2106f9e41cd"/>
-          <timestamp value="2026-12-08T11:39:18+00:00"/>
+          <identifier value="urn:uuid:d8171463-4231-4897-9913-3aa790f2ff4b"/>
+          <timestamp value="2026-12-08T12:49:15+00:00"/>
           <total value="87"/>
           <offset value="0"/>
           <parameter>
@@ -13296,7 +13296,7 @@
         <title value="MII VS MTB Interpretation High/Low"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -13305,8 +13305,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9509df61-0b8e-4ab3-b9eb-51ef8a19c4dc"/>
-          <timestamp value="2026-12-08T11:38:20+00:00"/>
+          <identifier value="urn:uuid:b8129216-9b63-41b6-b146-d2f99ed36cdd"/>
+          <timestamp value="2026-12-08T12:48:11+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -13449,7 +13449,7 @@
         <title value="MII VS MTB Interpretation High/Low"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -13458,8 +13458,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9509df61-0b8e-4ab3-b9eb-51ef8a19c4dc"/>
-          <timestamp value="2026-12-08T11:38:20+00:00"/>
+          <identifier value="urn:uuid:b8129216-9b63-41b6-b146-d2f99ed36cdd"/>
+          <timestamp value="2026-12-08T12:48:11+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -13602,7 +13602,7 @@
         <title value="MII VS MTB Interpretation High/Low"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -13611,8 +13611,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:8108554b-63e7-4762-84e5-489e8b33a5b2"/>
-          <timestamp value="2026-12-08T11:38:21+00:00"/>
+          <identifier value="urn:uuid:1ab6dc5b-f732-41d9-a25f-5d11cb0cbfaa"/>
+          <timestamp value="2026-12-08T12:48:12+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -13804,7 +13804,7 @@
         <title value="MII VS Leitlinienbehandlung Status"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -13813,8 +13813,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:347d9797-e73d-46a2-b095-fbad09959c79"/>
-          <timestamp value="2026-12-08T11:39:19+00:00"/>
+          <identifier value="urn:uuid:c8eb742d-01e2-4a93-bf18-b42e86b1b983"/>
+          <timestamp value="2026-12-08T12:49:16+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -14021,7 +14021,7 @@
         <title value="MII VS Leitlinienbehandlung Status"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -14030,8 +14030,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:347d9797-e73d-46a2-b095-fbad09959c79"/>
-          <timestamp value="2026-12-08T11:39:19+00:00"/>
+          <identifier value="urn:uuid:c8eb742d-01e2-4a93-bf18-b42e86b1b983"/>
+          <timestamp value="2026-12-08T12:49:16+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -14238,7 +14238,7 @@
         <title value="MII VS Leitlinienbehandlung Status"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -14247,8 +14247,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:52ee7a1a-acfa-4fbd-8307-c6a73e1ea7e5"/>
-          <timestamp value="2026-12-08T11:39:19+00:00"/>
+          <identifier value="urn:uuid:6b6c7956-194a-488e-9a1a-d0e64fd0f347"/>
+          <timestamp value="2026-12-08T12:49:16+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -14406,7 +14406,7 @@
         <title value="MII VS Mismatch Repair Proteins Expression"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -14415,8 +14415,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:bd3cb789-c633-4f9c-98bc-a64a9bc91ed5"/>
-          <timestamp value="2026-12-08T11:38:41+00:00"/>
+          <identifier value="urn:uuid:c2c70dcb-d4cc-4e5d-898d-e7940c014412"/>
+          <timestamp value="2026-12-08T12:48:35+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -14668,7 +14668,7 @@
         <title value="MII VS Mismatch Repair Proteins Expression"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -14677,8 +14677,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:bd3cb789-c633-4f9c-98bc-a64a9bc91ed5"/>
-          <timestamp value="2026-12-08T11:38:41+00:00"/>
+          <identifier value="urn:uuid:c2c70dcb-d4cc-4e5d-898d-e7940c014412"/>
+          <timestamp value="2026-12-08T12:48:35+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -14930,7 +14930,7 @@
         <title value="MII VS Mismatch Repair Proteins Expression"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -14939,8 +14939,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:4c34dcc1-285c-4b47-ae52-0f639bf2123f"/>
-          <timestamp value="2026-12-08T11:38:43+00:00"/>
+          <identifier value="urn:uuid:35cf1233-8f81-4fe3-9c6c-479846fc95fc"/>
+          <timestamp value="2026-12-08T12:48:36+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -15530,7 +15530,7 @@
         <title value="MII VS Molekulare Biomarker"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -15539,8 +15539,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:d4898bbb-9c5e-4624-a2f2-e9cedab7f367"/>
-          <timestamp value="2026-12-08T11:38:18+00:00"/>
+          <identifier value="urn:uuid:369df321-1f80-4d5c-9fe2-f9a2ecf9cd8b"/>
+          <timestamp value="2026-12-08T12:48:09+00:00"/>
           <total value="20"/>
           <offset value="0"/>
           <parameter>
@@ -16114,7 +16114,7 @@
         <title value="MII VS Molekulare Biomarker"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -16123,8 +16123,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:d4898bbb-9c5e-4624-a2f2-e9cedab7f367"/>
-          <timestamp value="2026-12-08T11:38:18+00:00"/>
+          <identifier value="urn:uuid:369df321-1f80-4d5c-9fe2-f9a2ecf9cd8b"/>
+          <timestamp value="2026-12-08T12:48:09+00:00"/>
           <total value="20"/>
           <offset value="0"/>
           <parameter>
@@ -16698,7 +16698,7 @@
         <title value="MII VS Molekulare Biomarker"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -16707,8 +16707,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:b2833d1a-13ed-4848-ab91-3ceede2382a8"/>
-          <timestamp value="2026-12-08T11:38:19+00:00"/>
+          <identifier value="urn:uuid:f4022330-72eb-40f2-8ea3-6dab812abb37"/>
+          <timestamp value="2026-12-08T12:48:10+00:00"/>
           <total value="20"/>
           <offset value="0"/>
           <parameter>
@@ -16942,7 +16942,7 @@
         <title value="MII VS MSI Method Type"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -16951,8 +16951,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:410430c2-240e-45f1-ae09-7746be1eb020"/>
-          <timestamp value="2026-12-08T11:38:49+00:00"/>
+          <identifier value="urn:uuid:3032243d-7168-4a39-9fe0-45426c046e2f"/>
+          <timestamp value="2026-12-08T12:48:44+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -17101,7 +17101,7 @@
         <title value="MII VS MSI Method Type"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -17110,8 +17110,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:410430c2-240e-45f1-ae09-7746be1eb020"/>
-          <timestamp value="2026-12-08T11:38:49+00:00"/>
+          <identifier value="urn:uuid:3032243d-7168-4a39-9fe0-45426c046e2f"/>
+          <timestamp value="2026-12-08T12:48:44+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -17260,7 +17260,7 @@
         <title value="MII VS MSI Method Type"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -17269,8 +17269,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:b90c6504-3107-486e-8886-8deee764b714"/>
-          <timestamp value="2026-12-08T11:38:50+00:00"/>
+          <identifier value="urn:uuid:2514bbf7-9be3-44f9-aa52-ac35cf3fa9d9"/>
+          <timestamp value="2026-12-08T12:48:44+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -17458,7 +17458,7 @@
         <title value="MII VS Mikrosatelliteninstabilität"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -17467,8 +17467,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:33a42d29-9588-4331-8c45-9efb85ffdb3e"/>
-          <timestamp value="2026-12-08T11:38:48+00:00"/>
+          <identifier value="urn:uuid:bd5dd5ba-51ce-464b-99a4-1f7608409722"/>
+          <timestamp value="2026-12-08T12:48:43+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -17770,7 +17770,7 @@
         <title value="MII VS Mikrosatelliteninstabilität"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -17779,8 +17779,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:33a42d29-9588-4331-8c45-9efb85ffdb3e"/>
-          <timestamp value="2026-12-08T11:38:48+00:00"/>
+          <identifier value="urn:uuid:bd5dd5ba-51ce-464b-99a4-1f7608409722"/>
+          <timestamp value="2026-12-08T12:48:43+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -18082,7 +18082,7 @@
         <title value="MII VS Mikrosatelliteninstabilität"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -18091,8 +18091,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:cc3b8ba9-953e-45d1-9d84-1452175b0fe9"/>
-          <timestamp value="2026-12-08T11:38:50+00:00"/>
+          <identifier value="urn:uuid:e4ae1382-4d56-4f2a-846a-3caf76e11034"/>
+          <timestamp value="2026-12-08T12:48:44+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -18595,7 +18595,7 @@
         <title value="MII VS MTB Panel Archer"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -18604,8 +18604,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9aa3018a-04b4-4770-8a19-051495935758"/>
-          <timestamp value="2026-12-08T11:39:20+00:00"/>
+          <identifier value="urn:uuid:95517e78-2740-4135-98a8-cd1bfa1b2623"/>
+          <timestamp value="2026-12-08T12:49:17+00:00"/>
           <total value="17"/>
           <offset value="0"/>
           <parameter>
@@ -19173,7 +19173,7 @@
         <title value="MII VS MTB Panel Archer"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -19182,8 +19182,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9aa3018a-04b4-4770-8a19-051495935758"/>
-          <timestamp value="2026-12-08T11:39:20+00:00"/>
+          <identifier value="urn:uuid:95517e78-2740-4135-98a8-cd1bfa1b2623"/>
+          <timestamp value="2026-12-08T12:49:17+00:00"/>
           <total value="17"/>
           <offset value="0"/>
           <parameter>
@@ -19751,7 +19751,7 @@
         <title value="MII VS MTB Panel Archer"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -19760,8 +19760,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:e8ffaf1c-4187-4dfa-b8f9-62d838646d8f"/>
-          <timestamp value="2026-12-08T11:39:21+00:00"/>
+          <identifier value="urn:uuid:c0c28f2c-bd97-4e4d-90aa-432ae79f6ae4"/>
+          <timestamp value="2026-12-08T12:49:17+00:00"/>
           <total value="17"/>
           <offset value="0"/>
           <parameter>
@@ -20654,7 +20654,7 @@
         <title value="MII VS MTB Panel Basic-NGS"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -20663,8 +20663,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:d4a22b84-1b2d-4f58-a8be-be00f3c9104c"/>
-          <timestamp value="2026-12-08T11:39:21+00:00"/>
+          <identifier value="urn:uuid:a385babb-caa6-4c3d-a01c-27a0f34d709c"/>
+          <timestamp value="2026-12-08T12:49:17+00:00"/>
           <total value="36"/>
           <offset value="0"/>
           <parameter>
@@ -21669,7 +21669,7 @@
         <title value="MII VS MTB Panel Basic-NGS"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -21678,8 +21678,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:d4a22b84-1b2d-4f58-a8be-be00f3c9104c"/>
-          <timestamp value="2026-12-08T11:39:21+00:00"/>
+          <identifier value="urn:uuid:a385babb-caa6-4c3d-a01c-27a0f34d709c"/>
+          <timestamp value="2026-12-08T12:49:17+00:00"/>
           <total value="36"/>
           <offset value="0"/>
           <parameter>
@@ -22684,7 +22684,7 @@
         <title value="MII VS MTB Panel Basic-NGS"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -22693,8 +22693,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:a9c77a8a-195a-4575-8b61-a712ab891df6"/>
-          <timestamp value="2026-12-08T11:39:22+00:00"/>
+          <identifier value="urn:uuid:5d534eb5-db5d-4aa3-8d53-b7de3ebd4e0f"/>
+          <timestamp value="2026-12-08T12:49:18+00:00"/>
           <total value="36"/>
           <offset value="0"/>
           <parameter>
@@ -23145,7 +23145,7 @@
         <title value="MII VS MTB Panel Capability"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -23154,8 +23154,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9018b23c-85e4-4695-b366-97b3cd9ad7b9"/>
-          <timestamp value="2026-12-08T11:39:22+00:00"/>
+          <identifier value="urn:uuid:82b3087c-5dfa-4129-936f-d7df10ef0096"/>
+          <timestamp value="2026-12-08T12:49:18+00:00"/>
           <total value="6"/>
           <offset value="0"/>
           <parameter>
@@ -23388,7 +23388,7 @@
         <title value="MII VS MTB Panel Capability"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -23397,8 +23397,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9018b23c-85e4-4695-b366-97b3cd9ad7b9"/>
-          <timestamp value="2026-12-08T11:39:22+00:00"/>
+          <identifier value="urn:uuid:82b3087c-5dfa-4129-936f-d7df10ef0096"/>
+          <timestamp value="2026-12-08T12:49:18+00:00"/>
           <total value="6"/>
           <offset value="0"/>
           <parameter>
@@ -23631,7 +23631,7 @@
         <title value="MII VS MTB Panel Capability"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -23640,8 +23640,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:8599e558-70b1-4f21-9dcf-f83e88a22a07"/>
-          <timestamp value="2026-12-08T11:39:22+00:00"/>
+          <identifier value="urn:uuid:22f1fa21-bc66-47cc-8960-291d4c30974b"/>
+          <timestamp value="2026-12-08T12:49:18+00:00"/>
           <total value="6"/>
           <offset value="0"/>
           <parameter>
@@ -34580,7 +34580,7 @@
         <title value="MII VS MTB Panel CGP"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -34589,8 +34589,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:b35dacc2-6752-4335-87c7-520af54d083d"/>
-          <timestamp value="2026-12-08T11:39:22+00:00"/>
+          <identifier value="urn:uuid:8ce9a770-ba65-4568-9a80-56b9614e03a7"/>
+          <timestamp value="2026-12-08T12:49:18+00:00"/>
           <total value="602"/>
           <offset value="0"/>
           <parameter>
@@ -48613,7 +48613,7 @@
         <title value="MII VS MTB Panel CGP"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -48622,8 +48622,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:b35dacc2-6752-4335-87c7-520af54d083d"/>
-          <timestamp value="2026-12-08T11:39:22+00:00"/>
+          <identifier value="urn:uuid:8ce9a770-ba65-4568-9a80-56b9614e03a7"/>
+          <timestamp value="2026-12-08T12:49:18+00:00"/>
           <total value="602"/>
           <offset value="0"/>
           <parameter>
@@ -62646,7 +62646,7 @@
         <title value="MII VS MTB Panel CGP"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -62655,8 +62655,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:02111ec9-b7a3-494d-a91f-5e02c734d755"/>
-          <timestamp value="2026-12-08T11:39:23+00:00"/>
+          <identifier value="urn:uuid:a5f54f96-e3a2-4f3d-bebf-5e011be85c73"/>
+          <timestamp value="2026-12-08T12:49:19+00:00"/>
           <total value="602"/>
           <offset value="0"/>
           <parameter>
@@ -70191,7 +70191,7 @@
         <title value="MII VS MTB Panel DHS-3501Z"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -70200,8 +70200,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6072e09b-c9bb-42ee-b57a-a7ccbb44f1e4"/>
-          <timestamp value="2026-12-08T11:39:23+00:00"/>
+          <identifier value="urn:uuid:bf1256d0-3d33-4eb5-8e5a-3d3df0e49c43"/>
+          <timestamp value="2026-12-08T12:49:19+00:00"/>
           <total value="275"/>
           <offset value="0"/>
           <parameter>
@@ -76703,7 +76703,7 @@
         <title value="MII VS MTB Panel DHS-3501Z"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -76712,8 +76712,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6072e09b-c9bb-42ee-b57a-a7ccbb44f1e4"/>
-          <timestamp value="2026-12-08T11:39:23+00:00"/>
+          <identifier value="urn:uuid:bf1256d0-3d33-4eb5-8e5a-3d3df0e49c43"/>
+          <timestamp value="2026-12-08T12:49:19+00:00"/>
           <total value="275"/>
           <offset value="0"/>
           <parameter>
@@ -83215,7 +83215,7 @@
         <title value="MII VS MTB Panel DHS-3501Z"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -83224,8 +83224,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:4cc229bd-4097-4e6e-ab63-548dd5e60aa9"/>
-          <timestamp value="2026-12-08T11:39:24+00:00"/>
+          <identifier value="urn:uuid:47e4fa16-7e40-47bd-901c-5ccd31195641"/>
+          <timestamp value="2026-12-08T12:49:20+00:00"/>
           <total value="275"/>
           <offset value="0"/>
           <parameter>
@@ -93808,7 +93808,7 @@
         <title value="MII VS MTB Panel OFA plus"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -93817,8 +93817,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:231e82cc-4ff3-46be-8ff1-fea1a0efb34a"/>
-          <timestamp value="2026-12-08T11:39:24+00:00"/>
+          <identifier value="urn:uuid:20eec269-81e3-468b-b4bb-d039887c92f8"/>
+          <timestamp value="2026-12-08T12:49:20+00:00"/>
           <total value="517"/>
           <offset value="0"/>
           <parameter>
@@ -105886,7 +105886,7 @@
         <title value="MII VS MTB Panel OFA plus"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -105895,8 +105895,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:231e82cc-4ff3-46be-8ff1-fea1a0efb34a"/>
-          <timestamp value="2026-12-08T11:39:24+00:00"/>
+          <identifier value="urn:uuid:20eec269-81e3-468b-b4bb-d039887c92f8"/>
+          <timestamp value="2026-12-08T12:49:20+00:00"/>
           <total value="517"/>
           <offset value="0"/>
           <parameter>
@@ -117964,7 +117964,7 @@
         <title value="MII VS MTB Panel OFA plus"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -117973,8 +117973,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:214b1e09-ccf4-40da-a5e6-8de32f2a5100"/>
-          <timestamp value="2026-12-08T11:39:25+00:00"/>
+          <identifier value="urn:uuid:75af1993-aa9d-4ea8-b896-4852d1c106f3"/>
+          <timestamp value="2026-12-08T12:49:21+00:00"/>
           <total value="517"/>
           <offset value="0"/>
           <parameter>
@@ -121155,7 +121155,7 @@
         <title value="MII VS MTB Panel OFA"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -121164,8 +121164,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:1a2127f4-6634-445d-96fe-3da5ab59b58a"/>
-          <timestamp value="2026-12-08T11:39:25+00:00"/>
+          <identifier value="urn:uuid:f1764143-b03e-4181-852d-f606fcbe5674"/>
+          <timestamp value="2026-12-08T12:49:21+00:00"/>
           <total value="52"/>
           <offset value="0"/>
           <parameter>
@@ -122538,7 +122538,7 @@
         <title value="MII VS MTB Panel OFA"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -122547,8 +122547,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:1a2127f4-6634-445d-96fe-3da5ab59b58a"/>
-          <timestamp value="2026-12-08T11:39:25+00:00"/>
+          <identifier value="urn:uuid:f1764143-b03e-4181-852d-f606fcbe5674"/>
+          <timestamp value="2026-12-08T12:49:21+00:00"/>
           <total value="52"/>
           <offset value="0"/>
           <parameter>
@@ -123921,7 +123921,7 @@
         <title value="MII VS MTB Panel OFA"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -123930,8 +123930,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:dbf6e556-f335-4245-9b53-08ef443b9d0f"/>
-          <timestamp value="2026-12-08T11:39:26+00:00"/>
+          <identifier value="urn:uuid:a333bbe3-df22-44f9-8b77-4303a6b9cfc8"/>
+          <timestamp value="2026-12-08T12:49:22+00:00"/>
           <total value="52"/>
           <offset value="0"/>
           <parameter>
@@ -131678,7 +131678,7 @@
         <title value="MII VS MTB Panel TCM NGS"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -131687,8 +131687,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6a0c52b6-0039-4feb-b08c-63b139f03e05"/>
-          <timestamp value="2026-12-08T11:39:26+00:00"/>
+          <identifier value="urn:uuid:573193b0-1e98-4266-8efc-18ea14527f3e"/>
+          <timestamp value="2026-12-08T12:49:22+00:00"/>
           <total value="409"/>
           <offset value="0"/>
           <parameter>
@@ -141272,7 +141272,7 @@
         <title value="MII VS MTB Panel TCM NGS"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -141281,8 +141281,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6a0c52b6-0039-4feb-b08c-63b139f03e05"/>
-          <timestamp value="2026-12-08T11:39:26+00:00"/>
+          <identifier value="urn:uuid:573193b0-1e98-4266-8efc-18ea14527f3e"/>
+          <timestamp value="2026-12-08T12:49:22+00:00"/>
           <total value="409"/>
           <offset value="0"/>
           <parameter>
@@ -150866,7 +150866,7 @@
         <title value="MII VS MTB Panel TCM NGS"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -150875,8 +150875,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c14d46c8-ab40-4840-ad11-4bcb7ec7032a"/>
-          <timestamp value="2026-12-08T11:39:26+00:00"/>
+          <identifier value="urn:uuid:8eeb9770-2124-45cf-9cfd-1581c10c9640"/>
+          <timestamp value="2026-12-08T12:49:23+00:00"/>
           <total value="409"/>
           <offset value="0"/>
           <parameter>
@@ -153679,7 +153679,7 @@
         <title value="MII VS MTB Panel TSO 500 Fusions"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -153688,8 +153688,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:d0dd556e-a881-43b1-bf1a-5ff8f6415400"/>
-          <timestamp value="2026-12-08T11:39:26+00:00"/>
+          <identifier value="urn:uuid:dc786ee2-112d-45d8-af58-05da21b9dfd1"/>
+          <timestamp value="2026-12-08T12:49:23+00:00"/>
           <total value="55"/>
           <offset value="0"/>
           <parameter>
@@ -155131,7 +155131,7 @@
         <title value="MII VS MTB Panel TSO 500 Fusions"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -155140,8 +155140,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:d0dd556e-a881-43b1-bf1a-5ff8f6415400"/>
-          <timestamp value="2026-12-08T11:39:26+00:00"/>
+          <identifier value="urn:uuid:dc786ee2-112d-45d8-af58-05da21b9dfd1"/>
+          <timestamp value="2026-12-08T12:49:23+00:00"/>
           <total value="55"/>
           <offset value="0"/>
           <parameter>
@@ -156583,7 +156583,7 @@
         <title value="MII VS MTB Panel TSO 500 Fusions"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -156592,8 +156592,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:414fb4aa-bf14-43d4-af48-e0d8aca3b7b8"/>
-          <timestamp value="2026-12-08T11:39:27+00:00"/>
+          <identifier value="urn:uuid:1802e5b6-454b-4e50-8b72-726958f11c47"/>
+          <timestamp value="2026-12-08T12:49:24+00:00"/>
           <total value="55"/>
           <offset value="0"/>
           <parameter>
@@ -166404,7 +166404,7 @@
         <title value="MII VS MTB Panel TSO 500 SNVs"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -166413,8 +166413,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:769e952f-8e04-47c2-a821-6e238ee69aa9"/>
-          <timestamp value="2026-12-08T11:39:27+00:00"/>
+          <identifier value="urn:uuid:693d5253-75b1-4b45-bc1d-59aed96cd8a8"/>
+          <timestamp value="2026-12-08T12:49:24+00:00"/>
           <total value="523"/>
           <offset value="0"/>
           <parameter>
@@ -178620,7 +178620,7 @@
         <title value="MII VS MTB Panel TSO 500 SNVs"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -178629,8 +178629,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:769e952f-8e04-47c2-a821-6e238ee69aa9"/>
-          <timestamp value="2026-12-08T11:39:27+00:00"/>
+          <identifier value="urn:uuid:693d5253-75b1-4b45-bc1d-59aed96cd8a8"/>
+          <timestamp value="2026-12-08T12:49:24+00:00"/>
           <total value="523"/>
           <offset value="0"/>
           <parameter>
@@ -190836,7 +190836,7 @@
         <title value="MII VS MTB Panel TSO 500 SNVs"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -190845,8 +190845,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:a76cf22e-ad3c-4aab-bca2-5c07b0e97d60"/>
-          <timestamp value="2026-12-08T11:39:28+00:00"/>
+          <identifier value="urn:uuid:1eabb261-14ef-4fab-b458-e2437de8bb72"/>
+          <timestamp value="2026-12-08T12:49:25+00:00"/>
           <total value="523"/>
           <offset value="0"/>
           <parameter>
@@ -193256,7 +193256,7 @@
         <title value="MII VS Response Befund Beurteilung"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -193265,8 +193265,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:34c4547e-f25c-41bc-9d3b-171d13862ab3"/>
-          <timestamp value="2026-12-08T11:39:28+00:00"/>
+          <identifier value="urn:uuid:ddaf2456-1063-4b1e-bf35-bdab026b1629"/>
+          <timestamp value="2026-12-08T12:49:25+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -193515,7 +193515,7 @@
         <title value="MII VS Response Befund Beurteilung"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -193524,8 +193524,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:34c4547e-f25c-41bc-9d3b-171d13862ab3"/>
-          <timestamp value="2026-12-08T11:39:28+00:00"/>
+          <identifier value="urn:uuid:ddaf2456-1063-4b1e-bf35-bdab026b1629"/>
+          <timestamp value="2026-12-08T12:49:25+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -193774,7 +193774,7 @@
         <title value="MII VS Response Befund Beurteilung"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -193783,8 +193783,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:7085307c-bdde-46d3-b116-4e7438b6f471"/>
-          <timestamp value="2026-12-08T11:39:28+00:00"/>
+          <identifier value="urn:uuid:b31d3ea3-df72-4006-9cbe-6765f28f58e8"/>
+          <timestamp value="2026-12-08T12:49:25+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -193933,7 +193933,7 @@
         <title value="MII VS Response Befund Beurteilung"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -193942,8 +193942,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:edfb6d2e-1536-4493-b032-6938cf0e595e"/>
-          <timestamp value="2026-12-08T11:38:56+00:00"/>
+          <identifier value="urn:uuid:62cb3ef0-1611-4dd4-868f-5959bef07219"/>
+          <timestamp value="2026-12-08T12:48:52+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -194067,7 +194067,7 @@
         <title value="MII VS Response Befund Beurteilung"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -194076,8 +194076,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:edfb6d2e-1536-4493-b032-6938cf0e595e"/>
-          <timestamp value="2026-12-08T11:38:56+00:00"/>
+          <identifier value="urn:uuid:62cb3ef0-1611-4dd4-868f-5959bef07219"/>
+          <timestamp value="2026-12-08T12:48:52+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -194201,7 +194201,7 @@
         <title value="MII VS Response Befund Beurteilung"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -194210,8 +194210,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:10d2ab17-2a76-43b3-9b18-6b4acb3989ae"/>
-          <timestamp value="2026-12-08T11:38:57+00:00"/>
+          <identifier value="urn:uuid:7ff136b8-7847-406b-a54a-ea2773d19566"/>
+          <timestamp value="2026-12-08T12:48:53+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -194382,7 +194382,7 @@
         <title value="MII VS MTB Systemtherapie Status"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -194391,8 +194391,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:b6610d7e-dbaf-4bb0-b128-7ef6cf57a0cf"/>
-          <timestamp value="2026-12-08T11:39:28+00:00"/>
+          <identifier value="urn:uuid:6c16a136-db47-4284-9e65-7fabb6277987"/>
+          <timestamp value="2026-12-08T12:49:25+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -194577,7 +194577,7 @@
         <title value="MII VS MTB Systemtherapie Status"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -194586,8 +194586,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:b6610d7e-dbaf-4bb0-b128-7ef6cf57a0cf"/>
-          <timestamp value="2026-12-08T11:39:28+00:00"/>
+          <identifier value="urn:uuid:6c16a136-db47-4284-9e65-7fabb6277987"/>
+          <timestamp value="2026-12-08T12:49:25+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -194772,7 +194772,7 @@
         <title value="MII VS MTB Systemtherapie Status"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -194781,8 +194781,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:00d66ab9-8d71-4cd9-8767-565c6607f1fe"/>
-          <timestamp value="2026-12-08T11:39:28+00:00"/>
+          <identifier value="urn:uuid:3993c4de-68cf-442c-ae00-fcb954d91cd0"/>
+          <timestamp value="2026-12-08T12:49:25+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -194865,12 +194865,12 @@
                 </td>
                 <td>
                   <b>
-                    <a href="ConceptMap-mii-cm-mtb-therapiestatusgrund-obds.html">MII CM MTB Therapiestatusgrund oBDS Mapping</a>
+                    <a href="ConceptMap-mii-cm-mtb-therapiestatusgrund-sct.html">MII CM MTB Therapiestatusgrund SNOMED CT Mapping</a>
                   </b>
                 </td>
                 <td>
                   <b>
-                    <a href="ConceptMap-mii-cm-mtb-therapiestatusgrund-sct.html">MII CM MTB Therapiestatusgrund SNOMED CT Mapping</a>
+                    <a href="ConceptMap-mii-cm-mtb-therapiestatusgrund-obds.html">MII CM MTB Therapiestatusgrund oBDS Mapping</a>
                   </b>
                 </td>
                 <td>
@@ -194890,11 +194890,11 @@
                 </td>
                 <td>Kostenübernahme abgelehnt</td>
                 <td>Kostenübernahme abgelehnt</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/302179005">302179005</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;payment-refused&quot;, &quot;display&quot;: &quot;Kostenübernahme abgelehnt&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -194916,11 +194916,11 @@
                 </td>
                 <td>Kostenübernahme noch ausstehend</td>
                 <td>Kostenübernahme noch ausstehend</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/302178002">302178002</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;payment-pending&quot;, &quot;display&quot;: &quot;Kostenübernahme noch ausstehend&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -194942,11 +194942,11 @@
                 </td>
                 <td>Ende der Kostenübernahme</td>
                 <td>Ende der Kostenübernahme</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/224196001">224196001</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;payment-ended&quot;, &quot;display&quot;: &quot;Ende der Kostenübernahme&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -194968,11 +194968,11 @@
                 </td>
                 <td>Klinisch keine Indikation</td>
                 <td>Klinisch keine Indikation</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/71653005">71653005</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;no-indication&quot;, &quot;display&quot;: &quot;Klinisch keine Indikation&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -194994,11 +194994,11 @@
                 </td>
                 <td>Medizinische Gründe</td>
                 <td>Medizinische Gründe</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/373788008">373788008</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;medical-reasons&quot;, &quot;display&quot;: &quot;Medizinische Gründe&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -195021,11 +195021,11 @@
                 <td>Therapie durch Patient abgelehnt</td>
                 <td>Therapie durch Patient abgelehnt</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>V
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/413311005">413311005</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>V
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -195048,11 +195048,11 @@
                 </td>
                 <td>Auf Wunsch des Patienten</td>
                 <td>Auf Wunsch des Patienten</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/1186606009">1186606009</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;patient-wish&quot;, &quot;display&quot;: &quot;Auf Wunsch des Patienten&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -195075,11 +195075,11 @@
                 <td>Tod</td>
                 <td>Tod</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>T
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/419099009">419099009</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>T
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -195102,11 +195102,11 @@
                 </td>
                 <td>Lost to follow-up</td>
                 <td>Lost to follow-up</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/399307001">399307001</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;lost-to-fu&quot;, &quot;display&quot;: &quot;Lost to follow-up&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -195129,11 +195129,11 @@
                 <td>Anhaltende Remission</td>
                 <td>Anhaltende Remission</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>S
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/277022003">277022003</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>S
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -195157,11 +195157,11 @@
                 <td>Progression</td>
                 <td>Progression</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>P
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/419835002">419835002</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>P
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -195185,11 +195185,11 @@
                 <td>Toxizität</td>
                 <td>Toxizität</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>A
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/75478009">75478009</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>A
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -195212,11 +195212,11 @@
                 </td>
                 <td>Wahl einer anderen Therapie durch Behandler</td>
                 <td>Wahl einer anderen Therapie durch Behandler</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/182868002">182868002</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;other-therapy-chosen&quot;, &quot;display&quot;: &quot;Wahl einer anderen Therapie durch Behandler&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -195238,11 +195238,11 @@
                 </td>
                 <td>Best Supportive Care</td>
                 <td>Best Supportive Care</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/243114000">243114000</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;best-supportive-care&quot;, &quot;display&quot;: &quot;Best Supportive Care&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -195265,11 +195265,11 @@
                 <td>Zustandsverschlechterung</td>
                 <td>Zustandsverschlechterung</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>S
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/285384003">285384003</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>S
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -195293,11 +195293,11 @@
                 <td>Reguläres Ende</td>
                 <td>Reguläres Ende</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>E
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/385656004">385656004</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>E
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -195321,11 +195321,11 @@
                 <td>Reguläres Ende mit Dosisreduktion</td>
                 <td>Reguläres Ende mit Dosisreduktion</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>R
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/182822000">182822000</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>R
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -195349,11 +195349,11 @@
                 <td>Reguläres Ende mit Substanzwechsel</td>
                 <td>Reguläres Ende mit Substanzwechsel</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>W
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/417886001">417886001</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>W
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -195377,11 +195377,11 @@
                 <td>Weitere Gründe</td>
                 <td>Weitere Gründe</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>S
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/74964007">74964007</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>S
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -195405,11 +195405,11 @@
                 <td>Unbekannt</td>
                 <td>Unbekannt</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>U
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/261665006">261665006</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>U
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -195431,7 +195431,7 @@
         <title value="MII VS Therapiestatusgrund"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -195440,8 +195440,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:8a757c41-d33b-4a9a-b7f8-a8b4008fa4fa"/>
-          <timestamp value="2026-12-08T11:39:28+00:00"/>
+          <identifier value="urn:uuid:a3b7140f-3ab9-447c-b43e-7558151b4ffe"/>
+          <timestamp value="2026-12-08T12:49:25+00:00"/>
           <total value="20"/>
           <offset value="0"/>
           <parameter>
@@ -195604,12 +195604,12 @@
                 </td>
                 <td>
                   <b>
-                    <a href="ConceptMap-mii-cm-mtb-therapiestatusgrund-obds.html">MII CM MTB Therapiestatusgrund oBDS Mapping</a>
+                    <a href="ConceptMap-mii-cm-mtb-therapiestatusgrund-sct.html">MII CM MTB Therapiestatusgrund SNOMED CT Mapping</a>
                   </b>
                 </td>
                 <td>
                   <b>
-                    <a href="ConceptMap-mii-cm-mtb-therapiestatusgrund-sct.html">MII CM MTB Therapiestatusgrund SNOMED CT Mapping</a>
+                    <a href="ConceptMap-mii-cm-mtb-therapiestatusgrund-obds.html">MII CM MTB Therapiestatusgrund oBDS Mapping</a>
                   </b>
                 </td>
                 <td>
@@ -195629,11 +195629,11 @@
                 </td>
                 <td>Kostenübernahme abgelehnt</td>
                 <td>Kostenübernahme abgelehnt</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/302179005">302179005</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;payment-refused&quot;, &quot;display&quot;: &quot;Kostenübernahme abgelehnt&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -195655,11 +195655,11 @@
                 </td>
                 <td>Kostenübernahme noch ausstehend</td>
                 <td>Kostenübernahme noch ausstehend</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/302178002">302178002</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;payment-pending&quot;, &quot;display&quot;: &quot;Kostenübernahme noch ausstehend&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -195681,11 +195681,11 @@
                 </td>
                 <td>Ende der Kostenübernahme</td>
                 <td>Ende der Kostenübernahme</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/224196001">224196001</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;payment-ended&quot;, &quot;display&quot;: &quot;Ende der Kostenübernahme&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -195707,11 +195707,11 @@
                 </td>
                 <td>Klinisch keine Indikation</td>
                 <td>Klinisch keine Indikation</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/71653005">71653005</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;no-indication&quot;, &quot;display&quot;: &quot;Klinisch keine Indikation&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -195733,11 +195733,11 @@
                 </td>
                 <td>Medizinische Gründe</td>
                 <td>Medizinische Gründe</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/373788008">373788008</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;medical-reasons&quot;, &quot;display&quot;: &quot;Medizinische Gründe&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -195760,11 +195760,11 @@
                 <td>Therapie durch Patient abgelehnt</td>
                 <td>Therapie durch Patient abgelehnt</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>V
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/413311005">413311005</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>V
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -195787,11 +195787,11 @@
                 </td>
                 <td>Auf Wunsch des Patienten</td>
                 <td>Auf Wunsch des Patienten</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/1186606009">1186606009</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;patient-wish&quot;, &quot;display&quot;: &quot;Auf Wunsch des Patienten&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -195814,11 +195814,11 @@
                 <td>Tod</td>
                 <td>Tod</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>T
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/419099009">419099009</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>T
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -195841,11 +195841,11 @@
                 </td>
                 <td>Lost to follow-up</td>
                 <td>Lost to follow-up</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/399307001">399307001</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;lost-to-fu&quot;, &quot;display&quot;: &quot;Lost to follow-up&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -195868,11 +195868,11 @@
                 <td>Anhaltende Remission</td>
                 <td>Anhaltende Remission</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>S
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/277022003">277022003</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>S
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -195896,11 +195896,11 @@
                 <td>Progression</td>
                 <td>Progression</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>P
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/419835002">419835002</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>P
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -195924,11 +195924,11 @@
                 <td>Toxizität</td>
                 <td>Toxizität</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>A
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/75478009">75478009</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>A
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -195951,11 +195951,11 @@
                 </td>
                 <td>Wahl einer anderen Therapie durch Behandler</td>
                 <td>Wahl einer anderen Therapie durch Behandler</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/182868002">182868002</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;other-therapy-chosen&quot;, &quot;display&quot;: &quot;Wahl einer anderen Therapie durch Behandler&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -195977,11 +195977,11 @@
                 </td>
                 <td>Best Supportive Care</td>
                 <td>Best Supportive Care</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/243114000">243114000</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;best-supportive-care&quot;, &quot;display&quot;: &quot;Best Supportive Care&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -196004,11 +196004,11 @@
                 <td>Zustandsverschlechterung</td>
                 <td>Zustandsverschlechterung</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>S
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/285384003">285384003</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>S
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -196032,11 +196032,11 @@
                 <td>Reguläres Ende</td>
                 <td>Reguläres Ende</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>E
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/385656004">385656004</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>E
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -196060,11 +196060,11 @@
                 <td>Reguläres Ende mit Dosisreduktion</td>
                 <td>Reguläres Ende mit Dosisreduktion</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>R
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/182822000">182822000</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>R
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -196088,11 +196088,11 @@
                 <td>Reguläres Ende mit Substanzwechsel</td>
                 <td>Reguläres Ende mit Substanzwechsel</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>W
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/417886001">417886001</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>W
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -196116,11 +196116,11 @@
                 <td>Weitere Gründe</td>
                 <td>Weitere Gründe</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>S
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/74964007">74964007</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>S
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -196144,11 +196144,11 @@
                 <td>Unbekannt</td>
                 <td>Unbekannt</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>U
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/261665006">261665006</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>U
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -196170,7 +196170,7 @@
         <title value="MII VS Therapiestatusgrund"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -196179,8 +196179,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:8a757c41-d33b-4a9a-b7f8-a8b4008fa4fa"/>
-          <timestamp value="2026-12-08T11:39:28+00:00"/>
+          <identifier value="urn:uuid:a3b7140f-3ab9-447c-b43e-7558151b4ffe"/>
+          <timestamp value="2026-12-08T12:49:25+00:00"/>
           <total value="20"/>
           <offset value="0"/>
           <parameter>
@@ -196343,12 +196343,12 @@
                 </td>
                 <td>
                   <b>
-                    <a href="ConceptMap-mii-cm-mtb-therapiestatusgrund-obds.html">MII CM MTB Therapiestatusgrund oBDS Mapping</a>
+                    <a href="ConceptMap-mii-cm-mtb-therapiestatusgrund-sct.html">MII CM MTB Therapiestatusgrund SNOMED CT Mapping</a>
                   </b>
                 </td>
                 <td>
                   <b>
-                    <a href="ConceptMap-mii-cm-mtb-therapiestatusgrund-sct.html">MII CM MTB Therapiestatusgrund SNOMED CT Mapping</a>
+                    <a href="ConceptMap-mii-cm-mtb-therapiestatusgrund-obds.html">MII CM MTB Therapiestatusgrund oBDS Mapping</a>
                   </b>
                 </td>
                 <td>
@@ -196368,11 +196368,11 @@
                 </td>
                 <td>Kostenübernahme abgelehnt</td>
                 <td>Kostenübernahme abgelehnt</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/302179005">302179005</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;payment-refused&quot;, &quot;display&quot;: &quot;Kostenübernahme abgelehnt&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -196394,11 +196394,11 @@
                 </td>
                 <td>Kostenübernahme noch ausstehend</td>
                 <td>Kostenübernahme noch ausstehend</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/302178002">302178002</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;payment-pending&quot;, &quot;display&quot;: &quot;Kostenübernahme noch ausstehend&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -196420,11 +196420,11 @@
                 </td>
                 <td>Ende der Kostenübernahme</td>
                 <td>Ende der Kostenübernahme</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/224196001">224196001</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;payment-ended&quot;, &quot;display&quot;: &quot;Ende der Kostenübernahme&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -196446,11 +196446,11 @@
                 </td>
                 <td>Klinisch keine Indikation</td>
                 <td>Klinisch keine Indikation</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/71653005">71653005</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;no-indication&quot;, &quot;display&quot;: &quot;Klinisch keine Indikation&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -196472,11 +196472,11 @@
                 </td>
                 <td>Medizinische Gründe</td>
                 <td>Medizinische Gründe</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/373788008">373788008</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;medical-reasons&quot;, &quot;display&quot;: &quot;Medizinische Gründe&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -196499,11 +196499,11 @@
                 <td>Therapie durch Patient abgelehnt</td>
                 <td>Therapie durch Patient abgelehnt</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>V
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/413311005">413311005</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>V
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -196526,11 +196526,11 @@
                 </td>
                 <td>Auf Wunsch des Patienten</td>
                 <td>Auf Wunsch des Patienten</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/1186606009">1186606009</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;patient-wish&quot;, &quot;display&quot;: &quot;Auf Wunsch des Patienten&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -196553,11 +196553,11 @@
                 <td>Tod</td>
                 <td>Tod</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>T
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/419099009">419099009</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>T
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -196580,11 +196580,11 @@
                 </td>
                 <td>Lost to follow-up</td>
                 <td>Lost to follow-up</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/399307001">399307001</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;lost-to-fu&quot;, &quot;display&quot;: &quot;Lost to follow-up&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -196607,11 +196607,11 @@
                 <td>Anhaltende Remission</td>
                 <td>Anhaltende Remission</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>S
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/277022003">277022003</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>S
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -196635,11 +196635,11 @@
                 <td>Progression</td>
                 <td>Progression</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>P
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/419835002">419835002</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>P
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -196663,11 +196663,11 @@
                 <td>Toxizität</td>
                 <td>Toxizität</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>A
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/75478009">75478009</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>A
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -196690,11 +196690,11 @@
                 </td>
                 <td>Wahl einer anderen Therapie durch Behandler</td>
                 <td>Wahl einer anderen Therapie durch Behandler</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/182868002">182868002</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;other-therapy-chosen&quot;, &quot;display&quot;: &quot;Wahl einer anderen Therapie durch Behandler&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -196716,11 +196716,11 @@
                 </td>
                 <td>Best Supportive Care</td>
                 <td>Best Supportive Care</td>
-                <td/>
                 <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/243114000">243114000</a>
                 </td>
+                <td/>
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.1&quot;, &quot;code&quot;: &quot;best-supportive-care&quot;, &quot;display&quot;: &quot;Best Supportive Care&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
@@ -196743,11 +196743,11 @@
                 <td>Zustandsverschlechterung</td>
                 <td>Zustandsverschlechterung</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>S
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/285384003">285384003</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>S
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -196771,11 +196771,11 @@
                 <td>Reguläres Ende</td>
                 <td>Reguläres Ende</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>E
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/385656004">385656004</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>E
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -196799,11 +196799,11 @@
                 <td>Reguläres Ende mit Dosisreduktion</td>
                 <td>Reguläres Ende mit Dosisreduktion</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>R
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/182822000">182822000</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>R
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -196827,11 +196827,11 @@
                 <td>Reguläres Ende mit Substanzwechsel</td>
                 <td>Reguläres Ende mit Substanzwechsel</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>W
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/417886001">417886001</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>W
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -196855,11 +196855,11 @@
                 <td>Weitere Gründe</td>
                 <td>Weitere Gründe</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>S
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/74964007">74964007</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>S
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -196883,11 +196883,11 @@
                 <td>Unbekannt</td>
                 <td>Unbekannt</td>
                 <td>
-                  <span title="EQUIVALENT">~</span>U
-                </td>
-                <td>
                   <span title="EQUIVALENT">~</span>
                   <a href="http://snomed.info/id/261665006">261665006</a>
+                </td>
+                <td>
+                  <span title="EQUIVALENT">~</span>U
                 </td>
                 <td>
                   <span class="copy-text-inline">
@@ -196909,7 +196909,7 @@
         <title value="MII VS Therapiestatusgrund"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -196918,8 +196918,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:4742d736-1ff9-4918-a6ec-945ff01953ab"/>
-          <timestamp value="2026-12-08T11:39:28+00:00"/>
+          <identifier value="urn:uuid:f48ce1b4-750f-40a8-b22c-e1ef8e65915d"/>
+          <timestamp value="2026-12-08T12:49:25+00:00"/>
           <total value="20"/>
           <offset value="0"/>
           <parameter>
@@ -197159,7 +197159,7 @@
         <title value="MII VS Zulassungsstatus"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -197168,8 +197168,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:0e8a6ca8-0ac0-41d1-b2e0-17bdd0fb3eac"/>
-          <timestamp value="2026-12-08T11:39:29+00:00"/>
+          <identifier value="urn:uuid:c8a3c9b9-9802-4dcf-aa9f-a5c99bc20d4b"/>
+          <timestamp value="2026-12-08T12:49:25+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -197324,7 +197324,7 @@
         <title value="MII VS Zulassungsstatus"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -197333,8 +197333,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:0e8a6ca8-0ac0-41d1-b2e0-17bdd0fb3eac"/>
-          <timestamp value="2026-12-08T11:39:29+00:00"/>
+          <identifier value="urn:uuid:c8a3c9b9-9802-4dcf-aa9f-a5c99bc20d4b"/>
+          <timestamp value="2026-12-08T12:49:25+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -197489,7 +197489,7 @@
         <title value="MII VS Zulassungsstatus"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-08T11:25:16+00:00"/>
+        <date value="2026-12-08T12:35:40+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -197498,8 +197498,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:39a54ca9-b630-4bf8-8c33-1541f9f00413"/>
-          <timestamp value="2026-12-08T11:39:29+00:00"/>
+          <identifier value="urn:uuid:7bc2a6b7-0503-486d-b522-f8c797cf27d6"/>
+          <timestamp value="2026-12-08T12:49:25+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>

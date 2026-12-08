@@ -18,7 +18,7 @@ Angabe zur Tumorausbreitung
 
 ### Content
 
-This profile describes the general tumor spread, e.g. at the time of diagnosis or of registration for the Molekulares Tumorboard (molecular tumor board).
+This profile describes the general tumor spread, e.g. at the time of diagnosis or of registration for the molecular tumor board (MTB).
 
 **Examples**
 
@@ -55,7 +55,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-tumora
   "name" : "MII_PR_MTB_Tumorausbreitung",
   "title" : "MII PR MTB Tumorausbreitung",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

@@ -423,10 +423,9 @@ MII PR MTB Genomic Study Analysis
 
 <h3 id="inhalt">Inhalt</h3>
 
-<p>Dieses Profil beschreibt die Genomics Study Analysis.</p>
+<p>Dieses Profil beschreibt eine GenomicStudyAnalysis, also eine einzelne Analyse innerhalb einer <a href="StructureDefinition-mii-pr-mtb-genomic-study.html">GenomicStudy</a>.</p>
 
-<p>Dieses Profil beschreibt die Genomics Study.
-Da sich der Aufbau, Umfang und Inhalt von genomischen Analysereport von anderen Diagnostischen Reports (Labor, Bildgebung, Pathologie, Mikrobiologie…) deutlich unterscheidet, wurde in FHIR R5 eine GenomicStudyRessource eingeführt, die alle relevanten Datenelemente beinhaltet.</p>
+<p>Da sich der Aufbau, Umfang und Inhalt von genomischen Analysereport von anderen Diagnostischen Reports (Labor, Bildgebung, Pathologie, Mikrobiologie…) deutlich unterscheidet, wurde in FHIR R5 eine GenomicStudyRessource eingeführt, die alle relevanten Datenelemente beinhaltet.</p>
 <ul>
   <li>https://hl7.org/fhir/R5/genomicstudy.html</li>
   <li>https://build.fhir.org/ig/HL7/genomics-reporting/StructureDefinition-genomic-study.html</li>
@@ -438,9 +437,7 @@ Die GenomicStudyAnalysis beinhaltet dabei präzise Daten zu eingesetzen Geräten
 <h3 id="verknüpfungen-zu-anderen-ressourcen">Verknüpfungen zu anderen Ressourcen</h3>
 
 <p>Die GenomicStudyAnalysis ist über die GenomicStudy mit dem NGS-Befundbericht verknüpft. 
-Die GenomicStudyAnalysis selbst beinhaltet Referenzen auf andere Geräte und Materialien, die in FHIR als Device-Ressource abgebildet werden. Hierfür wurde in der vorliegenden</p>
-
-<h3 id="genomicstudy">GenomicStudy</h3>
+Die GenomicStudyAnalysis selbst beinhaltet Referenzen auf andere Geräte und Materialien, die in FHIR als Device-Ressource abgebildet werden, profiliert in <a href="StructureDefinition-genomic-study-device.html">Genomic Study Device</a>.</p>
 
 <hr />
 
@@ -683,7 +680,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="http://hl7.org/fhir/R4/datatypes.html#dateTime">dateTime</a></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">GenomicStudy.analysis.date</td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 954d2dec-9a69-40e8-8103-5693aea5c381
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 638b2065-2f17-4577-9b8b-26bc96d44fac
 document.getElementById('cbmii-pr-mtb-genomic-study-analysisK-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-mtb-genomic-study-analysisK'), 'binding', document.getElementById('cbmii-pr-mtb-genomic-study-analysisK-binding').checked, document.getElementById('ppmii-pr-mtb-genomic-study-analysisK'));
 document.getElementById('cbmii-pr-mtb-genomic-study-analysisK-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -927,7 +924,7 @@ filterDesc(document.getElementById('mii-pr-mtb-genomic-study-analysisK'), 'oblig
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><span style="opacity: 0.5">0</span><span style="opacity: 0.5">..</span><span style="opacity: 0.5">1</span></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a style="opacity: 0.5; opacity: 0.5" href="http://hl7.org/fhir/R4/datatypes.html#dateTime">dateTime</a></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><span style="opacity: 0.5">GenomicStudy.analysis.date</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 954d2dec-9a69-40e8-8103-5693aea5c381
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 638b2065-2f17-4577-9b8b-26bc96d44fac
 document.getElementById('cbmii-pr-mtb-genomic-study-analysisD-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-mtb-genomic-study-analysisD'), 'binding', document.getElementById('cbmii-pr-mtb-genomic-study-analysisD-binding').checked, document.getElementById('ppmii-pr-mtb-genomic-study-analysisD'));
 document.getElementById('cbmii-pr-mtb-genomic-study-analysisD-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -1301,7 +1298,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..*</td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="http://hl7.org/fhir/R4/datatypes.html#Annotation">Annotation</a></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">GenomicStudy.analysis.note<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 954d2dec-9a69-40e8-8103-5693aea5c381
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 638b2065-2f17-4577-9b8b-26bc96d44fac
 document.getElementById('cbmii-pr-mtb-genomic-study-analysisS-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-mtb-genomic-study-analysisS'), 'binding', document.getElementById('cbmii-pr-mtb-genomic-study-analysisS-binding').checked, document.getElementById('ppmii-pr-mtb-genomic-study-analysisS'));
 document.getElementById('cbmii-pr-mtb-genomic-study-analysisS-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -1888,7 +1885,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="http://hl7.org/fhir/R4/datatypes.html#dateTime">dateTime</a></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">GenomicStudy.analysis.date</td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 954d2dec-9a69-40e8-8103-5693aea5c381
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 638b2065-2f17-4577-9b8b-26bc96d44fac
 document.getElementById('cbmii-pr-mtb-genomic-study-analysisKA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-mtb-genomic-study-analysisKA'), 'binding', document.getElementById('cbmii-pr-mtb-genomic-study-analysisKA-binding').checked, document.getElementById('ppmii-pr-mtb-genomic-study-analysisKA'));
 document.getElementById('cbmii-pr-mtb-genomic-study-analysisKA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -2131,7 +2128,7 @@ filterDesc(document.getElementById('mii-pr-mtb-genomic-study-analysisKA'), 'obli
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><span style="opacity: 0.5">0</span><span style="opacity: 0.5">..</span><span style="opacity: 0.5">1</span></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a style="opacity: 0.5; opacity: 0.5" href="http://hl7.org/fhir/R4/datatypes.html#dateTime">dateTime</a></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><span style="opacity: 0.5">GenomicStudy.analysis.date</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 954d2dec-9a69-40e8-8103-5693aea5c381
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 638b2065-2f17-4577-9b8b-26bc96d44fac
 document.getElementById('cbmii-pr-mtb-genomic-study-analysisDA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-mtb-genomic-study-analysisDA'), 'binding', document.getElementById('cbmii-pr-mtb-genomic-study-analysisDA-binding').checked, document.getElementById('ppmii-pr-mtb-genomic-study-analysisDA'));
 document.getElementById('cbmii-pr-mtb-genomic-study-analysisDA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -2502,7 +2499,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..*</td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="http://hl7.org/fhir/R4/datatypes.html#Annotation">Annotation</a></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">GenomicStudy.analysis.note<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 954d2dec-9a69-40e8-8103-5693aea5c381
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 638b2065-2f17-4577-9b8b-26bc96d44fac
 document.getElementById('cbmii-pr-mtb-genomic-study-analysisSA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-mtb-genomic-study-analysisSA'), 'binding', document.getElementById('cbmii-pr-mtb-genomic-study-analysisSA-binding').checked, document.getElementById('ppmii-pr-mtb-genomic-study-analysisSA'));
 document.getElementById('cbmii-pr-mtb-genomic-study-analysisSA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -2932,7 +2929,7 @@ Summary
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.mtb#2027.0.0-ballot.1 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Tue, Dec 8, 2026 11:25+0000">2026-12-08</span>
+          Erstellt <span title="Tue, Dec 8, 2026 12:35+0000">2026-12-08</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

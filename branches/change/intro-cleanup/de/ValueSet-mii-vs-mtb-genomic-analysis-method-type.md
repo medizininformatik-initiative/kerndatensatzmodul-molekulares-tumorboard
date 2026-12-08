@@ -43,7 +43,7 @@ ValueSet, dass die ursprünglich vom HL7 Clinical Genomics vorgeschlagenen Antwo
   "title" : "MII VS Genomic Analysis Method Type",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

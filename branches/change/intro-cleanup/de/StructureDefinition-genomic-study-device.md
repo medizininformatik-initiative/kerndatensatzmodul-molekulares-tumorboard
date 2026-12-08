@@ -20,8 +20,6 @@ Profil für die Abbildung von Geräten, Labormaterialien und Pipelines, die in d
 
 Dieses Profil beschreibt die Geräte, Labormaterialien und Software-Pipelines, die im Genomic Study Analysis-Profil referenziert werden.
 
-### Preparation Library
-
 -------
 
 **Usages:**
@@ -95,7 +93,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-genomic-stud
   "name" : "MII_PR_MTB_Genomic_Study_Device",
   "title" : "Genomic Study Device",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

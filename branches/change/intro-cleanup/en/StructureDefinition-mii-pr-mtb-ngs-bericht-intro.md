@@ -3,7 +3,7 @@
 
 ### Content
 
-This profile describes the NGS-Bericht (NGS report), which references the patient and the specimen and contains several Observations as result elements.
+This profile describes the NGS report, which references the patient and the specimen and contains several Observations as result elements.
 The metadata of the report (devices, kits, library) are coded via GenomicStudy / GenomicStudyAnalysis.  
 
 ---

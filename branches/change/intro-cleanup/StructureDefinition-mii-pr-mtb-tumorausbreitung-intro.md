@@ -3,7 +3,7 @@
 
 ### Content
 
-This profile describes the general tumor spread, e.g. at the time of diagnosis or of registration for the Molekulares Tumorboard (molecular tumor board).
+This profile describes the general tumor spread, e.g. at the time of diagnosis or of registration for the molecular tumor board (MTB).
 
 **Examples**
 

@@ -20,7 +20,7 @@ Onkologische Studie
 
 This profile describes, as part of the study inclusion recommendation, the study into which inclusion is recommended.
 
-The present profile mainly defines three identifier systems that are frequently used in the context of studies at the Molekulares Tumorboard (molecular tumor board):
+The present profile mainly defines three identifier systems that are frequently used in the context of studies at the molecular tumor board (MTB):
 
 * [NCT - NIH Clinical Trial Database](https://clinicaltrials.gov)
 * [EudraCT - European Union Drug Regulating Authorities Clinical Trials Database](https://eudract.ema.europa.eu)
@@ -200,7 +200,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-studie
   "name" : "MII_PR_MTB_Studie",
   "title" : "MII PR MTB Studie",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

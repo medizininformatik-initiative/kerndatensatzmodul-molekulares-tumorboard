@@ -3,7 +3,7 @@
 
 ### Content
 
-This profile describes the oncological diagnosis of the primary tumor and covers the tumor spread at the *time of diagnosis* as well as at the *time of registration for the Molekulares Tumorboard (molecular tumor board)*. If the tumor is a tumor of the central nervous system, a [grading according to the WHO classification](https://publications.iarc.fr/Book-And-Report-Series/Who-Classification-Of-Tumours/Central-Nervous-System-Tumours-2021) can be applied.
+This profile describes the oncological diagnosis of the primary tumor and covers the tumor spread at the *time of diagnosis* as well as at the *time of registration for the molecular tumor board (MTB)*. If the tumor is a tumor of the central nervous system, a [grading according to the WHO classification](https://publications.iarc.fr/Book-And-Report-Series/Who-Classification-Of-Tumours/Central-Nervous-System-Tumours-2021) can be applied.
 
 ### Links to other resources
 

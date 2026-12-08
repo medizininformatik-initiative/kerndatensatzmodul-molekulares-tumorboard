@@ -196,7 +196,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-m
   "name" : "MII_PR_MTB_Immunohistochemistry_MSI",
   "title" : "MII PR MTB Immunohistochemistry Microsatellite Instability",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

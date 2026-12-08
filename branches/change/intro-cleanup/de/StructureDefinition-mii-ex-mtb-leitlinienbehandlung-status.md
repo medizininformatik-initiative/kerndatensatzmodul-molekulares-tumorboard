@@ -21,7 +21,7 @@ Dieses Erweiterung beschreibt den Status der Leitlinienbehandlung. Es handelt si
 
 Die Ausschöpfung der Therapien ist bspw. ein Kriterium zum Einschluss ins Modellvorhaben Genomsequenzierung nach SGB V §64e.
 
-### Inhalt
+### Terminologie
 
 [mii-cs-mtb-leitlinienbehandlung-status](CodeSystem-mii-cs-mtb-leitlinienbehandlung-status.md)
 
@@ -92,7 +92,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-l
   "name" : "MII_EX_MTB_Leitlinienbehandlung_Status",
   "title" : "MII EX MTB Leitlinienbehandlung Status",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

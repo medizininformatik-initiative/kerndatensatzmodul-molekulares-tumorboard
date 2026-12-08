@@ -20,8 +20,6 @@ Profil für die Abbildung von Geräten, Labormaterialien und Pipelines, die in d
 
 This profile describes the devices, laboratory materials, and software pipelines referenced in the Genomic Study Analysis profile.
 
-### Preparation Library
-
 -------
 
 **Usages:**
@@ -51,7 +49,7 @@ Other representations of profile: [CSV](../StructureDefinition-genomic-study-dev
   "name" : "MII_PR_MTB_Genomic_Study_Device",
   "title" : "Genomic Study Device",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

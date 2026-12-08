@@ -3,7 +3,7 @@
 
 ### Content
 
-This profile describes a Therapieplan (therapy plan) according to the decision of the Molekulares Tumorboard (molecular tumor board).
+This profile describes a therapy plan according to the decision of the molecular tumor board (MTB).
 
 In terms of content, it is based on the tumor board profile of the Oncology module, in which therapy decisions could already be coded according to the categories of the oBDS. However, since a follow-up monitoring is planned within the scope of the Molekulares Tumorboard, among other things to check the status of the therapy recommendations, the recommendations were modeled here as individual data elements so that they in turn are individually referenceable. 
 

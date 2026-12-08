@@ -164,7 +164,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-respon
   "name" : "MII_PR_MTB_Response_Befund",
   "title" : "MII PR MTB Response Befund",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

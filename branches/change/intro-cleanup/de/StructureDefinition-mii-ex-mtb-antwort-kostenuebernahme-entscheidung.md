@@ -19,7 +19,7 @@ Entscheidung zum Antrag zur Kostenuebernahme
 
 Diese Erweiterung beschreibt, ob ein Kostenübernahme-Antrag vom Versicherungsträger angenommen wurde.
 
-### Inhalt
+### Terminologie
 
 [mii-cs-mtb-antwort-kostenuebernahme-entscheidung](CodeSystem-mii-cs-mtb-antwort-kostenuebernahme-entscheidung.md)
 
@@ -90,7 +90,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-a
   "name" : "MII_EX_MTB_Antwort_Kostenuebernahme_Entscheidung",
   "title" : "MII EX MTB Antwort Kostenuebernahme Entscheidung",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

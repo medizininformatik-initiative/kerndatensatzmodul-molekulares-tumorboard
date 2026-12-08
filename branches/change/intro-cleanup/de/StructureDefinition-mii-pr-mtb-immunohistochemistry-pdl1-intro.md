@@ -5,7 +5,7 @@
 
 Dieses Profil beschreibt eine PD-L1-Untersuchung im IHC-Bericht.
 Bei PD-L1 (Programmed-Death Ligand 1) handelt es sich um einen immunhistochemischen Nachweis des Proteins.
-Insbesondere wird das Expressionsmuster auf Krebszellen sowie das Verhaltnis untereinander bestimmt. Dafür werden
+Insbesondere wird das Expressionsmuster auf Krebszellen sowie das Verhältnis untereinander bestimmt.
 
 Folgende Scores sind unter `Observation.component` abgebildet:
 * Tumor Proportion Score (TPS) - Score für PD-L1-Expression in Tumorzellen. Der TPS ist der Anteil der PD-L1-positiven Tumorzellen im Verhältnis zu den Gesamtzellen. 

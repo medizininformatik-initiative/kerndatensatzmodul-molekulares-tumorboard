@@ -18,7 +18,7 @@ DNA-Fusion
 
 ### Content
 
-This profile describes the DNA fusion in the NGS-Bericht (NGS report). A correct, precise and standardized representation of fusion variants has so far not been possible via the Clinical Genomics Reporting Implementation Guide. Internationally, the GA4GH is working on a precise, human- and machine-readable representation (Variation Representation Specification, VRS), which is establishing itself as the standard for exchange between the publicly accessible databases (ClinVar, OnkoKB, VICC).
+This profile describes the DNA fusion in the NGS report. A correct, precise and standardized representation of fusion variants has so far not been possible via the Clinical Genomics Reporting Implementation Guide. Internationally, the GA4GH is working on a precise, human- and machine-readable representation (Variation Representation Specification, VRS), which is establishing itself as the standard for exchange between the publicly accessible databases (ClinVar, OnkoKB, VICC).
 
 In order to be able to describe DNA fusions already now, a simplified approach based on the dnpm definition is used here, relying on the formal description of the involved 5' and 3' elements chromosome, gene and coordinates.
 
@@ -161,7 +161,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-dna-fu
   "name" : "MII_PR_MTB_DNA_Fusion",
   "title" : "MII PR MTB DNA Fusion",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

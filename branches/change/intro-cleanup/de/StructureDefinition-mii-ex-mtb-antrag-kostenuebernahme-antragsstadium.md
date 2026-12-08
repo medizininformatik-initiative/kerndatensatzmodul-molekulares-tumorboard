@@ -19,7 +19,7 @@ Stadium des Antrags zur Kostenuebernahme
 
 Diese Erweiterung gibt an, welchem Stadium ein Antrag zur Kostenübernahme an den Versicherungsträger entspricht.
 
-### Inhalt
+### Terminologie
 
 [mii-cs-mtb-antrag-kostenuebernahme-antragsstadium](CodeSystem-mii-cs-mtb-antrag-kostenuebernahme-antragsstadium.md)
 
@@ -89,7 +89,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-a
   "name" : "MII_EX_MTB_Antrag_Kostenuebernahme_Antragsstadium",
   "title" : "MII EX MTB Antrag Kostenuebernahme Antragsstadium",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

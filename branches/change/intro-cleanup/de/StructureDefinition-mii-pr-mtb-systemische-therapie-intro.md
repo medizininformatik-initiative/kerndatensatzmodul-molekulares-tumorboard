@@ -4,8 +4,8 @@
 ### Inhalt
 
 Dieses Profil beschreibt eine Systemische Therapie, die im Prozess des Follow-Ups (Follow-Up ClinicalImpression) erfasst wurde.
-Diese tatsächlich umgesetzte Therapie ist mit den Empfehlungen des Molekulaten Tumorboards abzugleichen, sodass man erkennen kann, ob die empfohlenen Therapien umgesetzt wurden.
-Wie die Systemischen Therapien aus dem Onkologiemodul bildet die Prozedur-Ressource den Überbau für einzelne Medikamentengaben, die in einzelnen MedicationStatements  
+Diese tatsächlich umgesetzte Therapie ist mit den Empfehlungen des Molekularen Tumorboards abzugleichen, sodass man erkennen kann, ob die empfohlenen Therapien umgesetzt wurden.
+Wie die Systemischen Therapien aus dem Onkologiemodul bildet die Prozedur-Ressource den Überbau für einzelne Medikamentengaben, die in einzelnen MedicationStatements abgebildet werden.
 
 ### Verknüpfungen zu anderen Ressourcen
 Medikamentengaben sind vorzugsweise mit Referenzen auf das Profil MII_PR_MTB_Systemische_Therapie_Medication_Statement darzustellen.

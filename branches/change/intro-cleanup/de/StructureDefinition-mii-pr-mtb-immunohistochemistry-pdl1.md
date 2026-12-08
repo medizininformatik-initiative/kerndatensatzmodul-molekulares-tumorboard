@@ -18,7 +18,7 @@ Immunhistorchemistry report
 
 ### Inhalt
 
-Dieses Profil beschreibt eine PD-L1-Untersuchung im IHC-Bericht. Bei PD-L1 (Programmed-Death Ligand 1) handelt es sich um einen immunhistochemischen Nachweis des Proteins. Insbesondere wird das Expressionsmuster auf Krebszellen sowie das Verhaltnis untereinander bestimmt. Dafür werden
+Dieses Profil beschreibt eine PD-L1-Untersuchung im IHC-Bericht. Bei PD-L1 (Programmed-Death Ligand 1) handelt es sich um einen immunhistochemischen Nachweis des Proteins. Insbesondere wird das Expressionsmuster auf Krebszellen sowie das Verhältnis untereinander bestimmt.
 
 Folgende Scores sind unter `Observation.component` abgebildet:
 
@@ -223,7 +223,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-i
   "name" : "MII_PR_MTB_Immunohistochemistry_PDL1",
   "title" : "MII PR MTB Immunohistochemistry",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

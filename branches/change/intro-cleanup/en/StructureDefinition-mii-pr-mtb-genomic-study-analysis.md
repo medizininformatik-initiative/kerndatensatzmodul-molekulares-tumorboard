@@ -18,9 +18,9 @@ Die Genomic Study Analysis beschreibt die Methodik einer bestimmten molekulargen
 
 ### Content
 
-This profile describes the Genomics Study Analysis.
+This profile describes a GenomicStudyAnalysis, i.e. a single analysis within a [GenomicStudy](StructureDefinition-mii-pr-mtb-genomic-study.md).
 
-This profile describes the Genomics Study. Since the structure, scope, and content of genomic analysis reports differ significantly from other diagnostic reports (laboratory, imaging, pathology, microbiology…), a GenomicStudy resource was introduced in FHIR R5 that contains all relevant data elements.
+Since the structure, scope, and content of genomic analysis reports differ significantly from other diagnostic reports (laboratory, imaging, pathology, microbiology…), a GenomicStudy resource was introduced in FHIR R5 that contains all relevant data elements.
 
 * https://hl7.org/fhir/R5/genomicstudy.html
 * https://build.fhir.org/ig/HL7/genomics-reporting/StructureDefinition-genomic-study.html
@@ -29,9 +29,7 @@ Since many national and international organizations continue to rely on FHIR R4,
 
 ### Links to other resources
 
-The GenomicStudyAnalysis is linked to the NGS-Bericht (NGS report) via the GenomicStudy. The GenomicStudyAnalysis itself contains references to other devices and materials, which are represented in FHIR as Device resources. For this purpose, in the present
-
-### GenomicStudy
+The GenomicStudyAnalysis is linked to the NGS report via the GenomicStudy. The GenomicStudyAnalysis itself contains references to other devices and materials, which are represented in FHIR as Device resources, profiled in [Genomic Study Device](StructureDefinition-genomic-study-device.md).
 
 -------
 
@@ -168,7 +166,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-genomi
   "name" : "MII_PR_MTB_Genomic_Study_Analysis",
   "title" : "MII PR MTB Genomic Study Analysis",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

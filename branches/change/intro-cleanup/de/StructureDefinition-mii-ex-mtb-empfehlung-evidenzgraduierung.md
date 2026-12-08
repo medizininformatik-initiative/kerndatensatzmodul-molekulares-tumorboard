@@ -21,7 +21,7 @@ Diese Extension gibt den Evidenzgrad inkl. optionalem Zusatzverweis an, der vom 
 
 Dieser Evidenzgrad basiert auf der höchsten Evidenz, die eine Therapie dieser Art bei einer vergleichbaren Patientenkohorte zum MTB-Zeitpunkt zu finden ist. Es ist anzunehmen, dass wirksame Therapien im Laufe der Zeit ein stärkeres Evidenzlevel bekommen.
 
-### Inhalt
+### Terminologie
 
 [mii-cs-mtb-empfehlung-evidenzgrad](CodeSystem-mii-cs-mtb-empfehlung-evidenzgrad.md)
 
@@ -86,7 +86,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-e
   "name" : "MII_EX_MTB_Empfehlung_Evidenzgraduierung",
   "title" : "MII EX MTB Empfehlung Evidenzgraduierung",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

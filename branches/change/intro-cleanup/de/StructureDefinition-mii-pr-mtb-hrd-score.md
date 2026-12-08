@@ -20,7 +20,7 @@ Der HRD-Score, welcher den Grad der homologen Rekombinationsdefizienz bei Zellen
 
 Dieses Profil beschreibt den HRD-Score. Der Wert (value) ist die Summe aus drei spezifisch beobachtbaren und bioinformatoisch berechenbaren Phänomenen:
 
-* Loss of Heterzygocity (LOH)
+* Loss of Heterozygosity (LOH)
 * Telomeric Allele Instability (TAI)
 * Large-Scale State Transitions (LST) Die Summe der Einzelbeobachtungen ergibt dann den HRD-Wert. Interpretation dieses Wertes soll aus der Wertemenge {low, intermediate, high} sein. Mithilfe des HRD-Scores kann man durch Nachweis von Genomschäden abschätzen, ob der Tumor eine homologe Rekombinationsdefizienz (HRD) aufweist, was wiederum auf eine therapeutische Wirksamkeit von PARP-Inhibitoren hinweisen kann.
 
@@ -221,7 +221,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-h
   "name" : "MII_PR_MTB_HRD_Score",
   "title" : "MII PR MTB HRD Score",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

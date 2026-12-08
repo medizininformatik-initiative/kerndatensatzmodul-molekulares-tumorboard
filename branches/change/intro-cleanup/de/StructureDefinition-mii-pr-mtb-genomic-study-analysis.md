@@ -18,9 +18,9 @@ Die Genomic Study Analysis beschreibt die Methodik einer bestimmten molekulargen
 
 ### Inhalt
 
-Dieses Profil beschreibt die Genomics Study Analysis.
+Dieses Profil beschreibt eine GenomicStudyAnalysis, also eine einzelne Analyse innerhalb einer [GenomicStudy](StructureDefinition-mii-pr-mtb-genomic-study.md).
 
-Dieses Profil beschreibt die Genomics Study. Da sich der Aufbau, Umfang und Inhalt von genomischen Analysereport von anderen Diagnostischen Reports (Labor, Bildgebung, Pathologie, Mikrobiologie…) deutlich unterscheidet, wurde in FHIR R5 eine GenomicStudyRessource eingeführt, die alle relevanten Datenelemente beinhaltet.
+Da sich der Aufbau, Umfang und Inhalt von genomischen Analysereport von anderen Diagnostischen Reports (Labor, Bildgebung, Pathologie, Mikrobiologie…) deutlich unterscheidet, wurde in FHIR R5 eine GenomicStudyRessource eingeführt, die alle relevanten Datenelemente beinhaltet.
 
 * https://hl7.org/fhir/R5/genomicstudy.html
 * https://build.fhir.org/ig/HL7/genomics-reporting/StructureDefinition-genomic-study.html
@@ -29,9 +29,7 @@ Da viele nationale und internationale Organisationen weiter auf FHIR R4 setzen, 
 
 ### Verknüpfungen zu anderen Ressourcen
 
-Die GenomicStudyAnalysis ist über die GenomicStudy mit dem NGS-Befundbericht verknüpft. Die GenomicStudyAnalysis selbst beinhaltet Referenzen auf andere Geräte und Materialien, die in FHIR als Device-Ressource abgebildet werden. Hierfür wurde in der vorliegenden
-
-### GenomicStudy
+Die GenomicStudyAnalysis ist über die GenomicStudy mit dem NGS-Befundbericht verknüpft. Die GenomicStudyAnalysis selbst beinhaltet Referenzen auf andere Geräte und Materialien, die in FHIR als Device-Ressource abgebildet werden, profiliert in [Genomic Study Device](StructureDefinition-genomic-study-device.md).
 
 -------
 
@@ -228,7 +226,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-g
   "name" : "MII_PR_MTB_Genomic_Study_Analysis",
   "title" : "MII PR MTB Genomic Study Analysis",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

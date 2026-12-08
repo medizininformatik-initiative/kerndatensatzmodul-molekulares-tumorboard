@@ -17,9 +17,9 @@ Stadium des Antrags zur Kostenuebernahme
 
 ### Content
 
-This extension indicates which stage an application for Kostenübernahme (cost coverage) submitted to the insurance carrier corresponds to.
+This extension indicates which stage an application for cost coverage submitted to the insurance carrier corresponds to.
 
-### Content
+### Terminology
 
 [mii-cs-mtb-antrag-kostenuebernahme-antragsstadium](CodeSystem-mii-cs-mtb-antrag-kostenuebernahme-antragsstadium.md)
 
@@ -52,7 +52,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-antrag
   "name" : "MII_EX_MTB_Antrag_Kostenuebernahme_Antragsstadium",
   "title" : "MII EX MTB Antrag Kostenuebernahme Antragsstadium",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

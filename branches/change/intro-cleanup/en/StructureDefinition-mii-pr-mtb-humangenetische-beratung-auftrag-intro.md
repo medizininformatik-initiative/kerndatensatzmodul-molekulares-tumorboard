@@ -17,7 +17,7 @@ The status of an order for human genetic counseling refers to its implementation
 |`active`|Being implemented|
 |`completed`|Completed or discontinued (patient deceased)|
 
-*Note: The status should be semantically aligned with that of the decided Therapieplan (therapy plan) (see [Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.html)).*
+*Note: The status should be semantically aligned with that of the decided therapy plan (see [Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.html)).*
 
 **Examples**
 

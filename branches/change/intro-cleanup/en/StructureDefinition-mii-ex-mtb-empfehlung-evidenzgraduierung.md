@@ -17,11 +17,11 @@ Evidenzgraduierung der (einzelnen) Empfehlung
 
 ### Content
 
-This extension specifies the level of evidence, including an optional additional reference, that was assigned to a recommendation by the Molekulares Tumorboard (molecular tumor board).
+This extension specifies the level of evidence, including an optional additional reference, that was assigned to a recommendation by the molecular tumor board (MTB).
 
 This level of evidence is based on the highest evidence that can be found for a therapy of this kind in a comparable patient cohort at the time of the MTB. It can be assumed that effective therapies will receive a stronger evidence level over time.
 
-### Content
+### Terminology
 
 [mii-cs-mtb-empfehlung-evidenzgrad](CodeSystem-mii-cs-mtb-empfehlung-evidenzgrad.md)
 
@@ -57,7 +57,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-empfeh
   "name" : "MII_EX_MTB_Empfehlung_Evidenzgraduierung",
   "title" : "MII EX MTB Empfehlung Evidenzgraduierung",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

@@ -18,11 +18,11 @@ Follow-Up als Prozess des Einholens von Informationen über durchgeführte Thera
 
 ### Content
 
-This profile describes information about the administrative process "Follow-Up" and the information collected in the course of it. As part of this Follow-Up process, the therapies carried out (MII_PR_MTB_Systemische_Therapie) are documented, including the subsequent therapy response and, where applicable, their cost coverage (MII_PR_MTB_Antrag_Kostenuebernahme & MII_PR_MTB_Antwort_Kostenuebernahme). In addition, the status of the Therapieplan (therapy plan) `ClinicalImpression.investigation` and a justification in case of non-implementation `ClinicalImpression.statusReason` are contained here.
+This profile describes information about the administrative process "Follow-Up" and the information collected in the course of it. As part of this Follow-Up process, the therapies carried out (MII_PR_MTB_Systemische_Therapie) are documented, including the subsequent therapy response and, where applicable, their cost coverage (MII_PR_MTB_Antrag_Kostenuebernahme & MII_PR_MTB_Antwort_Kostenuebernahme). In addition, the status of the therapy plan `ClinicalImpression.investigation` and a justification in case of non-implementation `ClinicalImpression.statusReason` are contained here.
 
 ### Links to other resources
 
-The Follow-Up ClinicalImpressions all reference the Behandlungsepisode (treatment episode) under ClinicalImpression.previous
+The Follow-Up ClinicalImpressions all reference the treatment episode under ClinicalImpression.previous
 
 -------
 
@@ -54,7 +54,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-follow
   "name" : "MII_PR_MTB_Follow_Up_ClinicalImpression",
   "title" : "MII PR MTB Clinical Impresssion",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

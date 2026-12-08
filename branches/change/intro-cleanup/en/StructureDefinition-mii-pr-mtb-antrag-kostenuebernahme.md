@@ -18,7 +18,7 @@ Antrag Kostenübernahme
 
 ### Content
 
-This profile describes the response to the application for Kostenübernahme (cost coverage) (`MII_PR_Antrag_Kostenuebernahme`). They are based on the Financial resource ClaimResponse. CAVE: The lifecycle status of a Financial resource does not correspond to the familiar workflows. The Financial resources maintain their own ValueSet with their own semantic meanings (see https://hl7.org/fhir/R4/valueset-fm-status.html). A ClaimResponse should therefore normally always be `active` as long as it has not been withdrawn.
+This profile describes the response to the application for cost coverage (`MII_PR_Antrag_Kostenuebernahme`). They are based on the Financial resource ClaimResponse. CAVE: The lifecycle status of a Financial resource does not correspond to the familiar workflows. The Financial resources maintain their own ValueSet with their own semantic meanings (see https://hl7.org/fhir/R4/valueset-fm-status.html). A ClaimResponse should therefore normally always be `active` as long as it has not been withdrawn.
 
 ### Links to other resources
 
@@ -55,7 +55,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-antrag
   "name" : "MII_PR_MTB_Antrag_Kostenuebernahme",
   "title" : "MII PR MTB Antrag Kostenuebernahme",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

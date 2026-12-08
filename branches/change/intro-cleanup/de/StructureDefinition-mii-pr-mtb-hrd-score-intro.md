@@ -5,7 +5,7 @@
 
 Dieses Profil beschreibt den HRD-Score. 
 Der Wert (value) ist die Summe aus drei spezifisch beobachtbaren und bioinformatoisch berechenbaren Phänomenen: 
-* Loss of Heterzygocity (LOH)
+* Loss of Heterozygosity (LOH)
 * Telomeric Allele Instability (TAI)
 * Large-Scale State Transitions (LST)
 Die Summe der Einzelbeobachtungen ergibt dann den HRD-Wert. 

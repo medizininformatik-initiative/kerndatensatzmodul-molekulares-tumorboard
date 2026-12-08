@@ -152,7 +152,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-insitu
   "name" : "MII_PR_MTB_INSITUHYBRIDIZATION_HER2",
   "title" : "MII PR MTB In Situ Hybridization HER2",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

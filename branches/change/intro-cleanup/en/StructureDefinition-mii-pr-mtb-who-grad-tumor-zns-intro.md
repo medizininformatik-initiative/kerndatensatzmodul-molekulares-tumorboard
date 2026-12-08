@@ -7,7 +7,7 @@ This profile describes the grade of the tumor according to the WHO classificatio
 
 ### Links to other resources
 
-The Behandlungsepisode (treatment episode) can point to a WHO grade in order to provide the correct context for diagnostics, prior therapy and therapy recommendations.
+The treatment episode can point to a WHO grade in order to provide the correct context for diagnostics, prior therapy and therapy recommendations.
 
 In the medium term it is planned to place this profile, together with other oncologically relevant grading scales (FIGO, hemato-oncological scales etc.), in the Oncology module.
 

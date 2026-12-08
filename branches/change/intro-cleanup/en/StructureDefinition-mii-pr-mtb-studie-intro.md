@@ -5,7 +5,7 @@
 
 This profile describes, as part of the study inclusion recommendation, the study into which inclusion is recommended.
 
-The present profile mainly defines three identifier systems that are frequently used in the context of studies at the Molekulares Tumorboard (molecular tumor board):
+The present profile mainly defines three identifier systems that are frequently used in the context of studies at the molecular tumor board (MTB):
 
 * [NCT - NIH Clinical Trial Database](https://clinicaltrials.gov)
 * [EudraCT - European Union Drug Regulating Authorities Clinical Trials Database](https://eudract.ema.europa.eu)

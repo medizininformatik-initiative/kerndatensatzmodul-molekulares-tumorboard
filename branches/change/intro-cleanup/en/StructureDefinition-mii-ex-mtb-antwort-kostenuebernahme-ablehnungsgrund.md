@@ -17,9 +17,9 @@ Ablehnungsgrund des Antrags auf Kostenuebernahme
 
 ### Content
 
-This extension describes the reason why a Kostenübernahme (cost coverage) was rejected by the insurance carrier.
+This extension describes the reason why a cost coverage was rejected by the insurance carrier.
 
-### Content
+### Terminology
 
 [mii-cs-mtb-antwort-kostenuebernahme-ablehnungsgrund](CodeSystem-mii-cs-mtb-antwort-kostenuebernahme-ablehnungsgrund.md)
 
@@ -53,7 +53,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-antwor
   "name" : "MII_EX_MTB_Antwort_Kostenuebernahme_Ablehnungsgrund",
   "title" : "MII EX MTB Antwort Kostenuebernahme Ablehnungsgrund",
   "status" : "active",
-  "date" : "2026-12-08T11:25:16+00:00",
+  "date" : "2026-12-08T12:35:40+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
