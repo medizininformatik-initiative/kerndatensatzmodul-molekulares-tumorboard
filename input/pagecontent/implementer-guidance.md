@@ -12,9 +12,9 @@ The following overview shows the module's profiles, their content and their inhe
 
 ### Profile Relations and References
 
-The following overview shows the references between the resources. The image file can be viewed and downloaded [individually](MII-Kerndatensatz-Molekulares-Tumorboard-Beziehungen-und-Referenzen.svg) (provided as `.svg`).
+The following overview shows which profile references which other profile (the reference targets constrained in the profiles), coloured by origin module like the logical model diagram. The image file can be viewed and downloaded [individually](MII_MTB_References.svg) (provided as `.svg`).
 
-<a target="_blank" href="MII-Kerndatensatz-Molekulares-Tumorboard-Beziehungen-und-Referenzen.svg"><img alt="MTB relations and references" src="MII-Kerndatensatz-Molekulares-Tumorboard-Beziehungen-und-Referenzen.svg" width="100%"/></a>
+<a target="_blank" href="MII_MTB_References.svg"><img alt="MTB relations and references" src="MII_MTB_References.svg" width="100%"/></a>
 
 ### QA and Validation
 

@@ -1,0 +1,282 @@
+@startuml MII_MTB_References
+skinparam Linetype ortho
+skinparam Nodesep 30
+skinparam Ranksep 45
+skinparam legendBackgroundColor #white
+skinparam packageStyle rectangle
+hide circle
+hide methods
+hide empty members
+left to right direction
+
+' Referenzen zwischen den Profilen des Moduls (Reference-Ziele, nicht das
+' Logical Model). In jedem Quellprofil steht das referenzierende Element; der
+' Pfeil zeigt auf das Zielprofil. Unter jedem Element steht
+' "' ref: <profil-id>#<element>" (wird nicht gezeichnet), geprueft mit
+' scripts/check-ref-uml.py gegen fsh-generated/ (targetProfile).
+'   ' ref-ignore: ...  = bewusst nicht gezeichnet
+' subject/encounter/performer/author sind nicht gezeichnet (Patient, Kontakt,
+' Organisation, Person stehen in fast jedem Profil).
+' Farben wie im LM-UML: #FFEE22 MTB-eigen, #33CCFF erbt von Onkologie,
+'         #CC99FF erbt von MolGen, #00DD00 Profil eines anderen Moduls
+
+' ============================================================ Behandlungsepisode
+package "Behandlungsepisode" as P_Episode {
+  class "Behandlungsepisode\n<size:10>ClinicalImpression</size>" as Episode #FFEE22 {
+    + problem: Primärtumor-Diagnose
+    ' ref: mii-pr-mtb-behandlungsepisode#problem:PrimaertumorDiagnose
+    + investigation: Einwilligung
+    ' ref: mii-pr-mtb-behandlungsepisode#investigation:Einwilligung.item
+    + investigation: ECOG
+    ' ref: mii-pr-mtb-behandlungsepisode#investigation:ECOG.item
+    + investigation: Familienanamnese
+    ' ref: mii-pr-mtb-behandlungsepisode#investigation:KrankengeschichteFamilie.item
+    + investigation: Molekularpathologie-Befund
+    ' ref: mii-pr-mtb-behandlungsepisode#investigation:MolekularPathologieBefund.item
+    + investigation: NGS-Bericht
+    ' ref: mii-pr-mtb-behandlungsepisode#investigation:NgsBericht.item
+    + supportingInfo: Vortherapie
+    ' ref: mii-pr-mtb-behandlungsepisode#supportingInfo:Vortherapie
+    + supportingInfo: Vorbefund (DiagnosticReport, Observation)
+    ' ref: mii-pr-mtb-behandlungsepisode#supportingInfo:Vorbefund
+    + supportingInfo: Therapieplan
+    ' ref: mii-pr-mtb-behandlungsepisode#supportingInfo:Therapieplan
+  }
+  class "Einwilligung\n<size:10>Observation</size>" as Consent #FFEE22
+  class "Diagnose Primärtumor\n<size:10>Condition</size>" as Diagnose #33CCFF {
+    + stage: OncoTree
+    ' ref: mii-pr-mtb-diagnose-primaertumor#stage:OncoTree.assessment
+    + stage: WHO-Grad ZNS
+    ' ref: mii-pr-mtb-diagnose-primaertumor#stage:WHOGradZNS.assessment
+    + stage: Erstdiagnose / MTB-Zeitpunkt
+    ' ref: mii-pr-mtb-diagnose-primaertumor#stage:ErstdiagnoseZeitpunkt.assessment, mii-pr-mtb-diagnose-primaertumor#stage:MolekularesTumorboardZeitpunkt.assessment
+  }
+  class "OncoTree\n<size:10>Observation</size>" as OncoTree #FFEE22
+  class "WHO-Grad Tumor ZNS\n<size:10>Observation</size>" as WHOGrad #FFEE22
+  class "Tumorausbreitung\n<size:10>Observation</size>" as Tumorausbreitung #FFEE22
+  class "Systemische Vortherapie\n<size:10>Procedure</size>" as Vortherapie #33CCFF {
+    + basedOn: Therapieplan
+    ' ref: mii-pr-mtb-systemische-vortherapie#basedOn:tumorkonferenz
+  }
+}
+
+' ============================================================ Befunde
+package "Befunde" as P_Befunde {
+  class "NGS-Bericht\n<size:10>DiagnosticReport</size>" as NGS #FFEE22 {
+    + specimen
+    ' ref: mii-pr-mtb-ngs-bericht#specimen
+    + result: Varianten
+    ' ref: mii-pr-mtb-ngs-bericht#result:EinfacheVariante, mii-pr-mtb-ngs-bericht#result:CopyNumberVariant, mii-pr-mtb-ngs-bericht#result:DNAFusion, mii-pr-mtb-ngs-bericht#result:RNAFusion, mii-pr-mtb-ngs-bericht#result:RNASeq
+    + result: Biomarker
+    ' ref: mii-pr-mtb-ngs-bericht#result:MolekularerBiomarker, mii-pr-mtb-ngs-bericht#result:TumorMutionalBurden, mii-pr-mtb-ngs-bericht#result:MSI, mii-pr-mtb-ngs-bericht#result:Ploidie, mii-pr-mtb-ngs-bericht#result:HRDScore, mii-pr-mtb-ngs-bericht#result:BRCAness, mii-pr-mtb-ngs-bericht#result:MolekularerBiomarkerHER2Status
+  }
+  class "GenomicStudy\n<size:10>Procedure</size>" as GS #FFEE22 {
+    + extension: GenomicStudyAnalysis
+    ' ref: mii-pr-mtb-genomic-study#extension:genomic-study-analysis.value[x]
+    + reasonReference: Diagnose (nur Onko)
+    ' ref: mii-pr-mtb-genomic-study#reasonReference
+  }
+  class "GenomicStudyAnalysis\n<size:10>Procedure</size>" as GSA #CC99FF
+  class "Panel-Katalog\n<size:10>DeviceDefinition</size>\n<size:10>über Device.definition, nicht eingeschränkt</size>" as Panel #FFEE22
+
+  package "Varianten" as P_Var {
+    class "Einfache Variante" as EV #CC99FF
+    class "Copy Number Variant" as CNV #CC99FF
+    class "DNA-Fusion" as DNAF #CC99FF
+    class "RNA-Fusion" as RNAF #CC99FF
+    class "RNA-Seq" as RNAS #CC99FF
+  }
+  package "Biomarker" as P_Bio {
+    class "Molekularer Biomarker" as MB #CC99FF
+    class "Mutationslast · MSI · Ploidie\nHRD-Score · BRCAness · HER2-Status" as Biomarker #CC99FF
+  }
+  package "Implikationen" as P_Impl {
+    class "Diagnostische Implikation" as DI #CC99FF
+    class "Therapeutische Implikation" as TI #CC99FF
+  }
+
+  class "Molekularpathologie-Befund\n<size:10>DiagnosticReport</size>" as MolPath #FFEE22 {
+    + result: Immunhistochemie
+    ' ref: mii-pr-mtb-molecular-pathology-report#result:Immunhistochemie
+    + result: In-situ-Hybridisierung
+    ' ref: mii-pr-mtb-molecular-pathology-report#result:InSituHybridisierung
+  }
+  class "Immunhistochemie\n<size:10>+ HER2, PD-L1, Phosphorylierung</size>" as IHC #CC99FF
+  class "In-situ-Hybridisierung\n<size:10>+ HER2</size>" as ISH #CC99FF
+  class "IHC MMR · IHC MSI\n<size:10>nicht als result referenzierbar</size>" as IHCOther #CC99FF
+
+  note as N_Focus
+    Alle Varianten, Biomarker und Implikationen,
+    Response-Befund: focus -> Diagnose Primärtumor
+    (MTB oder Onko); In-situ-Hybridisierung nur Onko
+  end note
+  ' ref: mii-pr-mtb-einfache-variante#focus, mii-pr-mtb-copy-number-variant#focus, mii-pr-mtb-dna-fusion#focus, mii-pr-mtb-rna-fusion#focus, mii-pr-mtb-rna-seq#focus
+  ' ref: mii-pr-mtb-molekularer-biomarker#focus, mii-pr-mtb-diagnostische-implikation#focus, mii-pr-mtb-therapeutische-implikation#focus
+  ' ref: mii-pr-mtb-insituhybridization#focus, mii-pr-mtb-response-befund#focus
+}
+
+' ============================================================ Beschluss
+package "MTB-Beschluss" as P_Beschluss {
+  class "Therapieplan\n<size:10>CarePlan</size>" as Plan #33CCFF {
+    + supportingInfo: Behandlungsepisode
+    ' ref: mii-pr-mtb-therapieplan#supportingInfo:Behandlungsepisode
+    + activity: Therapieempfehlung
+    ' ref: mii-pr-mtb-therapieplan#activity:extended/Therapieempfehlung.reference
+    + activity: Studieneinschluss
+    ' ref: mii-pr-mtb-therapieplan#activity:extended/Studieneinschlussempfehlung.reference
+    + activity: Rebiopsie
+    ' ref: mii-pr-mtb-therapieplan#activity:extended/Biopsie.reference
+    + activity: Histologie-Reevaluation
+    ' ref: mii-pr-mtb-therapieplan#activity:extended/HistologieEvaluation.reference
+    + activity: Humangenetische Beratung
+    ' ref: mii-pr-mtb-therapieplan#activity:extended/HumangenetischeBeratung.reference
+  }
+  class "Therapieempfehlung Kombination\n<size:10>RequestGroup</size>" as Kombi #33CCFF {
+    + action.resource
+    ' ref: mii-pr-mtb-therapieempfehlung-kombination#action.resource
+  }
+  class "Therapieempfehlung\n<size:10>MedicationRequest</size>" as Empf #33CCFF {
+    + reasonReference: stützende Alteration
+    + (MolGen-Variante, Basis der MTB-Varianten)
+    ' ref: mii-pr-mtb-therapieempfehlung#reasonReference:StuetzendeMolekulareAlteration
+  }
+  class "Studieneinschluss-Anfrage\n<size:10>ServiceRequest</size>" as StudReq #FFEE22 {
+    + reasonReference: Diagnose
+    ' ref: mii-pr-mtb-studieneinschluss-anfrage#reasonReference
+    + supportingInfo: Studie
+    ' ref: mii-pr-mtb-studieneinschluss-anfrage#supportingInfo:Studie
+  }
+  class "Studie\n<size:10>ResearchStudy</size>" as Studie #FFEE22
+  class "Rebiopsie-Auftrag\n<size:10>ServiceRequest</size>" as Biopsie #FFEE22 {
+    + specimen
+    ' ref: mii-pr-mtb-biopsie-auftrag#specimen
+    + reasonReference: Histologie
+    ' ref: mii-pr-mtb-biopsie-auftrag#reasonReference:Histologie
+    + reasonReference: Tumorzellgehalt
+    ' ref: mii-pr-mtb-biopsie-auftrag#reasonReference:Tumorzellgehalt
+  }
+  class "Histologie-Reevaluation\n<size:10>ServiceRequest</size>" as HistEval #FFEE22 {
+    + specimen
+    ' ref: mii-pr-mtb-histologie-evaluation-auftrag#specimen
+    + reasonReference: Histologie
+    ' ref: mii-pr-mtb-histologie-evaluation-auftrag#reasonReference:Histologie
+    + reasonReference: Tumorzellgehalt
+    ' ref: mii-pr-mtb-histologie-evaluation-auftrag#reasonReference:Tumorzellgehalt
+  }
+  class "Humangenetische Beratung\n<size:10>ServiceRequest</size>" as HGB #FFEE22 {
+    + specimen
+    ' ref: mii-pr-mtb-humangenetische-beratung-auftrag#specimen
+  }
+  class "Tumorzellgehalt\n<size:10>Observation</size>" as TZG #FFEE22
+}
+
+' ============================================================ Follow-up
+package "Follow-up" as P_FollowUp {
+  class "Follow-up\n<size:10>ClinicalImpression</size>" as FU #FFEE22 {
+    + previous: Behandlungsepisode
+    ' ref: mii-pr-mtb-follow-up-clinicalimpression#previous
+    + supportingInfo: umgesetzte Therapien (Procedure)
+    ' ref: mii-pr-mtb-follow-up-clinicalimpression#supportingInfo:UmgesetzteTherapien
+    + supportingInfo: Anträge (Claim)
+    ' ref: mii-pr-mtb-follow-up-clinicalimpression#supportingInfo:AntraegeKostenuebernahme
+    + supportingInfo: Antworten (ClaimResponse)
+    ' ref: mii-pr-mtb-follow-up-clinicalimpression#supportingInfo:AntwortenKostenuebernahme
+  }
+  class "Systemische Therapie\n<size:10>Procedure</size>" as Therapie #33CCFF {
+    + basedOn: Therapieplan
+    ' ref: mii-pr-mtb-systemische-therapie#basedOn:tumorkonferenz
+    + extension causedBy: Therapieempfehlung
+    ' ref: mii-pr-mtb-systemische-therapie#extension:causedBy.value[x]
+  }
+  class "Systemtherapie-Medikation\n<size:10>MedicationStatement</size>" as Med #33CCFF
+  class "Response-Befund\n<size:10>Observation</size>" as Response #33CCFF {
+    + partOf: Systemische Therapie
+    ' ref: mii-pr-mtb-response-befund#partOf
+  }
+  class "Antrag Kostenübernahme\n<size:10>Claim</size>" as Antrag #FFEE22 {
+    + prescription (MedicationRequest)
+    ' ref: mii-pr-mtb-antrag-kostenuebernahme#prescription
+    + related.claim: Antrag
+    ' ref: mii-pr-mtb-antrag-kostenuebernahme#related.claim
+  }
+  ' ref-ignore: mii-pr-mtb-antrag-kostenuebernahme#careTeam:ZPMBeteiligung.provider
+  class "Antwort Kostenübernahme\n<size:10>ClaimResponse</size>" as Antwort #FFEE22 {
+    + request: Antrag
+    ' ref: mii-pr-mtb-antwort-kostenuebernahme#request
+  }
+}
+
+' ============================================================ andere Module
+package "Andere Module" as P_Ext {
+  class "Onko: ECOG" as OnkoECOG #00DD00
+  class "Onko: Operation · Strahlentherapie\nProzedur: Procedure" as OnkoOP #00DD00
+  class "Onko: Befund (Histologie)" as OnkoBefund #00DD00
+  class "Probe\n<size:10>Onko · Patho · Biobank Specimen</size>" as Probe #00DD00
+  class "MolGen: Familienanamnese" as Familie #00DD00
+  class "MolGen/Onko: Variante\nPatho: Finding" as Alteration #00DD00
+}
+
+' ------------------------------------------------------------ Kanten
+Episode --> Diagnose
+Episode --> Consent
+Episode --> OnkoECOG
+Episode --> Familie
+Episode --> MolPath
+Episode --> NGS
+Episode --> Vortherapie
+Episode --> OnkoOP
+Episode --> Plan
+Diagnose --> OncoTree
+Diagnose --> WHOGrad
+Diagnose --> Tumorausbreitung
+Vortherapie --> Plan
+
+NGS --> Probe
+NGS --> P_Var
+NGS --> P_Bio
+GS --> GSA
+Panel .. GSA
+MolPath --> IHC
+MolPath --> ISH
+N_Focus .. Diagnose
+
+Plan --> Episode
+Plan --> Empf
+Plan --> Kombi
+Kombi --> Empf
+Plan --> StudReq
+Plan --> Biopsie
+Plan --> HistEval
+Plan --> HGB
+Empf --> Alteration
+StudReq --> Studie
+StudReq --> Diagnose
+Biopsie --> Probe
+Biopsie --> OnkoBefund
+Biopsie --> TZG
+HistEval --> Probe
+HistEval --> OnkoBefund
+HistEval --> TZG
+HGB --> Probe
+
+FU --> Episode
+FU ..> Therapie
+FU ..> Antrag
+FU ..> Antwort
+Therapie --> Plan
+Therapie --> Empf
+Med ..> Therapie : partOf (geerbt)
+Response --> Therapie
+Antwort --> Antrag
+
+' Reihenfolge der Pakete von oben nach unten
+
+legend right
+  |<#FFEE22>     | MTB-eigenes Profil |
+  |<#33CCFF>     | erbt von Onkologie |
+  |<#CC99FF>     | erbt von MolGen |
+  |<#00DD00>     | Profil eines anderen Moduls |
+  | --> | Referenz, im Profil eingeschränkt |
+  | ..> | Referenz nur auf den FHIR-Typ (Claim, Procedure …) |
+endlegend
+@enduml
