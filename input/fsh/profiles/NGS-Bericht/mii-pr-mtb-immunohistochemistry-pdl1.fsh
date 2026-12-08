@@ -1,7 +1,7 @@
 Profile: MII_PR_MTB_Immunohistochemistry_PDL1
 Parent: MII_PR_MTB_Immunohistochemistry 
 Id: mii-pr-mtb-immunohistochemistry-pdl1
-Title: "MII PR MTB Immunohistochemistry"
+Title: "MII PR MTB Immunohistochemistry PD-L1"
 Description: "Immunhistorchemistry report"
 * insert PR_Header
 

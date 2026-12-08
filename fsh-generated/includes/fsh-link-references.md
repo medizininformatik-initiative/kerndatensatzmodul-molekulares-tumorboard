@@ -8,7 +8,6 @@
 [MII-EXA-MTB-Response-Befund-2]: Observation-MII-EXA-MTB-Response-Befund-2.html
 [MII-EXA-MTB-Systemische-Therapie-1]: Procedure-MII-EXA-MTB-Systemische-Therapie-1.html
 [MII-EXA-MTB-Systemische-Therapie-Medication-1]: MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-1.html
-[MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1]: MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1.html
 [MII-EXA-MTB-Systemische-Therapie-Medication-4]: MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-4.html
 [mii-exa-mtb-study-cldn6]: ResearchStudy-mii-exa-mtb-study-cldn6.html
 [mii-exa-mtb-medication-request-adavosertib]: MedicationRequest-mii-exa-mtb-medication-request-adavosertib.html
@@ -33,6 +32,8 @@
 [MII-EXA-MTB-Mikrosatelliteninstabilitaet-1]: Observation-MII-EXA-MTB-Mikrosatelliteninstabilitaet-1.html
 [MII-EXA-MTB-Mutationslast-1]: Observation-MII-EXA-MTB-Mutationslast-1.html
 [MII-EXA-MTB-RNA-Fusion-1]: Observation-MII-EXA-MTB-RNA-Fusion-1.html
+[MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1]: MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1.html
+[mii-exa-mtb-who-grad-tumor-zns-1]: Observation-mii-exa-mtb-who-grad-tumor-zns-1.html
 [mii-exa-mtb-specimen]: Specimen-mii-exa-mtb-specimen.html
 [mii-exa-mtb-kim-diagnose]: Condition-mii-exa-mtb-kim-diagnose.html
 [mii-exa-mtb-study-sponsor-biontech]: Organization-mii-exa-mtb-study-sponsor-biontech.html
@@ -46,8 +47,6 @@
 [MTBObservationCA125-6]: Observation-MTBObservationCA125-6.html
 [mii-exa-mtb-medication-request-camonsertib]: MedicationRequest-mii-exa-mtb-medication-request-camonsertib.html
 [mii-exa-mtb-medication-request-carboplatin]: MedicationRequest-mii-exa-mtb-medication-request-carboplatin.html
-[mii-exa-mtb-study-ccne1]: ResearchStudy-mii-exa-mtb-study-ccne1.html
-[mii-exa-mtb-study-request-ccne1]: ServiceRequest-mii-exa-mtb-study-request-ccne1.html
 [mii-exa-mtb-kim-musterperson-CNVariante-CCNE1]: Observation-mii-exa-mtb-kim-musterperson-CNVariante-CCNE1.html
 [mii-exa-mtb-medication-request-cobimetinib]: MedicationRequest-mii-exa-mtb-medication-request-cobimetinib.html
 [mii-dd-mtb-panel-master]: DeviceDefinition-mii-dd-mtb-panel-master.html
@@ -127,9 +126,9 @@
 [MII_PR_MTB_Humangenetische_Beratung_Auftrag]: StructureDefinition-mii-pr-mtb-humangenetische-beratung-auftrag.html
 [MII_PR_MTB_Immunohistochemistry]: StructureDefinition-mii-pr-mtb-immunohistochemistry.html
 [MII_PR_MTB_IMMUNOHISTOCHEMISTRY_HER2]: StructureDefinition-mii-pr-mtb-immunohistochemistry-her2.html
-[MII_PR_MTB_Immunohistochemistry_PDL1]: StructureDefinition-mii-pr-mtb-immunohistochemistry-pdl1.html
 [MII_PR_MTB_Immunohistochemistry_MSI]: StructureDefinition-mii-pr-mtb-msi.html
 [MII_PR_MTB_Immunohistochemistry_MMR]: StructureDefinition-mii-pr-mtb-immunohistochemistry-mmr.html
+[MII_PR_MTB_Immunohistochemistry_PDL1]: StructureDefinition-mii-pr-mtb-immunohistochemistry-pdl1.html
 [MII_PR_MTB_Immunohistochemistry_Phosphorylation]: StructureDefinition-mii-pr-mtb-immunohistochemistry-phosphorylation.html
 [MII_PR_MTB_Biomarker_InSituHybridization]: StructureDefinition-mii-pr-mtb-insituhybridization.html
 [MII_PR_MTB_INSITUHYBRIDIZATION_HER2]: StructureDefinition-mii-pr-mtb-insituhybridization-her2.html
@@ -156,7 +155,6 @@
 [MII_PR_MTB_Tumorausbreitung]: StructureDefinition-mii-pr-mtb-tumorausbreitung.html
 [MII_PR_MTB_Tumorzellgehalt]: StructureDefinition-mii-pr-mtb-tumorzellgehalt.html
 [MII_PR_MTB_WHO_Grad_Tumor_ZNS]: StructureDefinition-mii-pr-mtb-who-grad-tumor-zns.html
-[mii-exa-mtb-who-grad-tumor-zns-1]: Observation-mii-exa-mtb-who-grad-tumor-zns-1.html
 [MII_VS_MTB_Antrag_Kostenuebernahme_Antragsstadium]: ValueSet-mii-vs-mtb-antrag-kostenuebernahme-antragsstadium.html
 [MII_VS_MTB_Antwort_Kostenuebernahme_Entscheidung]: ValueSet-mii-vs-mtb-antwort-kostenuebernahme-entscheidung.html
 [MII_VS_MTB_AuftragBegruendung]: ValueSet-mii-vs-mtb-auftrag-begruendung.html
@@ -190,9 +188,9 @@
 [MII_VS_MTB_Panel_TcmNgs]: ValueSet-mii-vs-mtb-panel-tcm-ngs.html
 [MII_VS_MTB_Panel_Tso500Fusion]: ValueSet-mii-vs-mtb-panel-tso-500-fusion.html
 [MII_VS_MTB_Panel_Tso500Snv]: ValueSet-mii-vs-mtb-panel-tso-500-snv.html
+[MII_VS_MTB_Beurteilungsmethode]: ValueSet-mii-vs-mtb-response-befund-beurteilungsmethode.html
 [MII_VS_MTB_Systemische_Therapie_Status]: ValueSet-mii-vs-mtb-systemische-therapie-status.html
 [MII_VS_MTB_OncoTree]: ValueSet-mii-vs-mtb-oncotree.html
-[MII_VS_MTB_Beurteilungsmethode]: ValueSet-mii-vs-mtb-response-befund-beurteilungsmethode.html
 [MII_VS_MTB_Response_Befund_Beurteilung]: ValueSet-mii-vs-mtb-response-befund-beurteilung.html
 [MII_VS_MTB_Therapiestatusgrund]: ValueSet-mii-vs-mtb-therapiestatusgrund.html
 [MII_VS_MTB_Tumorausbreitung]: ValueSet-mii-vs-mtb-tumorausbreitung.html
@@ -210,10 +208,10 @@
 [mii-exa-mtb-kim-musterperson-behandlungsepisode]: ClinicalImpression-mii-exa-mtb-kim-musterperson-behandlungsepisode.html
 [mii-exa-mtb-kim-musterperson-therapieplan]: CarePlan-mii-exa-mtb-kim-musterperson-therapieplan.html
 [mii-exa-mtb-kim-musterperson-ngs-bericht]: DiagnosticReport-mii-exa-mtb-kim-musterperson-ngs-bericht.html
-[mii-exa-mtb-kim-musterperson-genomic-study]: Procedure-mii-exa-mtb-kim-musterperson-genomic-study.html
-[mii-exa-mtb-kim-musterperson-genomic-study-analysis-1]: Procedure-mii-exa-mtb-kim-musterperson-genomic-study-analysis-1.html
-[mii-exa-mtb-kim-musterperson-genomic-study-analysis-3]: Procedure-mii-exa-mtb-kim-musterperson-genomic-study-analysis-3.html
 [mii-exa-mtb-kim-musterperson-genomic-study-analysis-2]: Procedure-mii-exa-mtb-kim-musterperson-genomic-study-analysis-2.html
+[mii-exa-mtb-kim-musterperson-genomic-study-analysis-3]: Procedure-mii-exa-mtb-kim-musterperson-genomic-study-analysis-3.html
+[mii-exa-mtb-kim-musterperson-genomic-study-analysis-1]: Procedure-mii-exa-mtb-kim-musterperson-genomic-study-analysis-1.html
+[mii-exa-mtb-kim-musterperson-genomic-study]: Procedure-mii-exa-mtb-kim-musterperson-genomic-study.html
 [MTBChemo1MedicationStatement1]: MedicationStatement-MTBChemo1MedicationStatement1.html
 [MTBChemo1MedicationStatement1-1]: MedicationStatement-MTBChemo1MedicationStatement1-1.html
 [MTBChemo1MedicationStatement1-2]: MedicationStatement-MTBChemo1MedicationStatement1-2.html
@@ -327,10 +325,12 @@
 [mii-exa-mtb-kim-musterperson-TherapeutischeImplikation-PIK3R1]: Observation-mii-exa-mtb-kim-musterperson-TherapeutischeImplikation-PIK3R1.html
 [MII-EXA-MTB-Ploidie-1]: Observation-MII-EXA-MTB-Ploidie-1.html
 [mii-dd-mtb-panel-dhs-3501z]: DeviceDefinition-mii-dd-mtb-panel-dhs-3501z.html
+[mii-exa-mtb-study-ccne1]: ResearchStudy-mii-exa-mtb-study-ccne1.html
+[mii-exa-mtb-study-tedova]: ResearchStudy-mii-exa-mtb-study-tedova.html
+[mii-exa-mtb-study-request-ccne1]: ServiceRequest-mii-exa-mtb-study-request-ccne1.html
+[mii-exa-mtb-study-request-tedova]: ServiceRequest-mii-exa-mtb-study-request-tedova.html
 [mii-dd-mtb-panel-cgp]: DeviceDefinition-mii-dd-mtb-panel-cgp.html
 [mii-dd-mtb-panel-tcm-ngs]: DeviceDefinition-mii-dd-mtb-panel-tcm-ngs.html
-[mii-exa-mtb-study-tedova]: ResearchStudy-mii-exa-mtb-study-tedova.html
-[mii-exa-mtb-study-request-tedova]: ServiceRequest-mii-exa-mtb-study-request-tedova.html
 [mii-exa-mtb-kim-musterperson-DiagnostischeImplikation-TP53]: Observation-mii-exa-mtb-kim-musterperson-DiagnostischeImplikation-TP53.html
 [mii-exa-mtb-kim-musterperson-EinfacheVariante-TP53]: Observation-mii-exa-mtb-kim-musterperson-EinfacheVariante-TP53.html
 [mii-exa-mtb-medication-request-trastuzumab-deruxtecan]: MedicationRequest-mii-exa-mtb-medication-request-trastuzumab-deruxtecan.html
