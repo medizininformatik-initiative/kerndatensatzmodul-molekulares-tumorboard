@@ -3,6 +3,6 @@
 
 Diese Erweiterung gibt an, welchem Stadium ein Antrag zur Kostenübernahme an den Versicherungsträger entspricht.
 
-### Inhalt
+### Terminologie
 
 [mii-cs-mtb-antrag-kostenuebernahme-antragsstadium](CodeSystem-mii-cs-mtb-antrag-kostenuebernahme-antragsstadium.html)

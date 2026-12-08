@@ -5,6 +5,6 @@ Dieses Erweiterung beschreibt den Status der Leitlinienbehandlung. Es handelt si
 
 Die Ausschöpfung der Therapien ist bspw. ein Kriterium zum Einschluss ins Modellvorhaben Genomsequenzierung nach SGB V §64e.
 
-### Inhalt
+### Terminologie
 
 [mii-cs-mtb-leitlinienbehandlung-status](CodeSystem-mii-cs-mtb-leitlinienbehandlung-status.html)
