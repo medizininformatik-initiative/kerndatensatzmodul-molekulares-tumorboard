@@ -43,7 +43,7 @@ ValueSet zum Stadium des Antrags zur Kostenuebernahme
   "title" : "MII VS Antrag Kostenuebernahme Antragsstadium",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-08T13:07:19+00:00",
+  "date" : "2026-12-08T13:36:01+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

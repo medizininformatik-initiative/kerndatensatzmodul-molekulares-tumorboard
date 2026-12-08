@@ -12,7 +12,7 @@
 | Active as of 2026-12-08 | *Computable Name*:MII_PR_MTB_Immunohistochemistry_MSI |
 
  
-Microsatellite instability (MSI) determined by immunohistochemistry (LOINC 62862-8). For MSI determined by molecular genetics (NGS/PCR) see Mikrosatelliteninstabilität. 
+Microsatellite instability (MSI) as a single result inferred from immunohistochemistry (LOINC 62862-8). Immunohistochemistry does not measure MSI directly but detects the loss of mismatch repair (MMR) proteins; the results per protein (MLH1, MSH2, MSH6, PMS2) and the MMR status are recorded in Immunohistochemistry Mismatch Repair Status. For MSI determined by molecular genetics (NGS/PCR) see Mikrosatelliteninstabilität. 
 
 -------
 
@@ -152,7 +152,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-msi.cs
   "name" : "MII_PR_MTB_Immunohistochemistry_MSI",
   "title" : "MII PR MTB Immunohistochemistry MSI",
   "status" : "active",
-  "date" : "2026-12-08T13:07:19+00:00",
+  "date" : "2026-12-08T13:36:01+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -161,7 +161,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-msi.cs
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Microsatellite instability (MSI) determined by immunohistochemistry (LOINC 62862-8). For MSI determined by molecular genetics (NGS/PCR) see Mikrosatelliteninstabilität.",
+  "description" : "Microsatellite instability (MSI) as a single result inferred from immunohistochemistry (LOINC 62862-8). Immunohistochemistry does not measure MSI directly but detects the loss of mismatch repair (MMR) proteins; the results per protein (MLH1, MSH2, MSH6, PMS2) and the MMR status are recorded in Immunohistochemistry Mismatch Repair Status. For MSI determined by molecular genetics (NGS/PCR) see Mikrosatelliteninstabilität.",
   "_description" : {
     "extension" : [{
       "extension" : [{
@@ -170,7 +170,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-msi.cs
       },
       {
         "url" : "content",
-        "valueString" : "Mikrosatelliteninstabilität (MSI), immunhistochemisch bestimmt (LOINC 62862-8). Für die molekulargenetisch (NGS/PCR) bestimmte MSI siehe Mikrosatelliteninstabilität."
+        "valueString" : "Mikrosatelliteninstabilität (MSI), als zusammenfassendes Ergebnis aus der Immunhistochemie abgeleitet (LOINC 62862-8). Die Immunhistochemie misst MSI nicht direkt, sondern weist den Verlust von Mismatch-Reparatur-Proteinen (MMR) nach; die Ergebnisse je Protein (MLH1, MSH2, MSH6, PMS2) und der MMR-Status stehen in Immunohistochemistry Mismatch Repair Status. Für die molekulargenetisch (NGS/PCR) bestimmte MSI siehe Mikrosatelliteninstabilität."
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/translation"
     }]

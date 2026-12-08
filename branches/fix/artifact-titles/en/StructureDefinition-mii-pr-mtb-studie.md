@@ -200,7 +200,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-studie
   "name" : "MII_PR_MTB_Studie",
   "title" : "MII PR MTB Studie",
   "status" : "active",
-  "date" : "2026-12-08T13:07:19+00:00",
+  "date" : "2026-12-08T13:36:01+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
