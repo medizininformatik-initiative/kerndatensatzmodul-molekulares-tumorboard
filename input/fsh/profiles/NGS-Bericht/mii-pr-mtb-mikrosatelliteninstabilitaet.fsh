@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Mikrosatelliteninstabilitaet
 Parent: MII_PR_MTB_Molekularer_Biomarker
 Id: mii-pr-mtb-mikrosatelliteninstabilitaet
 Title: "MII PR MTB Mikrosatelliteninstabilität"
-Description: "Mikrosatelliteninstabilität (MSI), molekulargenetisch bestimmt (z. B. NGS oder PCR); beschreibt die Neigung zu Mutationen aufgrund einer gestörten Fehlpaarungsreparatur (DNA mismatch repair, MMR). Für die immunhistochemisch bestimmte MSI siehe Immunohistochemistry MSI, für die MMR-Proteine Immunohistochemistry Mismatch Repair Status."
+Description: "Microsatellite instability (MSI) determined by molecular genetics (e.g. NGS or PCR); describes the tendency towards mutations due to impaired DNA mismatch repair (MMR). For MSI determined by immunohistochemistry see Immunohistochemistry MSI, for the MMR proteins Immunohistochemistry Mismatch Repair Status."
+* insert Translation(^description, de-DE, Mikrosatelliteninstabilität (MSI\)\, molekulargenetisch bestimmt (z. B. NGS oder PCR\); beschreibt die Neigung zu Mutationen aufgrund einer gestörten Fehlpaarungsreparatur (DNA mismatch repair\, MMR\). Für die immunhistochemisch bestimmte MSI siehe Immunohistochemistry MSI\, für die MMR-Proteine Immunohistochemistry Mismatch Repair Status.)
 * insert PR_Header
 
 * status MS

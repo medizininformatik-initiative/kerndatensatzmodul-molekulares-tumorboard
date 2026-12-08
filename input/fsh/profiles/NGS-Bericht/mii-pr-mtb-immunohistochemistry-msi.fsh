@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Immunohistochemistry_MSI
 Parent: https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mikrosatelliteninstabilitaet // Evtl von Observation von MolecularBiomarker erben
 Id: mii-pr-mtb-msi
 Title: "MII PR MTB Immunohistochemistry MSI"
-Description: "Mikrosatelliteninstabilität (MSI), immunhistochemisch bestimmt (LOINC 62862-8). Für die molekulargenetisch (NGS/PCR) bestimmte MSI siehe Mikrosatelliteninstabilität."
+Description: "Microsatellite instability (MSI) determined by immunohistochemistry (LOINC 62862-8). For MSI determined by molecular genetics (NGS/PCR) see Mikrosatelliteninstabilität."
+* insert Translation(^description, de-DE, Mikrosatelliteninstabilität (MSI\)\, immunhistochemisch bestimmt (LOINC 62862-8\). Für die molekulargenetisch (NGS/PCR\) bestimmte MSI siehe Mikrosatelliteninstabilität.)
 * insert PR_Header
 
 * identifier MS

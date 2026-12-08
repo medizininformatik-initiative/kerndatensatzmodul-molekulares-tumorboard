@@ -10,7 +10,8 @@ Profile: MII_PR_MTB_Biomarker_InSituHybridization
 Parent: MII_PR_MTB_Molekularer_Biomarker
 Id: mii-pr-mtb-insituhybridization
 Title: "MII PR MTB In Situ Hybridization"
-Description: "In Situ Hybridization (ISH): generischer Befund zu Genamplifikation oder -rearrangement im Gewebe per FISH, CISH oder SISH, mit untersuchtem Gen, Methode und Ergebnis. Basisprofil für In Situ Hybridization HER2; Teil des Molekularpathologie-Befunds."
+Description: "In situ hybridization (ISH): generic finding on gene amplification or rearrangement in tissue by FISH, CISH or SISH, with gene studied, method and result. Base profile for In Situ Hybridization HER2; part of the molecular pathology report."
+* insert Translation(^description, de-DE, In Situ Hybridization (ISH\): generischer Befund zu Genamplifikation oder -rearrangement im Gewebe per FISH\, CISH oder SISH\, mit untersuchtem Gen\, Methode und Ergebnis. Basisprofil für In Situ Hybridization HER2; Teil des Molekularpathologie-Befunds.)
 * insert PR_Header
 
 * obeys mii-mtb-ish-1

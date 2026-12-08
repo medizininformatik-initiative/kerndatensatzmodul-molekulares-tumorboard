@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Response_Befund
 Parent: MII_PR_Onko_Verlauf
 Id: mii-pr-mtb-response-befund
 Title: "MII PR MTB Response Befund"
-Description: "Response-Beurteilung einer MTB-Therapie im Follow-up (nach DNPM), mit Beurteilungsmethode. Basiert auf dem Profil MII PR Onkologie Verlauf des Onkologie-Moduls."
+Description: "Response assessment of an MTB therapy in the follow-up (according to DNPM), with assessment method. Based on the profile MII PR Onkologie Verlauf of the oncology module."
+* insert Translation(^description, de-DE, Response-Beurteilung einer MTB-Therapie im Follow-up (nach DNPM\)\, mit Beurteilungsmethode. Basiert auf dem Profil MII PR Onkologie Verlauf des Onkologie-Moduls.)
 * insert PR_Header
 
 * status MS

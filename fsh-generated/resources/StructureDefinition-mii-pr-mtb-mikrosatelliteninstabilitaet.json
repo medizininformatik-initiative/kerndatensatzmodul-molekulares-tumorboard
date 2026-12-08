@@ -128,7 +128,24 @@
       ]
     }
   ],
-  "description": "Mikrosatelliteninstabilität (MSI), molekulargenetisch bestimmt (z. B. NGS oder PCR); beschreibt die Neigung zu Mutationen aufgrund einer gestörten Fehlpaarungsreparatur (DNA mismatch repair, MMR). Für die immunhistochemisch bestimmte MSI siehe Immunohistochemistry MSI, für die MMR-Proteine Immunohistochemistry Mismatch Repair Status.",
+  "description": "Microsatellite instability (MSI) determined by molecular genetics (e.g. NGS or PCR); describes the tendency towards mutations due to impaired DNA mismatch repair (MMR). For MSI determined by immunohistochemistry see Immunohistochemistry MSI, for the MMR proteins Immunohistochemistry Mismatch Repair Status.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Mikrosatelliteninstabilität (MSI), molekulargenetisch bestimmt (z. B. NGS oder PCR); beschreibt die Neigung zu Mutationen aufgrund einer gestörten Fehlpaarungsreparatur (DNA mismatch repair, MMR). Für die immunhistochemisch bestimmte MSI siehe Immunohistochemistry MSI, für die MMR-Proteine Immunohistochemistry Mismatch Repair Status."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

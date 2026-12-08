@@ -1,7 +1,8 @@
 Instance: MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1
 InstanceOf: MII_PR_MTB_Systemische_Therapie_Medication_Statement
 Usage: #example
-Title: "Beispiel Systemische Therapie MedicationStatement (Mirvetuximab)"
+Title: "Example MTB therapy MedicationStatement (Mirvetuximab soravtansine)"
+Description: "Single administration of Mirvetuximab soravtansine as part of an MTB systemic therapy, with active substance and dose."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie-medication-statement)
 * basedOn = Reference(MedicationRequest/mii-exa-mtb-medication-request-mirvetuximab)

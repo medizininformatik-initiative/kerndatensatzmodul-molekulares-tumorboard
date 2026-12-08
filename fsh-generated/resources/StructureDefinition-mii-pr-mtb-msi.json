@@ -128,7 +128,24 @@
       ]
     }
   ],
-  "description": "Mikrosatelliteninstabilität (MSI), immunhistochemisch bestimmt (LOINC 62862-8). Für die molekulargenetisch (NGS/PCR) bestimmte MSI siehe Mikrosatelliteninstabilität.",
+  "description": "Microsatellite instability (MSI) determined by immunohistochemistry (LOINC 62862-8). For MSI determined by molecular genetics (NGS/PCR) see Mikrosatelliteninstabilität.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Mikrosatelliteninstabilität (MSI), immunhistochemisch bestimmt (LOINC 62862-8). Für die molekulargenetisch (NGS/PCR) bestimmte MSI siehe Mikrosatelliteninstabilität."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

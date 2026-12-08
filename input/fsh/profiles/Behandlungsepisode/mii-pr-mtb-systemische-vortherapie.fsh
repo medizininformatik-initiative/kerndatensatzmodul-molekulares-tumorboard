@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Systemische_Vortherapie
 Parent: MII_PR_Onko_Systemische_Therapie
 Id: mii-pr-mtb-systemische-vortherapie
 Title: "MII PR MTB Systemische Vortherapie"
-Description: "Systemische Vortherapie vor der Vorstellung im Molekularen Tumorboard, ergänzt um Therapielinie und Zulassungsstatus. Basiert auf dem Profil MII PR Onkologie Systemische Therapie des Onkologie-Moduls."
+Description: "Prior systemic therapy before presentation at the molecular tumour board, supplemented by line of therapy and approval status. Based on the profile MII PR Onkologie Systemische Therapie of the oncology module."
+* insert Translation(^description, de-DE, Systemische Vortherapie vor der Vorstellung im Molekularen Tumorboard\, ergänzt um Therapielinie und Zulassungsstatus. Basiert auf dem Profil MII PR Onkologie Systemische Therapie des Onkologie-Moduls.)
 * insert PR_Header
 
 * basedOn 0..* MS

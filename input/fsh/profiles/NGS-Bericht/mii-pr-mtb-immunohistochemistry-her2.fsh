@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_IMMUNOHISTOCHEMISTRY_HER2
 Parent: MII_PR_MTB_Immunohistochemistry // 
 Id: mii-pr-mtb-immunohistochemistry-her2
 Title: "MII PR MTB Immunohistochemistry HER2"
-Description: "Immunhistochemie HER2 (ERBB2): Score 0, 1+, 2+, 3+ oder nicht bestimmbar (LOINC 18474-7). Für die HER2-Amplifikation per FISH siehe In Situ Hybridization HER2, für den zusammenfassenden HER2-Status siehe Biomarker HER2 Status. Das Onkologie-Modul hat kein eigenes HER2-IHC-Profil, führt den IHC-Score aber als Komponente seines Her2neu-Status (Mamma)."
+Description: "Immunohistochemistry HER2 (ERBB2): score 0, 1+, 2+, 3+ or indeterminate (LOINC 18474-7). For HER2 amplification by FISH see In Situ Hybridization HER2, for the summarising HER2 status see Biomarker HER2 Status. The oncology module has no HER2 IHC profile of its own but carries the IHC score as a component of its Her2neu status (breast)."
+* insert Translation(^description, de-DE, Immunhistochemie HER2 (ERBB2\): Score 0\, 1+\, 2+\, 3+ oder nicht bestimmbar (LOINC 18474-7\). Für die HER2-Amplifikation per FISH siehe In Situ Hybridization HER2\, für den zusammenfassenden HER2-Status siehe Biomarker HER2 Status. Das Onkologie-Modul hat kein eigenes HER2-IHC-Profil\, führt den IHC-Score aber als Komponente seines Her2neu-Status (Mamma\).)
 * insert PR_Header
 
 * code.coding contains spezifisch 1..1 MS
@@ -22,7 +23,8 @@ Profile: MII_PR_MTB_INSITUHYBRIDIZATION_HER2
 Parent: MII_PR_MTB_Biomarker_InSituHybridization
 Id: mii-pr-mtb-insituhybridization-her2
 Title: "MII PR MTB In Situ Hybridization HER2"
-Description: "In Situ Hybridization HER2 (ERBB2): HER2/CEP17-Ratio sowie Ziel- und Referenzsignale pro Zellkern per FISH (LOINC-Panel 74885-5). Für den IHC-Score siehe Immunohistochemistry HER2."
+Description: "In Situ Hybridization HER2 (ERBB2): HER2/CEP17 ratio and target and reference signals per nucleus by FISH (LOINC panel 74885-5). For the IHC score see Immunohistochemistry HER2."
+* insert Translation(^description, de-DE, In Situ Hybridization HER2 (ERBB2\): HER2/CEP17-Ratio sowie Ziel- und Referenzsignale pro Zellkern per FISH (LOINC-Panel 74885-5\). Für den IHC-Score siehe Immunohistochemistry HER2.)
 * insert PR_Header
 
 // Specific code for HER2/CEP17 ratio measurement
@@ -88,7 +90,8 @@ Profile: MII_PR_MTB_BIOMARKER_HER2_STATUS
 Parent: MII_PR_MTB_Molekularer_Biomarker // copy of CG STU3profile --> or is this a diagnostic / therapeutic implication?
 Id: mii-pr-mtb-biomarker-her2-status
 Title: "MII PR MTB Biomarker HER2 Status"
-Description: "Zusammenfassender HER2-Status (positiv, schwach positiv, negativ; LOINC 48676-1), abgeleitet aus Immunhistochemie und In Situ Hybridization. Gleicher Code wie MII PR Onkologie Her2neu Status des Onkologie-Moduls (Mamma), der IHC-Score und ISH-Ergebnis als Komponenten enthält; dieses Profil ist entitätsübergreifend und führt IHC und ISH als eigene Befunde (Immunohistochemistry HER2, In Situ Hybridization HER2)."
+Description: "Summarising HER2 status (positive, weakly positive, negative; LOINC 48676-1), derived from immunohistochemistry and in situ hybridization. Same code as MII PR Onkologie Her2neu Status of the oncology module (breast), which holds the IHC score and ISH result as components; this profile is not entity-specific and records IHC and ISH as separate findings (Immunohistochemistry HER2, In Situ Hybridization HER2)."
+* insert Translation(^description, de-DE, Zusammenfassender HER2-Status (positiv\, schwach positiv\, negativ; LOINC 48676-1\)\, abgeleitet aus Immunhistochemie und In Situ Hybridization. Gleicher Code wie MII PR Onkologie Her2neu Status des Onkologie-Moduls (Mamma\)\, der IHC-Score und ISH-Ergebnis als Komponenten enthält; dieses Profil ist entitätsübergreifend und führt IHC und ISH als eigene Befunde (Immunohistochemistry HER2\, In Situ Hybridization HER2\).)
 * insert PR_Header
 * code.coding = $LNC#48676-1 "HER2 Ag [Interpretation] in Tissue"
 * valueCodeableConcept.coding.system = $LNC

@@ -172,3 +172,950 @@ msgstr "MII Implementierungsleitfaden Molekulares Tumorboard"
 #: ImplementationGuide.publisher
 msgid "NUM-DIZ"
 msgstr "NUM-DIZ"
+
+# Example titles and descriptions (ImplementationGuide.definition.resource).
+# msgid = English text from the FSH Title/Description, msgstr = German.
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: cost coverage request Mirvetuximab soravtansine (2023-03-10)"
+msgstr "Kim Musterperson: Antrag Kostenübernahme Mirvetuximab soravtansine (10.03.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Request to the health insurer for coverage of Mirvetuximab soravtansine, submitted on 2023-03-10."
+msgstr "Antrag an die Krankenkasse auf Kostenübernahme für Mirvetuximab soravtansine, gestellt am 10.03.2023."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: cost coverage approved Mirvetuximab soravtansine (2023-05-01)"
+msgstr "Kim Musterperson: Kostenübernahme Mirvetuximab soravtansine genehmigt (01.05.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Response of the health insurer: cost coverage for Mirvetuximab soravtansine approved on 2023-05-01. Part of: Kim Musterperson: cost coverage request Mirvetuximab soravtansine (2023-03-10)."
+msgstr "Antwort der Krankenkasse: Kostenübernahme für Mirvetuximab soravtansine am 01.05.2023 genehmigt. Gehört zu: Kim Musterperson: Antrag Kostenübernahme Mirvetuximab soravtansine (10.03.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example cost coverage request"
+msgstr "Beispiel Antrag auf Kostenübernahme"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Minimal example of a request to the health insurer for coverage of an MTB therapy."
+msgstr "Minimales Beispiel für einen Antrag an die Krankenkasse auf Kostenübernahme einer MTB-Therapie."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example cost coverage response"
+msgstr "Beispiel Antwort auf Antrag auf Kostenübernahme"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Minimal example of the health insurer's response to a cost coverage request."
+msgstr "Minimales Beispiel für die Antwort der Krankenkasse auf einen Antrag auf Kostenübernahme."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)"
+msgstr "Kim Musterperson: MTB-Therapie Mirvetuximab soravtansine (24.06.2023 bis 12.10.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Systemic therapy carried out after the MTB decision: Mirvetuximab soravtansine, six cycles from 2023-06-24 to 2023-10-12, regularly completed."
+msgstr "Nach dem MTB-Beschluss durchgeführte systemische Therapie: Mirvetuximab soravtansine, sechs Zyklen vom 24.06.2023 bis 12.10.2023, regulär abgeschlossen."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: Mirvetuximab soravtansine cycle 1 (2023-06-24)"
+msgstr "Kim Musterperson: Mirvetuximab soravtansine Zyklus 1 (24.06.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Administration in cycle 1 of the MTB therapy: Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
+msgstr "Gabe im Zyklus 1 der MTB-Therapie: Mirvetuximab soravtansine 6 mg/kg KG, Wiederholung an Tag 22. Gehört zu: Kim Musterperson: MTB-Therapie Mirvetuximab soravtansine (24.06.2023 bis 12.10.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: Mirvetuximab soravtansine cycle 2 (2023-07-16)"
+msgstr "Kim Musterperson: Mirvetuximab soravtansine Zyklus 2 (16.07.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Administration in cycle 2 of the MTB therapy: Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
+msgstr "Gabe im Zyklus 2 der MTB-Therapie: Mirvetuximab soravtansine 6 mg/kg KG, Wiederholung an Tag 22. Gehört zu: Kim Musterperson: MTB-Therapie Mirvetuximab soravtansine (24.06.2023 bis 12.10.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: Mirvetuximab soravtansine cycle 3 (2023-08-07)"
+msgstr "Kim Musterperson: Mirvetuximab soravtansine Zyklus 3 (07.08.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Administration in cycle 3 of the MTB therapy: Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
+msgstr "Gabe im Zyklus 3 der MTB-Therapie: Mirvetuximab soravtansine 6 mg/kg KG, Wiederholung an Tag 22. Gehört zu: Kim Musterperson: MTB-Therapie Mirvetuximab soravtansine (24.06.2023 bis 12.10.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: Mirvetuximab soravtansine cycle 4 (2023-08-29)"
+msgstr "Kim Musterperson: Mirvetuximab soravtansine Zyklus 4 (29.08.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Administration in cycle 4 of the MTB therapy: Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
+msgstr "Gabe im Zyklus 4 der MTB-Therapie: Mirvetuximab soravtansine 6 mg/kg KG, Wiederholung an Tag 22. Gehört zu: Kim Musterperson: MTB-Therapie Mirvetuximab soravtansine (24.06.2023 bis 12.10.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: Mirvetuximab soravtansine cycle 5 (2023-09-20)"
+msgstr "Kim Musterperson: Mirvetuximab soravtansine Zyklus 5 (20.09.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Administration in cycle 5 of the MTB therapy: Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
+msgstr "Gabe im Zyklus 5 der MTB-Therapie: Mirvetuximab soravtansine 6 mg/kg KG, Wiederholung an Tag 22. Gehört zu: Kim Musterperson: MTB-Therapie Mirvetuximab soravtansine (24.06.2023 bis 12.10.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: Mirvetuximab soravtansine cycle 6 (2023-10-12)"
+msgstr "Kim Musterperson: Mirvetuximab soravtansine Zyklus 6 (12.10.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Administration in cycle 6 of the MTB therapy: Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
+msgstr "Gabe im Zyklus 6 der MTB-Therapie: Mirvetuximab soravtansine 6 mg/kg KG, Wiederholung an Tag 22. Gehört zu: Kim Musterperson: MTB-Therapie Mirvetuximab soravtansine (24.06.2023 bis 12.10.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example MTB therapy MedicationStatement (Mirvetuximab soravtansine)"
+msgstr "Beispiel MedicationStatement MTB-Therapie (Mirvetuximab soravtansine)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Single administration of Mirvetuximab soravtansine as part of an MTB systemic therapy, with active substance and dose."
+msgstr "Einzelne Gabe von Mirvetuximab soravtansine im Rahmen einer MTB-Systemtherapie, mit Wirkstoff und Dosis."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example MTB systemic therapy"
+msgstr "Beispiel MTB-Systemtherapie"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Minimal example of a systemic therapy carried out on the basis of an MTB therapy plan."
+msgstr "Minimales Beispiel für eine systemische Therapie, die auf Grundlage eines MTB-Therapieplans durchgeführt wurde."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: response assessment CT thorax/abdomen (2023-08-20)"
+msgstr "Kim Musterperson: Response-Befund CT Thorax/Abdomen (20.08.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Response assessment of the MTB therapy based on the CT of thorax and abdomen on 2023-08-20. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
+msgstr "Response-Beurteilung der MTB-Therapie anhand des CT Thorax/Abdomen vom 20.08.2023. Gehört zu: Kim Musterperson: MTB-Therapie Mirvetuximab soravtansine (24.06.2023 bis 12.10.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: response assessment CT thorax/abdomen (2023-10-22)"
+msgstr "Kim Musterperson: Response-Befund CT Thorax/Abdomen (22.10.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Response assessment of the MTB therapy based on the CT of thorax and abdomen on 2023-10-22. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
+msgstr "Response-Beurteilung der MTB-Therapie anhand des CT Thorax/Abdomen vom 22.10.2023. Gehört zu: Kim Musterperson: MTB-Therapie Mirvetuximab soravtansine (24.06.2023 bis 12.10.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example response assessment"
+msgstr "Beispiel Response-Befund"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Minimal example of a response assessment of an MTB therapy."
+msgstr "Minimales Beispiel für eine Response-Beurteilung einer MTB-Therapie."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: follow-up (2023-10-22)"
+msgstr "Kim Musterperson: Follow-up (22.10.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Follow-up of the MTB case: review of the therapies carried out and of the cost coverage decisions."
+msgstr "Follow-up des MTB-Falls: Überprüfung der durchgeführten Therapien und der Kostenübernahmen."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example follow-up"
+msgstr "Beispiel Follow-up"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Minimal example of a follow-up ClinicalImpression of an MTB case."
+msgstr "Minimales Beispiel für eine Follow-up-ClinicalImpression eines MTB-Falls."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example GenomicStudy"
+msgstr "Beispiel GenomicStudy"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Minimal example of a GenomicStudy that bundles the analyses of an NGS examination."
+msgstr "Minimales Beispiel für eine GenomicStudy, die die Analysen einer NGS-Untersuchung bündelt."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example GenomicStudyAnalysis"
+msgstr "Beispiel GenomicStudyAnalysis"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Minimal example of a single analysis within a GenomicStudy."
+msgstr "Minimales Beispiel für eine einzelne Analyse innerhalb einer GenomicStudy."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example sequencer"
+msgstr "Beispiel Sequenzierer"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Example of a sequencing device referenced by a GenomicStudyAnalysis."
+msgstr "Beispiel für ein Sequenziergerät, auf das eine GenomicStudyAnalysis verweist."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example library preparation kit"
+msgstr "Beispiel Library-Preparation-Kit"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Example of a library preparation kit referenced by a GenomicStudyAnalysis."
+msgstr "Beispiel für ein Library-Preparation-Kit, auf das eine GenomicStudyAnalysis verweist."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example sequencing kit"
+msgstr "Beispiel Sequencing-Kit"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Example of a sequencing kit referenced by a GenomicStudyAnalysis."
+msgstr "Beispiel für ein Sequencing-Kit, auf das eine GenomicStudyAnalysis verweist."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example patient (Dabrafenib/Trametinib scenario)"
+msgstr "Beispiel-Patient (Szenario Dabrafenib/Trametinib)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Example patient for the therapy plan with a recommendation for a Dabrafenib/Trametinib combination therapy."
+msgstr "Beispiel-Patient für den Therapieplan mit Empfehlung einer Dabrafenib/Trametinib-Kombinationstherapie."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Therapy recommendation Dabrafenib"
+msgstr "Therapieempfehlung Dabrafenib"
+
+#: ImplementationGuide.definition.resource.description
+msgid "MTB therapy recommendation for Dabrafenib, part of the Dabrafenib/Trametinib combination therapy. Part of: Therapy recommendation combination therapy Dabrafenib/Trametinib."
+msgstr "MTB-Therapieempfehlung für Dabrafenib, Teil der Dabrafenib/Trametinib-Kombinationstherapie. Gehört zu: Therapieempfehlung Kombinationstherapie Dabrafenib/Trametinib."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Therapy recommendation Trametinib"
+msgstr "Therapieempfehlung Trametinib"
+
+#: ImplementationGuide.definition.resource.description
+msgid "MTB therapy recommendation for Trametinib, part of the Dabrafenib/Trametinib combination therapy. Part of: Therapy recommendation combination therapy Dabrafenib/Trametinib."
+msgstr "MTB-Therapieempfehlung für Trametinib, Teil der Dabrafenib/Trametinib-Kombinationstherapie. Gehört zu: Therapieempfehlung Kombinationstherapie Dabrafenib/Trametinib."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Therapy recommendation combination therapy Dabrafenib/Trametinib"
+msgstr "Therapieempfehlung Kombinationstherapie Dabrafenib/Trametinib"
+
+#: ImplementationGuide.definition.resource.description
+msgid "MTB recommendation for a combination therapy of Dabrafenib and Trametinib. Part of: Therapy plan with combination therapy Dabrafenib/Trametinib."
+msgstr "MTB-Empfehlung für eine Kombinationstherapie aus Dabrafenib und Trametinib. Gehört zu: Therapieplan mit Kombinationstherapie Dabrafenib/Trametinib."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Therapy plan with combination therapy Dabrafenib/Trametinib"
+msgstr "Therapieplan mit Kombinationstherapie Dabrafenib/Trametinib"
+
+#: ImplementationGuide.definition.resource.description
+msgid "MTB therapy plan containing the recommendation for a Dabrafenib/Trametinib combination therapy."
+msgstr "MTB-Therapieplan mit der Empfehlung einer Dabrafenib/Trametinib-Kombinationstherapie."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: transaction bundle of the MTB case"
+msgstr "Kim Musterperson: Transaction-Bundle des MTB-Falls"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Transaction bundle containing all example resources of the Kim Musterperson MTB case."
+msgstr "Transaction-Bundle mit allen Beispielressourcen des MTB-Falls Kim Musterperson."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: patient"
+msgstr "Kim Musterperson: Patient"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Patient of the application scenario (ovarian carcinoma with peritoneal carcinomatosis)."
+msgstr "Patientin des Anwendungsszenarios (Ovarialkarzinom mit Peritonealkarzinose)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: insurance coverage"
+msgstr "Kim Musterperson: Versicherungsverhältnis"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Health insurance coverage referenced by the cost coverage request. Part of: Kim Musterperson: cost coverage request Mirvetuximab soravtansine (2023-03-10)."
+msgstr "Versicherungsverhältnis, auf das der Antrag auf Kostenübernahme verweist. Gehört zu: Kim Musterperson: Antrag Kostenübernahme Mirvetuximab soravtansine (10.03.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example hospital"
+msgstr "Beispiel-Krankenhaus"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Healthcare provider submitting the cost coverage request. Part of: Kim Musterperson: cost coverage request Mirvetuximab soravtansine (2023-03-10)."
+msgstr "Leistungserbringer, der den Antrag auf Kostenübernahme stellt. Gehört zu: Kim Musterperson: Antrag Kostenübernahme Mirvetuximab soravtansine (10.03.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example health insurer"
+msgstr "Beispiel-Krankenkasse"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Health insurance company deciding on the cost coverage request. Part of: Kim Musterperson: cost coverage request Mirvetuximab soravtansine (2023-03-10)."
+msgstr "Krankenkasse, die über den Antrag auf Kostenübernahme entscheidet. Gehört zu: Kim Musterperson: Antrag Kostenübernahme Mirvetuximab soravtansine (10.03.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: ECOG performance status 2"
+msgstr "Kim Musterperson: ECOG-Leistungszustand 2"
+
+#: ImplementationGuide.definition.resource.description
+msgid "General performance status according to ECOG (oncology module profile): ambulatory and capable of self-care, but unable to work."
+msgstr "Allgemeiner Leistungszustand nach ECOG (Profil des Onkologie-Moduls): gehfähig, Selbstversorgung möglich, aber nicht arbeitsfähig."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: primary diagnosis C48.2 (peritoneum)"
+msgstr "Kim Musterperson: Primärdiagnose C48.2 (Peritoneum)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Confirmed primary diagnosis: malignant neoplasm of the peritoneum (ICD-10-GM C48.2), oncology module profile."
+msgstr "Bestätigte Primärdiagnose: bösartige Neubildung des Peritoneums (ICD-10-GM C48.2), Profil des Onkologie-Moduls."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: histology specimen Z 230201/23 (2023-01-02)"
+msgstr "Kim Musterperson: Histologie-Probe Z 230201/23 (02.01.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Ascitic fluid specimen for histology, collected on 2023-01-02 (specimen number Z 230201/23)."
+msgstr "Aszitesprobe für die Histologie, entnommen am 02.01.2023 (Eingangsnummer Z 230201/23)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: ascites specimen (2023-02-01)"
+msgstr "Kim Musterperson: Aszitesprobe (01.02.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Ascitic fluid specimen collected on 2023-02-01."
+msgstr "Aszitesprobe, entnommen am 01.02.2023."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: molecular pathology report"
+msgstr "Kim Musterperson: Molekularpathologie-Befund"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Molecular pathology report of the ascites specimen with the HER2 immunohistochemistry result."
+msgstr "Molekularpathologie-Befund der Aszitesprobe mit dem immunhistochemischen HER2-Ergebnis."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: IHC HER2"
+msgstr "Kim Musterperson: IHC HER2"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Immunohistochemistry HER2: score 2+. Part of: Kim Musterperson: molecular pathology report."
+msgstr "Immunhistochemie HER2: Score 2+. Gehört zu: Kim Musterperson: Molekularpathologie-Befund."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: HER2 interpretation HER2-low"
+msgstr "Kim Musterperson: HER2-Interpretation HER2-low"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Interpretation of the HER2 status: HER2-low (IHC 2+, ISH negative)."
+msgstr "Interpretation des HER2-Status: HER2-low (IHC 2+, ISH negativ)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: IHC folate receptor alpha"
+msgstr "Kim Musterperson: IHC Folatrezeptor alpha"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Immunohistochemistry folate receptor alpha: 70 % positive tumour cells."
+msgstr "Immunhistochemie Folatrezeptor alpha: 70 % positive Tumorzellen."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: IHC TROP2"
+msgstr "Kim Musterperson: IHC TROP2"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Immunohistochemistry TROP2: positive."
+msgstr "Immunhistochemie TROP2: positiv."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: IHC CA125"
+msgstr "Kim Musterperson: IHC CA125"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Immunohistochemistry CA125: tumour cells partially positive."
+msgstr "Immunhistochemie CA125: Tumorzellen partiell positiv."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: IHC PAX8"
+msgstr "Kim Musterperson: IHC PAX8"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Immunohistochemistry PAX8: tumour cells consistently nuclear positive."
+msgstr "Immunhistochemie PAX8: Tumorzellen durchgehend nukleär positiv."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: IHC WT1"
+msgstr "Kim Musterperson: IHC WT1"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Immunohistochemistry WT1: tumour cells consistently nuclear positive."
+msgstr "Immunhistochemie WT1: Tumorzellen durchgehend nukleär positiv."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: IHC oestrogen receptor"
+msgstr "Kim Musterperson: IHC Östrogenrezeptor"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Immunohistochemistry oestrogen receptor: 70 % positive tumour cells."
+msgstr "Immunhistochemie Östrogenrezeptor: 70 % positive Tumorzellen."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: IHC progesterone receptor"
+msgstr "Kim Musterperson: IHC Progesteronrezeptor"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Immunohistochemistry progesterone receptor: 30 % positive tumour cells."
+msgstr "Immunhistochemie Progesteronrezeptor: 30 % positive Tumorzellen."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: IHC p53 (1)"
+msgstr "Kim Musterperson: IHC p53 (1)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Immunohistochemistry p53: strong nuclear overexpression."
+msgstr "Immunhistochemie p53: kräftige nukleäre Überexpression."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: IHC p53 (2)"
+msgstr "Kim Musterperson: IHC p53 (2)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Immunohistochemistry p53: strong nuclear overexpression (second observation)."
+msgstr "Immunhistochemie p53: kräftige nukleäre Überexpression (zweite Beobachtung)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: neoadjuvant chemotherapy (2021-07-05 to 2021-09-05)"
+msgstr "Kim Musterperson: neoadjuvante Chemotherapie (05.07.2021 bis 05.09.2021)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Prior systemic therapy (oncology module profile): neoadjuvant chemotherapy, curative intent."
+msgstr "Systemische Vortherapie (Profil des Onkologie-Moduls): neoadjuvante Chemotherapie, kurative Intention."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: adjuvant chemotherapy (2021-11-08 to 2022-01-09)"
+msgstr "Kim Musterperson: adjuvante Chemotherapie (08.11.2021 bis 09.01.2022)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Prior systemic therapy (oncology module profile): adjuvant chemotherapy, curative intent."
+msgstr "Systemische Vortherapie (Profil des Onkologie-Moduls): adjuvante Chemotherapie, kurative Intention."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: adjuvant chemotherapy (from 2022-01-25)"
+msgstr "Kim Musterperson: adjuvante Chemotherapie (ab 25.01.2022)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Prior systemic therapy (oncology module profile): adjuvant chemotherapy from 2022-01-25, curative intent."
+msgstr "Systemische Vortherapie (Profil des Onkologie-Moduls): adjuvante Chemotherapie ab 25.01.2022, kurative Intention."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: surgery intraperitoneal tissue resection (2021-09-30)"
+msgstr "Kim Musterperson: OP Intraperitoneale Gewebsresektion (30.09.2021)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Part of the surgery: intraperitoneal tissue resection. Interval debulking on 2021-09-30 via longitudinal laparotomy: hysterectomy, bilateral adnexectomy and atypical liver resection."
+msgstr "Teil der Operation: Intraperitoneale Gewebsresektion. Intervalldebulking am 30.09.2021 über Längsschnittlaparotomie: Hysterektomie, bilaterale Adnexektomie und atypische Leberresektion."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: surgery hysterectomy (2021-09-30)"
+msgstr "Kim Musterperson: OP Hysterektomie (30.09.2021)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Part of the surgery: hysterectomy. Interval debulking on 2021-09-30 via longitudinal laparotomy: hysterectomy, bilateral adnexectomy and atypical liver resection."
+msgstr "Teil der Operation: Hysterektomie. Intervalldebulking am 30.09.2021 über Längsschnittlaparotomie: Hysterektomie, bilaterale Adnexektomie und atypische Leberresektion."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: surgery salpingectomy (2021-09-30)"
+msgstr "Kim Musterperson: OP Salpingektomie (30.09.2021)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Part of the surgery: salpingectomy. Interval debulking on 2021-09-30 via longitudinal laparotomy: hysterectomy, bilateral adnexectomy and atypical liver resection."
+msgstr "Teil der Operation: Salpingektomie. Intervalldebulking am 30.09.2021 über Längsschnittlaparotomie: Hysterektomie, bilaterale Adnexektomie und atypische Leberresektion."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: surgery atypical liver resection (2021-09-30)"
+msgstr "Kim Musterperson: OP Atypische Leberresektion (30.09.2021)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Part of the surgery: atypical liver resection. Interval debulking on 2021-09-30 via longitudinal laparotomy: hysterectomy, bilateral adnexectomy and atypical liver resection."
+msgstr "Teil der Operation: Atypische Leberresektion. Intervalldebulking am 30.09.2021 über Längsschnittlaparotomie: Hysterektomie, bilaterale Adnexektomie und atypische Leberresektion."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24)"
+msgstr "Kim Musterperson: Vortherapie Carboplatin/pegliposomales Doxorubicin (04.01.2023 bis 24.05.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Prior systemic therapy: Carboplatin AUC5 day 1 and pegylated liposomal Doxorubicin 30 mg/m2 day 1, repeated on day 28; six cycles from 2023-01-04."
+msgstr "Systemische Vortherapie: Carboplatin AUC5 d1 und pegliposomales Doxorubicin 30 mg/m2 d1, Wiederholung an Tag 28; sechs Zyklen ab 04.01.2023."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: prior therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)"
+msgstr "Kim Musterperson: Vortherapie Mirvetuximab soravtansine (24.06.2023 bis 12.10.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Prior systemic therapy recorded in the treatment episode: Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22; six cycles from 2023-06-24."
+msgstr "In der Behandlungsepisode dokumentierte systemische Vortherapie: Mirvetuximab soravtansine 6 mg/kg KG, Wiederholung an Tag 22; sechs Zyklen ab 24.06.2023."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: Carboplatin/Doxorubicin cycle 1 (2023-01-04)"
+msgstr "Kim Musterperson: Carboplatin/Doxorubicin Zyklus 1 (04.01.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Cycle 1 of the prior therapy: Carboplatin AUC5 day 1, pegylated liposomal Doxorubicin 30 mg/m2 day 1. Part of: Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24)."
+msgstr "Zyklus 1 der Vortherapie: Carboplatin AUC5 d1, pegliposomales Doxorubicin 30 mg/m2 d1. Gehört zu: Kim Musterperson: Vortherapie Carboplatin/pegliposomales Doxorubicin (04.01.2023 bis 24.05.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: Carboplatin cycle 1 (2023-01-04)"
+msgstr "Kim Musterperson: Carboplatin Zyklus 1 (04.01.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Carboplatin AUC5 in cycle 1 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 1 (2023-01-04)."
+msgstr "Carboplatin AUC5 im Zyklus 1 der Vortherapie (Medikationsprofil des Onkologie-Moduls). Gehört zu: Kim Musterperson: Carboplatin/Doxorubicin Zyklus 1 (04.01.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: pegylated liposomal Doxorubicin cycle 1 (2023-01-04)"
+msgstr "Kim Musterperson: pegliposomales Doxorubicin Zyklus 1 (04.01.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Pegylated liposomal Doxorubicin 30 mg/m2 in cycle 1 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 1 (2023-01-04)."
+msgstr "Pegliposomales Doxorubicin 30 mg/m2 im Zyklus 1 der Vortherapie (Medikationsprofil des Onkologie-Moduls). Gehört zu: Kim Musterperson: Carboplatin/Doxorubicin Zyklus 1 (04.01.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: Carboplatin/Doxorubicin cycle 2 (2023-02-01)"
+msgstr "Kim Musterperson: Carboplatin/Doxorubicin Zyklus 2 (01.02.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Cycle 2 of the prior therapy: Carboplatin AUC5 day 1, pegylated liposomal Doxorubicin 30 mg/m2 day 1. Part of: Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24)."
+msgstr "Zyklus 2 der Vortherapie: Carboplatin AUC5 d1, pegliposomales Doxorubicin 30 mg/m2 d1. Gehört zu: Kim Musterperson: Vortherapie Carboplatin/pegliposomales Doxorubicin (04.01.2023 bis 24.05.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: Carboplatin cycle 2 (2023-02-01)"
+msgstr "Kim Musterperson: Carboplatin Zyklus 2 (01.02.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Carboplatin AUC5 in cycle 2 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 2 (2023-02-01)."
+msgstr "Carboplatin AUC5 im Zyklus 2 der Vortherapie (Medikationsprofil des Onkologie-Moduls). Gehört zu: Kim Musterperson: Carboplatin/Doxorubicin Zyklus 2 (01.02.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: pegylated liposomal Doxorubicin cycle 2 (2023-02-01)"
+msgstr "Kim Musterperson: pegliposomales Doxorubicin Zyklus 2 (01.02.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Pegylated liposomal Doxorubicin 30 mg/m2 in cycle 2 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 2 (2023-02-01)."
+msgstr "Pegliposomales Doxorubicin 30 mg/m2 im Zyklus 2 der Vortherapie (Medikationsprofil des Onkologie-Moduls). Gehört zu: Kim Musterperson: Carboplatin/Doxorubicin Zyklus 2 (01.02.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: Carboplatin/Doxorubicin cycle 3 (2023-03-01)"
+msgstr "Kim Musterperson: Carboplatin/Doxorubicin Zyklus 3 (01.03.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Cycle 3 of the prior therapy: Carboplatin AUC5 day 1, pegylated liposomal Doxorubicin 30 mg/m2 day 1. Part of: Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24)."
+msgstr "Zyklus 3 der Vortherapie: Carboplatin AUC5 d1, pegliposomales Doxorubicin 30 mg/m2 d1. Gehört zu: Kim Musterperson: Vortherapie Carboplatin/pegliposomales Doxorubicin (04.01.2023 bis 24.05.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: Carboplatin cycle 3 (2023-03-01)"
+msgstr "Kim Musterperson: Carboplatin Zyklus 3 (01.03.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Carboplatin AUC5 in cycle 3 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 3 (2023-03-01)."
+msgstr "Carboplatin AUC5 im Zyklus 3 der Vortherapie (Medikationsprofil des Onkologie-Moduls). Gehört zu: Kim Musterperson: Carboplatin/Doxorubicin Zyklus 3 (01.03.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: pegylated liposomal Doxorubicin cycle 3 (2023-03-01)"
+msgstr "Kim Musterperson: pegliposomales Doxorubicin Zyklus 3 (01.03.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Pegylated liposomal Doxorubicin 30 mg/m2 in cycle 3 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 3 (2023-03-01)."
+msgstr "Pegliposomales Doxorubicin 30 mg/m2 im Zyklus 3 der Vortherapie (Medikationsprofil des Onkologie-Moduls). Gehört zu: Kim Musterperson: Carboplatin/Doxorubicin Zyklus 3 (01.03.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: Carboplatin/Doxorubicin cycle 4 (2023-03-29)"
+msgstr "Kim Musterperson: Carboplatin/Doxorubicin Zyklus 4 (29.03.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Cycle 4 of the prior therapy: Carboplatin AUC5 day 1, pegylated liposomal Doxorubicin 30 mg/m2 day 1. Part of: Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24)."
+msgstr "Zyklus 4 der Vortherapie: Carboplatin AUC5 d1, pegliposomales Doxorubicin 30 mg/m2 d1. Gehört zu: Kim Musterperson: Vortherapie Carboplatin/pegliposomales Doxorubicin (04.01.2023 bis 24.05.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: Carboplatin cycle 4 (2023-03-29)"
+msgstr "Kim Musterperson: Carboplatin Zyklus 4 (29.03.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Carboplatin AUC5 in cycle 4 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 4 (2023-03-29)."
+msgstr "Carboplatin AUC5 im Zyklus 4 der Vortherapie (Medikationsprofil des Onkologie-Moduls). Gehört zu: Kim Musterperson: Carboplatin/Doxorubicin Zyklus 4 (29.03.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: pegylated liposomal Doxorubicin cycle 4 (2023-03-29)"
+msgstr "Kim Musterperson: pegliposomales Doxorubicin Zyklus 4 (29.03.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Pegylated liposomal Doxorubicin 30 mg/m2 in cycle 4 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 4 (2023-03-29)."
+msgstr "Pegliposomales Doxorubicin 30 mg/m2 im Zyklus 4 der Vortherapie (Medikationsprofil des Onkologie-Moduls). Gehört zu: Kim Musterperson: Carboplatin/Doxorubicin Zyklus 4 (29.03.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: Carboplatin/Doxorubicin cycle 5 (2023-04-26)"
+msgstr "Kim Musterperson: Carboplatin/Doxorubicin Zyklus 5 (26.04.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Cycle 5 of the prior therapy: Carboplatin AUC5 day 1, pegylated liposomal Doxorubicin 30 mg/m2 day 1. Part of: Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24)."
+msgstr "Zyklus 5 der Vortherapie: Carboplatin AUC5 d1, pegliposomales Doxorubicin 30 mg/m2 d1. Gehört zu: Kim Musterperson: Vortherapie Carboplatin/pegliposomales Doxorubicin (04.01.2023 bis 24.05.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: Carboplatin cycle 5 (2023-04-26)"
+msgstr "Kim Musterperson: Carboplatin Zyklus 5 (26.04.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Carboplatin AUC5 in cycle 5 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 5 (2023-04-26)."
+msgstr "Carboplatin AUC5 im Zyklus 5 der Vortherapie (Medikationsprofil des Onkologie-Moduls). Gehört zu: Kim Musterperson: Carboplatin/Doxorubicin Zyklus 5 (26.04.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: pegylated liposomal Doxorubicin cycle 5 (2023-04-26)"
+msgstr "Kim Musterperson: pegliposomales Doxorubicin Zyklus 5 (26.04.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Pegylated liposomal Doxorubicin 30 mg/m2 in cycle 5 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 5 (2023-04-26)."
+msgstr "Pegliposomales Doxorubicin 30 mg/m2 im Zyklus 5 der Vortherapie (Medikationsprofil des Onkologie-Moduls). Gehört zu: Kim Musterperson: Carboplatin/Doxorubicin Zyklus 5 (26.04.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: Carboplatin/Doxorubicin cycle 6 (2023-05-24)"
+msgstr "Kim Musterperson: Carboplatin/Doxorubicin Zyklus 6 (24.05.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Cycle 6 of the prior therapy: Carboplatin AUC5 day 1, pegylated liposomal Doxorubicin 30 mg/m2 day 1. Part of: Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24)."
+msgstr "Zyklus 6 der Vortherapie: Carboplatin AUC5 d1, pegliposomales Doxorubicin 30 mg/m2 d1. Gehört zu: Kim Musterperson: Vortherapie Carboplatin/pegliposomales Doxorubicin (04.01.2023 bis 24.05.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: Carboplatin cycle 6 (2023-05-24)"
+msgstr "Kim Musterperson: Carboplatin Zyklus 6 (24.05.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Carboplatin AUC5 in cycle 6 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 6 (2023-05-24)."
+msgstr "Carboplatin AUC5 im Zyklus 6 der Vortherapie (Medikationsprofil des Onkologie-Moduls). Gehört zu: Kim Musterperson: Carboplatin/Doxorubicin Zyklus 6 (24.05.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: pegylated liposomal Doxorubicin cycle 6 (2023-05-24)"
+msgstr "Kim Musterperson: pegliposomales Doxorubicin Zyklus 6 (24.05.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Pegylated liposomal Doxorubicin 30 mg/m2 in cycle 6 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 6 (2023-05-24)."
+msgstr "Pegliposomales Doxorubicin 30 mg/m2 im Zyklus 6 der Vortherapie (Medikationsprofil des Onkologie-Moduls). Gehört zu: Kim Musterperson: Carboplatin/Doxorubicin Zyklus 6 (24.05.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 1 (2023-06-24)"
+msgstr "Kim Musterperson: Vortherapie Mirvetuximab soravtansine Zyklus 1 (24.06.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Cycle 1 of the prior therapy with Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: prior therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
+msgstr "Zyklus 1 der Vortherapie mit Mirvetuximab soravtansine 6 mg/kg KG, Wiederholung an Tag 22. Gehört zu: Kim Musterperson: Vortherapie Mirvetuximab soravtansine (24.06.2023 bis 12.10.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 2 (2023-07-16)"
+msgstr "Kim Musterperson: Vortherapie Mirvetuximab soravtansine Zyklus 2 (16.07.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Cycle 2 of the prior therapy with Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: prior therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
+msgstr "Zyklus 2 der Vortherapie mit Mirvetuximab soravtansine 6 mg/kg KG, Wiederholung an Tag 22. Gehört zu: Kim Musterperson: Vortherapie Mirvetuximab soravtansine (24.06.2023 bis 12.10.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 3 (2023-08-07)"
+msgstr "Kim Musterperson: Vortherapie Mirvetuximab soravtansine Zyklus 3 (07.08.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Cycle 3 of the prior therapy with Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: prior therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
+msgstr "Zyklus 3 der Vortherapie mit Mirvetuximab soravtansine 6 mg/kg KG, Wiederholung an Tag 22. Gehört zu: Kim Musterperson: Vortherapie Mirvetuximab soravtansine (24.06.2023 bis 12.10.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 4 (2023-08-29)"
+msgstr "Kim Musterperson: Vortherapie Mirvetuximab soravtansine Zyklus 4 (29.08.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Cycle 4 of the prior therapy with Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: prior therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
+msgstr "Zyklus 4 der Vortherapie mit Mirvetuximab soravtansine 6 mg/kg KG, Wiederholung an Tag 22. Gehört zu: Kim Musterperson: Vortherapie Mirvetuximab soravtansine (24.06.2023 bis 12.10.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 5 (2023-09-20)"
+msgstr "Kim Musterperson: Vortherapie Mirvetuximab soravtansine Zyklus 5 (20.09.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Cycle 5 of the prior therapy with Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: prior therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
+msgstr "Zyklus 5 der Vortherapie mit Mirvetuximab soravtansine 6 mg/kg KG, Wiederholung an Tag 22. Gehört zu: Kim Musterperson: Vortherapie Mirvetuximab soravtansine (24.06.2023 bis 12.10.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 6 (2023-10-12)"
+msgstr "Kim Musterperson: Vortherapie Mirvetuximab soravtansine Zyklus 6 (12.10.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Cycle 6 of the prior therapy with Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: prior therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
+msgstr "Zyklus 6 der Vortherapie mit Mirvetuximab soravtansine 6 mg/kg KG, Wiederholung an Tag 22. Gehört zu: Kim Musterperson: Vortherapie Mirvetuximab soravtansine (24.06.2023 bis 12.10.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT thorax/abdomen (2022-04-20)"
+msgstr "Kim Musterperson: CT Thorax/Abdomen (20.04.2022)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Imaging: CT of thorax and abdomen on 2022-04-20; the findings are recorded as separate observations."
+msgstr "Bildgebung: CT Thorax/Abdomen vom 20.04.2022; die Befunde sind als eigene Observations erfasst."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT thorax/abdomen (2022-07-15)"
+msgstr "Kim Musterperson: CT Thorax/Abdomen (15.07.2022)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Imaging: CT of thorax and abdomen on 2022-07-15; the findings are recorded as separate observations."
+msgstr "Bildgebung: CT Thorax/Abdomen vom 15.07.2022; die Befunde sind als eigene Observations erfasst."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT thorax/abdomen (2022-10-22)"
+msgstr "Kim Musterperson: CT Thorax/Abdomen (22.10.2022)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Imaging: CT of thorax and abdomen on 2022-10-22; the findings are recorded as separate observations."
+msgstr "Bildgebung: CT Thorax/Abdomen vom 22.10.2022; die Befunde sind als eigene Observations erfasst."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT thorax/abdomen (2022-12-19)"
+msgstr "Kim Musterperson: CT Thorax/Abdomen (19.12.2022)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Imaging: CT of thorax and abdomen on 2022-12-19; the findings are recorded as separate observations."
+msgstr "Bildgebung: CT Thorax/Abdomen vom 19.12.2022; die Befunde sind als eigene Observations erfasst."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT thorax/abdomen (2023-03-20)"
+msgstr "Kim Musterperson: CT Thorax/Abdomen (20.03.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Imaging: CT of thorax and abdomen on 2023-03-20; the findings are recorded as separate observations."
+msgstr "Bildgebung: CT Thorax/Abdomen vom 20.03.2023; die Befunde sind als eigene Observations erfasst."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT thorax/abdomen (2023-08-20)"
+msgstr "Kim Musterperson: CT Thorax/Abdomen (20.08.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Imaging: CT of thorax and abdomen on 2023-08-20; the findings are recorded as separate observations."
+msgstr "Bildgebung: CT Thorax/Abdomen vom 20.08.2023; die Befunde sind als eigene Observations erfasst."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT thorax/abdomen (2023-10-22)"
+msgstr "Kim Musterperson: CT Thorax/Abdomen (22.10.2023)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Imaging: CT of thorax and abdomen on 2023-10-22; the findings are recorded as separate observations."
+msgstr "Bildgebung: CT Thorax/Abdomen vom 22.10.2023; die Befunde sind als eigene Observations erfasst."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2022-04-20, no thoracic metastases"
+msgstr "Kim Musterperson: CT 20.04.2022, kein Hinweis auf thorakale Metastasierung"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2022-04-20: no thoracic metastases. Part of: Kim Musterperson: CT thorax/abdomen (2022-04-20)."
+msgstr "Befund des CT Thorax/Abdomen vom 20.04.2022: kein Hinweis auf thorakale Metastasierung. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (20.04.2022)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2022-04-20, no local recurrence"
+msgstr "Kim Musterperson: CT 20.04.2022, kein Hinweis auf Lokalrezidiv"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2022-04-20: no local recurrence. Part of: Kim Musterperson: CT thorax/abdomen (2022-04-20)."
+msgstr "Befund des CT Thorax/Abdomen vom 20.04.2022: kein Hinweis auf Lokalrezidiv. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (20.04.2022)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2022-04-20, no ascites"
+msgstr "Kim Musterperson: CT 20.04.2022, kein Aszites"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2022-04-20: no ascites. Part of: Kim Musterperson: CT thorax/abdomen (2022-04-20)."
+msgstr "Befund des CT Thorax/Abdomen vom 20.04.2022: kein Aszites. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (20.04.2022)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2022-04-20, fluid collection after atypical liver resection, probably postoperative"
+msgstr "Kim Musterperson: CT 20.04.2022, Flüssigkeitskollektion nach atypischer Leberresektion, DD postoperativ"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2022-04-20: fluid collection after atypical liver resection, probably postoperative. Part of: Kim Musterperson: CT thorax/abdomen (2022-04-20)."
+msgstr "Befund des CT Thorax/Abdomen vom 20.04.2022: Flüssigkeitskollektion nach atypischer Leberresektion, DD postoperativ. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (20.04.2022)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2022-07-15, constant fluid collection after liver resection, probably postoperative"
+msgstr "Kim Musterperson: CT 15.07.2022, konstante Flüssigkeitskollektion nach Leberresektion, a. e. postoperativ"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2022-07-15: constant fluid collection after liver resection, probably postoperative. Part of: Kim Musterperson: CT thorax/abdomen (2022-07-15)."
+msgstr "Befund des CT Thorax/Abdomen vom 15.07.2022: konstante Flüssigkeitskollektion nach Leberresektion, a. e. postoperativ. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (15.07.2022)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2022-07-15, no ascites"
+msgstr "Kim Musterperson: CT 15.07.2022, kein Aszites"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2022-07-15: no ascites. Part of: Kim Musterperson: CT thorax/abdomen (2022-07-15)."
+msgstr "Befund des CT Thorax/Abdomen vom 15.07.2022: kein Aszites. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (15.07.2022)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2022-07-15, no local recurrence"
+msgstr "Kim Musterperson: CT 15.07.2022, kein Hinweis auf Lokalrezidiv"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2022-07-15: no local recurrence. Part of: Kim Musterperson: CT thorax/abdomen (2022-07-15)."
+msgstr "Befund des CT Thorax/Abdomen vom 15.07.2022: kein Hinweis auf Lokalrezidiv. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (15.07.2022)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2022-07-15, discrete ground-glass opacity in the left upper lobe, no thoracic metastases"
+msgstr "Kim Musterperson: CT 15.07.2022, diskrete Milchglastrübung im linken Oberlappen, kein Hinweis auf thorakale Filiae"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2022-07-15: discrete ground-glass opacity in the left upper lobe, no thoracic metastases. Part of: Kim Musterperson: CT thorax/abdomen (2022-07-15)."
+msgstr "Befund des CT Thorax/Abdomen vom 15.07.2022: diskrete Milchglastrübung im linken Oberlappen, kein Hinweis auf thorakale Filiae. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (15.07.2022)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2022-10-22, regressive fluid collection at the liver margin"
+msgstr "Kim Musterperson: CT 22.10.2022, regrediente Flüssigkeitskollektion am Leberrand"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2022-10-22: regressive fluid collection at the liver margin. Part of: Kim Musterperson: CT thorax/abdomen (2022-10-22)."
+msgstr "Befund des CT Thorax/Abdomen vom 22.10.2022: regrediente Flüssigkeitskollektion am Leberrand. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (22.10.2022)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2022-10-22, no liver metastases"
+msgstr "Kim Musterperson: CT 22.10.2022, kein Hinweis auf Leberfilialisierung"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2022-10-22: no liver metastases. Part of: Kim Musterperson: CT thorax/abdomen (2022-10-22)."
+msgstr "Befund des CT Thorax/Abdomen vom 22.10.2022: kein Hinweis auf Leberfilialisierung. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (22.10.2022)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2022-10-22, no ascites"
+msgstr "Kim Musterperson: CT 22.10.2022, kein Aszites"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2022-10-22: no ascites. Part of: Kim Musterperson: CT thorax/abdomen (2022-10-22)."
+msgstr "Befund des CT Thorax/Abdomen vom 22.10.2022: kein Aszites. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (22.10.2022)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2022-10-22, no local recurrence"
+msgstr "Kim Musterperson: CT 22.10.2022, kein Hinweis auf Lokalrezidiv"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2022-10-22: no local recurrence. Part of: Kim Musterperson: CT thorax/abdomen (2022-10-22)."
+msgstr "Befund des CT Thorax/Abdomen vom 22.10.2022: kein Hinweis auf Lokalrezidiv. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (22.10.2022)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2022-10-22, regressive ground-glass infiltrates in the left upper lobe, probably inflammatory"
+msgstr "Kim Musterperson: CT 22.10.2022, regrediente Milchglasinfiltrate im linken Oberlappen, a. e. entzündlich"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2022-10-22: regressive ground-glass infiltrates in the left upper lobe, probably inflammatory. Part of: Kim Musterperson: CT thorax/abdomen (2022-10-22)."
+msgstr "Befund des CT Thorax/Abdomen vom 22.10.2022: regrediente Milchglasinfiltrate im linken Oberlappen, a. e. entzündlich. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (22.10.2022)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2022-10-22, slightly increased mediastinal lymph nodes without contrast enhancement"
+msgstr "Kim Musterperson: CT 22.10.2022, leicht vermehrter mediastinaler Lymphknotenbesatz ohne KM-Aufnahme"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2022-10-22: slightly increased mediastinal lymph nodes without contrast enhancement. Part of: Kim Musterperson: CT thorax/abdomen (2022-10-22)."
+msgstr "Befund des CT Thorax/Abdomen vom 22.10.2022: leicht vermehrter mediastinaler Lymphknotenbesatz ohne KM-Aufnahme. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (22.10.2022)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2022-10-22, mediastinal lymph nodes without pathological enlargement"
+msgstr "Kim Musterperson: CT 22.10.2022, mediastinale Lymphknoten ohne pathologische Vergrößerung"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2022-10-22: mediastinal lymph nodes without pathological enlargement. Part of: Kim Musterperson: CT thorax/abdomen (2022-10-22)."
+msgstr "Befund des CT Thorax/Abdomen vom 22.10.2022: mediastinale Lymphknoten ohne pathologische Vergrößerung. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (22.10.2022)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2022-12-19, progressive ascites (approx. 700 ml)"
+msgstr "Kim Musterperson: CT 19.12.2022, progredienter Aszites (ca. 700 ml)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2022-12-19: progressive ascites (approx. 700 ml). Part of: Kim Musterperson: CT thorax/abdomen (2022-12-19)."
+msgstr "Befund des CT Thorax/Abdomen vom 19.12.2022: progredienter Aszites (ca. 700 ml). Gehört zu: Kim Musterperson: CT Thorax/Abdomen (19.12.2022)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2022-12-19, increasing irregular contrast enhancement of the peritoneum"
+msgstr "Kim Musterperson: CT 19.12.2022, zunehmende unregelmäßige KM-Aufnahme des Peritonealblatts"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2022-12-19: increasing irregular contrast enhancement of the peritoneum. Part of: Kim Musterperson: CT thorax/abdomen (2022-12-19)."
+msgstr "Befund des CT Thorax/Abdomen vom 19.12.2022: zunehmende unregelmäßige KM-Aufnahme des Peritonealblatts. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (19.12.2022)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2022-12-19, suspected progression of peritoneal carcinomatosis"
+msgstr "Kim Musterperson: CT 19.12.2022, V. a. Progress der Peritonealkarzinose"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2022-12-19: suspected progression of peritoneal carcinomatosis. Part of: Kim Musterperson: CT thorax/abdomen (2022-12-19)."
+msgstr "Befund des CT Thorax/Abdomen vom 19.12.2022: V. a. Progress der Peritonealkarzinose. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (19.12.2022)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2022-12-19, suspected local recurrence in the lesser pelvis"
+msgstr "Kim Musterperson: CT 19.12.2022, V. a. Lokalrezidiv im kleinen Becken"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2022-12-19: suspected local recurrence in the lesser pelvis. Part of: Kim Musterperson: CT thorax/abdomen (2022-12-19)."
+msgstr "Befund des CT Thorax/Abdomen vom 19.12.2022: V. a. Lokalrezidiv im kleinen Becken. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (19.12.2022)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2023-03-20, regressive ascites"
+msgstr "Kim Musterperson: CT 20.03.2023, regredienter Aszites"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2023-03-20: regressive ascites. Part of: Kim Musterperson: CT thorax/abdomen (2023-03-20)."
+msgstr "Befund des CT Thorax/Abdomen vom 20.03.2023: regredienter Aszites. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (20.03.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2023-03-20, decreasing contrast enhancement of the suspected local recurrence"
+msgstr "Kim Musterperson: CT 20.03.2023, rückläufige KM-Aufnahme der lokalrezidivsuspekten Raumforderung"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2023-03-20: decreasing contrast enhancement of the suspected local recurrence. Part of: Kim Musterperson: CT thorax/abdomen (2023-03-20)."
+msgstr "Befund des CT Thorax/Abdomen vom 20.03.2023: rückläufige KM-Aufnahme der lokalrezidivsuspekten Raumforderung. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (20.03.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2023-03-20, regressive contrast enhancement of mediastinal lymph nodes"
+msgstr "Kim Musterperson: CT 20.03.2023, regrediente KM-Aufnahme der mediastinalen Lymphknoten"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2023-03-20: regressive contrast enhancement of mediastinal lymph nodes. Part of: Kim Musterperson: CT thorax/abdomen (2023-03-20)."
+msgstr "Befund des CT Thorax/Abdomen vom 20.03.2023: regrediente KM-Aufnahme der mediastinalen Lymphknoten. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (20.03.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2023-03-20, no new suspicious lesion"
+msgstr "Kim Musterperson: CT 20.03.2023, keine neue metastasensuspekte Läsion"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2023-03-20: no new suspicious lesion. Part of: Kim Musterperson: CT thorax/abdomen (2023-03-20)."
+msgstr "Befund des CT Thorax/Abdomen vom 20.03.2023: keine neue metastasensuspekte Läsion. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (20.03.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2023-08-20, no ascites"
+msgstr "Kim Musterperson: CT 20.08.2023, kein Aszites"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2023-08-20: no ascites. Part of: Kim Musterperson: CT thorax/abdomen (2023-08-20)."
+msgstr "Befund des CT Thorax/Abdomen vom 20.08.2023: kein Aszites. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (20.08.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2023-08-20, almost completely regressed local recurrence without contrast enhancement"
+msgstr "Kim Musterperson: CT 20.08.2023, fast vollständig regredientes Lokalrezidiv ohne KM-Aufnahme"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2023-08-20: almost completely regressed local recurrence without contrast enhancement. Part of: Kim Musterperson: CT thorax/abdomen (2023-08-20)."
+msgstr "Befund des CT Thorax/Abdomen vom 20.08.2023: fast vollständig regredientes Lokalrezidiv ohne KM-Aufnahme. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (20.08.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2023-10-22, minor ascites in the lesser pelvis"
+msgstr "Kim Musterperson: CT 22.10.2023, geringer Aszites im kleinen Becken"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2023-10-22: minor ascites in the lesser pelvis. Part of: Kim Musterperson: CT thorax/abdomen (2023-10-22)."
+msgstr "Befund des CT Thorax/Abdomen vom 22.10.2023: geringer Aszites im kleinen Becken. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (22.10.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2023-10-22, former local recurrence now barely measurable"
+msgstr "Kim Musterperson: CT 22.10.2023, vormaliges Lokalrezidiv metrisch kaum noch fassbar"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2023-10-22: former local recurrence now barely measurable. Part of: Kim Musterperson: CT thorax/abdomen (2023-10-22)."
+msgstr "Befund des CT Thorax/Abdomen vom 22.10.2023: vormaliges Lokalrezidiv metrisch kaum noch fassbar. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (22.10.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2023-10-22, mediastinal lymph nodes formally still increased"
+msgstr "Kim Musterperson: CT 22.10.2023, mediastinale Lymphknoten formal noch vermehrt"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2023-10-22: mediastinal lymph nodes formally still increased. Part of: Kim Musterperson: CT thorax/abdomen (2023-10-22)."
+msgstr "Befund des CT Thorax/Abdomen vom 22.10.2023: mediastinale Lymphknoten formal noch vermehrt. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (22.10.2023)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Kim Musterperson: CT 2023-10-22, mediastinal lymph nodes without contrast enhancement"
+msgstr "Kim Musterperson: CT 22.10.2023, mediastinale Lymphknoten ohne KM-Aufnahme"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Finding of the CT thorax/abdomen on 2023-10-22: mediastinal lymph nodes without contrast enhancement. Part of: Kim Musterperson: CT thorax/abdomen (2023-10-22)."
+msgstr "Befund des CT Thorax/Abdomen vom 22.10.2023: mediastinale Lymphknoten ohne KM-Aufnahme. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (22.10.2023)."
