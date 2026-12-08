@@ -38,9 +38,9 @@ explicitly
 
 | Publication |               |
 |-------------|---------------|
-| Date        | 2026-03-30 |
-| Version     | 2026.0.1 (CalVer `YYYY.n.n`) |
-| Status      | active        |
+| Date        | {{site.data.fhir.ig.date}} |
+| Version     | {{site.data.fhir.ig.version}} (CalVer `YYYY.n.n`) |
+| Status      | {{site.data.fhir.ig.status}} |
 | Realm       | DE            |
 
 ### Target audience

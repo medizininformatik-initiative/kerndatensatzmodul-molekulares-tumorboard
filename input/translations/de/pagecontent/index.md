@@ -24,15 +24,15 @@ Ausführliche Begründung der Modellierung und Intention der Profile finden sich
 
 Das Modul Molekulares Tumorboard ist explizit
 
-- ergänzend zum Onkologie
+- ergänzend zum Onkologie-Modul
 - basierend auf DNPM
 - unter Einbezug der Erkenntnisse aus anderen Forschungsnetzwerken (nNGM)
 
 | Veröffentlichung |               |
 |------------------|---------------|
-| Datum            | 2026-03-30 |
-| Version          | 2026.0.1 (CalVer `JJJJ.n.n`) |
-| Status           | active        |
+| Datum            | {{site.data.fhir.ig.date}} |
+| Version          | {{site.data.fhir.ig.version}} (CalVer `JJJJ.n.n`) |
+| Status           | {{site.data.fhir.ig.status}} |
 | Realm            | DE            |
 
 ### Zielgruppe
