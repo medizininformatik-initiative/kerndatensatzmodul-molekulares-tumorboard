@@ -83,6 +83,13 @@ werden können.</p>
 
 <!-- Migriert aus dem Simplifier-IG (ReleaseNotes). TODO:REVIEW -->
 
+#### Unveröffentlicht
+
+**Hinzugefügt**
+- HRD-Score: Die Interpretation erlaubt neben hoch/niedrig jetzt auch *intermediär* (`I`), über das neue ValueSet `mii-vs-mtb-hrd-interpretation`.
+- HRD-Score: Die Bindung der Interpretation ist jetzt *extensible*.
+
+
 #### Version 2027.0.0-ballot.1 (2026-09-15) — Ballot
 
 **Hinzugefügt**
