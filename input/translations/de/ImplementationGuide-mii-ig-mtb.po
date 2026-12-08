@@ -1119,3 +1119,86 @@ msgstr "Kim Musterperson: CT 22.10.2023, mediastinale Lymphknoten ohne KM-Aufnah
 #: ImplementationGuide.definition.resource.description
 msgid "Finding of the CT thorax/abdomen on 2023-10-22: mediastinal lymph nodes without contrast enhancement. Part of: Kim Musterperson: CT thorax/abdomen (2023-10-22)."
 msgstr "Befund des CT Thorax/Abdomen vom 22.10.2023: mediastinale Lymphknoten ohne KM-Aufnahme. Gehört zu: Kim Musterperson: CT Thorax/Abdomen (22.10.2023)."
+
+# Profile descriptions in the artifact list (definition.resource.description).
+# The profile page itself takes the German text from the translation extension on description.
+
+#: ImplementationGuide.definition.resource.description
+msgid "Treatment episode for the molecular tumour board: current disease status and previous treatment. Refers to profiles of the oncology module (ECOG performance status; surgery and radiotherapy as prior therapies) and to MTB profiles: Diagnose Primärtumor and Systemische Vortherapie (both based on the oncology module), molecular pathology report, NGS report and therapy plan."
+msgstr "Behandlungsepisode zum Molekularen Tumorboard: aktueller Krankheitszustand und bisherige Behandlung. Verweist auf Profile des Onkologie-Moduls (ECOG-Leistungszustand; Operation und Strahlentherapie als Vortherapien) sowie auf MTB-Profile: Diagnose Primärtumor und Systemische Vortherapie (beide basieren auf dem Onkologie-Modul), Molekularpathologie-Befund, NGS-Bericht und Therapieplan."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Summarising HER2 status (positive, weakly positive, negative; LOINC 48676-1), derived from immunohistochemistry and in situ hybridization. Same code as MII PR Onkologie Her2neu Status of the oncology module (breast), which holds the IHC score and ISH result as components; this profile is not entity-specific and records IHC and ISH as separate findings (Immunohistochemistry HER2, In Situ Hybridization HER2)."
+msgstr "Zusammenfassender HER2-Status (positiv, schwach positiv, negativ; LOINC 48676-1), abgeleitet aus Immunhistochemie und In Situ Hybridization. Gleicher Code wie MII PR Onkologie Her2neu Status des Onkologie-Moduls (Mamma), der IHC-Score und ISH-Ergebnis als Komponenten enthält; dieses Profil ist entitätsübergreifend und führt IHC und ISH als eigene Befunde (Immunohistochemistry HER2, In Situ Hybridization HER2)."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Diagnosis of the primary tumour at the time of registration for the molecular tumour board. Based on the profile MII PR Onkologie Diagnose Primärtumor of the oncology module; the MTB findings (variants, biomarkers, implications) refer to it via focus."
+msgstr "Diagnose des Primärtumors zum Zeitpunkt der Anmeldung zum Molekularen Tumorboard. Basiert auf dem Profil MII PR Onkologie Diagnose Primärtumor des Onkologie-Moduls; die MTB-Befunde (Varianten, Biomarker, Implikationen) verweisen über focus darauf."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Immunohistochemistry HER2 (ERBB2): score 0, 1+, 2+, 3+ or indeterminate (LOINC 18474-7). For HER2 amplification by FISH see In Situ Hybridization HER2, for the summarising HER2 status see Biomarker HER2 Status. The oncology module has no HER2 IHC profile of its own but carries the IHC score as a component of its Her2neu status (breast)."
+msgstr "Immunhistochemie HER2 (ERBB2): Score 0, 1+, 2+, 3+ oder nicht bestimmbar (LOINC 18474-7). Für die HER2-Amplifikation per FISH siehe In Situ Hybridization HER2, für den zusammenfassenden HER2-Status siehe Biomarker HER2 Status. Das Onkologie-Modul hat kein eigenes HER2-IHC-Profil, führt den IHC-Score aber als Komponente seines Her2neu-Status (Mamma)."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Immunohistochemistry mismatch repair (MMR): expression of the MMR proteins MLH1, MSH2, MSH6 and PMS2 (optionally MSH3, MLH3) as components and the resulting MMR status (proficient/deficient)."
+msgstr "Immunhistochemie Mismatch-Reparatur (MMR): Expression der MMR-Proteine MLH1, MSH2, MSH6 und PMS2 (optional MSH3, MLH3) als Komponenten und daraus der MMR-Status (profizient/defizient)."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Immunohistochemistry PD-L1: expression of PD-L1 on tumour and immune cells with the scores TPS, CPS, IC and TC as components."
+msgstr "Immunhistochemie PD-L1: Expression von PD-L1 auf Tumor- und Immunzellen mit den Scores TPS, CPS, IC und TC als Komponenten."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Immunohistochemistry phosphorylation: detection of a phosphorylated protein with phosphorylation site and protein isoform as components."
+msgstr "Immunhistochemie Phosphorylierung: Nachweis eines phosphorylierten Proteins mit Phosphorylierungsort und Protein-Isoform als Komponenten."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Immunohistochemistry (IHC): generic finding on the detection of a protein in tissue (SNOMED CT 1234806008), with the protein/gene studied, result and specimen. Base profile for the specific IHC profiles HER2, PD-L1 and phosphorylation; part of the molecular pathology report."
+msgstr "Immunhistochemie (IHC): generischer Befund zum Nachweis eines Proteins im Gewebe (SNOMED CT 1234806008), mit untersuchtem Protein/Gen, Ergebnis und Probe. Basisprofil für die spezifischen IHC-Profile HER2, PD-L1 und Phosphorylierung; Teil des Molekularpathologie-Befunds."
+
+#: ImplementationGuide.definition.resource.description
+msgid "In Situ Hybridization HER2 (ERBB2): HER2/CEP17 ratio and target and reference signals per nucleus by FISH (LOINC panel 74885-5). For the IHC score see Immunohistochemistry HER2."
+msgstr "In Situ Hybridization HER2 (ERBB2): HER2/CEP17-Ratio sowie Ziel- und Referenzsignale pro Zellkern per FISH (LOINC-Panel 74885-5). Für den IHC-Score siehe Immunohistochemistry HER2."
+
+#: ImplementationGuide.definition.resource.description
+msgid "In situ hybridization (ISH): generic finding on gene amplification or rearrangement in tissue by FISH, CISH or SISH, with gene studied, method and result. Base profile for In Situ Hybridization HER2; part of the molecular pathology report."
+msgstr "In Situ Hybridization (ISH): generischer Befund zu Genamplifikation oder -rearrangement im Gewebe per FISH, CISH oder SISH, mit untersuchtem Gen, Methode und Ergebnis. Basisprofil für In Situ Hybridization HER2; Teil des Molekularpathologie-Befunds."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Microsatellite instability (MSI) determined by molecular genetics (e.g. NGS or PCR); describes the tendency towards mutations due to impaired DNA mismatch repair (MMR). For MSI determined by immunohistochemistry see Immunohistochemistry MSI, for the MMR proteins Immunohistochemistry Mismatch Repair Status."
+msgstr "Mikrosatelliteninstabilität (MSI), molekulargenetisch bestimmt (z. B. NGS oder PCR); beschreibt die Neigung zu Mutationen aufgrund einer gestörten Fehlpaarungsreparatur (DNA mismatch repair, MMR). Für die immunhistochemisch bestimmte MSI siehe Immunohistochemistry MSI, für die MMR-Proteine Immunohistochemistry Mismatch Repair Status."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Molecular pathology report: report of the pathology institute (LOINC 60568-3) that bundles the individual immunohistochemistry and in situ hybridization findings of a specimen."
+msgstr "Molekularpathologie-Befund: Bericht des Pathologie-Instituts (LOINC 60568-3), der die Einzelbefunde der Immunhistochemie und In Situ Hybridization einer Probe bündelt."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Microsatellite instability (MSI) as a single result inferred from immunohistochemistry (LOINC 62862-8). Immunohistochemistry does not measure MSI directly but detects the loss of mismatch repair (MMR) proteins; the results per protein (MLH1, MSH2, MSH6, PMS2) and the MMR status are recorded in Immunohistochemistry Mismatch Repair Status. For MSI determined by molecular genetics (NGS/PCR) see Mikrosatelliteninstabilität."
+msgstr "Mikrosatelliteninstabilität (MSI), als zusammenfassendes Ergebnis aus der Immunhistochemie abgeleitet (LOINC 62862-8). Die Immunhistochemie misst MSI nicht direkt, sondern weist den Verlust von Mismatch-Reparatur-Proteinen (MMR) nach; die Ergebnisse je Protein (MLH1, MSH2, MSH6, PMS2) und der MMR-Status stehen in Immunohistochemistry Mismatch Repair Status. Für die molekulargenetisch (NGS/PCR) bestimmte MSI siehe Mikrosatelliteninstabilität."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Response assessment of an MTB therapy in the follow-up (according to DNPM), with assessment method. Based on the profile MII PR Onkologie Verlauf of the oncology module."
+msgstr "Response-Beurteilung einer MTB-Therapie im Follow-up (nach DNPM), mit Beurteilungsmethode. Basiert auf dem Profil MII PR Onkologie Verlauf des Onkologie-Moduls."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Systemic therapy actually carried out after the decision of the molecular tumour board (follow-up); refers to therapy plan and therapy recommendation. Based on the profile MII PR Onkologie Systemische Therapie of the oncology module."
+msgstr "Systemische Therapie, die nach dem Beschluss des Molekularen Tumorboards tatsächlich durchgeführt wurde (Follow-up); verweist auf Therapieplan und Therapieempfehlung. Basiert auf dem Profil MII PR Onkologie Systemische Therapie des Onkologie-Moduls."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Prior systemic therapy before presentation at the molecular tumour board, supplemented by line of therapy and approval status. Based on the profile MII PR Onkologie Systemische Therapie of the oncology module."
+msgstr "Systemische Vortherapie vor der Vorstellung im Molekularen Tumorboard, ergänzt um Therapielinie und Zulassungsstatus. Basiert auf dem Profil MII PR Onkologie Systemische Therapie des Onkologie-Moduls."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Single administration within an MTB systemic therapy with active substance and dose. Based on the profile MII PR Onkologie Systemische Therapie Medikation of the oncology module."
+msgstr "Einzelne Medikamentengabe einer MTB-Systemtherapie mit Wirkstoff und Dosis. Basiert auf dem Profil MII PR Onkologie Systemische Therapie Medikation des Onkologie-Moduls."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Recommendation of the molecular tumour board for a drug-based combination therapy. Based on the profile MII PR Onkologie Therapieempfehlung Kombinationstherapie of the oncology module."
+msgstr "Empfehlung des Molekularen Tumorboards für eine medikamentöse Kombinationstherapie. Basiert auf dem Profil MII PR Onkologie Therapieempfehlung Kombinationstherapie des Onkologie-Moduls."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Recommendation of the molecular tumour board for a drug-based systemic therapy, with priority, level of evidence and reference to the underlying variants. Based on the profile MII PR Onkologie Therapieempfehlung Medikation of the oncology module."
+msgstr "Empfehlung des Molekularen Tumorboards für eine medikamentöse systemische Therapie, mit Priorität, Evidenzgrad und Bezug auf die zugrunde liegenden Varianten. Basiert auf dem Profil MII PR Onkologie Therapieempfehlung Medikation des Onkologie-Moduls."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Therapy plan according to the decision of the molecular tumour board; bundles therapy and study recommendations and requests (rebiopsy, histology re-evaluation, human genetic counselling). Based on the profile MII PR Onkologie Tumorkonferenz of the oncology module."
+msgstr "Therapieplan gemäß Beschluss des Molekularen Tumorboards; bündelt Therapie- und Studienempfehlungen sowie Aufträge (Rebiopsie, Histologie-Reevaluation, humangenetische Beratung). Basiert auf dem Profil MII PR Onkologie Tumorkonferenz des Onkologie-Moduls."
