@@ -9,10 +9,10 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_PR_MTB_HRD_Score |
+| Active as of 2026-12-08 | *Computable Name*:MII_PR_MTB_HRD_Score |
 
  
-Der HRD-Score, welcher den Grad der homologen Rekombinationsdefizienz bei Zellen beschreibt. 
+Der HRD-Score, welcher den Grad der homologen Rekombinationsdefizienz bei Zellen beschreibt. Code ist LOINC 107286-7 (seit 2025.0.0, aus Rückwärtskompatibilität Pflicht). Die Interpretation erlaubt hoch, intermediär und niedrig. 
 
 -------
 
@@ -48,7 +48,7 @@ The following search parameters are relevant for the Molekulares Tumorboard (mol
 **Usages:**
 
 * Refer to this Profile: [MII PR MTB NGS-Bericht](StructureDefinition-mii-pr-mtb-ngs-bericht.md)
-* Examples for this Profile: [Observation/MII-EXA-MTB-HRD-Score-1](Observation-MII-EXA-MTB-HRD-Score-1.md)
+* Examples for this Profile: [Observation/MII-EXA-MTB-HRD-Score-1](Observation-MII-EXA-MTB-HRD-Score-1.md) and [Observation/MII-EXA-MTB-HRD-Score-2](Observation-MII-EXA-MTB-HRD-Score-2.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-hrd-score.json)
 
@@ -178,7 +178,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-hrd-sc
   "name" : "MII_PR_MTB_HRD_Score",
   "title" : "MII PR MTB HRD Score",
   "status" : "active",
-  "date" : "2026-09-15T12:06:19+00:00",
+  "date" : "2026-12-08T11:57:45+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -187,7 +187,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-hrd-sc
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Der HRD-Score, welcher den Grad der homologen Rekombinationsdefizienz bei Zellen beschreibt.",
+  "description" : "Der HRD-Score, welcher den Grad der homologen Rekombinationsdefizienz bei Zellen beschreibt. Code ist LOINC 107286-7 (seit 2025.0.0, aus Rückwärtskompatibilität Pflicht). Die Interpretation erlaubt hoch, intermediär und niedrig.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -239,6 +239,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-hrd-sc
     {
       "id" : "Observation.code",
       "path" : "Observation.code",
+      "comment" : "LOINC 107286-7 ist seit Version 2025.0.0 der Code dieses Profils und bleibt aus Rückwärtskompatibilität Pflicht. Weitere Codings (z. B. NCIt) sind zulässig.",
       "patternCodeableConcept" : {
         "coding" : [{
           "system" : "http://loinc.org",
@@ -314,8 +315,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-hrd-sc
       "path" : "Observation.interpretation",
       "mustSupport" : true,
       "binding" : {
-        "strength" : "required",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-interpretation-high-low"
+        "strength" : "extensible",
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-hrd-interpretation"
       }
     },
     {

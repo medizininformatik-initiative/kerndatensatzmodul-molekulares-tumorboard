@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-histologie-evaluation-auftrag | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_PR_MTB_Histologie_Evaluation_Auftrag |
+| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_PR_MTB_Histologie_Evaluation_Auftrag |
 
  
 Auftrag zur (erneuten) Histologie-Evaluation 
@@ -163,7 +163,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-h
   "name" : "MII_PR_MTB_Histologie_Evaluation_Auftrag",
   "title" : "MII PR MTB Histologie-Evaluation Auftrag",
   "status" : "active",
-  "date" : "2026-09-15T12:06:19+00:00",
+  "date" : "2026-12-08T11:57:45+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

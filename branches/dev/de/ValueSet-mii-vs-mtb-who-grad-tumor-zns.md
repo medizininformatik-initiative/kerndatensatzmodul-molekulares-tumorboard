@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-who-grad-tumor-zns | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_VS_MTB_WHO_Grad_Tumor_ZNS |
+| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_VS_MTB_WHO_Grad_Tumor_ZNS |
 
  
 ValueSet zum Grad eines Tumors nach WHO-Klassifikation der Tumoren des zentralen Nervensystems 
@@ -23,6 +23,8 @@ ValueSet zum Grad eines Tumors nach WHO-Klassifikation der Tumoren des zentralen
  
 
 ### Expansion
+
+No Expansion for this valueset (Unsupported Code System Version)
 
 -------
 
@@ -43,7 +45,7 @@ ValueSet zum Grad eines Tumors nach WHO-Klassifikation der Tumoren des zentralen
   "title" : "MII VS WHO Grad Tumor ZNS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T12:06:19+00:00",
+  "date" : "2026-12-08T11:57:45+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

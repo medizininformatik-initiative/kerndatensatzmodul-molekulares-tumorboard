@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-dosisdichte | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_CS_MTB_Dosisdichte |
+| Active as of 2026-12-08 | *Computable Name*:MII_CS_MTB_Dosisdichte |
 
  
 Codesystem für die Dosisdichte einer Medikamentengabe 
@@ -37,7 +37,7 @@ This Code system is referenced in the definition of the following value sets:
   "title" : "MII CS Dosisdichte",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T12:06:19+00:00",
+  "date" : "2026-12-08T11:57:45+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

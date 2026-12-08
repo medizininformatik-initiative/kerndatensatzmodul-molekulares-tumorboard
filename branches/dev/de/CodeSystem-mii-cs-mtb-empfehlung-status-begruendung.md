@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-empfehlung-status-begruendung | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_CS_MTB_Empfehlung_StatusBegruendung |
+| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_CS_MTB_Empfehlung_StatusBegruendung |
 
  
 Begründung bei fehlender Empfehlung im MTB-Beschluss 
@@ -37,7 +37,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "title" : "MII CS Empfehlung Status Begründung",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T12:06:19+00:00",
+  "date" : "2026-12-08T11:57:45+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

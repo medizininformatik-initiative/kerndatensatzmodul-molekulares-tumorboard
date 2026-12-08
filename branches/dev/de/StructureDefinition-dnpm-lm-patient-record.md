@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://dnpm-dip.net/fhir/StructureDefinition/dnpm-lm-patient-record | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:DNPM_LM_PatientRecord |
+| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:DNPM_LM_PatientRecord |
 
  
 Logical Model for the DNPM DIP MTB Patient Record JSON structure (all 19 top-level keys) 
@@ -77,7 +77,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-dnpm-lm-pati
   "name" : "DNPM_LM_PatientRecord",
   "title" : "DNPM Patient Record",
   "status" : "active",
-  "date" : "2026-09-15T12:06:19+00:00",
+  "date" : "2026-12-08T11:57:45+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

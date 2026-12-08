@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_PR_MTB_Therapieplan |
+| Active as of 2026-12-08 | *Computable Name*:MII_PR_MTB_Therapieplan |
 
  
 Therapieplan gemäß Beschluss des Molekularen Tumorboards 
@@ -201,7 +201,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-therap
   "name" : "MII_PR_MTB_Therapieplan",
   "title" : "MII PR MTB Therapieplan",
   "status" : "active",
-  "date" : "2026-09-15T12:06:19+00:00",
+  "date" : "2026-12-08T11:57:45+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

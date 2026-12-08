@@ -6,6 +6,8 @@
 
 ## DNPM-Transformation
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 Diese Seite beschreibt die Transformation von [DNPM DIP](https://dnpm-dip.net/) MTB-Patientenakten in MII KDS-konforme FHIR-Bundles mittels [FHIR StructureMaps](https://www.hl7.org/fhir/R4/structuremap.html) und dem [Matchbox](https://matchbox.health/) FHIR-Server.
 
 * [Logisches Datenmodell (DNPM)](#logisches-datenmodell-dnpm)

@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-molekulare-biomarker | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_VS_MTB_Molekulare_Biomarker |
+| Active as of 2026-12-08 | *Computable Name*:MII_VS_MTB_Molekulare_Biomarker |
 
  
 ValueSet zum CS Molekulare Biomarker 
@@ -43,7 +43,7 @@ ValueSet zum CS Molekulare Biomarker
   "title" : "MII VS Molekulare Biomarker",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T12:06:19+00:00",
+  "date" : "2026-12-08T11:57:45+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

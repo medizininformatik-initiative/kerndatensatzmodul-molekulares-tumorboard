@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-panel-capability | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_VS_MTB_Panel_Capability |
+| Active as of 2026-12-08 | *Computable Name*:MII_VS_MTB_Panel_Capability |
 
  
 Analytische Faehigkeiten eines Sequenzier-Panels. 
@@ -44,7 +44,7 @@ Analytische Faehigkeiten eines Sequenzier-Panels.
   "title" : "MII VS MTB Panel Capability",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T12:06:19+00:00",
+  "date" : "2026-12-08T11:57:45+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-ish-method | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_VS_MTB_ISH_Method |
+| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_VS_MTB_ISH_Method |
 
  
 In Situ Hybridization technique methods (FISH, CISH, SISH) 
@@ -23,6 +23,8 @@ In Situ Hybridization technique methods (FISH, CISH, SISH)
  
 
 ### Expansion
+
+No Expansion for this valueset (Unsupported Code System Version)
 
 -------
 
@@ -43,7 +45,7 @@ In Situ Hybridization technique methods (FISH, CISH, SISH)
   "title" : "MII VS MTB ISH Method",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T12:06:19+00:00",
+  "date" : "2026-12-08T11:57:45+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

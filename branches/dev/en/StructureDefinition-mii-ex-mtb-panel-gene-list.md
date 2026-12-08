@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-panel-gene-list | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_EX_MTB_Panel_Gene_List |
+| Active as of 2026-12-08 | *Computable Name*:MII_EX_MTB_Panel_Gene_List |
 
 Genliste eines Sequenzier-Panels als Kanonische Referenz auf ein ValueSet mit HGNC-Genen, optional nach analytischem Scope (SNV/Fusion) unterschieden.
 
@@ -45,7 +45,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-panel-
   "name" : "MII_EX_MTB_Panel_Gene_List",
   "title" : "MII EX MTB Panel Gene List",
   "status" : "active",
-  "date" : "2026-09-15T12:06:19+00:00",
+  "date" : "2026-12-08T11:57:45+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

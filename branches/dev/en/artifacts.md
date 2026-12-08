@@ -48,7 +48,7 @@ These define constraints on FHIR resources for systems conforming to this implem
 | [ MII PR MTB Einfache Variante  ](StructureDefinition-mii-pr-mtb-einfache-variante.md) | Beschreibt eine gefundene genetische Variante. |
 | [ MII PR MTB Genomic Study  ](StructureDefinition-mii-pr-mtb-genomic-study.md) | Genomic Study beinhaltet und verweist über GenomicStudyAnalysis auf Details zu den einzelnen Untersuchungen einer NGS-Untersuchung (Sequenzierung, Variant Calling, CNV-Analyse, Fusions-Analysen etc.) |
 | [ MII PR MTB Genomic Study Analysis  ](StructureDefinition-mii-pr-mtb-genomic-study-analysis.md) | Die Genomic Study Analysis beschreibt die Methodik einer bestimmten molekulargenetischen Untersuchung. |
-| [ MII PR MTB HRD Score  ](StructureDefinition-mii-pr-mtb-hrd-score.md) | Der HRD-Score, welcher den Grad der homologen Rekombinationsdefizienz bei Zellen beschreibt. |
+| [ MII PR MTB HRD Score  ](StructureDefinition-mii-pr-mtb-hrd-score.md) | Der HRD-Score, welcher den Grad der homologen Rekombinationsdefizienz bei Zellen beschreibt. Code ist LOINC 107286-7 (seit 2025.0.0, aus Rückwärtskompatibilität Pflicht). Die Interpretation erlaubt hoch, intermediär und niedrig. |
 | [ MII PR MTB Histologie-Evaluation Auftrag  ](StructureDefinition-mii-pr-mtb-histologie-evaluation-auftrag.md) | Auftrag zur (erneuten) Histologie-Evaluation |
 | [ MII PR MTB Human-genetische Beratung Auftrag  ](StructureDefinition-mii-pr-mtb-humangenetische-beratung-auftrag.md) | Auftrag zur (erneuten) Human-genetischen Beratung |
 | [ MII PR MTB Immunohistochemistry  ](StructureDefinition-mii-pr-mtb-immunohistochemistry.md) | Immunhistorchemistry report |
@@ -123,6 +123,7 @@ These define sets of codes used by systems conforming to this implementation gui
 | [ MII VS Leitlinienbehandlung Status  ](ValueSet-mii-vs-mtb-leitlinienbehandlung-status.md) | ValueSet zum Status der Behandlung nach Leitlinie |
 | [ MII VS MSI Method Type  ](ValueSet-mii-vs-mtb-msi-method-type.md) | ValueSet zum CS MSI Method Type |
 | [ MII VS MTB Antrag Kostenuebernahme  ](ValueSet-mii-vs-mtb-antrag-kostenuebernahme.md) | MII Logical Model Modul Molekulares Tumorboard |
+| [ MII VS MTB HRD Interpretation  ](ValueSet-mii-vs-mtb-hrd-interpretation.md) | Interpretation des HRD-Scores als hoch, intermediär oder niedrig (H/I/L aus HL7 v3 ObservationInterpretation). |
 | [ MII VS MTB ISH Method  ](ValueSet-mii-vs-mtb-ish-method.md) | In Situ Hybridization technique methods (FISH, CISH, SISH) |
 | [ MII VS MTB Immunhistochemistry Specific Codes  ](ValueSet-mii-vs-mtb-immunohistochemistry-specific-codes.md) | Spezifische LOINC und SNOMED Codes für immunhistochemische Untersuchungen. Diese Codes werden für das Slice 'spezifisch' im Immunohistochemistry Profil verwendet. |
 | [ MII VS MTB Interpretation High/Low  ](ValueSet-mii-vs-mtb-interpretation-high-low.md) | Interpretation qualitativer Biomarker-Ergebnisse als hoch/niedrig (High/Low aus HL7 v3 ObservationInterpretation). Ersetzt das in Genomics Reporting STU3 entfallene high-low-codes-vs (STU2). |
@@ -227,6 +228,7 @@ These are example instances that show what data produced and consumed by systems
 | [ BRAF Variante  ](Observation-MII-EXA-MTB-Einfache-Variante.md) | Beispiel fuer einfache genetische Variante im BRAF Gen an Hand von NGS. |
 | [ Beispiel DNA-Fusion  ](Observation-MII-EXA-MTB-DNA-Fusion-1.md) | Beispiel fuer eine DNA-Fusion in Tumorzellen. |
 | [ Beispiel HRD-Score  ](Observation-MII-EXA-MTB-HRD-Score-1.md) | Beispiel fuer einen HRD-Score, der den Grad der homologen Rekombinationsdefizienz beschreibt. |
+| [ Beispiel HRD-Score (intermediär)  ](Observation-MII-EXA-MTB-HRD-Score-2.md) | Beispiel fuer einen HRD-Score mit intermediärer Interpretation. |
 | [ Beispiel Mikrosatelliteninstabilität  ](Observation-MII-EXA-MTB-Mikrosatelliteninstabilitaet-1.md) | Beispiel fuer Mikrosatelliteninstabilität in Tumorzellen aufgrund von MMR-Störung. |
 | [ Beispiel Mutationslast in Tumorprobe (MTB)  ](Observation-MII-EXA-MTB-Mutationslast-1.md) | Beispiel fuer die Mutationslast in einer Tumorprobe mit Bezug zu molekularem Tumorboard. |
 | [ Beispiel RNA-Fusion  ](Observation-MII-EXA-MTB-RNA-Fusion-1.md) | Beispiel fuer eine RNA-Fusion (EML4-ALK) in Tumorzellen. |

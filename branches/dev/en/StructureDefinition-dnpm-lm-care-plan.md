@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://dnpm-dip.net/fhir/StructureDefinition/dnpm-lm-care-plan | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:DNPM_LM_CarePlan |
+| Active as of 2026-12-08 | *Computable Name*:DNPM_LM_CarePlan |
 
  
 Logical Model for a single entry in the DNPM DIP MTB Patient Record carePlans array 
@@ -41,7 +41,7 @@ Other representations of profile: [CSV](../StructureDefinition-dnpm-lm-care-plan
   "name" : "DNPM_LM_CarePlan",
   "title" : "DNPM MTB Care Plan",
   "status" : "active",
-  "date" : "2026-09-15T12:06:19+00:00",
+  "date" : "2026-12-08T11:57:45+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

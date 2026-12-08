@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-dosisdichte | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_VS_MTB_Dosisdichte |
+| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_VS_MTB_Dosisdichte |
 
  
 ValueSet zur Dosisdichte 
@@ -43,7 +43,7 @@ ValueSet zur Dosisdichte
   "title" : "MII VS Dosisdichte",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T12:06:19+00:00",
+  "date" : "2026-12-08T11:57:45+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

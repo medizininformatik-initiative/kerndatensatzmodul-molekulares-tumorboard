@@ -1471,6 +1471,17 @@
         <valueString value="Observation"/>
       </extension>
       <reference>
+        <reference value="Observation/MII-EXA-MTB-HRD-Score-2"/>
+      </reference>
+      <name value="Beispiel HRD-Score (intermediär)"/>
+      <description value="Beispiel fuer einen HRD-Score mit intermediärer Interpretation."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
         <reference value="Observation/MII-EXA-MTB-Mikrosatelliteninstabilitaet-1"/>
       </reference>
       <name value="Beispiel Mikrosatelliteninstabilität"/>
@@ -2496,7 +2507,7 @@
         <reference value="StructureDefinition/mii-pr-mtb-hrd-score"/>
       </reference>
       <name value="MII PR MTB HRD Score"/>
-      <description value="Der HRD-Score, welcher den Grad der homologen Rekombinationsdefizienz bei Zellen beschreibt."/>
+      <description value="Der HRD-Score, welcher den Grad der homologen Rekombinationsdefizienz bei Zellen beschreibt. Code ist LOINC 107286-7 (seit 2025.0.0, aus Rückwärtskompatibilität Pflicht). Die Interpretation erlaubt hoch, intermediär und niedrig."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -3069,6 +3080,17 @@
       </reference>
       <name value="MII VS MTB Antrag Kostenuebernahme"/>
       <description value="MII Logical Model Modul Molekulares Tumorboard"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/mii-vs-mtb-hrd-interpretation"/>
+      </reference>
+      <name value="MII VS MTB HRD Interpretation"/>
+      <description value="Interpretation des HRD-Scores als hoch, intermediär oder niedrig (H/I/L aus HL7 v3 ObservationInterpretation)."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>

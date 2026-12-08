@@ -40,6 +40,13 @@ Mark such entries clearly (for example, prefix them with **BREAKING:**) so a rea
 
 -------
 
+#### Unreleased
+
+**Added**
+
+* HRD score: interpretation now allows **Intermediate** (`I`) besides High/Low, via the new ValueSet `mii-vs-mtb-hrd-interpretation`.
+* HRD score: interpretation binding is now **extensible**.
+
 #### Version 2027.0.0-ballot.1 (2026-09-15) — ballot
 
 **Added**
