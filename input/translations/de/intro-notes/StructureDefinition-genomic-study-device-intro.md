@@ -5,6 +5,4 @@
 
 Dieses Profil beschreibt die Geräte, Labormaterialien und Software-Pipelines, die im Genomic Study Analysis-Profil referenziert werden. 
 
-### Preparation Library
-
 ---

@@ -5,7 +5,7 @@
 
 Dieses Profil beschreibt eine systemische (medikamentöse) Vortherapie aus Sicht des Molekularen Tumorboards. 
 
-Grundlage ist das Profil zur Systemischen Therapie aus dem Onkologie-Modul, wobei ergänzende Angaben zur Leitlinientherapie, d.h. die *Therapielinie* und der *Zulassungsstatus*, gemacht werden können. Darüber hinaus 
+Grundlage ist das Profil zur Systemischen Therapie aus dem Onkologie-Modul, wobei ergänzende Angaben zur Leitlinientherapie, d.h. die *Therapielinie* und der *Zulassungsstatus*, gemacht werden können.
 
 ### Verknüpfungen zu anderen Ressourcen
 

@@ -3,7 +3,7 @@
 
 ### Content
 
-This profile describes the DNA fusion in the NGS-Bericht (NGS report).
+This profile describes the DNA fusion in the NGS report.
 A correct, precise and standardized representation of fusion variants has so far not been possible via the Clinical Genomics Reporting Implementation Guide. Internationally, the GA4GH is working on a precise, human- and machine-readable representation (Variation Representation Specification, VRS), which is establishing itself as the standard for exchange between the publicly accessible databases (ClinVar, OnkoKB, VICC).
 
 In order to be able to describe DNA fusions already now, a simplified approach based on the dnpm definition is used here, relying on the formal description of the involved 5' and 3' elements chromosome, gene and coordinates.

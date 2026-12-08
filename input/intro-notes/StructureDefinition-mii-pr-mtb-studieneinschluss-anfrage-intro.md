@@ -16,7 +16,7 @@ The status of a request for study inclusion refers to its implementation state. 
 |`revoked`|Request sent, no study inclusion (rejected or deceased, reason given under `statusReason`|
 |`completed`|Patient successfully included|
 
-*Note: The status should be semantically aligned with that of the decided Therapieplan (therapy plan) (see [Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.html)).*
+*Note: The status should be semantically aligned with that of the decided therapy plan (see [Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.html)).*
 
 ### Links to other resources
 

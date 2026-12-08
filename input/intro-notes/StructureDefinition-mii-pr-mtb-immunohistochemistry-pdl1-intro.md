@@ -5,7 +5,7 @@
 
 This profile describes a PD-L1 test in the IHC report.
 PD-L1 (Programmed-Death Ligand 1) refers to an immunohistochemical detection of the protein.
-In particular, the expression pattern on cancer cells as well as the ratio among them is determined. For this purpose
+In particular, the expression pattern on cancer cells as well as the ratio among them is determined.
 
 The following scores are represented under `Observation.component`:
 * Tumor Proportion Score (TPS) - Score for PD-L1 expression in tumor cells. The TPS is the proportion of PD-L1-positive tumor cells relative to the total cells. 

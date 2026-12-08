@@ -3,9 +3,8 @@
 
 ### Inhalt
 
-Dieses Profil beschreibt die Genomics Study Analysis.
+Dieses Profil beschreibt eine GenomicStudyAnalysis, also eine einzelne Analyse innerhalb einer [GenomicStudy](StructureDefinition-mii-pr-mtb-genomic-study.html).
 
-Dieses Profil beschreibt die Genomics Study.
 Da sich der Aufbau, Umfang und Inhalt von genomischen Analysereport von anderen Diagnostischen Reports (Labor, Bildgebung, Pathologie, Mikrobiologie...) deutlich unterscheidet, wurde in FHIR R5 eine GenomicStudyRessource eingeführt, die alle relevanten Datenelemente beinhaltet. 
 * https://hl7.org/fhir/R5/genomicstudy.html
 * https://build.fhir.org/ig/HL7/genomics-reporting/StructureDefinition-genomic-study.html
@@ -16,8 +15,6 @@ Die GenomicStudyAnalysis beinhaltet dabei präzise Daten zu eingesetzen Geräten
 ### Verknüpfungen zu anderen Ressourcen
 
 Die GenomicStudyAnalysis ist über die GenomicStudy mit dem NGS-Befundbericht verknüpft. 
-Die GenomicStudyAnalysis selbst beinhaltet Referenzen auf andere Geräte und Materialien, die in FHIR als Device-Ressource abgebildet werden. Hierfür wurde in der vorliegenden 
-
-### GenomicStudy
+Die GenomicStudyAnalysis selbst beinhaltet Referenzen auf andere Geräte und Materialien, die in FHIR als Device-Ressource abgebildet werden, profiliert in [Genomic Study Device](StructureDefinition-genomic-study-device.html).
 
 ---
