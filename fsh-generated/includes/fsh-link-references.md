@@ -29,6 +29,7 @@
 [MII-EXA-MTB-Device-LibraryPreparation-Kit-1]: Device-MII-EXA-MTB-Device-LibraryPreparation-Kit-1.html
 [MII-EXA-MTB-Device-SequencingKit-1]: Device-MII-EXA-MTB-Device-SequencingKit-1.html
 [MII-EXA-MTB-HRD-Score-1]: Observation-MII-EXA-MTB-HRD-Score-1.html
+[MII-EXA-MTB-HRD-Score-2]: Observation-MII-EXA-MTB-HRD-Score-2.html
 [MII-EXA-MTB-Mikrosatelliteninstabilitaet-1]: Observation-MII-EXA-MTB-Mikrosatelliteninstabilitaet-1.html
 [MII-EXA-MTB-Mutationslast-1]: Observation-MII-EXA-MTB-Mutationslast-1.html
 [MII-EXA-MTB-RNA-Fusion-1]: Observation-MII-EXA-MTB-RNA-Fusion-1.html
@@ -175,6 +176,7 @@
 [MII_VS_MTB_Molekulare_Biomarker]: ValueSet-mii-vs-mtb-molekulare-biomarker.html
 [MII_VS_MTB_MSI_Method_Type]: ValueSet-mii-vs-mtb-msi-method-type.html
 [MII_VS_MTB_Antrag_Kostenuebernahme_Type]: ValueSet-mii-vs-mtb-antrag-kostenuebernahme.html
+[MII_VS_MTB_HRD_Interpretation]: ValueSet-mii-vs-mtb-hrd-interpretation.html
 [MII_VS_MTB_Immunhistochemistry_Specific_Codes]: ValueSet-mii-vs-mtb-immunohistochemistry-specific-codes.html
 [MII_VS_MTB_Interpretation_High_Low]: ValueSet-mii-vs-mtb-interpretation-high-low.html
 [MII_VS_MTB_ISH_Method]: ValueSet-mii-vs-mtb-ish-method.html
