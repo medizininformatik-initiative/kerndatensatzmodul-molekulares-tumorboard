@@ -115,7 +115,7 @@
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry-pdl1",
   "version": "2027.0.0-ballot.1",
   "name": "MII_PR_MTB_Immunohistochemistry_PDL1",
-  "title": "MII PR MTB Immunohistochemistry",
+  "title": "MII PR MTB Immunohistochemistry PD-L1",
   "status": "active",
   "publisher": "Medizininformatik Initiative",
   "contact": [
@@ -128,7 +128,24 @@
       ]
     }
   ],
-  "description": "Immunhistorchemistry report",
+  "description": "Immunohistochemistry PD-L1: expression of PD-L1 on tumour and immune cells with the scores TPS, CPS, IC and TC as components.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Immunhistochemie PD-L1: Expression von PD-L1 auf Tumor- und Immunzellen mit den Scores TPS, CPS, IC und TC als Komponenten."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

@@ -17,7 +17,7 @@ Usage: #example
 
 Instance: mii-exa-mtb-kim-musterperson-genomic-study
 InstanceOf: MII_PR_MTB_Genomic_Study
-Title: "MTB-NGS-Bericht Kim Musterperson"
+Title: "MTB-NGS-Bericht Kim Musterperson: GenomicStudy"
 Description: "Details zur Durchführung NGS-Bericht von Kim Musterperson"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study)
@@ -29,7 +29,7 @@ Usage: #example
 
 Instance: mii-exa-mtb-kim-musterperson-genomic-study-analysis-1
 InstanceOf: MII_PR_MTB_Genomic_Study_Analysis
-Title: "MTB-NGS-Bericht Kim Musterperson"
+Title: "MTB-NGS-Bericht Kim Musterperson: Analyse TSO500"
 Description: "Details zur Analyse NGS-Bericht von Kim Musterperson - TSO500"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis)
@@ -61,7 +61,7 @@ Usage: #example
 
 Instance: mii-exa-mtb-kim-musterperson-genomic-study-analysis-3
 InstanceOf: MII_PR_MTB_Genomic_Study_Analysis
-Title: "MTB-NGS-Bericht Kim Musterperson"
+Title: "MTB-NGS-Bericht Kim Musterperson: Analyse Immunhistochemie"
 Description: "Diagnostische Prozeduren - MolPatho-Bericht von Kim Musterperson - Immunhistochemie"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis)

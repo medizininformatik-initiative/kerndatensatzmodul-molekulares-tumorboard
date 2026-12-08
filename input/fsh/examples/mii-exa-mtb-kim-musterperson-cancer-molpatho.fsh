@@ -1,6 +1,8 @@
 Instance: PatientKimMusterperson-MolecularPathologyReport-1
 InstanceOf: MII_PR_MTB_Molecular_Pathology_Report
 Usage: #example
+Title: "Kim Musterperson: molecular pathology report"
+Description: "Molecular pathology report of the ascites specimen with the HER2 immunohistochemistry result."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-molecular-pathology-report)
 * status = #final
@@ -17,6 +19,8 @@ Instance: PatientKimMusterperson-MolecularPathologyReport-2
 Instance: PatientKimMusterperson-AscitesSpecimen-2
 InstanceOf: MII_PR_Onko_Specimen
 Usage: #example
+Title: "Kim Musterperson: ascites specimen (2023-02-01)"
+Description: "Ascitic fluid specimen collected on 2023-02-01."
 * subject = Reference(PatientKimMusterperson)
 * type = $SCT#309201001 "Ascitic fluid specimen (specimen)"
 * collection.collectedDateTime = "2023-02-01"
@@ -26,6 +30,8 @@ Usage: #example
 Instance: PatientKimMusterperson-MolecularPathologyObservation-0a-Her2neu
 InstanceOf: MII_PR_MTB_Immunohistochemistry
 Usage: #example
+Title: "Kim Musterperson: IHC HER2"
+Description: "Immunohistochemistry HER2: score 2+. Part of: Kim Musterperson: molecular pathology report."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry)
 * status = #final
@@ -71,6 +77,8 @@ Description: "Example of HER2 in situ hybridization with ratio measurement for p
 Instance: PatientKimMusterperson-MolecularPathologyInterpret-0a-Her2neu
 InstanceOf: MII_PR_MTB_Immunohistochemistry
 Usage: #example
+Title: "Kim Musterperson: HER2 interpretation HER2-low"
+Description: "Interpretation of the HER2 status: HER2-low (IHC 2+, ISH negative)."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry)
 * status = #final
@@ -86,6 +94,8 @@ Usage: #example
 Instance: PatientKimMusterperson-MolecularPathologyObservation-0b-Folat-Ra
 InstanceOf: MII_PR_MTB_Immunohistochemistry
 Usage: #example
+Title: "Kim Musterperson: IHC folate receptor alpha"
+Description: "Immunohistochemistry folate receptor alpha: 70 % positive tumour cells."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry)
 * status = #final
@@ -104,6 +114,8 @@ Usage: #example
 Instance: PatientKimMusterperson-MolecularPathologyObservation-0c-Trop2
 InstanceOf: MII_PR_MTB_Immunohistochemistry
 Usage: #example
+Title: "Kim Musterperson: IHC TROP2"
+Description: "Immunohistochemistry TROP2: positive."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry)
 * status = #final
@@ -119,6 +131,8 @@ Usage: #example
 Instance: PatientKimMusterperson-MolecularPathologyObservation-1-CA125
 InstanceOf: MII_PR_MTB_Immunohistochemistry
 Usage: #example
+Title: "Kim Musterperson: IHC CA125"
+Description: "Immunohistochemistry CA125: tumour cells partially positive."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry)
 * status = #final
@@ -142,6 +156,8 @@ Die Tumorzellen sind partiell positiv für CA125, durchgehend nukleär für Pax 
 Instance: PatientKimMusterperson-MolecularPathologyObservation-2-Pax8
 InstanceOf: MII_PR_MTB_Immunohistochemistry
 Usage: #example
+Title: "Kim Musterperson: IHC PAX8"
+Description: "Immunohistochemistry PAX8: tumour cells consistently nuclear positive."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry)
 * status = #final
@@ -155,6 +171,8 @@ Usage: #example
 Instance: PatientKimMusterperson-MolecularPathologyObservation-3-WT1
 InstanceOf: MII_PR_MTB_Immunohistochemistry
 Usage: #example
+Title: "Kim Musterperson: IHC WT1"
+Description: "Immunohistochemistry WT1: tumour cells consistently nuclear positive."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry)
 * status = #final
@@ -172,6 +190,8 @@ Usage: #example
 Instance: PatientKimMusterperson-MolecularPathologyObservation-4-ER
 InstanceOf: MII_PR_MTB_Immunohistochemistry
 Usage: #example
+Title: "Kim Musterperson: IHC oestrogen receptor"
+Description: "Immunohistochemistry oestrogen receptor: 70 % positive tumour cells."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry)
 * status = #final
@@ -186,6 +206,8 @@ Usage: #example
 Instance: PatientKimMusterperson-MolecularPathologyObservation-5-PR
 InstanceOf: MII_PR_MTB_Immunohistochemistry
 Usage: #example
+Title: "Kim Musterperson: IHC progesterone receptor"
+Description: "Immunohistochemistry progesterone receptor: 30 % positive tumour cells."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry)
 * status = #final
@@ -200,6 +222,8 @@ Usage: #example
 Instance: PatientKimMusterperson-MolecularPathologyObservation-6-p53
 InstanceOf: MII_PR_MTB_Immunohistochemistry
 Usage: #example
+Title: "Kim Musterperson: IHC p53 (1)"
+Description: "Immunohistochemistry p53: strong nuclear overexpression."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry)
 * status = #final
@@ -212,6 +236,8 @@ Usage: #example
 Instance: PatientKimMusterperson-MolecularPathologyObservation-7-p53
 InstanceOf: MII_PR_MTB_Immunohistochemistry
 Usage: #example
+Title: "Kim Musterperson: IHC p53 (2)"
+Description: "Immunohistochemistry p53: strong nuclear overexpression (second observation)."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry)
 * status = #final

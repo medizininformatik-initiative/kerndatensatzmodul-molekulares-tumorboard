@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Immunohistochemistry_Phosphorylation
 Parent: MII_PR_MTB_Immunohistochemistry 
 Id: mii-pr-mtb-immunohistochemistry-phosphorylation
 Title: "MII PR MTB Immunohistochemistry Phosphorylation"
-Description: "Immunhistorchemistry report"
+Description: "Immunohistochemistry phosphorylation: detection of a phosphorylated protein with phosphorylation site and protein isoform as components."
+* insert Translation(^description, de-DE, Immunhistochemie Phosphorylierung: Nachweis eines phosphorylierten Proteins mit Phosphorylierungsort und Protein-Isoform als Komponenten.)
 * insert PR_Header
 
 

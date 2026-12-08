@@ -19,7 +19,8 @@
 Instance: mii-exa-mtb-therapieplan-kombinationstherapie
 InstanceOf: MII_PR_MTB_Therapieplan
 Usage: #example
-Description: "Therapieplan mit Therapieempfehlung für Dabrafenib/Trametinib-Kombinationstherapie"
+Title: "Therapy plan with combination therapy Dabrafenib/Trametinib"
+Description: "MTB therapy plan containing the recommendation for a Dabrafenib/Trametinib combination therapy."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan)
 // Erforderliche Angaben

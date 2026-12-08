@@ -17,7 +17,8 @@ RuleSet: SystemTherapyMedicationStatement(text, dateTime, procedure, parent, atc
 Instance: MTBChemo1Procedure
 InstanceOf: MII_PR_MTB_Systemische_Vortherapie
 Usage: #example
-Description: "Carboplatin AUC5 d1, pegliposomales Doxorubicin 30 mg/m2, d1, Wdh. d28; Sechs Zyklen ab 04.01.2023"
+Title: "Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24)"
+Description: "Prior systemic therapy: Carboplatin AUC5 day 1 and pegylated liposomal Doxorubicin 30 mg/m2 day 1, repeated on day 28; six cycles from 2023-01-04."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-vortherapie)
 * extension[Intention].valueCodeableConcept.coding[0] = $mii-cs-onko-intention#K
@@ -35,6 +36,8 @@ Description: "Carboplatin AUC5 d1, pegliposomales Doxorubicin 30 mg/m2, d1, Wdh.
 Instance: MTBChemo1MedicationStatement1
 InstanceOf: MII_PR_Medikation_MedicationStatement
 Usage: #example
+Title: "Kim Musterperson: Carboplatin/Doxorubicin cycle 1 (2023-01-04)"
+Description: "Cycle 1 of the prior therapy: Carboplatin AUC5 day 1, pegylated liposomal Doxorubicin 30 mg/m2 day 1. Part of: Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24)."
 * partOf[+] = Reference(Procedure/MTBChemo1Procedure)
 * status = #completed
 * medicationCodeableConcept.text = "Z1 Carboplatin AUC5 d1, pegliposomales Doxorubicin 30 mg/m2, d1"
@@ -44,12 +47,16 @@ Usage: #example
 Instance: MTBChemo1MedicationStatement1-1
 InstanceOf: MII_PR_Onko_Systemische_Therapie_Medikation
 Usage: #example
+Title: "Kim Musterperson: Carboplatin cycle 1 (2023-01-04)"
+Description: "Carboplatin AUC5 in cycle 1 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 1 (2023-01-04)."
 * insert SystemTherapyMedicationStatement("Z1 Carboplatin AUC5 d1\, pegliposomales Doxorubicin 30 mg/m2 d1",
 "2023-01-04", MTBChemo1Procedure, MTBChemo1MedicationStatement1, #L01XA02, 5, "AUC", #mg.min/ml)
 
 Instance: MTBChemo1MedicationStatement1-2
 InstanceOf: MII_PR_Onko_Systemische_Therapie_Medikation
 Usage: #example
+Title: "Kim Musterperson: pegylated liposomal Doxorubicin cycle 1 (2023-01-04)"
+Description: "Pegylated liposomal Doxorubicin 30 mg/m2 in cycle 1 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 1 (2023-01-04)."
 * insert SystemTherapyMedicationStatement("Z1 Carboplatin AUC5 d1\, pegliposomales Doxorubicin 30 mg/m2 d1",
 "2023-01-04", MTBChemo1Procedure, MTBChemo1MedicationStatement1, #L01DB01, 30, "mg/m2", #mg/m2)
 
@@ -57,6 +64,8 @@ Usage: #example
 Instance: MTBChemo1MedicationStatement2
 InstanceOf: MII_PR_Medikation_MedicationStatement
 Usage: #example
+Title: "Kim Musterperson: Carboplatin/Doxorubicin cycle 2 (2023-02-01)"
+Description: "Cycle 2 of the prior therapy: Carboplatin AUC5 day 1, pegylated liposomal Doxorubicin 30 mg/m2 day 1. Part of: Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24)."
 * partOf[+] = Reference(Procedure/MTBChemo1Procedure)
 * status = #completed
 * medicationCodeableConcept.text = "Z2 Carboplatin AUC5 d1, pegliposomales Doxorubicin 30 mg/m2, d1"
@@ -66,12 +75,16 @@ Usage: #example
 Instance: MTBChemo1MedicationStatement2-1
 InstanceOf: MII_PR_Onko_Systemische_Therapie_Medikation
 Usage: #example
+Title: "Kim Musterperson: Carboplatin cycle 2 (2023-02-01)"
+Description: "Carboplatin AUC5 in cycle 2 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 2 (2023-02-01)."
 * insert SystemTherapyMedicationStatement("Z2 Carboplatin AUC5 d1\, pegliposomales Doxorubicin 30 mg/m2 d1",
 "2023-02-01", MTBChemo1Procedure, MTBChemo1MedicationStatement2, #L01XA02, 5, "AUC", #mg.min/ml)
 
 Instance: MTBChemo1MedicationStatement2-2
 InstanceOf: MII_PR_Onko_Systemische_Therapie_Medikation
 Usage: #example
+Title: "Kim Musterperson: pegylated liposomal Doxorubicin cycle 2 (2023-02-01)"
+Description: "Pegylated liposomal Doxorubicin 30 mg/m2 in cycle 2 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 2 (2023-02-01)."
 * insert SystemTherapyMedicationStatement("Z2 Carboplatin AUC5 d1\, pegliposomales Doxorubicin 30 mg/m2 d1",
 "2023-02-01", MTBChemo1Procedure, MTBChemo1MedicationStatement2, #L01DB01, 30, "mg/m2", #mg/m2)
 
@@ -79,6 +92,8 @@ Usage: #example
 Instance: MTBChemo1MedicationStatement3
 InstanceOf: MII_PR_Medikation_MedicationStatement
 Usage: #example
+Title: "Kim Musterperson: Carboplatin/Doxorubicin cycle 3 (2023-03-01)"
+Description: "Cycle 3 of the prior therapy: Carboplatin AUC5 day 1, pegylated liposomal Doxorubicin 30 mg/m2 day 1. Part of: Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24)."
 * partOf[+] = Reference(Procedure/MTBChemo1Procedure)
 * status = #completed
 * medicationCodeableConcept.text = "Z3 Carboplatin AUC5 d1, pegliposomales Doxorubicin 30 mg/m2, d1"
@@ -88,12 +103,16 @@ Usage: #example
 Instance: MTBChemo1MedicationStatement3-1
 InstanceOf: MII_PR_Onko_Systemische_Therapie_Medikation
 Usage: #example
+Title: "Kim Musterperson: Carboplatin cycle 3 (2023-03-01)"
+Description: "Carboplatin AUC5 in cycle 3 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 3 (2023-03-01)."
 * insert SystemTherapyMedicationStatement("Z3 Carboplatin AUC5 d1\, pegliposomales Doxorubicin 30 mg/m2 d1",
 "2023-03-01", MTBChemo1Procedure, MTBChemo1MedicationStatement3, #L01XA02, 5, "AUC", #mg.min/ml)
 
 Instance: MTBChemo1MedicationStatement3-2
 InstanceOf: MII_PR_Onko_Systemische_Therapie_Medikation
 Usage: #example
+Title: "Kim Musterperson: pegylated liposomal Doxorubicin cycle 3 (2023-03-01)"
+Description: "Pegylated liposomal Doxorubicin 30 mg/m2 in cycle 3 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 3 (2023-03-01)."
 * insert SystemTherapyMedicationStatement("Z3 Carboplatin AUC5 d1\, pegliposomales Doxorubicin 30 mg/m2 d1",
 "2023-03-01", MTBChemo1Procedure, MTBChemo1MedicationStatement3, #L01DB01, 30, "mg/m2", #mg/m2)
 
@@ -101,6 +120,8 @@ Usage: #example
 Instance: MTBChemo1MedicationStatement4
 InstanceOf: MII_PR_Medikation_MedicationStatement
 Usage: #example
+Title: "Kim Musterperson: Carboplatin/Doxorubicin cycle 4 (2023-03-29)"
+Description: "Cycle 4 of the prior therapy: Carboplatin AUC5 day 1, pegylated liposomal Doxorubicin 30 mg/m2 day 1. Part of: Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24)."
 * partOf[+] = Reference(Procedure/MTBChemo1Procedure)
 * status = #completed
 * medicationCodeableConcept.text = "Z4 Carboplatin AUC5 d1, pegliposomales Doxorubicin 30 mg/m2, d1"
@@ -110,12 +131,16 @@ Usage: #example
 Instance: MTBChemo1MedicationStatement4-1
 InstanceOf: MII_PR_Onko_Systemische_Therapie_Medikation
 Usage: #example
+Title: "Kim Musterperson: Carboplatin cycle 4 (2023-03-29)"
+Description: "Carboplatin AUC5 in cycle 4 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 4 (2023-03-29)."
 * insert SystemTherapyMedicationStatement("Z4 Carboplatin AUC5 d1\, pegliposomales Doxorubicin 30 mg/m2 d1",
 "2023-03-29", MTBChemo1Procedure, MTBChemo1MedicationStatement4, #L01XA02, 5, "AUC", #mg.min/ml)
 
 Instance: MTBChemo1MedicationStatement4-2
 InstanceOf: MII_PR_Onko_Systemische_Therapie_Medikation
 Usage: #example
+Title: "Kim Musterperson: pegylated liposomal Doxorubicin cycle 4 (2023-03-29)"
+Description: "Pegylated liposomal Doxorubicin 30 mg/m2 in cycle 4 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 4 (2023-03-29)."
 * insert SystemTherapyMedicationStatement("Z4 Carboplatin AUC5 d1\, pegliposomales Doxorubicin 30 mg/m2 d1",
 "2023-03-29", MTBChemo1Procedure, MTBChemo1MedicationStatement4, #L01DB01, 30, "mg/m2", #mg/m2)
 
@@ -123,6 +148,8 @@ Usage: #example
 Instance: MTBChemo1MedicationStatement5
 InstanceOf: MII_PR_Medikation_MedicationStatement
 Usage: #example
+Title: "Kim Musterperson: Carboplatin/Doxorubicin cycle 5 (2023-04-26)"
+Description: "Cycle 5 of the prior therapy: Carboplatin AUC5 day 1, pegylated liposomal Doxorubicin 30 mg/m2 day 1. Part of: Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24)."
 * partOf[+] = Reference(Procedure/MTBChemo1Procedure)
 * status = #completed
 * medicationCodeableConcept.text = "Z5 Carboplatin AUC5 d1, pegliposomales Doxorubicin 30 mg/m2, d1"
@@ -132,12 +159,16 @@ Usage: #example
 Instance: MTBChemo1MedicationStatement5-1
 InstanceOf: MII_PR_Onko_Systemische_Therapie_Medikation
 Usage: #example
+Title: "Kim Musterperson: Carboplatin cycle 5 (2023-04-26)"
+Description: "Carboplatin AUC5 in cycle 5 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 5 (2023-04-26)."
 * insert SystemTherapyMedicationStatement("Z5 Carboplatin AUC5 d1\, pegliposomales Doxorubicin 30 mg/m2 d1",
 "2023-04-26", MTBChemo1Procedure, MTBChemo1MedicationStatement5, #L01XA02, 5, "AUC", #mg.min/ml)
 
 Instance: MTBChemo1MedicationStatement5-2
 InstanceOf: MII_PR_Onko_Systemische_Therapie_Medikation
 Usage: #example
+Title: "Kim Musterperson: pegylated liposomal Doxorubicin cycle 5 (2023-04-26)"
+Description: "Pegylated liposomal Doxorubicin 30 mg/m2 in cycle 5 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 5 (2023-04-26)."
 * insert SystemTherapyMedicationStatement("Z5 Carboplatin AUC5 d1\, pegliposomales Doxorubicin 30 mg/m2 d1",
 "2023-04-26", MTBChemo1Procedure, MTBChemo1MedicationStatement5, #L01DB01, 30, "mg/m2", #mg/m2)
 
@@ -145,6 +176,8 @@ Usage: #example
 Instance: MTBChemo1MedicationStatement6
 InstanceOf: MII_PR_Medikation_MedicationStatement
 Usage: #example
+Title: "Kim Musterperson: Carboplatin/Doxorubicin cycle 6 (2023-05-24)"
+Description: "Cycle 6 of the prior therapy: Carboplatin AUC5 day 1, pegylated liposomal Doxorubicin 30 mg/m2 day 1. Part of: Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24)."
 * partOf[+] = Reference(Procedure/MTBChemo1Procedure)
 * status = #completed
 * medicationCodeableConcept.text = "Z6 Carboplatin AUC5 d1, pegliposomales Doxorubicin 30 mg/m2, d1"
@@ -154,12 +187,16 @@ Usage: #example
 Instance: MTBChemo1MedicationStatement6-1
 InstanceOf: MII_PR_Onko_Systemische_Therapie_Medikation
 Usage: #example
+Title: "Kim Musterperson: Carboplatin cycle 6 (2023-05-24)"
+Description: "Carboplatin AUC5 in cycle 6 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 6 (2023-05-24)."
 * insert SystemTherapyMedicationStatement("Z6 Carboplatin AUC5 d1\, pegliposomales Doxorubicin 30 mg/m2 d1",
 "2023-05-24", MTBChemo1Procedure, MTBChemo1MedicationStatement6, #L01XA02, 5, "AUC", #mg.min/ml)
 
 Instance: MTBChemo1MedicationStatement6-2
 InstanceOf: MII_PR_Onko_Systemische_Therapie_Medikation
 Usage: #example
+Title: "Kim Musterperson: pegylated liposomal Doxorubicin cycle 6 (2023-05-24)"
+Description: "Pegylated liposomal Doxorubicin 30 mg/m2 in cycle 6 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 6 (2023-05-24)."
 * insert SystemTherapyMedicationStatement("Z6 Carboplatin AUC5 d1\, pegliposomales Doxorubicin 30 mg/m2 d1",
 "2023-05-24", MTBChemo1Procedure, MTBChemo1MedicationStatement6, #L01DB01, 30, "mg/m2", #mg/m2)
 
@@ -168,7 +205,8 @@ Usage: #example
 Instance: MTBChemo2Procedure
 InstanceOf: MII_PR_MTB_Systemische_Vortherapie
 Usage: #example
-Description: "Mirvetuximab soravtansine 6mg/kg KG, Wdh d22; Sechs Zyklen ab 24.06.2023"
+Title: "Kim Musterperson: prior therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)"
+Description: "Prior systemic therapy recorded in the treatment episode: Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22; six cycles from 2023-06-24."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-vortherapie)
 * extension[Intention].valueCodeableConcept.coding[0] = $mii-cs-onko-intention#K
@@ -189,6 +227,8 @@ Description: "Mirvetuximab soravtansine 6mg/kg KG, Wdh d22; Sechs Zyklen ab 24.0
 Instance: MTBChemo2MedicationStatement1
 InstanceOf: MII_PR_Medikation_MedicationStatement
 Usage: #example
+Title: "Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 1 (2023-06-24)"
+Description: "Cycle 1 of the prior therapy with Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: prior therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
 * partOf[+] = Reference(Procedure/MTBChemo2Procedure)
 * status = #completed
 * basedOn = Reference(MedicationRequest/mii-exa-mtb-medication-request-mirvetuximab)
@@ -208,6 +248,8 @@ Usage: #example
 Instance: MTBChemo2MedicationStatement2
 InstanceOf: MII_PR_Medikation_MedicationStatement
 Usage: #example
+Title: "Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 2 (2023-07-16)"
+Description: "Cycle 2 of the prior therapy with Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: prior therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
 * partOf[+] = Reference(Procedure/MTBChemo2Procedure)
 * status = #completed
 * basedOn = Reference(MedicationRequest/mii-exa-mtb-medication-request-mirvetuximab)
@@ -227,6 +269,8 @@ Usage: #example
 Instance: MTBChemo2MedicationStatement3
 InstanceOf: MII_PR_Medikation_MedicationStatement
 Usage: #example
+Title: "Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 3 (2023-08-07)"
+Description: "Cycle 3 of the prior therapy with Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: prior therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
 * partOf[+] = Reference(Procedure/MTBChemo2Procedure)
 * status = #completed
 * basedOn = Reference(MedicationRequest/mii-exa-mtb-medication-request-mirvetuximab)
@@ -246,6 +290,8 @@ Usage: #example
 Instance: MTBChemo2MedicationStatement4
 InstanceOf: MII_PR_Medikation_MedicationStatement
 Usage: #example
+Title: "Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 4 (2023-08-29)"
+Description: "Cycle 4 of the prior therapy with Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: prior therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
 * partOf[+] = Reference(Procedure/MTBChemo2Procedure)
 * status = #completed
 * basedOn = Reference(MedicationRequest/mii-exa-mtb-medication-request-mirvetuximab)
@@ -265,6 +311,8 @@ Usage: #example
 Instance: MTBChemo2MedicationStatement5
 InstanceOf: MII_PR_Medikation_MedicationStatement
 Usage: #example
+Title: "Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 5 (2023-09-20)"
+Description: "Cycle 5 of the prior therapy with Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: prior therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
 * partOf[+] = Reference(Procedure/MTBChemo2Procedure)
 * status = #completed
 * basedOn = Reference(MedicationRequest/mii-exa-mtb-medication-request-mirvetuximab)
@@ -284,6 +332,8 @@ Usage: #example
 Instance: MTBChemo2MedicationStatement6
 InstanceOf: MII_PR_Medikation_MedicationStatement
 Usage: #example
+Title: "Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 6 (2023-10-12)"
+Description: "Cycle 6 of the prior therapy with Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: prior therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
 * partOf[+] = Reference(Procedure/MTBChemo2Procedure)
 * status = #completed
 * basedOn = Reference(MedicationRequest/mii-exa-mtb-medication-request-mirvetuximab)

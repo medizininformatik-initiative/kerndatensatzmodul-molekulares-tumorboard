@@ -1,8 +1,9 @@
 Profile: MII_PR_MTB_Immunohistochemistry_PDL1
 Parent: MII_PR_MTB_Immunohistochemistry 
 Id: mii-pr-mtb-immunohistochemistry-pdl1
-Title: "MII PR MTB Immunohistochemistry"
-Description: "Immunhistorchemistry report"
+Title: "MII PR MTB Immunohistochemistry PD-L1"
+Description: "Immunohistochemistry PD-L1: expression of PD-L1 on tumour and immune cells with the scores TPS, CPS, IC and TC as components."
+* insert Translation(^description, de-DE, Immunhistochemie PD-L1: Expression von PD-L1 auf Tumor- und Immunzellen mit den Scores TPS\, CPS\, IC und TC als Komponenten.)
 * insert PR_Header
 
 

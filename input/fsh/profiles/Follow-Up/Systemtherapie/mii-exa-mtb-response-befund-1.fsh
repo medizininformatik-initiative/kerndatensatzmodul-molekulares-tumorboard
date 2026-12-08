@@ -1,7 +1,8 @@
 Instance: MII-EXA-MTB-Response-Befund-Beispiel-1
 InstanceOf: MII_PR_MTB_Response_Befund
 Usage: #example
-Title: "Beispiel fuer einen Response Befund"
+Title: "Example response assessment"
+Description: "Minimal example of a response assessment of an MTB therapy."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund)
 * status = #registered
