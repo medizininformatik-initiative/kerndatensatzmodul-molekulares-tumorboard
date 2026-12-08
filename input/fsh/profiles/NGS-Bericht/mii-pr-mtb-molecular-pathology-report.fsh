@@ -2,7 +2,7 @@ Profile: MII_PR_MTB_Molecular_Pathology_Report
 Parent: DiagnosticReport
 Id: mii-pr-mtb-molecular-pathology-report
 Title: "MII PR MTB Molecular Pathology Report"
-Description: "Molecular pathology report"
+Description: "Molekularpathologie-Befund: Bericht des Pathologie-Instituts (LOINC 60568-3), der die Einzelbefunde der Immunhistochemie und In Situ Hybridization einer Probe bündelt."
 * insert PR_Header
 
 * code MS

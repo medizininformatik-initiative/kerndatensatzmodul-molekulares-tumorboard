@@ -105,11 +105,11 @@
 [mii-ns-mtb-nct]: NamingSystem-mii-ns-mtb-nct.html
 [mii-ns-studie-drks]: NamingSystem-mii-ns-studie-drks.html
 [mii-ns-studie-eudract]: NamingSystem-mii-ns-studie-eudract.html
-[MII_PR_MTB_BIOMARKER_HER2_STATUS]: StructureDefinition-mii-pr-mtb-biomarker-her2-status.html
 [MII_PR_MTB_Antrag_Kostenuebernahme]: StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.html
 [MII_PR_MTB_Antwort_Kostenuebernahme]: StructureDefinition-mii-pr-mtb-antwort-kostenuebernahme.html
 [MII_PR_MTB_Behandlungsepisode]: StructureDefinition-mii-pr-mtb-behandlungsepisode.html
 [mii-exa-mtb-behandlungsepisode-1]: ClinicalImpression-mii-exa-mtb-behandlungsepisode-1.html
+[MII_PR_MTB_BIOMARKER_HER2_STATUS]: StructureDefinition-mii-pr-mtb-biomarker-her2-status.html
 [MII_PR_MTB_Biopsie_Auftrag]: StructureDefinition-mii-pr-mtb-biopsie-auftrag.html
 [MII_PR_MTB_BRCAness]: StructureDefinition-mii-pr-mtb-brcaness.html
 [MII_PR_MTB_Follow_Up_ClinicalImpression]: StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.html
@@ -126,8 +126,8 @@
 [MII_PR_MTB_Humangenetische_Beratung_Auftrag]: StructureDefinition-mii-pr-mtb-humangenetische-beratung-auftrag.html
 [MII_PR_MTB_Immunohistochemistry]: StructureDefinition-mii-pr-mtb-immunohistochemistry.html
 [MII_PR_MTB_IMMUNOHISTOCHEMISTRY_HER2]: StructureDefinition-mii-pr-mtb-immunohistochemistry-her2.html
-[MII_PR_MTB_Immunohistochemistry_MSI]: StructureDefinition-mii-pr-mtb-msi.html
 [MII_PR_MTB_Immunohistochemistry_MMR]: StructureDefinition-mii-pr-mtb-immunohistochemistry-mmr.html
+[MII_PR_MTB_Immunohistochemistry_MSI]: StructureDefinition-mii-pr-mtb-msi.html
 [MII_PR_MTB_Immunohistochemistry_PDL1]: StructureDefinition-mii-pr-mtb-immunohistochemistry-pdl1.html
 [MII_PR_MTB_Immunohistochemistry_Phosphorylation]: StructureDefinition-mii-pr-mtb-immunohistochemistry-phosphorylation.html
 [MII_PR_MTB_Biomarker_InSituHybridization]: StructureDefinition-mii-pr-mtb-insituhybridization.html

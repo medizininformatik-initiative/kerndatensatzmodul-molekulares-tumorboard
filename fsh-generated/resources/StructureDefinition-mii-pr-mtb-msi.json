@@ -115,7 +115,7 @@
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-msi",
   "version": "2027.0.0-ballot.1",
   "name": "MII_PR_MTB_Immunohistochemistry_MSI",
-  "title": "MII PR MTB Immunohistochemistry Microsatellite Instability",
+  "title": "MII PR MTB Immunohistochemistry MSI",
   "status": "active",
   "publisher": "Medizininformatik Initiative",
   "contact": [
@@ -128,7 +128,7 @@
       ]
     }
   ],
-  "description": "Immunhistorchemistry report",
+  "description": "Mikrosatelliteninstabilität (MSI), immunhistochemisch bestimmt (LOINC 62862-8). Für die molekulargenetisch (NGS/PCR) bestimmte MSI siehe Mikrosatelliteninstabilität.",
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

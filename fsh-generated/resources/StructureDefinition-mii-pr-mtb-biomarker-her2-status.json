@@ -115,7 +115,7 @@
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biomarker-her2-status",
   "version": "2027.0.0-ballot.1",
   "name": "MII_PR_MTB_BIOMARKER_HER2_STATUS",
-  "title": "MII PR Biomarker Her2 Status",
+  "title": "MII PR MTB Biomarker HER2 Status",
   "status": "active",
   "publisher": "Medizininformatik Initiative",
   "contact": [
@@ -128,7 +128,7 @@
       ]
     }
   ],
-  "description": "...",
+  "description": "Zusammenfassender HER2-Status (positiv, schwach positiv, negativ; LOINC 48676-1), abgeleitet aus Immunhistochemie und In Situ Hybridization.",
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,
