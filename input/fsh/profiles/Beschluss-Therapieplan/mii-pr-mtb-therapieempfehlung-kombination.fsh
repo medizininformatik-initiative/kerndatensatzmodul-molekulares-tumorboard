@@ -2,7 +2,7 @@ Profile: MII_PR_MTB_Therapieempfehlung_Kombination
 Parent: MII_PR_Onko_Therapieempfehlung_Kombinationstherapie
 Id: mii-pr-mtb-therapieempfehlung-kombination
 Title: "MII PR MTB Therapieempfehlung Kombinationstherapie"
-Description: "Therapieempfehlung für eine medikamentöse Kombinationstherapie"
+Description: "Empfehlung des Molekularen Tumorboards für eine medikamentöse Kombinationstherapie. Basiert auf dem Profil MII PR Onkologie Therapieempfehlung Kombinationstherapie des Onkologie-Moduls."
 * insert PR_Header
 
 * identifier MS

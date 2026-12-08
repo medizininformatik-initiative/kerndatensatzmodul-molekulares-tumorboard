@@ -128,7 +128,7 @@
       ]
     }
   ],
-  "description": "Immunhistochemie HER2 (ERBB2): Score 0, 1+, 2+, 3+ oder nicht bestimmbar (LOINC 18474-7). Für die HER2-Amplifikation per FISH siehe In Situ Hybridization HER2, für den zusammenfassenden HER2-Status siehe Biomarker HER2 Status.",
+  "description": "Immunhistochemie HER2 (ERBB2): Score 0, 1+, 2+, 3+ oder nicht bestimmbar (LOINC 18474-7). Für die HER2-Amplifikation per FISH siehe In Situ Hybridization HER2, für den zusammenfassenden HER2-Status siehe Biomarker HER2 Status. Das Onkologie-Modul hat kein eigenes HER2-IHC-Profil, führt den IHC-Score aber als Komponente seines Her2neu-Status (Mamma).",
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

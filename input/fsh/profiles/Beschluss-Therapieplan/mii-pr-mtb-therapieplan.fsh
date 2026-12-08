@@ -2,7 +2,7 @@ Profile: MII_PR_MTB_Therapieplan
 Parent: MII_PR_Onko_Tumorkonferenz
 Id: mii-pr-mtb-therapieplan
 Title: "MII PR MTB Therapieplan"
-Description: "Therapieplan gemäß Beschluss des Molekularen Tumorboards"
+Description: "Therapieplan gemäß Beschluss des Molekularen Tumorboards; bündelt Therapie- und Studienempfehlungen sowie Aufträge (Rebiopsie, Histologie-Reevaluation, humangenetische Beratung). Basiert auf dem Profil MII PR Onkologie Tumorkonferenz des Onkologie-Moduls."
 * insert PR_Header
 
 * status ^short = "draft | active | on-hold | revoked | completed | entered-in-error | unknown"

@@ -2,7 +2,7 @@ Profile: MII_PR_MTB_Therapieempfehlung
 Parent: MII_PR_Onko_Therapieempfehlung_Medikation
 Id: mii-pr-mtb-therapieempfehlung
 Title: "MII PR MTB Therapieempfehlung Systemische Therapie"
-Description: "Therapieempfehlung für eine medikamentöse Systemische Therapie"
+Description: "Empfehlung des Molekularen Tumorboards für eine medikamentöse systemische Therapie, mit Priorität, Evidenzgrad und Bezug auf die zugrunde liegenden Varianten. Basiert auf dem Profil MII PR Onkologie Therapieempfehlung Medikation des Onkologie-Moduls."
 * insert PR_Header
 
 // TODO Constrain status to draft?

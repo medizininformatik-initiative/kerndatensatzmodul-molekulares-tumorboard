@@ -1145,7 +1145,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-behandlungsepisode"
         },
         "name": "MII PR MTB Behandlungsepisode",
-        "description": "Aktueller Krankheitszustand und bisherige Behandlungsmaßnahmen",
+        "description": "Behandlungsepisode zum Molekularen Tumorboard: aktueller Krankheitszustand und bisherige Behandlung. Verweist auf Profile des Onkologie-Moduls (ECOG-Leistungszustand; Operation und Strahlentherapie als Vortherapien) sowie auf MTB-Profile: Diagnose Primärtumor und Systemische Vortherapie (beide basieren auf dem Onkologie-Modul), Molekularpathologie-Befund, NGS-Bericht und Therapieplan.",
         "exampleBoolean": false
       },
       {
@@ -1161,7 +1161,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-biomarker-her2-status"
         },
         "name": "MII PR MTB Biomarker HER2 Status",
-        "description": "Zusammenfassender HER2-Status (positiv, schwach positiv, negativ; LOINC 48676-1), abgeleitet aus Immunhistochemie und In Situ Hybridization.",
+        "description": "Zusammenfassender HER2-Status (positiv, schwach positiv, negativ; LOINC 48676-1), abgeleitet aus Immunhistochemie und In Situ Hybridization. Gleicher Code wie MII PR Onkologie Her2neu Status des Onkologie-Moduls (Mamma), der IHC-Score und ISH-Ergebnis als Komponenten enthält; dieses Profil ist entitätsübergreifend und führt IHC und ISH als eigene Befunde (Immunohistochemistry HER2, In Situ Hybridization HER2).",
         "exampleBoolean": false
       },
       {
@@ -1209,7 +1209,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-diagnose-primaertumor"
         },
         "name": "MII PR MTB Diagnose Primärtumor",
-        "description": "Diagnose zum Primärtumor",
+        "description": "Diagnose des Primärtumors zum Zeitpunkt der Anmeldung zum Molekularen Tumorboard. Basiert auf dem Profil MII PR Onkologie Diagnose Primärtumor des Onkologie-Moduls; die MTB-Befunde (Varianten, Biomarker, Implikationen) verweisen über focus darauf.",
         "exampleBoolean": false
       },
       {
@@ -1289,7 +1289,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-immunohistochemistry-her2"
         },
         "name": "MII PR MTB Immunohistochemistry HER2",
-        "description": "Immunhistochemie HER2 (ERBB2): Score 0, 1+, 2+, 3+ oder nicht bestimmbar (LOINC 18474-7). Für die HER2-Amplifikation per FISH siehe In Situ Hybridization HER2, für den zusammenfassenden HER2-Status siehe Biomarker HER2 Status.",
+        "description": "Immunhistochemie HER2 (ERBB2): Score 0, 1+, 2+, 3+ oder nicht bestimmbar (LOINC 18474-7). Für die HER2-Amplifikation per FISH siehe In Situ Hybridization HER2, für den zusammenfassenden HER2-Status siehe Biomarker HER2 Status. Das Onkologie-Modul hat kein eigenes HER2-IHC-Profil, führt den IHC-Score aber als Komponente seines Her2neu-Status (Mamma).",
         "exampleBoolean": false
       },
       {
@@ -1409,7 +1409,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-response-befund"
         },
         "name": "MII PR MTB Response Befund",
-        "description": "Response Beurteilung nach DNPM",
+        "description": "Response-Beurteilung einer MTB-Therapie im Follow-up (nach DNPM), mit Beurteilungsmethode. Basiert auf dem Profil MII PR Onkologie Verlauf des Onkologie-Moduls.",
         "exampleBoolean": false
       },
       {
@@ -1449,7 +1449,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-systemische-therapie"
         },
         "name": "MII PR MTB Systemische Therapie",
-        "description": "Systemische Therapie im Follow-Up nach Abschluss des MTB",
+        "description": "Systemische Therapie, die nach dem Beschluss des Molekularen Tumorboards tatsächlich durchgeführt wurde (Follow-up); verweist auf Therapieplan und Therapieempfehlung. Basiert auf dem Profil MII PR Onkologie Systemische Therapie des Onkologie-Moduls.",
         "exampleBoolean": false
       },
       {
@@ -1457,7 +1457,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-systemische-vortherapie"
         },
         "name": "MII PR MTB Systemische Vortherapie",
-        "description": "Systemische Vortherapie zum Molekularen Tumorboard",
+        "description": "Systemische Vortherapie vor der Vorstellung im Molekularen Tumorboard, ergänzt um Therapielinie und Zulassungsstatus. Basiert auf dem Profil MII PR Onkologie Systemische Therapie des Onkologie-Moduls.",
         "exampleBoolean": false
       },
       {
@@ -1465,7 +1465,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"
         },
         "name": "MII PR MTB Systemtherapie Medication Statement",
-        "description": "Medication Statement zur MTB-Systemtherapie mit Wirkstoff und Dosis",
+        "description": "Einzelne Medikamentengabe einer MTB-Systemtherapie mit Wirkstoff und Dosis. Basiert auf dem Profil MII PR Onkologie Systemische Therapie Medikation des Onkologie-Moduls.",
         "exampleBoolean": false
       },
       {
@@ -1481,7 +1481,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination"
         },
         "name": "MII PR MTB Therapieempfehlung Kombinationstherapie",
-        "description": "Therapieempfehlung für eine medikamentöse Kombinationstherapie",
+        "description": "Empfehlung des Molekularen Tumorboards für eine medikamentöse Kombinationstherapie. Basiert auf dem Profil MII PR Onkologie Therapieempfehlung Kombinationstherapie des Onkologie-Moduls.",
         "exampleBoolean": false
       },
       {
@@ -1489,7 +1489,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-therapieempfehlung"
         },
         "name": "MII PR MTB Therapieempfehlung Systemische Therapie",
-        "description": "Therapieempfehlung für eine medikamentöse Systemische Therapie",
+        "description": "Empfehlung des Molekularen Tumorboards für eine medikamentöse systemische Therapie, mit Priorität, Evidenzgrad und Bezug auf die zugrunde liegenden Varianten. Basiert auf dem Profil MII PR Onkologie Therapieempfehlung Medikation des Onkologie-Moduls.",
         "exampleBoolean": false
       },
       {
@@ -1497,7 +1497,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-therapieplan"
         },
         "name": "MII PR MTB Therapieplan",
-        "description": "Therapieplan gemäß Beschluss des Molekularen Tumorboards",
+        "description": "Therapieplan gemäß Beschluss des Molekularen Tumorboards; bündelt Therapie- und Studienempfehlungen sowie Aufträge (Rebiopsie, Histologie-Reevaluation, humangenetische Beratung). Basiert auf dem Profil MII PR Onkologie Tumorkonferenz des Onkologie-Moduls.",
         "exampleBoolean": false
       },
       {

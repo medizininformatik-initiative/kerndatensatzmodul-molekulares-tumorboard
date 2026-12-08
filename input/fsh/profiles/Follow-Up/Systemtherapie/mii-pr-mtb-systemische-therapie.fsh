@@ -2,7 +2,7 @@ Profile: MII_PR_MTB_Systemische_Therapie
 Parent: MII_PR_Onko_Systemische_Therapie
 Id: mii-pr-mtb-systemische-therapie
 Title: "MII PR MTB Systemische Therapie"
-Description: "Systemische Therapie im Follow-Up nach Abschluss des MTB"
+Description: "Systemische Therapie, die nach dem Beschluss des Molekularen Tumorboards tatsächlich durchgeführt wurde (Follow-up); verweist auf Therapieplan und Therapieempfehlung. Basiert auf dem Profil MII PR Onkologie Systemische Therapie des Onkologie-Moduls."
 * insert PR_Header
 
 * status MS

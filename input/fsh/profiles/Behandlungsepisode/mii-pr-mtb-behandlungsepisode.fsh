@@ -2,7 +2,7 @@ Profile: MII_PR_MTB_Behandlungsepisode
 Parent: ClinicalImpression
 Id: mii-pr-mtb-behandlungsepisode
 Title: "MII PR MTB Behandlungsepisode"
-Description: "Aktueller Krankheitszustand und bisherige Behandlungsmaßnahmen"
+Description: "Behandlungsepisode zum Molekularen Tumorboard: aktueller Krankheitszustand und bisherige Behandlung. Verweist auf Profile des Onkologie-Moduls (ECOG-Leistungszustand; Operation und Strahlentherapie als Vortherapien) sowie auf MTB-Profile: Diagnose Primärtumor und Systemische Vortherapie (beide basieren auf dem Onkologie-Modul), Molekularpathologie-Befund, NGS-Bericht und Therapieplan."
 * insert PR_Header
 
 * subject only Reference(MII_PR_Person_Patient or MII_PR_Person_PatientPseudonymisiert)

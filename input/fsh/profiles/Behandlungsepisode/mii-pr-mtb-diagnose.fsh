@@ -2,7 +2,7 @@ Profile: MII_PR_MTB_Diagnose_Primaertumor
 Parent: MII_PR_Onko_Diagnose_Primaertumor
 Id: mii-pr-mtb-diagnose-primaertumor
 Title: "MII PR MTB Diagnose Primärtumor"
-Description: "Diagnose zum Primärtumor"
+Description: "Diagnose des Primärtumors zum Zeitpunkt der Anmeldung zum Molekularen Tumorboard. Basiert auf dem Profil MII PR Onkologie Diagnose Primärtumor des Onkologie-Moduls; die MTB-Befunde (Varianten, Biomarker, Implikationen) verweisen über focus darauf."
 * insert PR_Header
 
 * stage 0..* MS

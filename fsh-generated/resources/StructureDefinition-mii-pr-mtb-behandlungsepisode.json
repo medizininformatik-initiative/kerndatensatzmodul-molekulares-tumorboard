@@ -17,7 +17,7 @@
       ]
     }
   ],
-  "description": "Aktueller Krankheitszustand und bisherige Behandlungsmaßnahmen",
+  "description": "Behandlungsepisode zum Molekularen Tumorboard: aktueller Krankheitszustand und bisherige Behandlung. Verweist auf Profile des Onkologie-Moduls (ECOG-Leistungszustand; Operation und Strahlentherapie als Vortherapien) sowie auf MTB-Profile: Diagnose Primärtumor und Systemische Vortherapie (beide basieren auf dem Onkologie-Modul), Molekularpathologie-Befund, NGS-Bericht und Therapieplan.",
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,
