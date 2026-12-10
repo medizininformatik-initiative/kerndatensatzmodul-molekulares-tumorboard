@@ -2,7 +2,7 @@ Profile: MII_PR_MTB_HRD_Score
 Parent: MII_PR_MTB_Molekularer_Biomarker
 Id: mii-pr-mtb-hrd-score
 Title: "MII PR MTB HRD Score"
-Description: "Der HRD-Score, welcher den Grad der homologen Rekombinationsdefizienz bei Zellen beschreibt."
+Description: "Der HRD-Score, welcher den Grad der homologen Rekombinationsdefizienz bei Zellen beschreibt. Code ist LOINC 107286-7 (seit 2025.0.0, aus Rückwärtskompatibilität Pflicht). Die Interpretation erlaubt hoch, intermediär und niedrig."
 * insert PR_Header
 
 * identifier MS
@@ -11,6 +11,7 @@ Description: "Der HRD-Score, welcher den Grad der homologen Rekombinationsdefizi
 
 * category MS
 * code = $LNC#107286-7
+* code ^comment = "LOINC 107286-7 ist seit Version 2025.0.0 der Code dieses Profils und bleibt aus Rückwärtskompatibilität Pflicht. Weitere Codings (z. B. NCIt) sind zulässig."
 * subject 1..1 MS
 * subject only Reference(Patient or Group)
 * encounter MS
@@ -25,7 +26,7 @@ Description: "Der HRD-Score, welcher den Grad der homologen Rekombinationsdefizi
 * insert Translation(valueInteger ^short, en, HRD Score)
 * insert Translation(valueInteger ^definition, en, HRD Score as sum of LOH - TAI and LST values)
 * interpretation MS
-* interpretation from $hl7-v3-observation-high-low-codes
+* interpretation from $mii-vs-mtb-hrd-interpretation (extensible)
 
 * component ^slicing.discriminator.type = #value
 * component ^slicing.discriminator.path = "code"

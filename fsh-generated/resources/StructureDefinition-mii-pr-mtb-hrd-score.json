@@ -128,7 +128,7 @@
       ]
     }
   ],
-  "description": "Der HRD-Score, welcher den Grad der homologen Rekombinationsdefizienz bei Zellen beschreibt.",
+  "description": "Der HRD-Score, welcher den Grad der homologen Rekombinationsdefizienz bei Zellen beschreibt. Code ist LOINC 107286-7 (seit 2025.0.0, aus Rückwärtskompatibilität Pflicht). Die Interpretation erlaubt hoch, intermediär und niedrig.",
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,
@@ -145,6 +145,7 @@
       {
         "id": "Observation.code",
         "path": "Observation.code",
+        "comment": "LOINC 107286-7 ist seit Version 2025.0.0 der Code dieses Profils und bleibt aus Rückwärtskompatibilität Pflicht. Weitere Codings (z. B. NCIt) sind zulässig.",
         "patternCodeableConcept": {
           "coding": [
             {
@@ -236,8 +237,8 @@
         "path": "Observation.interpretation",
         "mustSupport": true,
         "binding": {
-          "strength": "required",
-          "valueSet": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-interpretation-high-low"
+          "strength": "extensible",
+          "valueSet": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-hrd-interpretation"
         }
       },
       {

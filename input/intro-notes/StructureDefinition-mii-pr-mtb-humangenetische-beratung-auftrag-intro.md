@@ -17,55 +17,7 @@ The status of an order for human genetic counseling refers to its implementation
 |`active`|Being implemented|
 |`completed`|Completed or discontinued (patient deceased)|
 
-*Note: The status should be semantically aligned with that of the decided Therapieplan (therapy plan) (see [Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.html)).*
-
-### Content
-
-Mapping dataset to FHIR
-
-**Search parameters**
-
-The following search parameters are relevant for this module, including in combination:
-
-1. The search parameter "_id" MUST be supported:
-
-    Examples:
-
-    ```GET [base]/ServiceRequest?_id=12345```
-
-    Usage notes: Further information on searching for "_id" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-
-2. The search parameter "_profile" MUST be supported:
-
-    Examples:
-
-    ```GET [base]/ServiceRequest?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-humangenetische-beratung-auftrag```
-
-    Usage notes: Further information on searching for "_profile" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-
-4. The search parameter "code" MUST be supported:
-
-    Examples:
-
-    ```GET [base]/ServiceRequest?code=http://snomed.info/sct|788339009```
-
-    Usage notes: Further information on searching for "code" can be found in the [FHIR base specification - section "Reference Search"](http://hl7.org/fhir/R4/search.html#token)
-
-4. The search parameter "reason-code" MUST be supported:
-
-    Examples:
-
-    ```GET [base]/ServiceRequest?reason-code=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-auftrag-begruendung|other```
-
-    Usage notes: Further information on searching for "reason-code" can be found in the [FHIR base specification - section "Reference Search"](http://hl7.org/fhir/R4/search.html#token)
-
-5. The search parameter "specimen" MUST be supported:
-
-    Examples:
-
-    ```GET [base]/ServiceRequest?specimen=Specimen/example```
-
-    Usage notes: Further information on searching for "specimen" can be found in the [FHIR base specification - section "Reference Search"](http://hl7.org/fhir/R4/search.html#reference)
+*Note: The status should be semantically aligned with that of the decided therapy plan (see [Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.html)).*
 
 **Examples**
 
