@@ -32,4 +32,9 @@ concurrency:
 jobs:
   build:
     uses: medizininformatik-initiative/mii-kds-module-template/.github/workflows/ci_build.yml@0fe43b730ff59ab6fea9c87ffb708f5c64a2dfa0 # v0.15.0
+    with:
+      # full-ig.zip is about 120 MB for this module; GitHub rejects files over
+      # 100 MB, so the preview push to gh-pages fails with it. Remove once the
+      # template drops heavy files itself (mii-kds-module-template#92).
+      post-build-command: rm -f output/full-ig.zip
     secrets: inherit
