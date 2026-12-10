@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<EvidenceVariable xmlns="http://hl7.org/fhir">
+  <id value="mii-exa-mtb-study-cldn6-evidence-variable-0"/>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: EvidenceVariable mii-exa-mtb-study-cldn6-evidence-variable-0</b></p><a name="mii-exa-mtb-study-cldn6-evidence-variable-0"> </a><a name="hcmii-exa-mtb-study-cldn6-evidence-variable-0"> </a><p><b>url</b>: <a href="EvidenceVariable-mii-exa-mtb-study-cldn6-evidence-variable-0.html">EvidenceVariable: extension = ; url = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/EvidenceVariable/mii-exa-mtb-study-cldn6-evidence-variable-0; version = 2027.0.0-ballot.1; status = active; date = 2026-12-10 19:08:35+0000; publisher = Medizininformatik-Initiative; contact = Medizininformatik-Initiative (https://www.medizininformatik-initiative.de)</a></p><p><b>version</b>: 2027.0.0-ballot.1</p><p><b>status</b>: Active</p><p><b>date</b>: 2026-12-10 19:08:35+0000</p><p><b>publisher</b>: Medizininformatik-Initiative</p><p><b>contact</b>: Medizininformatik-Initiative: <a href="https://www.medizininformatik-initiative.de">https://www.medizininformatik-initiative.de</a></p><h3>UseContexts</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Code</b></td><td><b>Value[x]</b></td></tr><tr><td style="display: none">*</td><td><a href="http://snomed.info/id/362956003">SNOMED CT: 362956003</a> (Procedure/intervention (navigational concept))</td><td><span title="Codes:{http://snomed.info/sct 12893009}">Biological</span></td></tr></table><h3>Characteristics</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Definition[x]</b></td></tr><tr><td style="display: none">*</td><td><a href="Group-mii-exa-mtb-study-cldn6-eligibility-criteria.html">Unnamed Group (Person, definitional, 145 members)</a></td></tr></table></div>
+  </text>
+  <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/EvidenceVariable/mii-exa-mtb-study-cldn6-evidence-variable-0"/>
+  <version value="2027.0.0-ballot.1"/>
+  <status value="active"/>
+  <date value="2026-12-10T19:08:35+00:00"/>
+  <publisher value="Medizininformatik-Initiative"/>
+  <contact>
+    <name value="Medizininformatik-Initiative"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.medizininformatik-initiative.de"/>
+    </telecom>
+  </contact>
+  <useContext>
+    <code>
+      <system value="http://snomed.info/sct"/>
+      <code value="362956003"/>
+      <display value="Procedure/intervention (navigational concept)"/>
+    </code>
+    <valueCodeableConcept>
+      <coding>
+        <system value="http://snomed.info/sct"/>
+        <code value="12893009"/>
+        <display value="Biological"/>
+      </coding>
+    </valueCodeableConcept>
+  </useContext>
+  <characteristic>
+    <definitionReference>
+      <reference value="Group/mii-exa-mtb-study-cldn6-eligibility-criteria"/>
+    </definitionReference>
+  </characteristic>
+</EvidenceVariable>

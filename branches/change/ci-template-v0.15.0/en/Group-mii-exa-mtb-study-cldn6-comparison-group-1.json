@@ -1,0 +1,21 @@
+{
+  "resourceType" : "Group",
+  "id" : "mii-exa-mtb-study-cldn6-comparison-group-1",
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: Group mii-exa-mtb-study-cldn6-comparison-group-1</b></p><a name=\"mii-exa-mtb-study-cldn6-comparison-group-1\"> </a><a name=\"hcmii-exa-mtb-study-cldn6-comparison-group-1\"> </a><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Unnamed Group (Person, definitional)</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"The kind of things that are members of the group\">Type:</td><td colspan=\"3\">Person</td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Whether the members are listed (enumerated), or the group is a definition of what could be a member (definitional)\">Membership:</td><td colspan=\"3\">definitional</td></tr></table><p><b>Characteristics</b></p><table class=\"grid\"><tr><th>Characteristic</th><th>Value</th></tr><tr><td><span title=\"Codes:\">Exposed to</span></td><td><a href=\"EvidenceVariable-mii-exa-mtb-study-cldn6-evidence-variable-1.html\">Biological: CLDN6 uRNA-LPX/CLDN6 modRNA-LPX</a></td></tr></table></div>"
+  },
+  "type" : "person",
+  "actual" : false,
+  "characteristic" : [{
+    "code" : {
+      "text" : "Exposed to"
+    },
+    "valueReference" : {
+      "reference" : "EvidenceVariable/mii-exa-mtb-study-cldn6-evidence-variable-1",
+      "display" : "Biological: CLDN6 uRNA-LPX/CLDN6 modRNA-LPX"
+    },
+    "exclude" : false
+  }]
+}

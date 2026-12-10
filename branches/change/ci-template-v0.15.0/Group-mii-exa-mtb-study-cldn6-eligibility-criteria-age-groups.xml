@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Group xmlns="http://hl7.org/fhir">
+  <id value="mii-exa-mtb-study-cldn6-eligibility-criteria-age-groups"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Group mii-exa-mtb-study-cldn6-eligibility-criteria-age-groups</b></p><a name="mii-exa-mtb-study-cldn6-eligibility-criteria-age-groups"> </a><a name="hcmii-exa-mtb-study-cldn6-eligibility-criteria-age-groups"> </a><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Unnamed Group (Person, definitional)</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="The kind of things that are members of the group">Type:</td><td colspan="3">Person</td></tr><tr><td style="background-color: #f3f5da" title="Whether the members are listed (enumerated), or the group is a definition of what could be a member (definitional)">Membership:</td><td colspan="3">definitional</td></tr></table><p><b>Characteristics</b></p><table class="grid"><tr><th>Characteristic</th><th>Value</th></tr><tr><td><span title="Codes:">Age Group (Adult)</span></td><td><span title="Codes:{http://snomed.info/sct 41847000}">Adulthood (qualifier value)</span></td></tr><tr><td><span title="Codes:">Age Group (Older Adult)</span></td><td><span title="Codes:{http://snomed.info/sct 271872005}">Old age (qualifier value)</span></td></tr></table></div><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Group mii-exa-mtb-study-cldn6-eligibility-criteria-age-groups</b></p><a name="de-mii-exa-mtb-study-cldn6-eligibility-criteria-age-groups"> </a><a name="de-hcmii-exa-mtb-study-cldn6-eligibility-criteria-age-groups"> </a><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Unnamed Group (Person, definitional)</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="The kind of things that are members of the group">Type:</td><td colspan="3">Person</td></tr><tr><td style="background-color: #f3f5da" title="Whether the members are listed (enumerated), or the group is a definition of what could be a member (definitional)">Membership:</td><td colspan="3">definitional</td></tr></table><p><b>Characteristics</b></p><table class="grid"><tr><th>Characteristic</th><th>Value</th></tr><tr><td><span title="Codes:">Age Group (Adult)</span></td><td><span title="Codes:{http://snomed.info/sct 41847000}">Adulthood (qualifier value)</span></td></tr><tr><td><span title="Codes:">Age Group (Older Adult)</span></td><td><span title="Codes:{http://snomed.info/sct 271872005}">Old age (qualifier value)</span></td></tr></table></div></div>
+  </text>
+  <type value="person"/>
+  <actual value="false"/>
+  <characteristic>
+    <code>
+      <text value="Age Group (Adult)"/>
+    </code>
+    <valueCodeableConcept>
+      <coding>
+        <system value="http://snomed.info/sct"/>
+        <code value="41847000"/>
+        <display value="Adulthood (qualifier value)"/>
+      </coding>
+    </valueCodeableConcept>
+    <exclude value="false"/>
+  </characteristic>
+  <characteristic>
+    <code>
+      <text value="Age Group (Older Adult)"/>
+    </code>
+    <valueCodeableConcept>
+      <coding>
+        <system value="http://snomed.info/sct"/>
+        <code value="271872005"/>
+        <display value="Old age (qualifier value)"/>
+      </coding>
+    </valueCodeableConcept>
+    <exclude value="false"/>
+  </characteristic>
+</Group>

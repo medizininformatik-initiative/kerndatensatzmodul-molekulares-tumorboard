@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Location xmlns="http://hl7.org/fhir">
+  <id value="mii-exa-mtb-study-cldn6-location-1"/>
+  <language value="de"/>
+  <text>
+    <status value="generated"/><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Location mii-exa-mtb-study-cldn6-location-1</b></p><a name="de-mii-exa-mtb-study-cldn6-location-1"> </a><a name="de-hcmii-exa-mtb-study-cldn6-location-1"> </a><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Charité - Universitätsmedizin Berlin - Campus Benjamin Franklin</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="Physical location">Address:</td><td colspan="3">Berlin 12200 Germany </td></tr><tr><td style="background-color: #f3f5da" title="The latitude and longitude of the location (WGS84)">Position:</td><td colspan="3">52.52437, 13.41053</td></tr></table></div>
+  </text>
+  <name value="Charité - Universitätsmedizin Berlin - Campus Benjamin Franklin"/>
+  <address>
+    <city value="Berlin"/>
+    <postalCode value="12200"/>
+    <country value="Germany"/>
+  </address>
+  <position>
+    <longitude value="13.41053"/>
+    <latitude value="52.52437"/>
+  </position>
+</Location>
