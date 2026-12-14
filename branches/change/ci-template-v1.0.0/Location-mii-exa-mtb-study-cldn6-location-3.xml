@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Location xmlns="http://hl7.org/fhir">
+  <id value="mii-exa-mtb-study-cldn6-location-3"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Location mii-exa-mtb-study-cldn6-location-3</b></p><a name="mii-exa-mtb-study-cldn6-location-3"> </a><a name="hcmii-exa-mtb-study-cldn6-location-3"> </a><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Universitätsklinikum Hamburg Eppendorf - II Medizinische Klinik und Poliklinik</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="Physical location">Address:</td><td colspan="3">Hamburg 20246 Germany </td></tr><tr><td style="background-color: #f3f5da" title="The latitude and longitude of the location (WGS84)">Position:</td><td colspan="3">53.57532, 10.01534</td></tr></table></div><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Location mii-exa-mtb-study-cldn6-location-3</b></p><a name="de-mii-exa-mtb-study-cldn6-location-3"> </a><a name="de-hcmii-exa-mtb-study-cldn6-location-3"> </a><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Universitätsklinikum Hamburg Eppendorf - II Medizinische Klinik und Poliklinik</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="Physical location">Address:</td><td colspan="3">Hamburg 20246 Germany </td></tr><tr><td style="background-color: #f3f5da" title="The latitude and longitude of the location (WGS84)">Position:</td><td colspan="3">53.57532, 10.01534</td></tr></table></div></div>
+  </text>
+  <name value="Universitätsklinikum Hamburg Eppendorf - II Medizinische Klinik und Poliklinik"/>
+  <address>
+    <city value="Hamburg"/>
+    <postalCode value="20246"/>
+    <country value="Germany"/>
+  </address>
+  <position>
+    <longitude value="10.01534"/>
+    <latitude value="53.57532"/>
+  </position>
+</Location>
