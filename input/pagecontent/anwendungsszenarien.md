@@ -19,6 +19,12 @@ The <a href="#course-of-therapy">course of therapy</a> corresponds to one possib
 
 [Patient Kim Musterperson, born 1956-03-14, presented with a diagnosis of peritoneal cancer and was initially assessed surgically (atypical liver segment resection) and by imaging (CT). She then received accompanying maintenance therapy with niraparib.](https://simplifier.net/guide/mii-ig-modul-onkologie-2024-de/MIIIGModulOnkologie/AnwendungsflleInformationsmodell/BeschreibungvonSzenarienfrdieAnwendungderModule.page.md?version=current) Regular CT follow-ups and tumor-board discussions initially showed a stable course, until a local recurrence, increasing ascites and lymph-node metastases manifested. Because of the progression, platinum-based first-line chemotherapy (carboplatin plus pegylated liposomal doxorubicin) was given according to guideline recommendations. After histological confirmation of the malignant cells, a targeted therapy was discussed in the molecular tumor board — over two presentations. The first prioritized recommendation was the switch to mirvetuximab soravtansine, which was implemented after the health insurer's approval.
 
+### Course at a glance
+
+The case in five phases, each with the FHIR profiles used to record it (colours as in the [UML diagrams](uml-diagrams.html)).
+
+<a target="_blank" href="MII_MTB_Anwendungsszenario_en.svg"><img src="MII_MTB_Anwendungsszenario_en.svg" alt="Timeline of the Kim Musterperson application scenario: prior history, MTB inclusion, diagnostics, recommendations, follow-up treatment" width="100%"/></a>
+
 ### Long version
 
 [Patient Kim Musterperson, born 1956-03-14, presented with a diagnosis of peritoneal cancer. In the initial assessment an atypical liver segment resection was performed, and first imaging follow-ups by CT as well as several tumor-board sessions took place to assess the further course of treatment. Initially the patient received accompanying maintenance therapy as a monotherapy with niraparib.](https://simplifier.net/guide/mii-ig-modul-onkologie-2024-de/MIIIGModulOnkologie/AnwendungsflleInformationsmodell/BeschreibungvonSzenarienfrdieAnwendungderModule.page.md?version=current) Over several CT examinations and tumor-board discussions the disease course was initially stable, until signs of a local recurrence, increasing ascites and lymph-node metastases gradually became apparent.
