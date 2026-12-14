@@ -81,6 +81,10 @@ section, so the prose explanation and the technical diff sit side by side.</p>
 - HRD score: interpretation now allows *Intermediate* (`I`) besides High/Low, via the new ValueSet `mii-vs-mtb-hrd-interpretation`.
 - HRD score: interpretation binding is now *extensible*.
 
+**Changed**
+- **SNOMED CT pin moved to the German Edition 2026-11-15** (`http://snomed.info/sct/11000274103/version/20261115`, based on International 2026-10-01; before: International 2025-07-01) in the expansion manifest and the `$sct` alias, following the MII Terminology Version Policy for v2027.
+- **Dependencies raised to the pins of the Meta module**: `hl7.fhir.uv.crmi` 2.0.0 → 3.0.0-ballot, `hl7.terminology.r4` 7.3.0 → 7.5.0, `hl7.fhir.uv.extensions.r4` 5.3.0 → 5.4.1.
+
 
 #### Version 2027.0.0-ballot.1 (2026-09-15) — ballot
 

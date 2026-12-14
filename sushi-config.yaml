@@ -146,10 +146,10 @@ dependencies:
   hl7.fhir.uv.genomics-reporting: 3.0.0
   # Template machinery (CRMI meta.profile claims + template rulesets/pages),
   # added by the migration, recorded at Gate A:
-  hl7.fhir.uv.crmi: 2.0.0
+  hl7.fhir.uv.crmi: 3.0.0-ballot
   hl7.fhir.uv.xver-r5.r4: 0.1.0
-  hl7.terminology.r4: 7.3.0
-  hl7.fhir.uv.extensions.r4: 5.3.0
+  hl7.terminology.r4: 7.5.0
+  hl7.fhir.uv.extensions.r4: 5.4.1
 pages:
   index.md:
     title: Home
