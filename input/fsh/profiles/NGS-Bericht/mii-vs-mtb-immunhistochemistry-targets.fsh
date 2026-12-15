@@ -1,6 +1,6 @@
 ValueSet: MII_VS_MTB_Immunhistochemistry_Specific_Codes
 Id: mii-vs-mtb-immunohistochemistry-specific-codes
-Title: "MII VS MTB Immunhistochemistry Specific Codes"
+Title: "MII VS MTB Immunohistochemistry Specific Codes"
 Description: "Spezifische LOINC und SNOMED Codes für immunhistochemische Untersuchungen. Diese Codes werden für das Slice 'spezifisch' im Immunohistochemistry Profil verwendet."
 * insert VS_Header($mii-vs-mtb-immunohistochemistry-specific-codes)
 

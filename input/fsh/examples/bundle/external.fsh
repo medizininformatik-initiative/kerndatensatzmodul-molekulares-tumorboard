@@ -1,7 +1,8 @@
 Instance: PatientKimMusterperson-PrimaryDiagnosis-2
 InstanceOf: mii-pr-onko-diagnose-primaertumor
 Usage: #example
-Description: "bestätigte Primärdiagnose"
+Title: "Kim Musterperson: primary diagnosis C48.2 (peritoneum)"
+Description: "Confirmed primary diagnosis: malignant neoplasm of the peritoneum (ICD-10-GM C48.2), oncology module profile."
 * extension[Feststellungsdatum].valueDateTime = 2021-06-10
 * recordedDate = 2021-06-10
 * subject = Reference(PatientKimMusterperson)
@@ -15,6 +16,8 @@ Description: "bestätigte Primärdiagnose"
 Instance: mii-exa-onko-allgemeiner-leistungszustand-ecog
 InstanceOf: mii-pr-onko-allgemeiner-leistungszustand-ecog
 Usage: #example
+Title: "Kim Musterperson: ECOG performance status 2"
+Description: "General performance status according to ECOG (oncology module profile): ambulatory and capable of self-care, but unable to work."
 * status = #final
 * code = $SCT#423740007
 * subject = Reference(Patient/PatientKimMusterperson)

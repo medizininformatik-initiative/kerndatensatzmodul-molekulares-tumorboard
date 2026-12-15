@@ -1,7 +1,8 @@
 Instance: MII-EXA-MTB-Systemtherapie-Beispiel-1
 InstanceOf: MII_PR_MTB_Systemische_Therapie
 Usage: #example
-Title: "Beispiel fuer eine Systemtherapie"
+Title: "Example MTB systemic therapy"
+Description: "Minimal example of a systemic therapy carried out on the basis of an MTB therapy plan."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie)
 * status = #completed

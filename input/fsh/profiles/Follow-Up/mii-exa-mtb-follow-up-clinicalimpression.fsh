@@ -1,7 +1,8 @@
 Instance: MII-EXA-MTB-Follow-Up-ClinicalImpression-Beispiel-1
 InstanceOf: MII_PR_MTB_Follow_Up_ClinicalImpression
 Usage: #example
-Title: "Beispiel fuer eine Follow-Up Clinical Impression "
+Title: "Example follow-up"
+Description: "Minimal example of a follow-up ClinicalImpression of an MTB case."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression)
 * subject = Reference(Patient/mii-exa-mtb-patient)

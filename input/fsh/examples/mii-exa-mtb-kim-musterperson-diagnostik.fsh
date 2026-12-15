@@ -1,6 +1,8 @@
 Instance: PatientKimMusterperson
 InstanceOf: Patient // or MII Patient, but then I guess I have to import it? 
 Usage: #example
+Title: "Kim Musterperson: patient"
+Description: "Patient of the application scenario (ovarian carcinoma with peritoneal carcinomatosis)."
 * birthDate = 1956-03-14
 * name.family = "Musterperson"
 * name.given = "Kim"
@@ -13,7 +15,8 @@ Usage: #example
 Instance: PatientKimMusterperson-Procedure-1
 InstanceOf: MII_PR_Prozedur_Procedure
 Usage: #example
-Description: "20.04.22 CT T/A"
+Title: "Kim Musterperson: CT thorax/abdomen (2022-04-20)"
+Description: "Imaging: CT of thorax and abdomen on 2022-04-20; the findings are recorded as separate observations."
 * status = #completed
 * category.coding[sct] = $SCT#363680008 "Radiographic imaging procedure"
 * subject = Reference(PatientKimMusterperson)
@@ -26,7 +29,8 @@ Description: "20.04.22 CT T/A"
 Instance: PatientKimMusterperson-Observation-1
 InstanceOf: Observation
 Usage: #example
-Description: "kein Hinweis auf thorakale Metastasierung"
+Title: "Kim Musterperson: CT 2022-04-20, no thoracic metastases"
+Description: "Finding of the CT thorax/abdomen on 2022-04-20: no thoracic metastases. Part of: Kim Musterperson: CT thorax/abdomen (2022-04-20)."
 * partOf = Reference(PatientKimMusterperson-Procedure-1)
 * status = #final
 * code.coding = $SCT#128462008 "Metastatic malignant neoplasm (disorder)"
@@ -36,7 +40,8 @@ Description: "kein Hinweis auf thorakale Metastasierung"
 Instance: PatientKimMusterperson-Observation-2
 InstanceOf: Observation
 Usage: #example
-Description: "kein Hinweis auf Lokalrezidiv"
+Title: "Kim Musterperson: CT 2022-04-20, no local recurrence"
+Description: "Finding of the CT thorax/abdomen on 2022-04-20: no local recurrence. Part of: Kim Musterperson: CT thorax/abdomen (2022-04-20)."
 * partOf = Reference(PatientKimMusterperson-Procedure-1)
 * status = #final
 * code.coding = $SCT#255227004 "Recurrent"
@@ -46,7 +51,8 @@ Description: "kein Hinweis auf Lokalrezidiv"
 Instance: PatientKimMusterperson-Observation-3
 InstanceOf: Observation
 Usage: #example
-Description: "kein Aszites"
+Title: "Kim Musterperson: CT 2022-04-20, no ascites"
+Description: "Finding of the CT thorax/abdomen on 2022-04-20: no ascites. Part of: Kim Musterperson: CT thorax/abdomen (2022-04-20)."
 * partOf = Reference(PatientKimMusterperson-Procedure-1)
 * status = #final
 * code.coding = $SCT#389026000 "Ascites"
@@ -56,7 +62,8 @@ Description: "kein Aszites"
 Instance: PatientKimMusterperson-Observation-4
 InstanceOf: Observation
 Usage: #example
-Description: "Z.n. atypischer Lebersegmentresektion, kein eindeutiger Hinweis auf Metastasierung. Flüssigkeitskollektion angrenzend DD postoperativ"
+Title: "Kim Musterperson: CT 2022-04-20, fluid collection after atypical liver resection, probably postoperative"
+Description: "Finding of the CT thorax/abdomen on 2022-04-20: fluid collection after atypical liver resection, probably postoperative. Part of: Kim Musterperson: CT thorax/abdomen (2022-04-20)."
 * partOf = Reference(PatientKimMusterperson-Procedure-1)
 * status = #final
 * code.coding[+] = $SCT#237679004 "Status post (contextual qualifier) (qualifier value)"
@@ -74,7 +81,8 @@ Description: "Z.n. atypischer Lebersegmentresektion, kein eindeutiger Hinweis au
 Instance: PatientKimMusterperson-Procedure-2
 InstanceOf: MII_PR_Prozedur_Procedure
 Usage: #example
-Description: "15.07.22 CT T/A"
+Title: "Kim Musterperson: CT thorax/abdomen (2022-07-15)"
+Description: "Imaging: CT of thorax and abdomen on 2022-07-15; the findings are recorded as separate observations."
 * status = #completed
 * category.coding[sct] = $SCT#363680008 "Radiographic imaging procedure"
 * subject = Reference(PatientKimMusterperson)
@@ -87,7 +95,8 @@ Description: "15.07.22 CT T/A"
 Instance: PatientKimMusterperson-Observation-5
 InstanceOf: Observation
 Usage: #example
-Description: "konstante Flüssigkeitskollektion angrenzend bei Z.n. atpyischer Lebersegmentresktion, a.e. postoperativ"
+Title: "Kim Musterperson: CT 2022-07-15, constant fluid collection after liver resection, probably postoperative"
+Description: "Finding of the CT thorax/abdomen on 2022-07-15: constant fluid collection after liver resection, probably postoperative. Part of: Kim Musterperson: CT thorax/abdomen (2022-07-15)."
 * partOf = Reference(PatientKimMusterperson-Procedure-2)
 * status = #final
 * code.coding[+] = $SCT#237679004 "Status post (contextual qualifier) (qualifier value)"
@@ -101,7 +110,8 @@ Description: "konstante Flüssigkeitskollektion angrenzend bei Z.n. atpyischer L
 Instance: PatientKimMusterperson-Observation-6
 InstanceOf: Observation
 Usage: #example
-Description: "kein Aszites"
+Title: "Kim Musterperson: CT 2022-07-15, no ascites"
+Description: "Finding of the CT thorax/abdomen on 2022-07-15: no ascites. Part of: Kim Musterperson: CT thorax/abdomen (2022-07-15)."
 * partOf = Reference(PatientKimMusterperson-Procedure-2)
 * status = #final
 * code.coding = $SCT#389026000 "Ascites"
@@ -111,7 +121,8 @@ Description: "kein Aszites"
 Instance: PatientKimMusterperson-Observation-7
 InstanceOf: Observation
 Usage: #example
-Description: "kein Hinweis auf Lokalrezidiv"
+Title: "Kim Musterperson: CT 2022-07-15, no local recurrence"
+Description: "Finding of the CT thorax/abdomen on 2022-07-15: no local recurrence. Part of: Kim Musterperson: CT thorax/abdomen (2022-07-15)."
 * partOf = Reference(PatientKimMusterperson-Procedure-2)
 * status = #final
 * code.coding = $SCT#255227004 "Recurrent"
@@ -121,7 +132,8 @@ Description: "kein Hinweis auf Lokalrezidiv"
 Instance: PatientKimMusterperson-Observation-8
 InstanceOf: Observation
 Usage: #example
-Description: "im linken Oberlappen der Lunge diskrete milchglasartige Trübung DD atypisch entzündlich, klinische Korrelation empfohlen, darüber hinaus kein Hinweis auf thorakale Filiae"
+Title: "Kim Musterperson: CT 2022-07-15, discrete ground-glass opacity in the left upper lobe, no thoracic metastases"
+Description: "Finding of the CT thorax/abdomen on 2022-07-15: discrete ground-glass opacity in the left upper lobe, no thoracic metastases. Part of: Kim Musterperson: CT thorax/abdomen (2022-07-15)."
 * partOf = Reference(PatientKimMusterperson-Procedure-2)
 * status = #final
 * code.coding[+] = $SCT#112231000 "Atypical"
@@ -139,7 +151,8 @@ Description: "im linken Oberlappen der Lunge diskrete milchglasartige Trübung D
 Instance: PatientKimMusterperson-Procedure-3
 InstanceOf: MII_PR_Prozedur_Procedure
 Usage: #example
-Description: "19.10.22 CT T/A"
+Title: "Kim Musterperson: CT thorax/abdomen (2022-10-22)"
+Description: "Imaging: CT of thorax and abdomen on 2022-10-22; the findings are recorded as separate observations."
 * status = #completed
 * category.coding[sct] = $SCT#363680008 "Radiographic imaging procedure"
 * subject = Reference(PatientKimMusterperson)
@@ -152,7 +165,8 @@ Description: "19.10.22 CT T/A"
 Instance: PatientKimMusterperson-Observation-9
 InstanceOf: Observation
 Usage: #example
-Description: "regrediente Flüssigkeitskollektion am Leberrand, Z.n. atypische Lebersegmentresektion. Darüberhinaus kein Hinweis auf Leberfilialisierung."
+Title: "Kim Musterperson: CT 2022-10-22, regressive fluid collection at the liver margin"
+Description: "Finding of the CT thorax/abdomen on 2022-10-22: regressive fluid collection at the liver margin. Part of: Kim Musterperson: CT thorax/abdomen (2022-10-22)."
 * partOf = Reference(PatientKimMusterperson-Procedure-3)
 * status = #final
 * code.coding[+] = $SCT#237679004 "Status post (contextual qualifier) (qualifier value)"
@@ -166,7 +180,8 @@ Description: "regrediente Flüssigkeitskollektion am Leberrand, Z.n. atypische L
 Instance: PatientKimMusterperson-Observation-10
 InstanceOf: Observation
 Usage: #example
-Description: "regrediente Flüssigkeitskollektion am Leberrand, Z.n. atypische Lebersegmentresektion. Darüberhinaus kein Hinweis auf Leberfilialisierung."
+Title: "Kim Musterperson: CT 2022-10-22, no liver metastases"
+Description: "Finding of the CT thorax/abdomen on 2022-10-22: no liver metastases. Part of: Kim Musterperson: CT thorax/abdomen (2022-10-22)."
 * partOf = Reference(PatientKimMusterperson-Procedure-3)
 * status = #final
 * code.coding[+] = $SCT#237679004 "Status post (contextual qualifier) (qualifier value)"
@@ -180,7 +195,8 @@ Description: "regrediente Flüssigkeitskollektion am Leberrand, Z.n. atypische L
 Instance: PatientKimMusterperson-Observation-11
 InstanceOf: Observation
 Usage: #example
-Description: "kein Aszites"
+Title: "Kim Musterperson: CT 2022-10-22, no ascites"
+Description: "Finding of the CT thorax/abdomen on 2022-10-22: no ascites. Part of: Kim Musterperson: CT thorax/abdomen (2022-10-22)."
 * partOf = Reference(PatientKimMusterperson-Procedure-3)
 * status = #final
 * code.coding = $SCT#389026000 "Ascites"
@@ -190,7 +206,8 @@ Description: "kein Aszites"
 Instance: PatientKimMusterperson-Observation-12
 InstanceOf: Observation
 Usage: #example
-Description: "kein Hinweis auf Lokalrezidiv"
+Title: "Kim Musterperson: CT 2022-10-22, no local recurrence"
+Description: "Finding of the CT thorax/abdomen on 2022-10-22: no local recurrence. Part of: Kim Musterperson: CT thorax/abdomen (2022-10-22)."
 * partOf = Reference(PatientKimMusterperson-Procedure-3)
 * status = #final
 * code.coding = $SCT#255227004 "Recurrent"
@@ -200,7 +217,8 @@ Description: "kein Hinweis auf Lokalrezidiv"
 Instance: PatientKimMusterperson-Observation-13
 InstanceOf: Observation
 Usage: #example
-Description: "regrediente Milchglasinfiltrate im linken Oberlappen, somit a.e. atypisch entzündlich."
+Title: "Kim Musterperson: CT 2022-10-22, regressive ground-glass infiltrates in the left upper lobe, probably inflammatory"
+Description: "Finding of the CT thorax/abdomen on 2022-10-22: regressive ground-glass infiltrates in the left upper lobe, probably inflammatory. Part of: Kim Musterperson: CT thorax/abdomen (2022-10-22)."
 * partOf = Reference(PatientKimMusterperson-Procedure-3)
 * status = #final
 * code.coding[+] = $SCT#255227004 "Recurrent"
@@ -215,7 +233,8 @@ Description: "regrediente Milchglasinfiltrate im linken Oberlappen, somit a.e. a
 Instance: PatientKimMusterperson-Observation-14
 InstanceOf: Observation
 Usage: #example
-Description: "Leicht vermehrter mediastinaler Lymphknotenbesatz ohne Kontrastmittelaufnahme"
+Title: "Kim Musterperson: CT 2022-10-22, slightly increased mediastinal lymph nodes without contrast enhancement"
+Description: "Finding of the CT thorax/abdomen on 2022-10-22: slightly increased mediastinal lymph nodes without contrast enhancement. Part of: Kim Musterperson: CT thorax/abdomen (2022-10-22)."
 * partOf = Reference(PatientKimMusterperson-Procedure-3)
 * status = #final
 * code.coding = $SCT#245276004 "Mediastinal lymph node group"
@@ -229,7 +248,8 @@ Description: "Leicht vermehrter mediastinaler Lymphknotenbesatz ohne Kontrastmit
 Instance: PatientKimMusterperson-Observation-15
 InstanceOf: Observation
 Usage: #example
-Description: "Leicht vermehrter mediastinaler Lymphknotenbesatz ohne pathologische Vergrößerung, Verlaufskontrolle empfohlen"
+Title: "Kim Musterperson: CT 2022-10-22, mediastinal lymph nodes without pathological enlargement"
+Description: "Finding of the CT thorax/abdomen on 2022-10-22: mediastinal lymph nodes without pathological enlargement. Part of: Kim Musterperson: CT thorax/abdomen (2022-10-22)."
 * partOf = Reference(PatientKimMusterperson-Procedure-3)
 * status = #final
 * code.coding = $SCT#245276004 "Mediastinal lymph node group"
@@ -244,7 +264,8 @@ Description: "Leicht vermehrter mediastinaler Lymphknotenbesatz ohne pathologisc
 Instance: PatientKimMusterperson-Procedure-4
 InstanceOf: MII_PR_Prozedur_Procedure
 Usage: #example
-Description: "19.12.22 CT T/A"
+Title: "Kim Musterperson: CT thorax/abdomen (2022-12-19)"
+Description: "Imaging: CT of thorax and abdomen on 2022-12-19; the findings are recorded as separate observations."
 * status = #completed
 * category.coding[sct] = $SCT#363680008 "Radiographic imaging procedure"
 * subject = Reference(PatientKimMusterperson)
@@ -257,7 +278,8 @@ Description: "19.12.22 CT T/A"
 Instance: PatientKimMusterperson-Observation-16
 InstanceOf: Observation
 Usage: #example
-Description: "progredienter Aszites (ca. 700ml)"
+Title: "Kim Musterperson: CT 2022-12-19, progressive ascites (approx. 700 ml)"
+Description: "Finding of the CT thorax/abdomen on 2022-12-19: progressive ascites (approx. 700 ml). Part of: Kim Musterperson: CT thorax/abdomen (2022-12-19)."
 * partOf = Reference(PatientKimMusterperson-Procedure-4)
 * status = #final
 * code.coding = $SCT#389026000 "Ascites"
@@ -271,7 +293,8 @@ Description: "progredienter Aszites (ca. 700ml)"
 Instance: PatientKimMusterperson-Observation-17
 InstanceOf: Observation
 Usage: #example
-Description: "Peritonealblatt mit zunehmender, unregelmäßiger KM-Aufnahme"
+Title: "Kim Musterperson: CT 2022-12-19, increasing irregular contrast enhancement of the peritoneum"
+Description: "Finding of the CT thorax/abdomen on 2022-12-19: increasing irregular contrast enhancement of the peritoneum. Part of: Kim Musterperson: CT thorax/abdomen (2022-12-19)."
 * partOf = Reference(PatientKimMusterperson-Procedure-4)
 * status = #final
 * code.coding = $SCT#362700006 "Entire peritoneal serous membrane of peritoneum"
@@ -285,7 +308,8 @@ Description: "Peritonealblatt mit zunehmender, unregelmäßiger KM-Aufnahme"
 Instance: PatientKimMusterperson-Observation-18
 InstanceOf: Observation
 Usage: #example
-Description: "suspekt auf Progress der bekannten Peritonealkarzinose"
+Title: "Kim Musterperson: CT 2022-12-19, suspected progression of peritoneal carcinomatosis"
+Description: "Finding of the CT thorax/abdomen on 2022-12-19: suspected progression of peritoneal carcinomatosis. Part of: Kim Musterperson: CT thorax/abdomen (2022-12-19)."
 * partOf = Reference(PatientKimMusterperson-Procedure-4)
 * status = #final
 * code.coding = $SCT#836274002 "Carcinomatosis of peritoneum"
@@ -296,7 +320,8 @@ Description: "suspekt auf Progress der bekannten Peritonealkarzinose"
 Instance: PatientKimMusterperson-Observation-19
 InstanceOf: Observation
 Usage: #example
-Description: "V.a. Lokalrezidiv bei kontrastmittelaufnehmender Raumforderung im kleinen Becken"
+Title: "Kim Musterperson: CT 2022-12-19, suspected local recurrence in the lesser pelvis"
+Description: "Finding of the CT thorax/abdomen on 2022-12-19: suspected local recurrence in the lesser pelvis. Part of: Kim Musterperson: CT thorax/abdomen (2022-12-19)."
 * partOf = Reference(PatientKimMusterperson-Procedure-4)
 * status = #final
 * code.coding = $SCT#80266002 "True pelvis"
@@ -311,7 +336,8 @@ Description: "V.a. Lokalrezidiv bei kontrastmittelaufnehmender Raumforderung im 
 Instance: PatientKimMusterperson-Procedure-5
 InstanceOf: MII_PR_Prozedur_Procedure
 Usage: #example
-Description: "20.03.2023 CT T/A"
+Title: "Kim Musterperson: CT thorax/abdomen (2023-03-20)"
+Description: "Imaging: CT of thorax and abdomen on 2023-03-20; the findings are recorded as separate observations."
 * status = #completed
 * category.coding[sct] = $SCT#363680008 "Radiographic imaging procedure"
 * subject = Reference(PatientKimMusterperson)
@@ -324,7 +350,8 @@ Description: "20.03.2023 CT T/A"
 Instance: PatientKimMusterperson-Observation-20
 InstanceOf: Observation
 Usage: #example
-Description: "regredienter Aszites"
+Title: "Kim Musterperson: CT 2023-03-20, regressive ascites"
+Description: "Finding of the CT thorax/abdomen on 2023-03-20: regressive ascites. Part of: Kim Musterperson: CT thorax/abdomen (2023-03-20)."
 * partOf = Reference(PatientKimMusterperson-Procedure-5)
 * status = #final
 * code.coding = $SCT#389026000 "Ascites"
@@ -335,7 +362,8 @@ Description: "regredienter Aszites"
 Instance: PatientKimMusterperson-Observation-21
 InstanceOf: Observation
 Usage: #example
-Description: "rückläufige KM-Aufnahme der lokalrezidivsuspekten Raumforderung im kleinen Becken"
+Title: "Kim Musterperson: CT 2023-03-20, decreasing contrast enhancement of the suspected local recurrence"
+Description: "Finding of the CT thorax/abdomen on 2023-03-20: decreasing contrast enhancement of the suspected local recurrence. Part of: Kim Musterperson: CT thorax/abdomen (2023-03-20)."
 * partOf = Reference(PatientKimMusterperson-Procedure-5)
 * status = #final
 * code.coding = $SCT#80266002 "True pelvis"
@@ -347,7 +375,8 @@ Description: "rückläufige KM-Aufnahme der lokalrezidivsuspekten Raumforderung 
 Instance: PatientKimMusterperson-Observation-22
 InstanceOf: Observation
 Usage: #example
-Description: "noch flaue, aber insgesamt regrediente KM-Aufnhame der zahlenmäßig vermehrten LK im Mediastinum"
+Title: "Kim Musterperson: CT 2023-03-20, regressive contrast enhancement of mediastinal lymph nodes"
+Description: "Finding of the CT thorax/abdomen on 2023-03-20: regressive contrast enhancement of mediastinal lymph nodes. Part of: Kim Musterperson: CT thorax/abdomen (2023-03-20)."
 * partOf = Reference(PatientKimMusterperson-Procedure-5)
 * status = #final
 * code.coding = $SCT#274744005 "Localized enlarged lymph nodes"
@@ -359,7 +388,8 @@ Description: "noch flaue, aber insgesamt regrediente KM-Aufnhame der zahlenmäß
 Instance: PatientKimMusterperson-Observation-23
 InstanceOf: Observation
 Usage: #example
-Description: "keine neue metastasensuspekte Läsion"
+Title: "Kim Musterperson: CT 2023-03-20, no new suspicious lesion"
+Description: "Finding of the CT thorax/abdomen on 2023-03-20: no new suspicious lesion. Part of: Kim Musterperson: CT thorax/abdomen (2023-03-20)."
 * partOf = Reference(PatientKimMusterperson-Procedure-5)
 * status = #final
 * code.coding = $SCT#52988006 "Lesion"
@@ -372,7 +402,8 @@ Description: "keine neue metastasensuspekte Läsion"
 Instance: PatientKimMusterperson-Procedure-6
 InstanceOf: MII_PR_Prozedur_Procedure
 Usage: #example
-Description: "20.08.2023 CT T/A"
+Title: "Kim Musterperson: CT thorax/abdomen (2023-08-20)"
+Description: "Imaging: CT of thorax and abdomen on 2023-08-20; the findings are recorded as separate observations."
 * status = #completed
 * category.coding[sct] = $SCT#363680008 "Radiographic imaging procedure"
 * subject = Reference(PatientKimMusterperson)
@@ -385,7 +416,8 @@ Description: "20.08.2023 CT T/A"
 Instance: PatientKimMusterperson-Observation-24
 InstanceOf: Observation
 Usage: #example
-Description: "kein Aszites"
+Title: "Kim Musterperson: CT 2023-08-20, no ascites"
+Description: "Finding of the CT thorax/abdomen on 2023-08-20: no ascites. Part of: Kim Musterperson: CT thorax/abdomen (2023-08-20)."
 * partOf = Reference(PatientKimMusterperson-Procedure-6)
 * status = #final
 * code.coding = $SCT#389026000 "Ascites"
@@ -395,7 +427,8 @@ Description: "kein Aszites"
 Instance: PatientKimMusterperson-Observation-25
 InstanceOf: Observation
 Usage: #example
-Description: "fast vollständig regredientes Lokalrezidiv ohne KM-Aufnahme im kleinen Becken"
+Title: "Kim Musterperson: CT 2023-08-20, almost completely regressed local recurrence without contrast enhancement"
+Description: "Finding of the CT thorax/abdomen on 2023-08-20: almost completely regressed local recurrence without contrast enhancement. Part of: Kim Musterperson: CT thorax/abdomen (2023-08-20)."
 * partOf = Reference(PatientKimMusterperson-Procedure-6)
 * status = #final
 * code.coding = $SCT#255227004 "Recurrent"
@@ -412,7 +445,8 @@ Description: "fast vollständig regredientes Lokalrezidiv ohne KM-Aufnahme im kl
 Instance: PatientKimMusterperson-Procedure-7
 InstanceOf: MII_PR_Prozedur_Procedure
 Usage: #example
-Description: "22.10.2023 CT T/A"
+Title: "Kim Musterperson: CT thorax/abdomen (2023-10-22)"
+Description: "Imaging: CT of thorax and abdomen on 2023-10-22; the findings are recorded as separate observations."
 * status = #completed
 * category.coding[sct] = $SCT#363680008 "Radiographic imaging procedure"
 * subject = Reference(PatientKimMusterperson)
@@ -425,7 +459,8 @@ Description: "22.10.2023 CT T/A"
 Instance: PatientKimMusterperson-Observation-26
 InstanceOf: Observation
 Usage: #example
-Description: "geringer Aszites im kleinen Becken"
+Title: "Kim Musterperson: CT 2023-10-22, minor ascites in the lesser pelvis"
+Description: "Finding of the CT thorax/abdomen on 2023-10-22: minor ascites in the lesser pelvis. Part of: Kim Musterperson: CT thorax/abdomen (2023-10-22)."
 * partOf = Reference(PatientKimMusterperson-Procedure-7)
 * status = #final
 * code.coding = $SCT#80266002 "True pelvis"
@@ -437,7 +472,8 @@ Description: "geringer Aszites im kleinen Becken"
 Instance: PatientKimMusterperson-Observation-27
 InstanceOf: Observation
 Usage: #example
-Description: "vormals KM-aufnehmendes Lokalrezidiv im kleinen Becken aktuell metrisch nur noch schwer fassbar"
+Title: "Kim Musterperson: CT 2023-10-22, former local recurrence now barely measurable"
+Description: "Finding of the CT thorax/abdomen on 2023-10-22: former local recurrence now barely measurable. Part of: Kim Musterperson: CT thorax/abdomen (2023-10-22)."
 * partOf = Reference(PatientKimMusterperson-Procedure-7)
 * status = #final
 * code.coding[+] = $SCT#237679004 "Status post (contextual qualifier) (qualifier value)"
@@ -451,7 +487,8 @@ Description: "vormals KM-aufnehmendes Lokalrezidiv im kleinen Becken aktuell met
 Instance: PatientKimMusterperson-Observation-29
 InstanceOf: Observation
 Usage: #example
-Description: "formal noch vermehrte mediastinale Lymphknoten"
+Title: "Kim Musterperson: CT 2023-10-22, mediastinal lymph nodes formally still increased"
+Description: "Finding of the CT thorax/abdomen on 2023-10-22: mediastinal lymph nodes formally still increased. Part of: Kim Musterperson: CT thorax/abdomen (2023-10-22)."
 * partOf = Reference(PatientKimMusterperson-Procedure-7)
 * status = #final
 * code.coding = $SCT#245276004 "Mediastinal lymph node group"
@@ -462,7 +499,8 @@ Description: "formal noch vermehrte mediastinale Lymphknoten"
 Instance: PatientKimMusterperson-Observation-30
 InstanceOf: Observation
 Usage: #example
-Description: "nicht mehr KM-aufnehmende mediastinale Lymphknoten"
+Title: "Kim Musterperson: CT 2023-10-22, mediastinal lymph nodes without contrast enhancement"
+Description: "Finding of the CT thorax/abdomen on 2023-10-22: mediastinal lymph nodes without contrast enhancement. Part of: Kim Musterperson: CT thorax/abdomen (2023-10-22)."
 * partOf = Reference(PatientKimMusterperson-Procedure-7)
 * status = #final
 * code.coding = $SCT#245276004 "Mediastinal lymph node group"

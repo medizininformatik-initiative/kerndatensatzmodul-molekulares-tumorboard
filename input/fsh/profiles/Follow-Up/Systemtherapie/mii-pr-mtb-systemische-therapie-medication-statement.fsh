@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Systemische_Therapie_Medication_Statement
 Parent: MII_PR_Onko_Systemische_Therapie_Medikation
 Id: mii-pr-mtb-systemtherapie-medication-statement
 Title: "MII PR MTB Systemtherapie Medication Statement"
-Description: "Medication Statement zur MTB-Systemtherapie mit Wirkstoff und Dosis"
+Description: "Single administration within an MTB systemic therapy with active substance and dose. Based on the profile MII PR Onkologie Systemische Therapie Medikation of the oncology module."
+* insert Translation(^description, de-DE, Einzelne Medikamentengabe einer MTB-Systemtherapie mit Wirkstoff und Dosis. Basiert auf dem Profil MII PR Onkologie Systemische Therapie Medikation des Onkologie-Moduls.)
 * insert PR_Header
 /*
 * insert PR_Header

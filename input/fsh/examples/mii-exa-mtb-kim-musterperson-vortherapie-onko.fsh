@@ -10,7 +10,8 @@ Alias: $mii-procedure = https://www.medizininformatik-initiative.de/fhir/core/mo
 Instance: PatientKimMusterperson-SystemicTherapy-1
 InstanceOf: MII_PR_Onko_Systemische_Therapie
 Usage: #example
-Description: "."
+Title: "Kim Musterperson: neoadjuvant chemotherapy (2021-07-05 to 2021-09-05)"
+Description: "Prior systemic therapy (oncology module profile): neoadjuvant chemotherapy, curative intent."
 * subject = Reference(PatientKimMusterperson)
 * status = #completed
 * category = $SCT#18629005 // Administration of drug or medicament (procedure)
@@ -23,7 +24,8 @@ Description: "."
 Instance: PatientKimMusterperson-Procedure-4a
 InstanceOf: $mii-procedure
 Usage: #example  
-Description: "30.09.2021 OP Intervalldebulking mittels Längsschnittlaparotomie, Tumorresektion mittels Hysterektomie, bilateraler Adnexektomie, und atpyischer Lebersegmentresektion (Seg. II und V). Postoperativ: R0."
+Title: "Kim Musterperson: surgery intraperitoneal tissue resection (2021-09-30)"
+Description: "Part of the surgery: intraperitoneal tissue resection. Interval debulking on 2021-09-30 via longitudinal laparotomy: hysterectomy, bilateral adnexectomy and atypical liver resection."
 * status = #completed
 * subject = Reference(PatientKimMusterperson)
 * category = $SCT#387713003 "Surgical procedure"
@@ -36,7 +38,8 @@ Description: "30.09.2021 OP Intervalldebulking mittels Längsschnittlaparotomie,
 Instance: PatientKimMusterperson-Procedure-4b
 InstanceOf: $mii-procedure
 Usage: #example  
-Description: "30.09.2021 OP Intervalldebulking mittels Längsschnittlaparotomie, Tumorresektion mittels Hysterektomie, bilateraler Adnexektomie, und atpyischer Lebersegmentresektion (Seg. II und V). Postoperativ: R0."
+Title: "Kim Musterperson: surgery hysterectomy (2021-09-30)"
+Description: "Part of the surgery: hysterectomy. Interval debulking on 2021-09-30 via longitudinal laparotomy: hysterectomy, bilateral adnexectomy and atypical liver resection."
 * status = #completed
 * subject = Reference(PatientKimMusterperson)
 * category = $SCT#387713003 "Surgical procedure"
@@ -49,7 +52,8 @@ Description: "30.09.2021 OP Intervalldebulking mittels Längsschnittlaparotomie,
 Instance: PatientKimMusterperson-Procedure-4c
 InstanceOf: $mii-procedure
 Usage: #example  
-Description: "30.09.2021 OP Intervalldebulking mittels Längsschnittlaparotomie, Tumorresektion mittels Hysterektomie, bilateraler Adnexektomie, und atpyischer Lebersegmentresektion (Seg. II und V). Postoperativ: R0."
+Title: "Kim Musterperson: surgery salpingectomy (2021-09-30)"
+Description: "Part of the surgery: salpingectomy. Interval debulking on 2021-09-30 via longitudinal laparotomy: hysterectomy, bilateral adnexectomy and atypical liver resection."
 * status = #completed
 * subject = Reference(PatientKimMusterperson)
 * category = $SCT#387713003 "Surgical procedure"
@@ -62,7 +66,8 @@ Description: "30.09.2021 OP Intervalldebulking mittels Längsschnittlaparotomie,
 Instance: PatientKimMusterperson-Procedure-4d
 InstanceOf: $mii-procedure
 Usage: #example  
-Description: "30.09.2021 OP Intervalldebulking mittels Längsschnittlaparotomie, Tumorresektion mittels Hysterektomie, bilateraler Adnexektomie, und atpyischer Lebersegmentresektion (Seg. II und V). Postoperativ: R0."
+Title: "Kim Musterperson: surgery atypical liver resection (2021-09-30)"
+Description: "Part of the surgery: atypical liver resection. Interval debulking on 2021-09-30 via longitudinal laparotomy: hysterectomy, bilateral adnexectomy and atypical liver resection."
 * status = #completed
 * subject = Reference(PatientKimMusterperson)
 * category = $SCT#387713003 "Surgical procedure"
@@ -75,7 +80,8 @@ Description: "30.09.2021 OP Intervalldebulking mittels Längsschnittlaparotomie,
 Instance: PatientKimMusterperson-SystemicTherapy-2
 InstanceOf: MII_PR_Onko_Systemische_Therapie
 Usage: #example
-Description: "."
+Title: "Kim Musterperson: adjuvant chemotherapy (2021-11-08 to 2022-01-09)"
+Description: "Prior systemic therapy (oncology module profile): adjuvant chemotherapy, curative intent."
 * subject = Reference(PatientKimMusterperson)
 * status = #completed
 * category = $SCT#18629005 // Administration of drug or medicament (procedure)
@@ -89,7 +95,8 @@ Description: "."
 Instance: PatientKimMusterperson-SystemicTherapy-3
 InstanceOf: MII_PR_Onko_Systemische_Therapie
 Usage: #example
-Description: "."
+Title: "Kim Musterperson: adjuvant chemotherapy (from 2022-01-25)"
+Description: "Prior systemic therapy (oncology module profile): adjuvant chemotherapy from 2022-01-25, curative intent."
 * subject = Reference(PatientKimMusterperson)
 * status = #completed
 * category = $SCT#18629005 // Administration of drug or medicament (procedure)

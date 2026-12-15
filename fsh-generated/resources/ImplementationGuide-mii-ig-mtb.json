@@ -293,90 +293,6 @@
     "resource": [
       {
         "reference": {
-          "reference": "ClaimResponse/MII-EXA-MTB-Antwort-Kostenuebernahme-1"
-        },
-        "name": "01.05.2023 Krankenkassenantrag Mirvetuximab soravtansine genehmigt",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antwort-kostenuebernahme"
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-3"
-        },
-        "name": "07.08.2023 Z3 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"
-      },
-      {
-        "reference": {
-          "reference": "Claim/MII-EXA-MTB-Antrag-Kostenuebernahme-1"
-        },
-        "name": "10.03.2023 Krankenkassenantrag gestellt Mirvetuximab soravtansine",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme"
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-6"
-        },
-        "name": "12.10.2023 Z6 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-2"
-        },
-        "name": "16.07.2023 Z2 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"
-      },
-      {
-        "reference": {
-          "reference": "Observation/MII-EXA-MTB-Response-Befund-1"
-        },
-        "name": "20.08.2023 CT T/A",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund"
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-5"
-        },
-        "name": "20.09.2023 Z5 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"
-      },
-      {
-        "reference": {
-          "reference": "Observation/MII-EXA-MTB-Response-Befund-2"
-        },
-        "name": "22.10.2023 CT T/A",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund"
-      },
-      {
-        "reference": {
-          "reference": "Procedure/MII-EXA-MTB-Systemische-Therapie-1"
-        },
-        "name": "24.06.2023 - 12.10.2023 Mirvetuximab soravtansine",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie"
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-1"
-        },
-        "name": "24.06.2023 Z1 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1"
-        },
-        "name": "24.06.2023 Z1 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-4"
-        },
-        "name": "29.08.2023 Z4 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"
-      },
-      {
-        "reference": {
           "reference": "ResearchStudy/mii-exa-mtb-study-cldn6"
         },
         "name": "A Clinical Study of the Safety and Effectiveness of an Investigational Cell Therapy Given With and Without an Investigational RNA-based Vaccine in Patients With Organ Tumors",
@@ -441,76 +357,6 @@
       },
       {
         "reference": {
-          "reference": "ClaimResponse/MII-EXA-MTB-Antwort-Kostenuebernahme-Beispiel-1"
-        },
-        "name": "Beispiel fuer eine Antwort auf den Antrag auf Kostenuebernahme",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antwort-kostenuebernahme"
-      },
-      {
-        "reference": {
-          "reference": "ClinicalImpression/MII-EXA-MTB-Follow-Up-ClinicalImpression-Beispiel-1"
-        },
-        "name": "Beispiel fuer eine Follow-Up Clinical Impression ",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression"
-      },
-      {
-        "reference": {
-          "reference": "Procedure/MII-EXA-MTB-Systemtherapie-Beispiel-1"
-        },
-        "name": "Beispiel fuer eine Systemtherapie",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie"
-      },
-      {
-        "reference": {
-          "reference": "Claim/MII-EXA-MTB-Antrag-Kostenuebernahme-Beispiel-1"
-        },
-        "name": "Beispiel fuer einen Antrag auf Kostenuebernahme",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme"
-      },
-      {
-        "reference": {
-          "reference": "Procedure/MII-EXA-MTB-GenomicStudy-1"
-        },
-        "name": "Beispiel fuer einen GenomicStudy",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study"
-      },
-      {
-        "reference": {
-          "reference": "Procedure/MII-EXA-MTB-GenomicStudyAnalysis-1"
-        },
-        "name": "Beispiel fuer einen GenomicStudyAnalysis",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis"
-      },
-      {
-        "reference": {
-          "reference": "Observation/MII-EXA-MTB-Response-Befund-Beispiel-1"
-        },
-        "name": "Beispiel fuer einen Response Befund",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund"
-      },
-      {
-        "reference": {
-          "reference": "Device/MII-EXA-MTB-Device-Sequencer-1"
-        },
-        "name": "Beispiel fuer einen Sequencer",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/genomic-study-device"
-      },
-      {
-        "reference": {
-          "reference": "Device/MII-EXA-MTB-Device-LibraryPreparation-Kit-1"
-        },
-        "name": "Beispiel für ein Library Preparation Kit",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Device/MII-EXA-MTB-Device-SequencingKit-1"
-        },
-        "name": "Beispiel für ein SequencingKit",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
           "reference": "Observation/MII-EXA-MTB-HRD-Score-1"
         },
         "name": "Beispiel HRD-Score",
@@ -548,6 +394,14 @@
         "name": "Beispiel RNA-Fusion",
         "description": "Beispiel fuer eine RNA-Fusion (EML4-ALK) in Tumorzellen.",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-rna-fusion"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-mtb-who-grad-tumor-zns-1"
+        },
+        "name": "Beispiel WHO-Grad Tumor ZNS",
+        "description": "Beispiel für WHO Grad Tumor",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-who-grad-tumor-zns"
       },
       {
         "reference": {
@@ -655,22 +509,6 @@
       },
       {
         "reference": {
-          "reference": "ResearchStudy/mii-exa-mtb-study-ccne1"
-        },
-        "name": "CCNE1",
-        "description": "Studie: CCNE1 ampl. OvCA",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie"
-      },
-      {
-        "reference": {
-          "reference": "ServiceRequest/mii-exa-mtb-study-request-ccne1"
-        },
-        "name": "CCNE1",
-        "description": "Studieneinschlussempfehlung: CCNE1 ampl. OvCA",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage"
-      },
-      {
-        "reference": {
           "reference": "Observation/mii-exa-mtb-kim-musterperson-CNVariante-CCNE1"
         },
         "name": "CCNE1 Einfache Variante 2",
@@ -751,6 +589,62 @@
       },
       {
         "reference": {
+          "reference": "Claim/MII-EXA-MTB-Antrag-Kostenuebernahme-Beispiel-1"
+        },
+        "name": "Example cost coverage request",
+        "description": "Minimal example of a request to the health insurer for coverage of an MTB therapy.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme"
+      },
+      {
+        "reference": {
+          "reference": "ClaimResponse/MII-EXA-MTB-Antwort-Kostenuebernahme-Beispiel-1"
+        },
+        "name": "Example cost coverage response",
+        "description": "Minimal example of the health insurer's response to a cost coverage request.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antwort-kostenuebernahme"
+      },
+      {
+        "reference": {
+          "reference": "ClinicalImpression/MII-EXA-MTB-Follow-Up-ClinicalImpression-Beispiel-1"
+        },
+        "name": "Example follow-up",
+        "description": "Minimal example of a follow-up ClinicalImpression of an MTB case.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression"
+      },
+      {
+        "reference": {
+          "reference": "Procedure/MII-EXA-MTB-GenomicStudy-1"
+        },
+        "name": "Example GenomicStudy",
+        "description": "Minimal example of a GenomicStudy that bundles the analyses of an NGS examination.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study"
+      },
+      {
+        "reference": {
+          "reference": "Procedure/MII-EXA-MTB-GenomicStudyAnalysis-1"
+        },
+        "name": "Example GenomicStudyAnalysis",
+        "description": "Minimal example of a single analysis within a GenomicStudy.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis"
+      },
+      {
+        "reference": {
+          "reference": "Organization/MyInsurer"
+        },
+        "name": "Example health insurer",
+        "description": "Health insurance company deciding on the cost coverage request. Part of: Kim Musterperson: cost coverage request Mirvetuximab soravtansine (2023-03-10).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Organization/MyHospital"
+        },
+        "name": "Example hospital",
+        "description": "Healthcare provider submitting the cost coverage request. Part of: Kim Musterperson: cost coverage request Mirvetuximab soravtansine (2023-03-10).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
           "reference": "Observation/PatientKimMusterperson-MolecularPathologyObs-FISH-0a-Her2neu-"
         },
         "name": "Example In Situ Hybridization HER2/ERBB2",
@@ -759,10 +653,59 @@
       },
       {
         "reference": {
-          "reference": "ClinicalImpression/MII-EXA-MTB-Follow-Up-ClinicalImpression-1"
+          "reference": "Device/MII-EXA-MTB-Device-LibraryPreparation-Kit-1"
         },
-        "name": "Follow-Up Prozess zur Überprüfung der durchgeführten Therapien & Kostenübernahmen",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression"
+        "name": "Example library preparation kit",
+        "description": "Example of a library preparation kit referenced by a GenomicStudyAnalysis.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Procedure/MII-EXA-MTB-Systemtherapie-Beispiel-1"
+        },
+        "name": "Example MTB systemic therapy",
+        "description": "Minimal example of a systemic therapy carried out on the basis of an MTB therapy plan.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie"
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1"
+        },
+        "name": "Example MTB therapy MedicationStatement (Mirvetuximab soravtansine)",
+        "description": "Single administration of Mirvetuximab soravtansine as part of an MTB systemic therapy, with active substance and dose.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"
+      },
+      {
+        "reference": {
+          "reference": "Patient/mii-exa-mtb-patient"
+        },
+        "name": "Example patient (Dabrafenib/Trametinib scenario)",
+        "description": "Example patient for the therapy plan with a recommendation for a Dabrafenib/Trametinib combination therapy.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/MII-EXA-MTB-Response-Befund-Beispiel-1"
+        },
+        "name": "Example response assessment",
+        "description": "Minimal example of a response assessment of an MTB therapy.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund"
+      },
+      {
+        "reference": {
+          "reference": "Device/MII-EXA-MTB-Device-Sequencer-1"
+        },
+        "name": "Example sequencer",
+        "description": "Example of a sequencing device referenced by a GenomicStudyAnalysis.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/genomic-study-device"
+      },
+      {
+        "reference": {
+          "reference": "Device/MII-EXA-MTB-Device-SequencingKit-1"
+        },
+        "name": "Example sequencing kit",
+        "description": "Example of a sequencing kit referenced by a GenomicStudyAnalysis.",
+        "exampleBoolean": true
       },
       {
         "reference": {
@@ -787,6 +730,806 @@
         "name": "High-Grade Neuroendocrine Carcinoma of the Ovary",
         "description": "High-Grade Neuroendocrine Carcinoma of the Ovary (HGONEC) bei Kim Musterperson",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-oncotree"
+      },
+      {
+        "reference": {
+          "reference": "Procedure/PatientKimMusterperson-SystemicTherapy-2"
+        },
+        "name": "Kim Musterperson: adjuvant chemotherapy (2021-11-08 to 2022-01-09)",
+        "description": "Prior systemic therapy (oncology module profile): adjuvant chemotherapy, curative intent.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Procedure/PatientKimMusterperson-SystemicTherapy-3"
+        },
+        "name": "Kim Musterperson: adjuvant chemotherapy (from 2022-01-25)",
+        "description": "Prior systemic therapy (oncology module profile): adjuvant chemotherapy from 2022-01-25, curative intent.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Specimen/PatientKimMusterperson-AscitesSpecimen-2"
+        },
+        "name": "Kim Musterperson: ascites specimen (2023-02-01)",
+        "description": "Ascitic fluid specimen collected on 2023-02-01.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo1MedicationStatement1-1"
+        },
+        "name": "Kim Musterperson: Carboplatin cycle 1 (2023-01-04)",
+        "description": "Carboplatin AUC5 in cycle 1 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 1 (2023-01-04).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo1MedicationStatement2-1"
+        },
+        "name": "Kim Musterperson: Carboplatin cycle 2 (2023-02-01)",
+        "description": "Carboplatin AUC5 in cycle 2 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 2 (2023-02-01).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo1MedicationStatement3-1"
+        },
+        "name": "Kim Musterperson: Carboplatin cycle 3 (2023-03-01)",
+        "description": "Carboplatin AUC5 in cycle 3 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 3 (2023-03-01).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo1MedicationStatement4-1"
+        },
+        "name": "Kim Musterperson: Carboplatin cycle 4 (2023-03-29)",
+        "description": "Carboplatin AUC5 in cycle 4 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 4 (2023-03-29).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo1MedicationStatement5-1"
+        },
+        "name": "Kim Musterperson: Carboplatin cycle 5 (2023-04-26)",
+        "description": "Carboplatin AUC5 in cycle 5 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 5 (2023-04-26).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo1MedicationStatement6-1"
+        },
+        "name": "Kim Musterperson: Carboplatin cycle 6 (2023-05-24)",
+        "description": "Carboplatin AUC5 in cycle 6 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 6 (2023-05-24).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo1MedicationStatement1"
+        },
+        "name": "Kim Musterperson: Carboplatin/Doxorubicin cycle 1 (2023-01-04)",
+        "description": "Cycle 1 of the prior therapy: Carboplatin AUC5 day 1, pegylated liposomal Doxorubicin 30 mg/m2 day 1. Part of: Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo1MedicationStatement2"
+        },
+        "name": "Kim Musterperson: Carboplatin/Doxorubicin cycle 2 (2023-02-01)",
+        "description": "Cycle 2 of the prior therapy: Carboplatin AUC5 day 1, pegylated liposomal Doxorubicin 30 mg/m2 day 1. Part of: Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo1MedicationStatement3"
+        },
+        "name": "Kim Musterperson: Carboplatin/Doxorubicin cycle 3 (2023-03-01)",
+        "description": "Cycle 3 of the prior therapy: Carboplatin AUC5 day 1, pegylated liposomal Doxorubicin 30 mg/m2 day 1. Part of: Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo1MedicationStatement4"
+        },
+        "name": "Kim Musterperson: Carboplatin/Doxorubicin cycle 4 (2023-03-29)",
+        "description": "Cycle 4 of the prior therapy: Carboplatin AUC5 day 1, pegylated liposomal Doxorubicin 30 mg/m2 day 1. Part of: Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo1MedicationStatement5"
+        },
+        "name": "Kim Musterperson: Carboplatin/Doxorubicin cycle 5 (2023-04-26)",
+        "description": "Cycle 5 of the prior therapy: Carboplatin AUC5 day 1, pegylated liposomal Doxorubicin 30 mg/m2 day 1. Part of: Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo1MedicationStatement6"
+        },
+        "name": "Kim Musterperson: Carboplatin/Doxorubicin cycle 6 (2023-05-24)",
+        "description": "Cycle 6 of the prior therapy: Carboplatin AUC5 day 1, pegylated liposomal Doxorubicin 30 mg/m2 day 1. Part of: Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "ClaimResponse/MII-EXA-MTB-Antwort-Kostenuebernahme-1"
+        },
+        "name": "Kim Musterperson: cost coverage approved Mirvetuximab soravtansine (2023-05-01)",
+        "description": "Response of the health insurer: cost coverage for Mirvetuximab soravtansine approved on 2023-05-01. Part of: Kim Musterperson: cost coverage request Mirvetuximab soravtansine (2023-03-10).",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antwort-kostenuebernahme"
+      },
+      {
+        "reference": {
+          "reference": "Claim/MII-EXA-MTB-Antrag-Kostenuebernahme-1"
+        },
+        "name": "Kim Musterperson: cost coverage request Mirvetuximab soravtansine (2023-03-10)",
+        "description": "Request to the health insurer for coverage of Mirvetuximab soravtansine, submitted on 2023-03-10.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme"
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-4"
+        },
+        "name": "Kim Musterperson: CT 2022-04-20, fluid collection after atypical liver resection, probably postoperative",
+        "description": "Finding of the CT thorax/abdomen on 2022-04-20: fluid collection after atypical liver resection, probably postoperative. Part of: Kim Musterperson: CT thorax/abdomen (2022-04-20).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-3"
+        },
+        "name": "Kim Musterperson: CT 2022-04-20, no ascites",
+        "description": "Finding of the CT thorax/abdomen on 2022-04-20: no ascites. Part of: Kim Musterperson: CT thorax/abdomen (2022-04-20).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-2"
+        },
+        "name": "Kim Musterperson: CT 2022-04-20, no local recurrence",
+        "description": "Finding of the CT thorax/abdomen on 2022-04-20: no local recurrence. Part of: Kim Musterperson: CT thorax/abdomen (2022-04-20).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-1"
+        },
+        "name": "Kim Musterperson: CT 2022-04-20, no thoracic metastases",
+        "description": "Finding of the CT thorax/abdomen on 2022-04-20: no thoracic metastases. Part of: Kim Musterperson: CT thorax/abdomen (2022-04-20).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-5"
+        },
+        "name": "Kim Musterperson: CT 2022-07-15, constant fluid collection after liver resection, probably postoperative",
+        "description": "Finding of the CT thorax/abdomen on 2022-07-15: constant fluid collection after liver resection, probably postoperative. Part of: Kim Musterperson: CT thorax/abdomen (2022-07-15).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-8"
+        },
+        "name": "Kim Musterperson: CT 2022-07-15, discrete ground-glass opacity in the left upper lobe, no thoracic metastases",
+        "description": "Finding of the CT thorax/abdomen on 2022-07-15: discrete ground-glass opacity in the left upper lobe, no thoracic metastases. Part of: Kim Musterperson: CT thorax/abdomen (2022-07-15).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-6"
+        },
+        "name": "Kim Musterperson: CT 2022-07-15, no ascites",
+        "description": "Finding of the CT thorax/abdomen on 2022-07-15: no ascites. Part of: Kim Musterperson: CT thorax/abdomen (2022-07-15).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-7"
+        },
+        "name": "Kim Musterperson: CT 2022-07-15, no local recurrence",
+        "description": "Finding of the CT thorax/abdomen on 2022-07-15: no local recurrence. Part of: Kim Musterperson: CT thorax/abdomen (2022-07-15).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-15"
+        },
+        "name": "Kim Musterperson: CT 2022-10-22, mediastinal lymph nodes without pathological enlargement",
+        "description": "Finding of the CT thorax/abdomen on 2022-10-22: mediastinal lymph nodes without pathological enlargement. Part of: Kim Musterperson: CT thorax/abdomen (2022-10-22).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-11"
+        },
+        "name": "Kim Musterperson: CT 2022-10-22, no ascites",
+        "description": "Finding of the CT thorax/abdomen on 2022-10-22: no ascites. Part of: Kim Musterperson: CT thorax/abdomen (2022-10-22).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-10"
+        },
+        "name": "Kim Musterperson: CT 2022-10-22, no liver metastases",
+        "description": "Finding of the CT thorax/abdomen on 2022-10-22: no liver metastases. Part of: Kim Musterperson: CT thorax/abdomen (2022-10-22).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-12"
+        },
+        "name": "Kim Musterperson: CT 2022-10-22, no local recurrence",
+        "description": "Finding of the CT thorax/abdomen on 2022-10-22: no local recurrence. Part of: Kim Musterperson: CT thorax/abdomen (2022-10-22).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-9"
+        },
+        "name": "Kim Musterperson: CT 2022-10-22, regressive fluid collection at the liver margin",
+        "description": "Finding of the CT thorax/abdomen on 2022-10-22: regressive fluid collection at the liver margin. Part of: Kim Musterperson: CT thorax/abdomen (2022-10-22).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-13"
+        },
+        "name": "Kim Musterperson: CT 2022-10-22, regressive ground-glass infiltrates in the left upper lobe, probably inflammatory",
+        "description": "Finding of the CT thorax/abdomen on 2022-10-22: regressive ground-glass infiltrates in the left upper lobe, probably inflammatory. Part of: Kim Musterperson: CT thorax/abdomen (2022-10-22).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-14"
+        },
+        "name": "Kim Musterperson: CT 2022-10-22, slightly increased mediastinal lymph nodes without contrast enhancement",
+        "description": "Finding of the CT thorax/abdomen on 2022-10-22: slightly increased mediastinal lymph nodes without contrast enhancement. Part of: Kim Musterperson: CT thorax/abdomen (2022-10-22).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-17"
+        },
+        "name": "Kim Musterperson: CT 2022-12-19, increasing irregular contrast enhancement of the peritoneum",
+        "description": "Finding of the CT thorax/abdomen on 2022-12-19: increasing irregular contrast enhancement of the peritoneum. Part of: Kim Musterperson: CT thorax/abdomen (2022-12-19).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-16"
+        },
+        "name": "Kim Musterperson: CT 2022-12-19, progressive ascites (approx. 700 ml)",
+        "description": "Finding of the CT thorax/abdomen on 2022-12-19: progressive ascites (approx. 700 ml). Part of: Kim Musterperson: CT thorax/abdomen (2022-12-19).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-19"
+        },
+        "name": "Kim Musterperson: CT 2022-12-19, suspected local recurrence in the lesser pelvis",
+        "description": "Finding of the CT thorax/abdomen on 2022-12-19: suspected local recurrence in the lesser pelvis. Part of: Kim Musterperson: CT thorax/abdomen (2022-12-19).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-18"
+        },
+        "name": "Kim Musterperson: CT 2022-12-19, suspected progression of peritoneal carcinomatosis",
+        "description": "Finding of the CT thorax/abdomen on 2022-12-19: suspected progression of peritoneal carcinomatosis. Part of: Kim Musterperson: CT thorax/abdomen (2022-12-19).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-21"
+        },
+        "name": "Kim Musterperson: CT 2023-03-20, decreasing contrast enhancement of the suspected local recurrence",
+        "description": "Finding of the CT thorax/abdomen on 2023-03-20: decreasing contrast enhancement of the suspected local recurrence. Part of: Kim Musterperson: CT thorax/abdomen (2023-03-20).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-23"
+        },
+        "name": "Kim Musterperson: CT 2023-03-20, no new suspicious lesion",
+        "description": "Finding of the CT thorax/abdomen on 2023-03-20: no new suspicious lesion. Part of: Kim Musterperson: CT thorax/abdomen (2023-03-20).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-20"
+        },
+        "name": "Kim Musterperson: CT 2023-03-20, regressive ascites",
+        "description": "Finding of the CT thorax/abdomen on 2023-03-20: regressive ascites. Part of: Kim Musterperson: CT thorax/abdomen (2023-03-20).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-22"
+        },
+        "name": "Kim Musterperson: CT 2023-03-20, regressive contrast enhancement of mediastinal lymph nodes",
+        "description": "Finding of the CT thorax/abdomen on 2023-03-20: regressive contrast enhancement of mediastinal lymph nodes. Part of: Kim Musterperson: CT thorax/abdomen (2023-03-20).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-25"
+        },
+        "name": "Kim Musterperson: CT 2023-08-20, almost completely regressed local recurrence without contrast enhancement",
+        "description": "Finding of the CT thorax/abdomen on 2023-08-20: almost completely regressed local recurrence without contrast enhancement. Part of: Kim Musterperson: CT thorax/abdomen (2023-08-20).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-24"
+        },
+        "name": "Kim Musterperson: CT 2023-08-20, no ascites",
+        "description": "Finding of the CT thorax/abdomen on 2023-08-20: no ascites. Part of: Kim Musterperson: CT thorax/abdomen (2023-08-20).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-27"
+        },
+        "name": "Kim Musterperson: CT 2023-10-22, former local recurrence now barely measurable",
+        "description": "Finding of the CT thorax/abdomen on 2023-10-22: former local recurrence now barely measurable. Part of: Kim Musterperson: CT thorax/abdomen (2023-10-22).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-29"
+        },
+        "name": "Kim Musterperson: CT 2023-10-22, mediastinal lymph nodes formally still increased",
+        "description": "Finding of the CT thorax/abdomen on 2023-10-22: mediastinal lymph nodes formally still increased. Part of: Kim Musterperson: CT thorax/abdomen (2023-10-22).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-30"
+        },
+        "name": "Kim Musterperson: CT 2023-10-22, mediastinal lymph nodes without contrast enhancement",
+        "description": "Finding of the CT thorax/abdomen on 2023-10-22: mediastinal lymph nodes without contrast enhancement. Part of: Kim Musterperson: CT thorax/abdomen (2023-10-22).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-Observation-26"
+        },
+        "name": "Kim Musterperson: CT 2023-10-22, minor ascites in the lesser pelvis",
+        "description": "Finding of the CT thorax/abdomen on 2023-10-22: minor ascites in the lesser pelvis. Part of: Kim Musterperson: CT thorax/abdomen (2023-10-22).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Procedure/PatientKimMusterperson-Procedure-1"
+        },
+        "name": "Kim Musterperson: CT thorax/abdomen (2022-04-20)",
+        "description": "Imaging: CT of thorax and abdomen on 2022-04-20; the findings are recorded as separate observations.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Procedure/PatientKimMusterperson-Procedure-2"
+        },
+        "name": "Kim Musterperson: CT thorax/abdomen (2022-07-15)",
+        "description": "Imaging: CT of thorax and abdomen on 2022-07-15; the findings are recorded as separate observations.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Procedure/PatientKimMusterperson-Procedure-3"
+        },
+        "name": "Kim Musterperson: CT thorax/abdomen (2022-10-22)",
+        "description": "Imaging: CT of thorax and abdomen on 2022-10-22; the findings are recorded as separate observations.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Procedure/PatientKimMusterperson-Procedure-4"
+        },
+        "name": "Kim Musterperson: CT thorax/abdomen (2022-12-19)",
+        "description": "Imaging: CT of thorax and abdomen on 2022-12-19; the findings are recorded as separate observations.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Procedure/PatientKimMusterperson-Procedure-5"
+        },
+        "name": "Kim Musterperson: CT thorax/abdomen (2023-03-20)",
+        "description": "Imaging: CT of thorax and abdomen on 2023-03-20; the findings are recorded as separate observations.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Procedure/PatientKimMusterperson-Procedure-6"
+        },
+        "name": "Kim Musterperson: CT thorax/abdomen (2023-08-20)",
+        "description": "Imaging: CT of thorax and abdomen on 2023-08-20; the findings are recorded as separate observations.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Procedure/PatientKimMusterperson-Procedure-7"
+        },
+        "name": "Kim Musterperson: CT thorax/abdomen (2023-10-22)",
+        "description": "Imaging: CT of thorax and abdomen on 2023-10-22; the findings are recorded as separate observations.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-onko-allgemeiner-leistungszustand-ecog"
+        },
+        "name": "Kim Musterperson: ECOG performance status 2",
+        "description": "General performance status according to ECOG (oncology module profile): ambulatory and capable of self-care, but unable to work.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "ClinicalImpression/MII-EXA-MTB-Follow-Up-ClinicalImpression-1"
+        },
+        "name": "Kim Musterperson: follow-up (2023-10-22)",
+        "description": "Follow-up of the MTB case: review of the therapies carried out and of the cost coverage decisions.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression"
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-MolecularPathologyInterpret-0a-Her2neu"
+        },
+        "name": "Kim Musterperson: HER2 interpretation HER2-low",
+        "description": "Interpretation of the HER2 status: HER2-low (IHC 2+, ISH negative).",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry"
+      },
+      {
+        "reference": {
+          "reference": "Specimen/PatientKimMusterperson-Specimen-1"
+        },
+        "name": "Kim Musterperson: histology specimen Z 230201/23 (2023-01-02)",
+        "description": "Ascitic fluid specimen for histology, collected on 2023-01-02 (specimen number Z 230201/23).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-MolecularPathologyObservation-1-CA125"
+        },
+        "name": "Kim Musterperson: IHC CA125",
+        "description": "Immunohistochemistry CA125: tumour cells partially positive.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry"
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-MolecularPathologyObservation-0b-Folat-Ra"
+        },
+        "name": "Kim Musterperson: IHC folate receptor alpha",
+        "description": "Immunohistochemistry folate receptor alpha: 70 % positive tumour cells.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry"
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-MolecularPathologyObservation-0a-Her2neu"
+        },
+        "name": "Kim Musterperson: IHC HER2",
+        "description": "Immunohistochemistry HER2: score 2+. Part of: Kim Musterperson: molecular pathology report.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry"
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-MolecularPathologyObservation-4-ER"
+        },
+        "name": "Kim Musterperson: IHC oestrogen receptor",
+        "description": "Immunohistochemistry oestrogen receptor: 70 % positive tumour cells.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry"
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-MolecularPathologyObservation-6-p53"
+        },
+        "name": "Kim Musterperson: IHC p53 (1)",
+        "description": "Immunohistochemistry p53: strong nuclear overexpression.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry"
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-MolecularPathologyObservation-7-p53"
+        },
+        "name": "Kim Musterperson: IHC p53 (2)",
+        "description": "Immunohistochemistry p53: strong nuclear overexpression (second observation).",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry"
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-MolecularPathologyObservation-2-Pax8"
+        },
+        "name": "Kim Musterperson: IHC PAX8",
+        "description": "Immunohistochemistry PAX8: tumour cells consistently nuclear positive.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry"
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-MolecularPathologyObservation-5-PR"
+        },
+        "name": "Kim Musterperson: IHC progesterone receptor",
+        "description": "Immunohistochemistry progesterone receptor: 30 % positive tumour cells.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry"
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-MolecularPathologyObservation-0c-Trop2"
+        },
+        "name": "Kim Musterperson: IHC TROP2",
+        "description": "Immunohistochemistry TROP2: positive.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry"
+      },
+      {
+        "reference": {
+          "reference": "Observation/PatientKimMusterperson-MolecularPathologyObservation-3-WT1"
+        },
+        "name": "Kim Musterperson: IHC WT1",
+        "description": "Immunohistochemistry WT1: tumour cells consistently nuclear positive.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry"
+      },
+      {
+        "reference": {
+          "reference": "Coverage/MyCoverage"
+        },
+        "name": "Kim Musterperson: insurance coverage",
+        "description": "Health insurance coverage referenced by the cost coverage request. Part of: Kim Musterperson: cost coverage request Mirvetuximab soravtansine (2023-03-10).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-1"
+        },
+        "name": "Kim Musterperson: Mirvetuximab soravtansine cycle 1 (2023-06-24)",
+        "description": "Administration in cycle 1 of the MTB therapy: Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12).",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-2"
+        },
+        "name": "Kim Musterperson: Mirvetuximab soravtansine cycle 2 (2023-07-16)",
+        "description": "Administration in cycle 2 of the MTB therapy: Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12).",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-3"
+        },
+        "name": "Kim Musterperson: Mirvetuximab soravtansine cycle 3 (2023-08-07)",
+        "description": "Administration in cycle 3 of the MTB therapy: Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12).",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-4"
+        },
+        "name": "Kim Musterperson: Mirvetuximab soravtansine cycle 4 (2023-08-29)",
+        "description": "Administration in cycle 4 of the MTB therapy: Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12).",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-5"
+        },
+        "name": "Kim Musterperson: Mirvetuximab soravtansine cycle 5 (2023-09-20)",
+        "description": "Administration in cycle 5 of the MTB therapy: Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12).",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-6"
+        },
+        "name": "Kim Musterperson: Mirvetuximab soravtansine cycle 6 (2023-10-12)",
+        "description": "Administration in cycle 6 of the MTB therapy: Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12).",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"
+      },
+      {
+        "reference": {
+          "reference": "DiagnosticReport/PatientKimMusterperson-MolecularPathologyReport-1"
+        },
+        "name": "Kim Musterperson: molecular pathology report",
+        "description": "Molecular pathology report of the ascites specimen with the HER2 immunohistochemistry result.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-molecular-pathology-report"
+      },
+      {
+        "reference": {
+          "reference": "Procedure/MII-EXA-MTB-Systemische-Therapie-1"
+        },
+        "name": "Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)",
+        "description": "Systemic therapy carried out after the MTB decision: Mirvetuximab soravtansine, six cycles from 2023-06-24 to 2023-10-12, regularly completed.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie"
+      },
+      {
+        "reference": {
+          "reference": "Procedure/PatientKimMusterperson-SystemicTherapy-1"
+        },
+        "name": "Kim Musterperson: neoadjuvant chemotherapy (2021-07-05 to 2021-09-05)",
+        "description": "Prior systemic therapy (oncology module profile): neoadjuvant chemotherapy, curative intent.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Patient/PatientKimMusterperson"
+        },
+        "name": "Kim Musterperson: patient",
+        "description": "Patient of the application scenario (ovarian carcinoma with peritoneal carcinomatosis).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo1MedicationStatement1-2"
+        },
+        "name": "Kim Musterperson: pegylated liposomal Doxorubicin cycle 1 (2023-01-04)",
+        "description": "Pegylated liposomal Doxorubicin 30 mg/m2 in cycle 1 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 1 (2023-01-04).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo1MedicationStatement2-2"
+        },
+        "name": "Kim Musterperson: pegylated liposomal Doxorubicin cycle 2 (2023-02-01)",
+        "description": "Pegylated liposomal Doxorubicin 30 mg/m2 in cycle 2 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 2 (2023-02-01).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo1MedicationStatement3-2"
+        },
+        "name": "Kim Musterperson: pegylated liposomal Doxorubicin cycle 3 (2023-03-01)",
+        "description": "Pegylated liposomal Doxorubicin 30 mg/m2 in cycle 3 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 3 (2023-03-01).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo1MedicationStatement4-2"
+        },
+        "name": "Kim Musterperson: pegylated liposomal Doxorubicin cycle 4 (2023-03-29)",
+        "description": "Pegylated liposomal Doxorubicin 30 mg/m2 in cycle 4 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 4 (2023-03-29).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo1MedicationStatement5-2"
+        },
+        "name": "Kim Musterperson: pegylated liposomal Doxorubicin cycle 5 (2023-04-26)",
+        "description": "Pegylated liposomal Doxorubicin 30 mg/m2 in cycle 5 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 5 (2023-04-26).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo1MedicationStatement6-2"
+        },
+        "name": "Kim Musterperson: pegylated liposomal Doxorubicin cycle 6 (2023-05-24)",
+        "description": "Pegylated liposomal Doxorubicin 30 mg/m2 in cycle 6 of the prior therapy (oncology module medication profile). Part of: Kim Musterperson: Carboplatin/Doxorubicin cycle 6 (2023-05-24).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Condition/PatientKimMusterperson-PrimaryDiagnosis-2"
+        },
+        "name": "Kim Musterperson: primary diagnosis C48.2 (peritoneum)",
+        "description": "Confirmed primary diagnosis: malignant neoplasm of the peritoneum (ICD-10-GM C48.2), oncology module profile.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Procedure/MTBChemo1Procedure"
+        },
+        "name": "Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24)",
+        "description": "Prior systemic therapy: Carboplatin AUC5 day 1 and pegylated liposomal Doxorubicin 30 mg/m2 day 1, repeated on day 28; six cycles from 2023-01-04.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-vortherapie"
+      },
+      {
+        "reference": {
+          "reference": "Procedure/MTBChemo2Procedure"
+        },
+        "name": "Kim Musterperson: prior therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)",
+        "description": "Prior systemic therapy recorded in the treatment episode: Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22; six cycles from 2023-06-24.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-vortherapie"
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo2MedicationStatement1"
+        },
+        "name": "Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 1 (2023-06-24)",
+        "description": "Cycle 1 of the prior therapy with Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: prior therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo2MedicationStatement2"
+        },
+        "name": "Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 2 (2023-07-16)",
+        "description": "Cycle 2 of the prior therapy with Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: prior therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo2MedicationStatement3"
+        },
+        "name": "Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 3 (2023-08-07)",
+        "description": "Cycle 3 of the prior therapy with Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: prior therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo2MedicationStatement4"
+        },
+        "name": "Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 4 (2023-08-29)",
+        "description": "Cycle 4 of the prior therapy with Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: prior therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo2MedicationStatement5"
+        },
+        "name": "Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 5 (2023-09-20)",
+        "description": "Cycle 5 of the prior therapy with Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: prior therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "MedicationStatement/MTBChemo2MedicationStatement6"
+        },
+        "name": "Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 6 (2023-10-12)",
+        "description": "Cycle 6 of the prior therapy with Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: prior therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/MII-EXA-MTB-Response-Befund-1"
+        },
+        "name": "Kim Musterperson: response assessment CT thorax/abdomen (2023-08-20)",
+        "description": "Response assessment of the MTB therapy based on the CT of thorax and abdomen on 2023-08-20. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12).",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund"
+      },
+      {
+        "reference": {
+          "reference": "Observation/MII-EXA-MTB-Response-Befund-2"
+        },
+        "name": "Kim Musterperson: response assessment CT thorax/abdomen (2023-10-22)",
+        "description": "Response assessment of the MTB therapy based on the CT of thorax and abdomen on 2023-10-22. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12).",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund"
+      },
+      {
+        "reference": {
+          "reference": "Procedure/PatientKimMusterperson-Procedure-4d"
+        },
+        "name": "Kim Musterperson: surgery atypical liver resection (2021-09-30)",
+        "description": "Part of the surgery: atypical liver resection. Interval debulking on 2021-09-30 via longitudinal laparotomy: hysterectomy, bilateral adnexectomy and atypical liver resection.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Procedure/PatientKimMusterperson-Procedure-4b"
+        },
+        "name": "Kim Musterperson: surgery hysterectomy (2021-09-30)",
+        "description": "Part of the surgery: hysterectomy. Interval debulking on 2021-09-30 via longitudinal laparotomy: hysterectomy, bilateral adnexectomy and atypical liver resection.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Procedure/PatientKimMusterperson-Procedure-4a"
+        },
+        "name": "Kim Musterperson: surgery intraperitoneal tissue resection (2021-09-30)",
+        "description": "Part of the surgery: intraperitoneal tissue resection. Interval debulking on 2021-09-30 via longitudinal laparotomy: hysterectomy, bilateral adnexectomy and atypical liver resection.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Procedure/PatientKimMusterperson-Procedure-4c"
+        },
+        "name": "Kim Musterperson: surgery salpingectomy (2021-09-30)",
+        "description": "Part of the surgery: salpingectomy. Interval debulking on 2021-09-30 via longitudinal laparotomy: hysterectomy, bilateral adnexectomy and atypical liver resection.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Bundle/mii-exa-mtb-kim-musterperson-bundle"
+        },
+        "name": "Kim Musterperson: transaction bundle of the MTB case",
+        "description": "Transaction bundle containing all example resources of the Kim Musterperson MTB case.",
+        "exampleBoolean": true
       },
       {
         "reference": {
@@ -1134,14 +1877,6 @@
       },
       {
         "reference": {
-          "reference": "StructureDefinition/mii-pr-mtb-biomarker-her2-status"
-        },
-        "name": "MII PR Biomarker Her2 Status",
-        "description": "...",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
           "reference": "StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme"
         },
         "name": "MII PR MTB Antrag Kostenuebernahme",
@@ -1161,7 +1896,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-behandlungsepisode"
         },
         "name": "MII PR MTB Behandlungsepisode",
-        "description": "Aktueller Krankheitszustand und bisherige Behandlungsmaßnahmen",
+        "description": "Treatment episode for the molecular tumour board: current disease status and previous treatment. Refers to profiles of the oncology module (ECOG performance status; surgery and radiotherapy as prior therapies) and to MTB profiles: Diagnose Primärtumor and Systemische Vortherapie (both based on the oncology module), molecular pathology report, NGS report and therapy plan.",
         "exampleBoolean": false
       },
       {
@@ -1171,6 +1906,14 @@
         "name": "MII PR MTB Behandlungsepisode Beispiel",
         "description": "Beispiel für aktuellen Gesundheitszustand und bisherige Behandlungsmaßnahmen",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode"
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-mtb-biomarker-her2-status"
+        },
+        "name": "MII PR MTB Biomarker HER2 Status",
+        "description": "Summarising HER2 status (positive, weakly positive, negative; LOINC 48676-1), derived from immunohistochemistry and in situ hybridization. Same code as MII PR Onkologie Her2neu Status of the oncology module (breast), which holds the IHC score and ISH result as components; this profile is not entity-specific and records IHC and ISH as separate findings (Immunohistochemistry HER2, In Situ Hybridization HER2).",
+        "exampleBoolean": false
       },
       {
         "reference": {
@@ -1217,7 +1960,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-diagnose-primaertumor"
         },
         "name": "MII PR MTB Diagnose Primärtumor",
-        "description": "Diagnose zum Primärtumor",
+        "description": "Diagnosis of the primary tumour at the time of registration for the molecular tumour board. Based on the profile MII PR Onkologie Diagnose Primärtumor of the oncology module; the MTB findings (variants, biomarkers, implications) refer to it via focus.",
         "exampleBoolean": false
       },
       {
@@ -1289,31 +2032,15 @@
           "reference": "StructureDefinition/mii-pr-mtb-immunohistochemistry"
         },
         "name": "MII PR MTB Immunohistochemistry",
-        "description": "Immunhistorchemistry report",
+        "description": "Immunohistochemistry (IHC): generic finding on the detection of a protein in tissue (SNOMED CT 1234806008), with the protein/gene studied, result and specimen. Base profile for the specific IHC profiles HER2, PD-L1 and phosphorylation; part of the molecular pathology report.",
         "exampleBoolean": false
       },
       {
         "reference": {
           "reference": "StructureDefinition/mii-pr-mtb-immunohistochemistry-her2"
         },
-        "name": "MII PR MTB Immunohistochemistry",
-        "description": "Immunhistrchemistry report",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "StructureDefinition/mii-pr-mtb-immunohistochemistry-pdl1"
-        },
-        "name": "MII PR MTB Immunohistochemistry",
-        "description": "Immunhistorchemistry report",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "StructureDefinition/mii-pr-mtb-msi"
-        },
-        "name": "MII PR MTB Immunohistochemistry Microsatellite Instability",
-        "description": "Immunhistorchemistry report",
+        "name": "MII PR MTB Immunohistochemistry HER2",
+        "description": "Immunohistochemistry HER2 (ERBB2): score 0, 1+, 2+, 3+ or indeterminate (LOINC 18474-7). For HER2 amplification by FISH see In Situ Hybridization HER2, for the summarising HER2 status see Biomarker HER2 Status. The oncology module has no HER2 IHC profile of its own but carries the IHC score as a component of its Her2neu status (breast).",
         "exampleBoolean": false
       },
       {
@@ -1321,7 +2048,23 @@
           "reference": "StructureDefinition/mii-pr-mtb-immunohistochemistry-mmr"
         },
         "name": "MII PR MTB Immunohistochemistry Mismatch Repair Status",
-        "description": "Immunhistorchemistry report",
+        "description": "Immunohistochemistry mismatch repair (MMR): expression of the MMR proteins MLH1, MSH2, MSH6 and PMS2 (optionally MSH3, MLH3) as components and the resulting MMR status (proficient/deficient).",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-mtb-msi"
+        },
+        "name": "MII PR MTB Immunohistochemistry MSI",
+        "description": "Microsatellite instability (MSI) as a single result inferred from immunohistochemistry (LOINC 62862-8). Derived from the MSI profile of the molecular genetics module (MII PR MolGen Mikrosatelliteninstabilität). Immunohistochemistry does not measure MSI directly but detects the loss of mismatch repair (MMR) proteins; the results per protein (MLH1, MSH2, MSH6, PMS2) and the MMR status are recorded in Immunohistochemistry Mismatch Repair Status. Mikrosatelliteninstabilität also records MSI determined by immunohistochemistry, PCR or sequencing.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-mtb-immunohistochemistry-pdl1"
+        },
+        "name": "MII PR MTB Immunohistochemistry PD-L1",
+        "description": "Immunohistochemistry PD-L1: expression of PD-L1 on tumour and immune cells with the scores TPS, CPS, IC and TC as components.",
         "exampleBoolean": false
       },
       {
@@ -1329,7 +2072,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-immunohistochemistry-phosphorylation"
         },
         "name": "MII PR MTB Immunohistochemistry Phosphorylation",
-        "description": "Immunhistorchemistry report",
+        "description": "Immunohistochemistry phosphorylation: detection of a phosphorylated protein with phosphorylation site and protein isoform as components.",
         "exampleBoolean": false
       },
       {
@@ -1337,7 +2080,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-insituhybridization"
         },
         "name": "MII PR MTB In Situ Hybridization",
-        "description": "Molekularer Biomarker - In Situ Hybridization Profil. Unterstützt FISH, CISH und SISH Methoden.",
+        "description": "In situ hybridization (ISH): generic finding on gene amplification or rearrangement in tissue by FISH, CISH or SISH, with gene studied, method and result. Base profile for In Situ Hybridization HER2; part of the molecular pathology report.",
         "exampleBoolean": false
       },
       {
@@ -1345,7 +2088,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-insituhybridization-her2"
         },
         "name": "MII PR MTB In Situ Hybridization HER2",
-        "description": "HER2/ERBB2 In Situ Hybridization (FISH) Bericht. Basiert auf LOINC Panel 74885-5.",
+        "description": "In Situ Hybridization HER2 (ERBB2): HER2/CEP17 ratio and target and reference signals per nucleus by FISH (LOINC panel 74885-5). For the IHC score see Immunohistochemistry HER2.",
         "exampleBoolean": false
       },
       {
@@ -1353,7 +2096,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-mikrosatelliteninstabilitaet"
         },
         "name": "MII PR MTB Mikrosatelliteninstabilität",
-        "description": "Beschreibt die Neigung zu Mutationen aufgrund einer gestörten Fehlpaarungsreparatur (DNA mismatch repair, MMR).",
+        "description": "Microsatellite instability (MSI) in the MTB context, with the method used (immunohistochemistry, PCR or sequencing/bioinformatics) and an interpretation. MSI is a state of genetic hypermutability caused by impaired DNA mismatch repair (MMR). The molecular genetics module has its own MSI profile (MII PR MolGen Mikrosatelliteninstabilität) for the result of the bioinformatic analysis; the MMR proteins detected by immunohistochemistry are recorded in Immunohistochemistry Mismatch Repair Status.",
         "exampleBoolean": false
       },
       {
@@ -1361,7 +2104,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-molecular-pathology-report"
         },
         "name": "MII PR MTB Molecular Pathology Report",
-        "description": "Molecular pathology report",
+        "description": "Molecular pathology report: report of the pathology institute (LOINC 60568-3) that bundles the individual immunohistochemistry and in situ hybridization findings of a specimen.",
         "exampleBoolean": false
       },
       {
@@ -1417,7 +2160,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-response-befund"
         },
         "name": "MII PR MTB Response Befund",
-        "description": "Response Beurteilung nach DNPM",
+        "description": "Response assessment of an MTB therapy in the follow-up (according to DNPM), with assessment method. Based on the profile MII PR Onkologie Verlauf of the oncology module.",
         "exampleBoolean": false
       },
       {
@@ -1457,7 +2200,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-systemische-therapie"
         },
         "name": "MII PR MTB Systemische Therapie",
-        "description": "Systemische Therapie im Follow-Up nach Abschluss des MTB",
+        "description": "Systemic therapy actually carried out after the decision of the molecular tumour board (follow-up); refers to therapy plan and therapy recommendation. Based on the profile MII PR Onkologie Systemische Therapie of the oncology module.",
         "exampleBoolean": false
       },
       {
@@ -1465,7 +2208,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-systemische-vortherapie"
         },
         "name": "MII PR MTB Systemische Vortherapie",
-        "description": "Systemische Vortherapie zum Molekularen Tumorboard",
+        "description": "Prior systemic therapy before presentation at the molecular tumour board, supplemented by line of therapy and approval status. Based on the profile MII PR Onkologie Systemische Therapie of the oncology module.",
         "exampleBoolean": false
       },
       {
@@ -1473,7 +2216,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"
         },
         "name": "MII PR MTB Systemtherapie Medication Statement",
-        "description": "Medication Statement zur MTB-Systemtherapie mit Wirkstoff und Dosis",
+        "description": "Single administration within an MTB systemic therapy with active substance and dose. Based on the profile MII PR Onkologie Systemische Therapie Medikation of the oncology module.",
         "exampleBoolean": false
       },
       {
@@ -1489,7 +2232,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination"
         },
         "name": "MII PR MTB Therapieempfehlung Kombinationstherapie",
-        "description": "Therapieempfehlung für eine medikamentöse Kombinationstherapie",
+        "description": "Recommendation of the molecular tumour board for a drug-based combination therapy. Based on the profile MII PR Onkologie Therapieempfehlung Kombinationstherapie of the oncology module.",
         "exampleBoolean": false
       },
       {
@@ -1497,7 +2240,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-therapieempfehlung"
         },
         "name": "MII PR MTB Therapieempfehlung Systemische Therapie",
-        "description": "Therapieempfehlung für eine medikamentöse Systemische Therapie",
+        "description": "Recommendation of the molecular tumour board for a drug-based systemic therapy, with priority, level of evidence and reference to the underlying variants. Based on the profile MII PR Onkologie Therapieempfehlung Medikation of the oncology module.",
         "exampleBoolean": false
       },
       {
@@ -1505,7 +2248,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-therapieplan"
         },
         "name": "MII PR MTB Therapieplan",
-        "description": "Therapieplan gemäß Beschluss des Molekularen Tumorboards",
+        "description": "Therapy plan according to the decision of the molecular tumour board; bundles therapy and study recommendations and requests (rebiopsy, histology re-evaluation, human genetic counselling). Based on the profile MII PR Onkologie Tumorkonferenz of the oncology module.",
         "exampleBoolean": false
       },
       {
@@ -1531,14 +2274,6 @@
         "name": "MII PR MTB WHO Grad Tumor ZNS",
         "description": "Grad des Tumors nach WHO Klassifikation der Tumoren des zentralen Nervensystems (ZNS)",
         "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "Observation/mii-exa-mtb-who-grad-tumor-zns-1"
-        },
-        "name": "MII PR MTB WHO Grad Tumor ZNS",
-        "description": "Beispiel für WHO Grad Tumor",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-who-grad-tumor-zns"
       },
       {
         "reference": {
@@ -1704,7 +2439,7 @@
         "reference": {
           "reference": "ValueSet/mii-vs-mtb-immunohistochemistry-specific-codes"
         },
-        "name": "MII VS MTB Immunhistochemistry Specific Codes",
+        "name": "MII VS MTB Immunohistochemistry Specific Codes",
         "description": "Spezifische LOINC und SNOMED Codes für immunhistochemische Untersuchungen. Diese Codes werden für das Slice 'spezifisch' im Immunohistochemistry Profil verwendet.",
         "exampleBoolean": false
       },
@@ -1806,6 +2541,14 @@
       },
       {
         "reference": {
+          "reference": "ValueSet/mii-vs-mtb-response-befund-beurteilungsmethode"
+        },
+        "name": "MII VS MTB Response Befund Beurteilungsmethode",
+        "description": "ValueSet Beurteilungsmethode eines Response Befunds",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
           "reference": "ValueSet/mii-vs-mtb-systemische-therapie-status"
         },
         "name": "MII VS MTB Systemtherapie Status",
@@ -1818,14 +2561,6 @@
         },
         "name": "MII VS OncoTree ValueSet",
         "description": "ValueSet der MSKCC OncoTree Klassifikationen",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "ValueSet/mii-vs-mtb-response-befund-beurteilungsmethode"
-        },
-        "name": "MII VS Response Befund Beurteilung",
-        "description": "ValueSet Beurteilungsmethode eines Response Befunds",
         "exampleBoolean": false
       },
       {
@@ -1870,60 +2605,6 @@
       },
       {
         "reference": {
-          "reference": "Bundle/mii-exa-mtb-kim-musterperson-bundle"
-        },
-        "name": "mii-exa-mtb-kim-musterperson-bundle",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Patient/mii-exa-mtb-patient"
-        },
-        "name": "mii-exa-mtb-patient",
-        "description": "Beispiel-Patient für Therapieplan mit Therapieempfehlung für Dabrafenib/Trametinib-Kombinationstherapie",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "MedicationRequest/mii-exa-mtb-therapieempfehlung-dabrafenib"
-        },
-        "name": "mii-exa-mtb-therapieempfehlung-dabrafenib",
-        "description": "Therapieempfehlung für Dabrafenib",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung"
-      },
-      {
-        "reference": {
-          "reference": "RequestGroup/mii-exa-mtb-therapieempfehlung-kombinationstherapie"
-        },
-        "name": "mii-exa-mtb-therapieempfehlung-kombinationstherapie",
-        "description": "Therapieempfehlung für Dabrafenib/Trametinib-Kombinationstherapie",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination"
-      },
-      {
-        "reference": {
-          "reference": "MedicationRequest/mii-exa-mtb-therapieempfehlung-trametinib"
-        },
-        "name": "mii-exa-mtb-therapieempfehlung-trametinib",
-        "description": "Therapieempfehlung für Trametinib",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung"
-      },
-      {
-        "reference": {
-          "reference": "CarePlan/mii-exa-mtb-therapieplan-kombinationstherapie"
-        },
-        "name": "mii-exa-mtb-therapieplan-kombinationstherapie",
-        "description": "Therapieplan mit Therapieempfehlung für Dabrafenib/Trametinib-Kombinationstherapie",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan"
-      },
-      {
-        "reference": {
-          "reference": "Observation/mii-exa-onko-allgemeiner-leistungszustand-ecog"
-        },
-        "name": "mii-exa-onko-allgemeiner-leistungszustand-ecog",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
           "reference": "Parameters/mii-param-mtb-manifest"
         },
         "exampleBoolean": false,
@@ -1963,30 +2644,6 @@
       },
       {
         "reference": {
-          "reference": "Procedure/mii-exa-mtb-kim-musterperson-genomic-study"
-        },
-        "name": "MTB-NGS-Bericht Kim Musterperson",
-        "description": "Details zur Durchführung NGS-Bericht von Kim Musterperson",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study"
-      },
-      {
-        "reference": {
-          "reference": "Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-1"
-        },
-        "name": "MTB-NGS-Bericht Kim Musterperson",
-        "description": "Details zur Analyse NGS-Bericht von Kim Musterperson - TSO500",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis"
-      },
-      {
-        "reference": {
-          "reference": "Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-3"
-        },
-        "name": "MTB-NGS-Bericht Kim Musterperson",
-        "description": "Diagnostische Prozeduren - MolPatho-Bericht von Kim Musterperson - Immunhistochemie",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis"
-      },
-      {
-        "reference": {
           "reference": "Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-2"
         },
         "name": "MTB-NGS-Bericht Kim Musterperson HLA Status",
@@ -1995,208 +2652,27 @@
       },
       {
         "reference": {
-          "reference": "MedicationStatement/MTBChemo1MedicationStatement1"
+          "reference": "Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-3"
         },
-        "name": "MTBChemo1MedicationStatement1",
-        "exampleBoolean": true
+        "name": "MTB-NGS-Bericht Kim Musterperson: Analyse Immunhistochemie",
+        "description": "Diagnostische Prozeduren - MolPatho-Bericht von Kim Musterperson - Immunhistochemie",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis"
       },
       {
         "reference": {
-          "reference": "MedicationStatement/MTBChemo1MedicationStatement1-1"
+          "reference": "Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-1"
         },
-        "name": "MTBChemo1MedicationStatement1-1",
-        "exampleBoolean": true
+        "name": "MTB-NGS-Bericht Kim Musterperson: Analyse TSO500",
+        "description": "Details zur Analyse NGS-Bericht von Kim Musterperson - TSO500",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis"
       },
       {
         "reference": {
-          "reference": "MedicationStatement/MTBChemo1MedicationStatement1-2"
+          "reference": "Procedure/mii-exa-mtb-kim-musterperson-genomic-study"
         },
-        "name": "MTBChemo1MedicationStatement1-2",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MTBChemo1MedicationStatement2"
-        },
-        "name": "MTBChemo1MedicationStatement2",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MTBChemo1MedicationStatement2-1"
-        },
-        "name": "MTBChemo1MedicationStatement2-1",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MTBChemo1MedicationStatement2-2"
-        },
-        "name": "MTBChemo1MedicationStatement2-2",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MTBChemo1MedicationStatement3"
-        },
-        "name": "MTBChemo1MedicationStatement3",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MTBChemo1MedicationStatement3-1"
-        },
-        "name": "MTBChemo1MedicationStatement3-1",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MTBChemo1MedicationStatement3-2"
-        },
-        "name": "MTBChemo1MedicationStatement3-2",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MTBChemo1MedicationStatement4"
-        },
-        "name": "MTBChemo1MedicationStatement4",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MTBChemo1MedicationStatement4-1"
-        },
-        "name": "MTBChemo1MedicationStatement4-1",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MTBChemo1MedicationStatement4-2"
-        },
-        "name": "MTBChemo1MedicationStatement4-2",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MTBChemo1MedicationStatement5"
-        },
-        "name": "MTBChemo1MedicationStatement5",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MTBChemo1MedicationStatement5-1"
-        },
-        "name": "MTBChemo1MedicationStatement5-1",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MTBChemo1MedicationStatement5-2"
-        },
-        "name": "MTBChemo1MedicationStatement5-2",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MTBChemo1MedicationStatement6"
-        },
-        "name": "MTBChemo1MedicationStatement6",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MTBChemo1MedicationStatement6-1"
-        },
-        "name": "MTBChemo1MedicationStatement6-1",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MTBChemo1MedicationStatement6-2"
-        },
-        "name": "MTBChemo1MedicationStatement6-2",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Procedure/MTBChemo1Procedure"
-        },
-        "name": "MTBChemo1Procedure",
-        "description": "Carboplatin AUC5 d1, pegliposomales Doxorubicin 30 mg/m2, d1, Wdh. d28; Sechs Zyklen ab 04.01.2023",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-vortherapie"
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MTBChemo2MedicationStatement1"
-        },
-        "name": "MTBChemo2MedicationStatement1",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MTBChemo2MedicationStatement2"
-        },
-        "name": "MTBChemo2MedicationStatement2",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MTBChemo2MedicationStatement3"
-        },
-        "name": "MTBChemo2MedicationStatement3",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MTBChemo2MedicationStatement4"
-        },
-        "name": "MTBChemo2MedicationStatement4",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MTBChemo2MedicationStatement5"
-        },
-        "name": "MTBChemo2MedicationStatement5",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "MedicationStatement/MTBChemo2MedicationStatement6"
-        },
-        "name": "MTBChemo2MedicationStatement6",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Procedure/MTBChemo2Procedure"
-        },
-        "name": "MTBChemo2Procedure",
-        "description": "Mirvetuximab soravtansine 6mg/kg KG, Wdh d22; Sechs Zyklen ab 24.06.2023",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-vortherapie"
-      },
-      {
-        "reference": {
-          "reference": "Coverage/MyCoverage"
-        },
-        "name": "MyCoverage",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Organization/MyHospital"
-        },
-        "name": "MyHospital",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Organization/MyInsurer"
-        },
-        "name": "MyInsurer",
-        "exampleBoolean": true
+        "name": "MTB-NGS-Bericht Kim Musterperson: GenomicStudy",
+        "description": "Details zur Durchführung NGS-Bericht von Kim Musterperson",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study"
       },
       {
         "reference": {
@@ -2360,464 +2836,6 @@
       },
       {
         "reference": {
-          "reference": "Patient/PatientKimMusterperson"
-        },
-        "name": "PatientKimMusterperson",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Specimen/PatientKimMusterperson-AscitesSpecimen-2"
-        },
-        "name": "PatientKimMusterperson-AscitesSpecimen-2",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-MolecularPathologyInterpret-0a-Her2neu"
-        },
-        "name": "PatientKimMusterperson-MolecularPathologyInterpret-0a-Her2neu",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry"
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-MolecularPathologyObservation-0a-Her2neu"
-        },
-        "name": "PatientKimMusterperson-MolecularPathologyObservation-0a-Her2neu",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry"
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-MolecularPathologyObservation-0b-Folat-Ra"
-        },
-        "name": "PatientKimMusterperson-MolecularPathologyObservation-0b-Folat-Ra",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry"
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-MolecularPathologyObservation-0c-Trop2"
-        },
-        "name": "PatientKimMusterperson-MolecularPathologyObservation-0c-Trop2",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry"
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-MolecularPathologyObservation-1-CA125"
-        },
-        "name": "PatientKimMusterperson-MolecularPathologyObservation-1-CA125",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry"
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-MolecularPathologyObservation-2-Pax8"
-        },
-        "name": "PatientKimMusterperson-MolecularPathologyObservation-2-Pax8",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry"
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-MolecularPathologyObservation-3-WT1"
-        },
-        "name": "PatientKimMusterperson-MolecularPathologyObservation-3-WT1",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry"
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-MolecularPathologyObservation-4-ER"
-        },
-        "name": "PatientKimMusterperson-MolecularPathologyObservation-4-ER",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry"
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-MolecularPathologyObservation-5-PR"
-        },
-        "name": "PatientKimMusterperson-MolecularPathologyObservation-5-PR",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry"
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-MolecularPathologyObservation-6-p53"
-        },
-        "name": "PatientKimMusterperson-MolecularPathologyObservation-6-p53",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry"
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-MolecularPathologyObservation-7-p53"
-        },
-        "name": "PatientKimMusterperson-MolecularPathologyObservation-7-p53",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry"
-      },
-      {
-        "reference": {
-          "reference": "DiagnosticReport/PatientKimMusterperson-MolecularPathologyReport-1"
-        },
-        "name": "PatientKimMusterperson-MolecularPathologyReport-1",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-molecular-pathology-report"
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-1"
-        },
-        "name": "PatientKimMusterperson-Observation-1",
-        "description": "kein Hinweis auf thorakale Metastasierung",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-10"
-        },
-        "name": "PatientKimMusterperson-Observation-10",
-        "description": "regrediente Flüssigkeitskollektion am Leberrand, Z.n. atypische Lebersegmentresektion. Darüberhinaus kein Hinweis auf Leberfilialisierung.",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-11"
-        },
-        "name": "PatientKimMusterperson-Observation-11",
-        "description": "kein Aszites",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-12"
-        },
-        "name": "PatientKimMusterperson-Observation-12",
-        "description": "kein Hinweis auf Lokalrezidiv",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-13"
-        },
-        "name": "PatientKimMusterperson-Observation-13",
-        "description": "regrediente Milchglasinfiltrate im linken Oberlappen, somit a.e. atypisch entzündlich.",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-14"
-        },
-        "name": "PatientKimMusterperson-Observation-14",
-        "description": "Leicht vermehrter mediastinaler Lymphknotenbesatz ohne Kontrastmittelaufnahme",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-15"
-        },
-        "name": "PatientKimMusterperson-Observation-15",
-        "description": "Leicht vermehrter mediastinaler Lymphknotenbesatz ohne pathologische Vergrößerung, Verlaufskontrolle empfohlen",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-16"
-        },
-        "name": "PatientKimMusterperson-Observation-16",
-        "description": "progredienter Aszites (ca. 700ml)",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-17"
-        },
-        "name": "PatientKimMusterperson-Observation-17",
-        "description": "Peritonealblatt mit zunehmender, unregelmäßiger KM-Aufnahme",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-18"
-        },
-        "name": "PatientKimMusterperson-Observation-18",
-        "description": "suspekt auf Progress der bekannten Peritonealkarzinose",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-19"
-        },
-        "name": "PatientKimMusterperson-Observation-19",
-        "description": "V.a. Lokalrezidiv bei kontrastmittelaufnehmender Raumforderung im kleinen Becken",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-2"
-        },
-        "name": "PatientKimMusterperson-Observation-2",
-        "description": "kein Hinweis auf Lokalrezidiv",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-20"
-        },
-        "name": "PatientKimMusterperson-Observation-20",
-        "description": "regredienter Aszites",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-21"
-        },
-        "name": "PatientKimMusterperson-Observation-21",
-        "description": "rückläufige KM-Aufnahme der lokalrezidivsuspekten Raumforderung im kleinen Becken",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-22"
-        },
-        "name": "PatientKimMusterperson-Observation-22",
-        "description": "noch flaue, aber insgesamt regrediente KM-Aufnhame der zahlenmäßig vermehrten LK im Mediastinum",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-23"
-        },
-        "name": "PatientKimMusterperson-Observation-23",
-        "description": "keine neue metastasensuspekte Läsion",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-24"
-        },
-        "name": "PatientKimMusterperson-Observation-24",
-        "description": "kein Aszites",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-25"
-        },
-        "name": "PatientKimMusterperson-Observation-25",
-        "description": "fast vollständig regredientes Lokalrezidiv ohne KM-Aufnahme im kleinen Becken",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-26"
-        },
-        "name": "PatientKimMusterperson-Observation-26",
-        "description": "geringer Aszites im kleinen Becken",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-27"
-        },
-        "name": "PatientKimMusterperson-Observation-27",
-        "description": "vormals KM-aufnehmendes Lokalrezidiv im kleinen Becken aktuell metrisch nur noch schwer fassbar",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-29"
-        },
-        "name": "PatientKimMusterperson-Observation-29",
-        "description": "formal noch vermehrte mediastinale Lymphknoten",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-3"
-        },
-        "name": "PatientKimMusterperson-Observation-3",
-        "description": "kein Aszites",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-30"
-        },
-        "name": "PatientKimMusterperson-Observation-30",
-        "description": "nicht mehr KM-aufnehmende mediastinale Lymphknoten",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-4"
-        },
-        "name": "PatientKimMusterperson-Observation-4",
-        "description": "Z.n. atypischer Lebersegmentresektion, kein eindeutiger Hinweis auf Metastasierung. Flüssigkeitskollektion angrenzend DD postoperativ",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-5"
-        },
-        "name": "PatientKimMusterperson-Observation-5",
-        "description": "konstante Flüssigkeitskollektion angrenzend bei Z.n. atpyischer Lebersegmentresktion, a.e. postoperativ",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-6"
-        },
-        "name": "PatientKimMusterperson-Observation-6",
-        "description": "kein Aszites",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-7"
-        },
-        "name": "PatientKimMusterperson-Observation-7",
-        "description": "kein Hinweis auf Lokalrezidiv",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-8"
-        },
-        "name": "PatientKimMusterperson-Observation-8",
-        "description": "im linken Oberlappen der Lunge diskrete milchglasartige Trübung DD atypisch entzündlich, klinische Korrelation empfohlen, darüber hinaus kein Hinweis auf thorakale Filiae",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/PatientKimMusterperson-Observation-9"
-        },
-        "name": "PatientKimMusterperson-Observation-9",
-        "description": "regrediente Flüssigkeitskollektion am Leberrand, Z.n. atypische Lebersegmentresektion. Darüberhinaus kein Hinweis auf Leberfilialisierung.",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Condition/PatientKimMusterperson-PrimaryDiagnosis-2"
-        },
-        "name": "PatientKimMusterperson-PrimaryDiagnosis-2",
-        "description": "bestätigte Primärdiagnose",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Procedure/PatientKimMusterperson-Procedure-1"
-        },
-        "name": "PatientKimMusterperson-Procedure-1",
-        "description": "20.04.22 CT T/A",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Procedure/PatientKimMusterperson-Procedure-2"
-        },
-        "name": "PatientKimMusterperson-Procedure-2",
-        "description": "15.07.22 CT T/A",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Procedure/PatientKimMusterperson-Procedure-3"
-        },
-        "name": "PatientKimMusterperson-Procedure-3",
-        "description": "19.10.22 CT T/A",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Procedure/PatientKimMusterperson-Procedure-4"
-        },
-        "name": "PatientKimMusterperson-Procedure-4",
-        "description": "19.12.22 CT T/A",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Procedure/PatientKimMusterperson-Procedure-4a"
-        },
-        "name": "PatientKimMusterperson-Procedure-4a",
-        "description": "30.09.2021 OP Intervalldebulking mittels Längsschnittlaparotomie, Tumorresektion mittels Hysterektomie, bilateraler Adnexektomie, und atpyischer Lebersegmentresektion (Seg. II und V). Postoperativ: R0.",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Procedure/PatientKimMusterperson-Procedure-4b"
-        },
-        "name": "PatientKimMusterperson-Procedure-4b",
-        "description": "30.09.2021 OP Intervalldebulking mittels Längsschnittlaparotomie, Tumorresektion mittels Hysterektomie, bilateraler Adnexektomie, und atpyischer Lebersegmentresektion (Seg. II und V). Postoperativ: R0.",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Procedure/PatientKimMusterperson-Procedure-4c"
-        },
-        "name": "PatientKimMusterperson-Procedure-4c",
-        "description": "30.09.2021 OP Intervalldebulking mittels Längsschnittlaparotomie, Tumorresektion mittels Hysterektomie, bilateraler Adnexektomie, und atpyischer Lebersegmentresektion (Seg. II und V). Postoperativ: R0.",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Procedure/PatientKimMusterperson-Procedure-4d"
-        },
-        "name": "PatientKimMusterperson-Procedure-4d",
-        "description": "30.09.2021 OP Intervalldebulking mittels Längsschnittlaparotomie, Tumorresektion mittels Hysterektomie, bilateraler Adnexektomie, und atpyischer Lebersegmentresektion (Seg. II und V). Postoperativ: R0.",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Procedure/PatientKimMusterperson-Procedure-5"
-        },
-        "name": "PatientKimMusterperson-Procedure-5",
-        "description": "20.03.2023 CT T/A",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Procedure/PatientKimMusterperson-Procedure-6"
-        },
-        "name": "PatientKimMusterperson-Procedure-6",
-        "description": "20.08.2023 CT T/A",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Procedure/PatientKimMusterperson-Procedure-7"
-        },
-        "name": "PatientKimMusterperson-Procedure-7",
-        "description": "22.10.2023 CT T/A",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Specimen/PatientKimMusterperson-Specimen-1"
-        },
-        "name": "PatientKimMusterperson-Specimen-1",
-        "description": "02.01.2023 Histologie (Z 230201/23)",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Procedure/PatientKimMusterperson-SystemicTherapy-1"
-        },
-        "name": "PatientKimMusterperson-SystemicTherapy-1",
-        "description": ".",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Procedure/PatientKimMusterperson-SystemicTherapy-2"
-        },
-        "name": "PatientKimMusterperson-SystemicTherapy-2",
-        "description": ".",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Procedure/PatientKimMusterperson-SystemicTherapy-3"
-        },
-        "name": "PatientKimMusterperson-SystemicTherapy-3",
-        "description": ".",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
           "reference": "ServiceRequest/mii-exa-mtb-study-request-cldn6"
         },
         "name": "Phase 1/2 CLDN6 CAR-T-Zell-Studie",
@@ -2858,6 +2876,38 @@
       },
       {
         "reference": {
+          "reference": "ResearchStudy/mii-exa-mtb-study-ccne1"
+        },
+        "name": "Studie CCNE1",
+        "description": "Studie: CCNE1 ampl. OvCA",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie"
+      },
+      {
+        "reference": {
+          "reference": "ResearchStudy/mii-exa-mtb-study-tedova"
+        },
+        "name": "Studie TEDOVA",
+        "description": "Studie: TEDOVA - OSE2101 (Neo-Epitop-Vakzin)+/- Pembrolizumab vs. BSC in Platin-sensitiven rez. Ov-CA",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie"
+      },
+      {
+        "reference": {
+          "reference": "ServiceRequest/mii-exa-mtb-study-request-ccne1"
+        },
+        "name": "Studieneinschluss-Anfrage CCNE1",
+        "description": "Studieneinschlussempfehlung: CCNE1 ampl. OvCA",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage"
+      },
+      {
+        "reference": {
+          "reference": "ServiceRequest/mii-exa-mtb-study-request-tedova"
+        },
+        "name": "Studieneinschluss-Anfrage TEDOVA",
+        "description": "Studieeinschlussempfehlung: TEDOVA - OSE2101 (Neo-Epitop-Vakzin)+/- Pembrolizumab vs. BSC in Platin-sensitiven rez. Ov-CA",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage"
+      },
+      {
+        "reference": {
           "reference": "DeviceDefinition/mii-dd-mtb-panel-cgp"
         },
         "name": "SureSelect Cancer CGP Assay",
@@ -2874,19 +2924,35 @@
       },
       {
         "reference": {
-          "reference": "ResearchStudy/mii-exa-mtb-study-tedova"
+          "reference": "CarePlan/mii-exa-mtb-therapieplan-kombinationstherapie"
         },
-        "name": "TEDOVA",
-        "description": "Studie: TEDOVA - OSE2101 (Neo-Epitop-Vakzin)+/- Pembrolizumab vs. BSC in Platin-sensitiven rez. Ov-CA",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie"
+        "name": "Therapy plan with combination therapy Dabrafenib/Trametinib",
+        "description": "MTB therapy plan containing the recommendation for a Dabrafenib/Trametinib combination therapy.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan"
       },
       {
         "reference": {
-          "reference": "ServiceRequest/mii-exa-mtb-study-request-tedova"
+          "reference": "RequestGroup/mii-exa-mtb-therapieempfehlung-kombinationstherapie"
         },
-        "name": "TEDOVA",
-        "description": "Studieeinschlussempfehlung: TEDOVA - OSE2101 (Neo-Epitop-Vakzin)+/- Pembrolizumab vs. BSC in Platin-sensitiven rez. Ov-CA",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage"
+        "name": "Therapy recommendation combination therapy Dabrafenib/Trametinib",
+        "description": "MTB recommendation for a combination therapy of Dabrafenib and Trametinib. Part of: Therapy plan with combination therapy Dabrafenib/Trametinib.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination"
+      },
+      {
+        "reference": {
+          "reference": "MedicationRequest/mii-exa-mtb-therapieempfehlung-dabrafenib"
+        },
+        "name": "Therapy recommendation Dabrafenib",
+        "description": "MTB therapy recommendation for Dabrafenib, part of the Dabrafenib/Trametinib combination therapy. Part of: Therapy recommendation combination therapy Dabrafenib/Trametinib.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung"
+      },
+      {
+        "reference": {
+          "reference": "MedicationRequest/mii-exa-mtb-therapieempfehlung-trametinib"
+        },
+        "name": "Therapy recommendation Trametinib",
+        "description": "MTB therapy recommendation for Trametinib, part of the Dabrafenib/Trametinib combination therapy. Part of: Therapy recommendation combination therapy Dabrafenib/Trametinib.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung"
       },
       {
         "reference": {

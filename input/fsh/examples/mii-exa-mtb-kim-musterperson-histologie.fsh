@@ -17,7 +17,8 @@
 Instance: PatientKimMusterperson-Specimen-1
 InstanceOf: MII_PR_Patho_Specimen
 Usage: #example
-Description: "02.01.2023 Histologie (Z 230201/23)"
+Title: "Kim Musterperson: histology specimen Z 230201/23 (2023-01-02)"
+Description: "Ascitic fluid specimen for histology, collected on 2023-01-02 (specimen number Z 230201/23)."
 * identifier.value = "Z 230201/23"
 * accessionIdentifier.value = "Z 230201/23"
 * status = http://hl7.org/fhir/specimen-status#available
