@@ -176,7 +176,7 @@ The following SNOMED CT codes are correct, but newer than the version available 
 | `de.medizininformatikinitiative.kerndatensatz.base` | 2027.0.0 | MII Core Dataset Base |
 | `de.medizininformatikinitiative.kerndatensatz.onkologie` | 2027.0.0-ballot.1 | MII Oncology module |
 | `de.medizininformatikinitiative.kerndatensatz.molgen` | 2027.0.2 | MII Molecular Genetics module |
-| `de.medizininformatikinitiative.kerndatensatz.patho` | 2027.0.0-ballot | MII Pathology module |
+| `de.medizininformatikinitiative.kerndatensatz.patho` | 2027.0.0 | MII Pathology module |
 | `de.medizininformatikinitiative.kerndatensatz.medikation` | 2027.0.0 | MII Medication module |
 | `de.medizininformatikinitiative.kerndatensatz.biobank` | 2027.0.0-ballot | MII Biobank module |
 | `de.medizininformatikinitiative.kerndatensatz.studie` | 2027.0.0 | MII Study module |
