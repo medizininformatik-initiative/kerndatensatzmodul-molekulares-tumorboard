@@ -12,7 +12,8 @@ Description: "Bestätigte Primärdiagnose C48.2 für Kim Musterperson"
 * verificationStatus.coding[primaertumorDiagnosesicherung][+] = $mii-cs-onko-primaertumor-diagnosesicherung#2
 * code.coding[+]  = $ICD10GM#C48.2 "Bösartige Neubildung: Peritoneum, nicht näher bezeichnet"
 * code.coding[=].version = "2023"
-* bodySite = $ICDO3#C56.9 "Ovar"
+* bodySite.coding[icd-o-3] = $ICDO3#C56.9 "Ovar"
+* bodySite.coding[icd-o-3].version = "2019"
 * stage[ErstdiagnoseZeitpunkt].assessment[+] = Reference(Observation/mii-exa-mtb-kim-tumorausbreitung)
 * stage[OncoTree].type.coding = $SCT#371441004 "Histologic type of proliferative mass"
 * stage[OncoTree].assessment[+] = Reference(Observation/mii-exa-mtb-kim-oncotree)

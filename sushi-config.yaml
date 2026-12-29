@@ -120,29 +120,21 @@ extension:
           code: "C93304"
           display: Tumor Board Review
 dependencies:
-  # 2027-BALLOT pins (user decision 2026-09-11): every MII module on its latest
-  # published version — final 2027.0.0-ballot (base/medikation/meta/studie),
-  # post-ballot fix (molgen ballot.1), all on their
-  # final ballot (biobank/patho finals live on Simplifier; packages2 lags). Publish DATES from packages2.fhir.org decide, not
-  # version-string ordering: the finals were published AFTER the rcs. consent REMOVED (2026-09-14): no
-  # artifact consumes it — mii-pr-mtb-consent-given parents plain Observation,
-  # the only namespace hit was a never-used alias. basisprofil 1.6.0 per the
-  # ballot wave (base 2027-ballot pins it). run.log `deps ballot-repin`.
+  # 2027 pins: every MII module on its final version: base, medikation, meta,
+  # onkologie, patho, studie 2027.0.0 and molgen 2027.0.2.
+  # biobank REMOVED (2026-12-29): the only biobank artifact this module
+  # references, MII_PR_Biobank_Specimen_Bioprobe_Core, ships with base
+  # 2027.0.0. consent REMOVED (2026-09-14): no artifact consumes it —
+  # mii-pr-mtb-consent-given parents plain Observation. basisprofil 1.6.0 is
+  # the version base 2027.0.0 pins.
   de.basisprofil.r4: 1.6.0
-  de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0-ballot
-  de.medizininformatikinitiative.kerndatensatz.biobank: 2027.0.0-ballot
-  de.medizininformatikinitiative.kerndatensatz.medikation: 2027.0.0-ballot
+  de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0
+  de.medizininformatikinitiative.kerndatensatz.medikation: 2027.0.0
   de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0
-  de.medizininformatikinitiative.kerndatensatz.molgen: 2027.0.0-ballot.1
-  de.medizininformatikinitiative.kerndatensatz.onkologie: 2027.0.0-ballot.1
-  # patho ships no ImplementationGuide resource in its package, so SUSHI
-  # derives dependsOn.uri from the bare package canonical, which the publisher
-  # flags (BUSINESSRULE: uri should contain /ImplementationGuide/). Explicit
-  # uri override to the patho repo's IG id (mii-ig-modul-patho).
-  de.medizininformatikinitiative.kerndatensatz.patho:
-    uri: https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ImplementationGuide/mii-ig-modul-patho
-    version: 2027.0.0-ballot
-  de.medizininformatikinitiative.kerndatensatz.studie: 2027.0.0-ballot
+  de.medizininformatikinitiative.kerndatensatz.molgen: 2027.0.2
+  de.medizininformatikinitiative.kerndatensatz.onkologie: 2027.0.0
+  de.medizininformatikinitiative.kerndatensatz.patho: 2027.0.0
+  de.medizininformatikinitiative.kerndatensatz.studie: 2027.0.0
   hl7.fhir.uv.genomics-reporting: 3.0.0
   # Template machinery (CRMI meta.profile claims + template rulesets/pages),
   # added by the migration, recorded at Gate A:

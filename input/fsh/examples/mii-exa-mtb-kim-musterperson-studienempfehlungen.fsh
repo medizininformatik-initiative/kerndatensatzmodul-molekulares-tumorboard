@@ -157,7 +157,7 @@ Usage: #example
 * name = "BioNTech Cell & Gene Therapies GmbH"
 
 Instance: mii-exa-mtb-study-investigator-biontech
-InstanceOf: MII_PR_Studie_Beteiligte_Person
+InstanceOf: MII_PR_Studie_Rolle_Beteiligte_Person
 Title: "BioNTech Responsible Person"
 Description: "Investigator: BioNTech Responsible Person, BioNTech SE"
 Usage: #example
