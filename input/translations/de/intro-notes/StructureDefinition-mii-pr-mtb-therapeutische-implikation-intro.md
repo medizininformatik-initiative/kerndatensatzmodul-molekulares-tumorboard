@@ -1,4 +1,4 @@
----
+***
 
 ### Inhalt
 Das Profil beschreibt die Annotation der Therapiemöglichkeiten auf Basis molekularer Merkmale (z.B. genetische Varianten, immunhistochemische Nachweise ). Die therapeutische Implikation umfasst dabei die Sicht auf sowohl medikamentöse als auch nicht-medikamentöse Therapieoptionen. 

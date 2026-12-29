@@ -1,4 +1,4 @@
----
+***
 
 ### Inhalt
 Systemische Therapie Medication Statement gehört zur Systemischen Therapie um Medikamentengaben darzustellen. Dafür wurden die Slices für medicationCodeableConcept aus dem  MII_PR_Medikation_MedicationStatement Profil übernommen. 

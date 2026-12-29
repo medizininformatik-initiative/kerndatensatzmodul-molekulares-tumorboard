@@ -1,4 +1,4 @@
----
+***
 
 ### Content
 The profile describes the annotation of therapy options based on molecular characteristics (e.g. genetic variants, immunohistochemical findings). The therapeutic implication covers the view on both medication-based and non-medication-based therapy options. 

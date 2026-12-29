@@ -1,4 +1,4 @@
----
+***
 
 ### Content
 Systemic Therapy Medication Statement belongs to the Systemic Therapy to represent medication administrations. For this purpose, the slices for medicationCodeableConcept were adopted from the MII_PR_Medikation_MedicationStatement profile.
