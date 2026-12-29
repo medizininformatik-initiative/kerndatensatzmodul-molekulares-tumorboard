@@ -24,8 +24,8 @@ Title: "A Clinical Study of the Safety and Effectiveness of an Investigational C
 Description: "This is a Phase I, FIH, open-label, multicenter, dose escalation trial with expansion cohorts to evaluate safety and preliminary efficacy of claudin 6 (CLDN6) chimeric antigen receptor T cells (CAR-T) with or without CLDN6 ribonucleic acid lipoplexes (RNA-LPX) in patients with CLDN6-positive relapsed or refractory advanced solid tumors."
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie)
-* identifier[+].system = $mii-ns-mtb-nct
-* identifier[=].value = "04503278"
+* identifier[+].system = $clinicaltrials-gov-nctid
+* identifier[=].value = "NCT04503278"
 * status = #active
 * primaryPurposeType = #treatment
 * phase = #phase-1
@@ -319,8 +319,8 @@ Description: "Studie: TEDOVA - OSE2101 (Neo-Epitop-Vakzin)+/- Pembrolizumab vs. 
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie)
 * status = #active
-* identifier[+].system = $mii-ns-mtb-nct
-* identifier[=].value = "04713514"
+* identifier[+].system = $clinicaltrials-gov-nctid
+* identifier[=].value = "NCT04713514"
 
 Instance: mii-exa-mtb-study-request-tedova
 InstanceOf: MII_PR_MTB_Studieneinschluss_Anfrage
