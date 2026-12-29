@@ -1,9 +1,5 @@
 # BRAF Variante - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **BRAF Variante**
-
 ## Beispiel Observation: BRAF Variante
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Einfache Variante](StructureDefinition-mii-pr-mtb-einfache-variante.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Einfache Variante](StructureDefinition-mii-pr-mtb-einfache-variante.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 
@@ -25,6 +21,8 @@ Profile: [MII PR MTB Einfache Variante](StructureDefinition-mii-pr-mtb-einfache-
 **value**: Present
 
 **method**: Sequencing
+
+> **component****code**: DNA change type**value**: SNV
 
 > **component****code**: Chromosome [Identifier] in Blood or Tissue by Molecular genetics method**value**: Chromosome 17
 
@@ -96,6 +94,22 @@ Profile: [MII PR MTB Einfache Variante](StructureDefinition-mii-pr-mtb-einfache-
     }]
   },
   "component" : [{
+    "code" : {
+      "coding" : [{
+        "system" : "http://loinc.org",
+        "code" : "48019-4",
+        "display" : "DNA change type"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://www.sequenceontology.org",
+        "code" : "SO:0001483",
+        "display" : "SNV"
+      }]
+    }
+  },
+  {
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",

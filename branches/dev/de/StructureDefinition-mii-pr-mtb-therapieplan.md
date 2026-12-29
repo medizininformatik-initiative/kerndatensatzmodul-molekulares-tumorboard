@@ -1,18 +1,6 @@
 # MII PR MTB Therapieplan - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MTB Therapieplan**
-
 ## Ressourcenprofil: MII PR MTB Therapieplan 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_PR_MTB_Therapieplan |
-
- 
-Therapieplan gemäß Beschluss des Molekularen Tumorboards 
 
 -------
 
@@ -36,32 +24,6 @@ Die Statusangabe eines Therapieplans bezieht sich auf den Umsetzungsstand aller 
 
 **Hinweis: Die Statusangabe eines Therapieplans sollte mit den enthaltenen Empfehlungen (den `status`-Feldern) semantisch abgestimmt sein.**
 
-### Inhalt
-
-Mapping Datensatz zu FHIR
-
-**Suchparameter**
-
-Folgende Suchparameter sind für diese Modul relevant, auch in Kombination:
-
-1. Der Suchparameter "_id" MUSS unterstützt werden:Beispiele:`GET [base]/CarePlan?_id=12345`Anwendungshinweise: Weitere Informationen zur Suche nach "_id" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. Der Suchparameter "_profile" MUSS unterstützt werden:Beispiele:`GET [base]/CarePlan?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan`Anwendungshinweise: Weitere Informationen zur Suche nach "_profile" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Token Search"](https://hl7.org/fhir/R4/search.html#token).
-1. Der Suchparameter "identifier" MUSS unterstützt werden:Beispiele:`GET [base]/CarePlan?identifier=123456`Anwendungshinweise: Weitere Informationen zur Suche nach "identifier" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Token Search"](https://hl7.org/fhir/R4/search.html#token).
-1. Der Suchparameter "status" MUSS unterstützt werden:Beispiele:`GET [base]/CarePlan?status=active`Anwendungshinweise: Weitere Informationen zur Suche nach "status" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Token Search"](https://hl7.org/fhir/R4/search.html#token).
-1. Der Suchparameter "intent" MUSS unterstützt werden:Beispiele:`GET [base]/CarePlan?intent=proposal`Anwendungshinweise: Weitere Informationen zur Suche nach "intent" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Token Search"](https://hl7.org/fhir/R4/search.html#token).
-1. Der Suchparameter "category" MUSS unterstützt werden:Beispiele:`GET [base]/CarePlan?category=https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapieplanung-typ|praeth`Anwendungshinweise: Weitere Informationen zur Suche nach "category" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Token Search"](https://hl7.org/fhir/R4/search.html#token).
-1. Der Suchparameter "description" MUSS unterstützt werden:Beispiele:`GET [base]/CarePlan?description=contains:Musterperson`Anwendungshinweise: Weitere Informationen zur Suche nach "description" finden sich in der [FHIR-Basisspezifikation - Abschnitt "String Search"](https://hl7.org/fhir/R4/search.html#string).
-1. Der Suchparameter "subject" MUSS unterstützt werden:Beispiele:`GET [base]/CarePlan?subject=Patient/example`Anwendungshinweise: Weitere Informationen zur Suche nach "subject" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Reference Search"](https://hl7.org/fhir/R4/search.html#reference).
-1. Der Suchparameter "encounter" MUSS unterstützt werden:Beispiele:`GET [base]/CarePlan?encounter=Encounter/example`Anwendungshinweise: Weitere Informationen zur Suche nach "encounter" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Reference Search"](https://hl7.org/fhir/R4/search.html#reference).
-1. Der Suchparameter "created" MUSS unterstützt werden:Beispiele:`GET [base]/CarePlan?created=eq2021-06-10`Anwendungshinweise: Weitere Informationen zur Suche nach "created" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Date Search"](https://hl7.org/fhir/R4/search.html#date).
-1. Der Suchparameter "contributor" MUSS unterstützt werden:Beispiele:`GET [base]/CarePlan?contributor=Practitioner/example`Anwendungshinweise: Weitere Informationen zur Suche nach "contributor" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Reference Search"](https://hl7.org/fhir/R4/search.html#reference).
-1. Der Suchparameter "condition" MUSS unterstützt werden:Beispiele:`GET [base]/CarePlan?condition=Condition/example`Anwendungshinweise: Weitere Informationen zur Suche nach "condition" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Reference Search"](https://hl7.org/fhir/R4/search.html#reference).
-1. Der Suchparameter "activity-reference" MUSS unterstützt werden:Beispiele:`GET [base]/CarePlan?activity-reference=MedicationRequest/example`Anwendungshinweise: Weitere Informationen zur Suche nach "activity-reference" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Reference Search"](https://hl7.org/fhir/R4/search.html#reference).
-1. Der Suchparameter "activity-code" MUSS unterstützt werden:Beispiele:`GET [base]/CarePlan?activity-code=https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-typ|CH`Anwendungshinweise: Weitere Informationen zur Suche nach "activity-code" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Token Search"](https://hl7.org/fhir/R4/search.html#token).
-1. Der Suchparameter "outcome-reference" MUSS unterstützt werden:Beispiele:`GET [base]/CarePlan?outcome-reference=MedicationStatement/example`Anwendungshinweise: Weitere Informationen zur Suche nach "outcome-reference" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Reference Search"](https://hl7.org/fhir/R4/search.html#reference).
-
-TODO: SP CarePlan.supportingInfo
-
 **Beispiele**
 
 Beispiel: Beschluss MTB-Fall für Kim Musterperson vom 28.03.2023 (siehe [Szenarien](guidance.md))
@@ -70,9 +32,9 @@ Beispiel: Beschluss MTB-Fall für Kim Musterperson vom 28.03.2023 (siehe [Szenar
 
 **Usages:**
 
-* Refer to this Profile: [MII PR MTB Behandlungsepisode](StructureDefinition-mii-pr-mtb-behandlungsepisode.md), [MII PR MTB Systemische Therapie](StructureDefinition-mii-pr-mtb-systemische-therapie.md) and [MII PR MTB Systemische Vortherapie](StructureDefinition-mii-pr-mtb-systemische-vortherapie.md)
-* Examples for this Profile: [CarePlan/mii-exa-mtb-kim-musterperson-therapieplan](CarePlan-mii-exa-mtb-kim-musterperson-therapieplan.md) and [CarePlan/mii-exa-mtb-therapieplan-kombinationstherapie](CarePlan-mii-exa-mtb-therapieplan-kombinationstherapie.md)
-* CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
+* Refer to this Profil: [MII PR MTB Behandlungsepisode](StructureDefinition-mii-pr-mtb-behandlungsepisode.md), [MII PR MTB Systemische Therapie](StructureDefinition-mii-pr-mtb-systemische-therapie.md) and [MII PR MTB Systemische Vortherapie](StructureDefinition-mii-pr-mtb-systemische-vortherapie.md)
+* Examples for this Profil: [CarePlan/mii-exa-mtb-kim-musterperson-therapieplan](CarePlan-mii-exa-mtb-kim-musterperson-therapieplan.md) and [CarePlan/mii-exa-mtb-therapieplan-kombinationstherapie](CarePlan-mii-exa-mtb-therapieplan-kombinationstherapie.md)
+* CapabilityStatements using this Profil: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-therapieplan.json)
 
@@ -90,37 +52,13 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Onko_Tumorkonferenz](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-tumorkonferenz.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Onko_Tumorkonferenz](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0/StructureDefinition-mii-pr-onko-tumorkonferenz.html) 
 
 #### Terminology Bindings
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Onko_Tumorkonferenz](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-tumorkonferenz.html) 
-
-** Summary **
-
-Mandatory: 0 element(5 nested mandatory elements)
- Must-Support: 13 elements
- Prohibited: 5 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR MTB Behandlungsepisode (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode)](StructureDefinition-mii-pr-mtb-behandlungsepisode.md)
-* [MII PR MTB Therapieempfehlung Systemische Therapie (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung)](StructureDefinition-mii-pr-mtb-therapieempfehlung.md)
-* [MII PR MTB Therapieempfehlung Kombinationstherapie (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination)](StructureDefinition-mii-pr-mtb-therapieempfehlung-kombination.md)
-* [MII PR MTB Human-genetische Beratung Auftrag (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-humangenetische-beratung-auftrag)](StructureDefinition-mii-pr-mtb-humangenetische-beratung-auftrag.md)
-* [MII PR MTB Histologie-Evaluation Auftrag (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-histologie-evaluation-auftrag)](StructureDefinition-mii-pr-mtb-histologie-evaluation-auftrag.md)
-* [MII PR MTB Biopsie Auftrag (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biopsie-auftrag)](StructureDefinition-mii-pr-mtb-biopsie-auftrag.md)
-* [MII PR MTB Studieneinschluss Anfrage (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage)](StructureDefinition-mii-pr-mtb-studieneinschluss-anfrage.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of CarePlan.supportingInfo
+Diese Struktur ist abgeleitet von [MII_PR_Onko_Tumorkonferenz](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0/StructureDefinition-mii-pr-onko-tumorkonferenz.html) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -130,7 +68,7 @@ This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.h
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [MII_PR_Onko_Tumorkonferenz](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-tumorkonferenz.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Onko_Tumorkonferenz](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0/StructureDefinition-mii-pr-onko-tumorkonferenz.html) 
 
  **Snapshot-AnsichtView** 
 
@@ -138,31 +76,7 @@ Diese Struktur ist abgeleitet von [MII_PR_Onko_Tumorkonferenz](https://medizinin
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Onko_Tumorkonferenz](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-tumorkonferenz.html) 
-
-** Summary **
-
-Mandatory: 0 element(5 nested mandatory elements)
- Must-Support: 13 elements
- Prohibited: 5 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR MTB Behandlungsepisode (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode)](StructureDefinition-mii-pr-mtb-behandlungsepisode.md)
-* [MII PR MTB Therapieempfehlung Systemische Therapie (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung)](StructureDefinition-mii-pr-mtb-therapieempfehlung.md)
-* [MII PR MTB Therapieempfehlung Kombinationstherapie (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination)](StructureDefinition-mii-pr-mtb-therapieempfehlung-kombination.md)
-* [MII PR MTB Human-genetische Beratung Auftrag (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-humangenetische-beratung-auftrag)](StructureDefinition-mii-pr-mtb-humangenetische-beratung-auftrag.md)
-* [MII PR MTB Histologie-Evaluation Auftrag (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-histologie-evaluation-auftrag)](StructureDefinition-mii-pr-mtb-histologie-evaluation-auftrag.md)
-* [MII PR MTB Biopsie Auftrag (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biopsie-auftrag)](StructureDefinition-mii-pr-mtb-biopsie-auftrag.md)
-* [MII PR MTB Studieneinschluss Anfrage (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage)](StructureDefinition-mii-pr-mtb-studieneinschluss-anfrage.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of CarePlan.supportingInfo
+Diese Struktur ist abgeleitet von [MII_PR_Onko_Tumorkonferenz](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0/StructureDefinition-mii-pr-onko-tumorkonferenz.html) 
 
  
 
@@ -193,6 +107,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-t
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -272,7 +187,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-t
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-29"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -285,7 +200,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-t
   "name" : "MII_PR_MTB_Therapieplan",
   "title" : "MII PR MTB Therapieplan",
   "status" : "active",
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -499,82 +414,6 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-t
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       }
-    },
-    {
-      "id" : "CarePlan.supportingInfo",
-      "path" : "CarePlan.supportingInfo",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "type",
-          "path" : "$this"
-        }],
-        "description" : "Slice für weitere Informationen",
-        "ordered" : false,
-        "rules" : "open"
-      }
-    },
-    {
-      "id" : "CarePlan.supportingInfo:Behandlungsepisode",
-      "path" : "CarePlan.supportingInfo",
-      "sliceName" : "Behandlungsepisode",
-      "short" : "Behandlungsepisode",
-      "_short" : {
-        "extension" : [{
-          "extension" : [{
-            "url" : "lang",
-            "valueCode" : "de-DE"
-          },
-          {
-            "url" : "content",
-            "valueString" : "Behandlungsepisode"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        },
-        {
-          "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "Treatment Episode"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
-      },
-      "definition" : "Aktueller Krankheitszustand und bisherige Behandlungsmaßnahmen",
-      "_definition" : {
-        "extension" : [{
-          "extension" : [{
-            "url" : "lang",
-            "valueCode" : "de-DE"
-          },
-          {
-            "url" : "content",
-            "valueString" : "Aktueller Krankheitszustand und bisherige Behandlungsmaßnahmen"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        },
-        {
-          "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "Current disease status and previous treatment measures"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
-      },
-      "min" : 0,
-      "max" : "1",
-      "type" : [{
-        "code" : "Reference",
-        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode",
-        "http://hl7.org/fhir/StructureDefinition/ClinicalImpression"]
-      }],
-      "mustSupport" : true
     },
     {
       "id" : "CarePlan.activity:extended/Therapieempfehlung",

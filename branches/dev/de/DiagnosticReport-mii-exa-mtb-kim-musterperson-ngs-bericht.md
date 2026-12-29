@@ -1,9 +1,5 @@
 # MTB-NGS-Bericht Kim Musterperson - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MTB-NGS-Bericht Kim Musterperson**
-
 ## Beispiel DiagnosticReport: MTB-NGS-Bericht Kim Musterperson
 
 -------
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR MTB NGS-Bericht](StructureDefinition-mii-pr-mtb-ngs-bericht.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB NGS-Bericht](StructureDefinition-mii-pr-mtb-ngs-bericht.md) version: 2027.0.0-ballot.1
 
-## Genetic analysis report (Genetics) 
+### Genetic analysis report (Genetics) 
 
 | | |
 | :--- | :--- |
@@ -24,13 +20,13 @@ Profile: [MII PR MTB NGS-Bericht](StructureDefinition-mii-pr-mtb-ngs-bericht.md)
 **Report Details**
 
 * **Code**: [Genetic variant assessment](Observation-mii-exa-mtb-kim-musterperson-EinfacheVariante-TP53.md)
-  * **Value**: Present
+  * **Wert**: Present
   * **Flags**: Final
 * **Code**: [Genetic variant assessment](Observation-mii-exa-mtb-kim-musterperson-EinfacheVariante-PIK3R1.md)
-  * **Value**: Present
+  * **Wert**: Present
   * **Flags**: Final
 * **Code**: [Genetic variant assessment](Observation-mii-exa-mtb-kim-musterperson-CNVariante-CCNE1.md)
-  * **Value**: Present
+  * **Wert**: Present
   * **Flags**: Final
 
 

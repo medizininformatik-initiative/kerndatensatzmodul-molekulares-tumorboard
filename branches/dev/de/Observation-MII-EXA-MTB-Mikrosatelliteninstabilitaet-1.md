@@ -1,9 +1,5 @@
 # Beispiel Mikrosatelliteninstabilität - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel Mikrosatelliteninstabilität**
-
 ## Beispiel Observation: Beispiel Mikrosatelliteninstabilität
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Mikrosatelliteninstabilität](StructureDefinition-mii-pr-mtb-mikrosatelliteninstabilitaet.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Mikrosatelliteninstabilität](StructureDefinition-mii-pr-mtb-mikrosatelliteninstabilitaet.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 

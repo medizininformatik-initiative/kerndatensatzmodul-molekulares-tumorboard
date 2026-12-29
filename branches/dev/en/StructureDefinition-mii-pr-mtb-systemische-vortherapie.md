@@ -1,77 +1,18 @@
 # MII PR MTB Systemische Vortherapie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MTB Systemische Vortherapie**
-
 ## Resource Profile: MII PR MTB Systemische Vortherapie 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-vortherapie | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-12-08 | *Computable Name*:MII_PR_MTB_Systemische_Vortherapie |
-
- 
-Systemische Vortherapie zum Molekularen Tumorboard 
 
 -------
 
 ### Content
 
-This profile describes a systemic (medication-based) prior therapy from the perspective of the Molekulares Tumorboard (molecular tumor board).
+This profile describes a systemic (medication-based) prior therapy from the perspective of the molecular tumor board (MTB).
 
-It is based on the profile for systemic therapy from the Oncology module, whereby supplementary information on guideline therapy, i.e. the **therapy line** and the **approval status**, can be provided. Beyond that
+It is based on the profile for systemic therapy from the Oncology module, whereby supplementary information on guideline therapy, i.e. the **therapy line** and the **approval status**, can be provided.
 
 ### Links to other resources
 
 Where possible, data duplication with already existing procedures (e.g. systemic therapy Procedures) and medication administrations (e.g. MedicationStatements) from the Oncology module should be avoided. Instead, already existing resources can be tested with additional information such as therapy line and approval status.
-
-### Content
-
-Mapping dataset to FHIR
-
-**Search parameters**
-
-The following search parameters are relevant for this module, including in combination:
-
-1. The search parameter "_id" MUST be supported:Examples:`GET [base]/Procedure?_id=103270`Usage notes: Further information on searching for "_id" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. The search parameter "_profile" MUST be supported:Examples:`GET [base]/Procedure?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-vortherapie`Usage notes: Further information on searching for "_profile" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. The search parameter "based-on" MUST be supported:Examples:`GET [base]/Procedure?based-on=CarePlan/example`Usage notes: Further information on searching for "based-on" can be found in the [FHIR base specification - section "Reference Search"](http://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "part-of" MUST be supported:Examples:`GET [base]/Procedure?part-of=Observation/example`Usage notes: Further information on searching for "part-of" can be found in the [FHIR base specification - section "Reference Search"](http://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "status" MUST be supported:Examples:`GET [base]/Procedure?status=completed`Usage notes: Further information on searching for "status" can be found in the [FHIR base specification - section "Token Search"](http://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "status-reason" MUST be supported:Examples:`GET [base]/Procedure?status-reason=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund|patient-wish`Usage notes: Further information on searching for "status-reason" can be found in the [FHIR base specification - section "Token Search"](http://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "category" MUST be supported:Examples:`GET [base]/Procedure?category=http://snomed.info/sct|103693007`Usage notes: Further information on searching for "Procedure.category" can be found in the [FHIR base specification - section "Token Search"](http://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "code" MUST be supported:Examples:`GET [base]/Procedure?code=http://fhir.de/CodeSystem/bfarm/ops|5-37`Usage notes: Further information on searching for "Procedure.code" can be found in the [FHIR base specification - section "Token Search"](http://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "subject" MUST be supported:Examples:`GET [base]/Procedure?subject=Patient/example`Usage notes: Further information on searching for "Procedure.subject" can be found in the [FHIR base specification - section "Reference Search"](http://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "encounter" MUST be supported:Examples:`GET [base]/Procedure?encounter=Encounter/example`Usage notes: Further information on searching for "encounter" can be found in the [FHIR base specification - section "Reference Search"](https://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "date" MUST be supported:Examples:`GET [base]/Procedure?date=eq2025-01-01`Usage notes: Further information on searching for "date" can be found in the [FHIR base specification - section "Date Search"](https://hl7.org/fhir/R4/search.html#date).
-1. The search parameter "reason-reference" MUST be supported:Examples:`GET [base]/Procedure?reason-reference=Condition/example`Usage notes: Further information on searching for "reason-reference" can be found in the [FHIR base specification - section "Reference Search"](https://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "bodySite" MUST be supported:Examples:`GET [base]/Procedure?bodySite=http://snomed.info/sct|430304001`Usage notes: Further information on searching for "Procedure.bodySite" can be found in the [FHIR base specification - section "Token Search"](http://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "outcome" MUST be supported:Examples:`GET [base]/Procedure?outcome=http://snomed.info/sct|80891009`Usage notes: Further information on searching for "outcome" can be found in the [FHIR base specification - section "Token Search"](http://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "note" MUST be supported:Examples:`GET [base]/Procedure?note=contains:Carbo`Usage notes: Further information on searching for "note" can be found in the [FHIR base specification - section "String Search"](http://hl7.org/fhir/R4/search.html#string).
-1. The search parameter "dokumentationsdatum" MUST be supported:Examples:`GET [base]/Procedure?dokumentationsdatum=2022-01-01`Usage notes: Further information on searching for "dokumentationsdatum" can be found in the [FHIR base specification - section "Date Search"](http://hl7.org/fhir/R4/search.html#date).
-1. The search parameter "durchfuehrungsabsicht" MUST be supported:Examples:`GET [base]/Procedure?durchfuehrungsabsicht=http://snomed.info/sct|262202000`Usage notes: Further information on searching for "durchfuehrungsabsicht" can be found in the [FHIR base specification - section "Token Search"](http://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "extension-intention" MUST be supported:
-
-```
-Examples:
-
-```GET [base]/Procedure?extension-intention=https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-intention|K```
-
-Usage notes: Further information on searching for "extension-intention" can be found in the [FHIR base specification - section "Token Search"](http://hl7.org/fhir/R4/search.html#token).
-
-```
-
-1. The search parameter "extension-intention" MUST be supported:
-
-```
-Examples:
-
-```GET [base]/Procedure?extension-stellung=https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-stellung-zur-op|N```
-
-Usage notes: Further information on searching for "extension-intention" can be found in the [FHIR base specification - section "Token Search"](http://hl7.org/fhir/R4/search.html#token).
-
-```
 
 **Examples**
 
@@ -89,7 +30,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -200,7 +141,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-system
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-29"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -213,7 +154,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-system
   "name" : "MII_PR_MTB_Systemische_Vortherapie",
   "title" : "MII PR MTB Systemische Vortherapie",
   "status" : "active",
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

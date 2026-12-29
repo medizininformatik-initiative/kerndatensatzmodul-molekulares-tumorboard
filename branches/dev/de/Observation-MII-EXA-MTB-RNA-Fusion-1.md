@@ -1,9 +1,5 @@
 # Beispiel RNA-Fusion - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel RNA-Fusion**
-
 ## Beispiel Observation: Beispiel RNA-Fusion
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB RNA Fusion](StructureDefinition-mii-pr-mtb-rna-fusion.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB RNA Fusion](StructureDefinition-mii-pr-mtb-rna-fusion.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 

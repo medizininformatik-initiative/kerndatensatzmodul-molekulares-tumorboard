@@ -1,8 +1,5 @@
 # Examples - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* **Examples**
-
 ## Examples
 
 This page lists the example instances of the **Molecular Tumor Board** module. The template ships the synthetic example [Maxim Muster](Patient-mii-exa-mtb-patient.md).

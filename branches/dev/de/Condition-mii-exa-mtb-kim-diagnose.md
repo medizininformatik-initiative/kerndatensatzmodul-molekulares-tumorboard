@@ -1,9 +1,5 @@
 # Bestätigte Primärdiagnose - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Bestätigte Primärdiagnose**
-
 ## Beispiel Condition: Bestätigte Primärdiagnose
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Diagnose Primärtumor](StructureDefinition-mii-pr-mtb-diagnose-primaertumor.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Diagnose Primärtumor](StructureDefinition-mii-pr-mtb-diagnose-primaertumor.md) version: 2027.0.0-ballot.1
 
 **Condition Asserted Date**: 2021-06-10
 
@@ -83,6 +79,7 @@ Profile: [MII PR MTB Diagnose Primärtumor](StructureDefinition-mii-pr-mtb-diagn
   "bodySite" : [{
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
+      "version" : "2019",
       "code" : "C56.9",
       "display" : "Ovar"
     }]

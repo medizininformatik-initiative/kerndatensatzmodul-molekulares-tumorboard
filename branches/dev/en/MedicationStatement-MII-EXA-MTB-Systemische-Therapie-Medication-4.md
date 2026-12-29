@@ -1,9 +1,5 @@
 # 29.08.2023 Z4 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **29.08.2023 Z4 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22**
-
 ## Example MedicationStatement: 29.08.2023 Z4 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22
 
 -------

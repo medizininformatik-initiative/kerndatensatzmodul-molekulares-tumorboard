@@ -1,18 +1,6 @@
 # MII PR MTB Studieneinschluss Anfrage - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MTB Studieneinschluss Anfrage**
-
 ## Ressourcenprofil: MII PR MTB Studieneinschluss Anfrage 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_PR_MTB_Studieneinschluss_Anfrage |
-
- 
-Anfrage zum Studieneinschluss 
 
 -------
 
@@ -41,25 +29,6 @@ Die Erweiterung `Priorität` bezieht sich auf die Priorisierung einer Studienein
 
 Die Erweiterung `Publikation` bezieht sich auf relevantes Material, das im Zusammenhang mit dem Studienvorhaben steht. Hierbei kann es sich um die Ergebnisstudie handeln (insbesondere bei der Integration von Therapieverlaufsdaten, die bereits länger zurückliegen). Gleichzeitig können hier bereits während der Laufzeit Studienprotokolle o.ä. referenziert werden.
 
-### Inhalt
-
-Mapping Datensatz zu FHIR
-
-TODO: FHIR LM an Profil anpassen
-
-**Suchparameter**
-
-Folgende Suchparameter sind für dieses Modul relevant, auch in Kombination:
-
-1. Der Suchparameter "_id" MUSS unterstützt werden:Beispiele:`GET [base]/ServiceRequest?_id=12345`Anwendungshinweise: Weitere Informationen zur Suche nach "_id" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. Der Suchparameter "_profile" MUSS unterstützt werden:Beispiele:`GET [base]/ServiceRequest?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biopsie-auftrag`Anwendungshinweise: Weitere Informationen zur Suche nach "_profile" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. Der Suchparameter "status" MUSS unterstützt werden:Beispiele:`GET [base]/ServiceRequest?status=active`Anwendungshinweise: Weitere Informationen zur Suche nach "status" finden sich in der [FHIR-Basisspezifikation - Abschnitt "token"](http://hl7.org/fhir/R4/search.html#token)
-1. Der Suchparameter "intent" MUSS unterstützt werden:Beispiele:`GET [base]/ServiceRequest?status=proposal`Anwendungshinweise: Weitere Informationen zur Suche nach "intent" finden sich in der [FHIR-Basisspezifikation - Abschnitt "token"](http://hl7.org/fhir/R4/search.html#token)
-1. Der Suchparameter "category" MUSS unterstützt werden:Beispiele:`GET [base]/ServiceRequest?category=110465008`Anwendungshinweise: Weitere Informationen zur Suche nach "category" finden sich in der [FHIR-Basisspezifikation - Abschnitt "token"](http://hl7.org/fhir/R4/search.html#token)
-1. Der Suchparameter "code" MUSS unterstützt werden:Beispiele:`GET [base]/ServiceRequest?code=02475000`Anwendungshinweise: Weitere Informationen zur Suche nach "code" finden sich in der [FHIR-Basisspezifikation - Abschnitt "token"](http://hl7.org/fhir/R4/search.html#token)
-1. Der Suchparameter "reason-reference" MUSS unterstützt werden:Beispiele:`GET [base]/ServiceRequest?reason-reference=MII_PR_MTB_Diagnose_Primaertumor/example`Anwendungshinweise: Weitere Informationen zur Suche nach "reason-reference" finden sich in der [FHIR-Basisspezifikation - Abschnitt "reference"](http://hl7.org/fhir/R4/search.html#reference)
-1. Der Suchparameter "supporting-info" MUSS unterstützt werden:Beispiele:`GET [base]/ServiceRequest?supporting-info=ResearchStudy/example`Anwendungshinweise: Weitere Informationen zur Suche nach "supporting-info" finden sich in der [FHIR-Basisspezifikation - Abschnitt "reference"](http://hl7.org/fhir/R4/search.html#reference)
-
 **Beispiele**
 
 Beispiel: Studieneinschlussanfrage für Kim Musterperson vom 28.03.2023 (siehe [Szenarien](guidance.md))
@@ -68,9 +37,9 @@ Beispiel: Studieneinschlussanfrage für Kim Musterperson vom 28.03.2023 (siehe [
 
 **Usages:**
 
-* Refer to this Profile: [MII PR MTB Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md)
-* Examples for this Profile: [ServiceRequest/mii-exa-mtb-study-request-ccne1](ServiceRequest-mii-exa-mtb-study-request-ccne1.md), [ServiceRequest/mii-exa-mtb-study-request-cldn6](ServiceRequest-mii-exa-mtb-study-request-cldn6.md) and [ServiceRequest/mii-exa-mtb-study-request-tedova](ServiceRequest-mii-exa-mtb-study-request-tedova.md)
-* CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
+* Refer to this Profil: [MII PR MTB Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md)
+* Examples for this Profil: [ServiceRequest/mii-exa-mtb-study-request-ccne1](ServiceRequest-mii-exa-mtb-study-request-ccne1.md), [ServiceRequest/mii-exa-mtb-study-request-cldn6](ServiceRequest-mii-exa-mtb-study-request-cldn6.md) and [ServiceRequest/mii-exa-mtb-study-request-tedova](ServiceRequest-mii-exa-mtb-study-request-tedova.md)
+* CapabilityStatements using this Profil: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-studieneinschluss-anfrage.json)
 
@@ -88,41 +57,13 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servicerequest.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Studie_Studieneinschluss_Anfrage](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.html) 
 
 #### Terminology Bindings
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servicerequest.html) 
-
-** Summary **
-
-Mandatory: 2 elements
- Must-Support: 11 elements
- Fixed: 3 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR MTB Diagnose Primärtumor (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnose-primaertumor)](StructureDefinition-mii-pr-mtb-diagnose-primaertumor.md)
-* [MII PR MTB Studie (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie)](StructureDefinition-mii-pr-mtb-studie.md)
-* [MII PR Studie Studie (https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-studie)](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0-ballot/StructureDefinition-mii-pr-studie-studie.html)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/StructureDefinition/request-statusReason](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-request-statusReason.html)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-prioritaet](StructureDefinition-mii-ex-mtb-empfehlung-prioritaet.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-publikation](StructureDefinition-mii-ex-mtb-empfehlung-publikation.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ServiceRequest.supportingInfo
+Diese Struktur ist abgeleitet von [MII_PR_Studie_Studieneinschluss_Anfrage](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.html) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -132,7 +73,7 @@ This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.h
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servicerequest.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Studie_Studieneinschluss_Anfrage](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.html) 
 
  **Snapshot-AnsichtView** 
 
@@ -140,35 +81,7 @@ Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servic
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servicerequest.html) 
-
-** Summary **
-
-Mandatory: 2 elements
- Must-Support: 11 elements
- Fixed: 3 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR MTB Diagnose Primärtumor (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnose-primaertumor)](StructureDefinition-mii-pr-mtb-diagnose-primaertumor.md)
-* [MII PR MTB Studie (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie)](StructureDefinition-mii-pr-mtb-studie.md)
-* [MII PR Studie Studie (https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-studie)](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0-ballot/StructureDefinition-mii-pr-studie-studie.html)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/StructureDefinition/request-statusReason](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-request-statusReason.html)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-prioritaet](StructureDefinition-mii-ex-mtb-empfehlung-prioritaet.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-publikation](StructureDefinition-mii-ex-mtb-empfehlung-publikation.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ServiceRequest.supportingInfo
+Diese Struktur ist abgeleitet von [MII_PR_Studie_Studieneinschluss_Anfrage](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.html) 
 
  
 
@@ -182,12 +95,147 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-s
 {
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-mtb-studieneinschluss-anfrage",
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+    "valueCoding" : {
+      "system" : "http://hl7.org/fhir/version-algorithm",
+      "code" : "semver",
+      "display" : "SemVer"
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
+    "valueCode" : "shareable"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
+    "valueCode" : "publishable"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
+        "code" : "package",
+        "display" : "Package"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-usage",
+    "valueMarkdown" : "Use this profile as the technical FHIR representation of the corresponding Medical Informatics Initiative logical model. The profile constrains a base FHIR resource for the MII module context by specifying how elements are used, which elements are required or not used, which extensions and terminology bindings apply, and how the resource maps to the module-specific content model. Implementers should produce and consume resource instances that conform to this profile when exchanging data for the corresponding MII module."
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+        "code" : "C15206"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+        "code" : "C15429"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-author",
+    "valueContactDetail" : {
+      "name" : "Matthias Löbe",
+      "telecom" : [{
+        "system" : "email",
+        "value" : "matthias.loebe@imise.uni-leipzig.de"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-editor",
+    "valueContactDetail" : {
+      "name" : "Taskforce Core Data Set"
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-editor",
+    "valueContactDetail" : {
+      "name" : "Thomas Debertshäuser",
+      "telecom" : [{
+        "system" : "email",
+        "value" : "thomas.debertshaeuser@charite.de"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-editor",
+    "valueContactDetail" : {
+      "name" : "Margaux Gatrio",
+      "telecom" : [{
+        "system" : "email",
+        "value" : "margaux.gatrio@bih-charite.de"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-reviewer",
+    "valueContactDetail" : {
+      "name" : "Interoperability Working Group",
+      "telecom" : [{
+        "system" : "url",
+        "value" : "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-reviewer",
+    "valueContactDetail" : {
+      "name" : "National Steering Committee",
+      "telecom" : [{
+        "system" : "url",
+        "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-endorser",
+    "valueContactDetail" : {
+      "name" : "Interoperability Working Group",
+      "telecom" : [{
+        "system" : "url",
+        "value" : "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-endorser",
+    "valueContactDetail" : {
+      "name" : "National Steering Committee",
+      "telecom" : [{
+        "system" : "url",
+        "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-12-16"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_PR_MTB_Studieneinschluss_Anfrage",
   "title" : "MII PR MTB Studieneinschluss Anfrage",
   "status" : "active",
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -228,7 +276,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-s
   "kind" : "resource",
   "abstract" : false,
   "type" : "ServiceRequest",
-  "baseDefinition" : "http://hl7.org/fhir/StructureDefinition/ServiceRequest",
+  "baseDefinition" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-studieneinschluss-anfrage",
   "derivation" : "constraint",
   "differential" : {
     "element" : [{
@@ -346,6 +394,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-s
     {
       "id" : "ServiceRequest.status",
       "path" : "ServiceRequest.status",
+      "short" : "draft | active | on-hold | revoked | completed | entered-in-error | unknown",
       "_short" : {
         "extension" : [{
           "extension" : [{
@@ -395,27 +444,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-s
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "comment" : "\n    draft: Nicht umgesetzt,\n    active: In Umsetzung,\n    completed: Abgeschlossen oder abgebrochen (Patient verstorben)",
-      "mustSupport" : true
-    },
-    {
-      "id" : "ServiceRequest.intent",
-      "path" : "ServiceRequest.intent",
-      "fixedCode" : "proposal"
+      "comment" : "\n    draft: Nicht umgesetzt,\n    active: In Umsetzung,\n    completed: Abgeschlossen oder abgebrochen (Patient verstorben)"
     },
     {
       "id" : "ServiceRequest.category",
       "path" : "ServiceRequest.category",
-      "min" : 1,
-      "max" : "1",
-      "fixedCodeableConcept" : {
-        "coding" : [{
-          "system" : "http://snomed.info/sct",
-          "code" : "110465008",
-          "display" : "Clinical trial (procedure)"
-        }]
-      },
-      "mustSupport" : true
+      "max" : "1"
     },
     {
       "id" : "ServiceRequest.code",
@@ -469,16 +503,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-s
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
-      },
-      "min" : 1,
-      "fixedCodeableConcept" : {
-        "coding" : [{
-          "system" : "http://snomed.info/sct",
-          "code" : "702475000",
-          "display" : "Referral to clinical trial (procedure)"
-        }]
-      },
-      "mustSupport" : true
+      }
     },
     {
       "id" : "ServiceRequest.reasonReference",
@@ -491,32 +516,15 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-s
       "mustSupport" : true
     },
     {
-      "id" : "ServiceRequest.supportingInfo",
-      "path" : "ServiceRequest.supportingInfo",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "profile",
-          "path" : "resolve()"
-        }],
-        "description" : "Slice für Referenz auf eine Studie",
-        "ordered" : false,
-        "rules" : "open"
-      },
-      "mustSupport" : true
-    },
-    {
       "id" : "ServiceRequest.supportingInfo:Studie",
       "path" : "ServiceRequest.supportingInfo",
       "sliceName" : "Studie",
-      "min" : 0,
-      "max" : "*",
       "type" : [{
         "code" : "Reference",
         "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie",
         "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-studie",
         "http://hl7.org/fhir/StructureDefinition/ResearchStudy"]
-      }],
-      "mustSupport" : true
+      }]
     }]
   }
 }

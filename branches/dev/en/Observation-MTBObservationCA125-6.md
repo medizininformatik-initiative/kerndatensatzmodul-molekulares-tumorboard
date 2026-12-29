@@ -1,9 +1,5 @@
 # CA 125 Tumor Marker Observation 6 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **CA 125 Tumor Marker Observation 6**
-
 ## Example Observation: CA 125 Tumor Marker Observation 6
 
 -------

@@ -97,6 +97,18 @@
     "StructureDefinition-mii-pr-mtb-tumorzellgehalt.html" : "MII PR MTB Tumorzellgehalt"
   },
   {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-copy-number-variant-typ",
+    "version" : "2027.0.0-ballot.1",
+    "status" : "active",
+    "name" : "MII_VS_MTB_Copy_Number_Variant_Typ",
+    "title" : "MII VS MTB Copy Number Variant Typ",
+    "description" : "DNA change types of a copy number variant (Sequence Ontology): copy number variation and its two directions.",
+    "systems" : ["http://www.sequenceontology.org"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-mtb-copy-number-variant.html" : "MII PR MTB Copy Number Variant"
+  },
+  {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-dosisdichte",
     "version" : "2027.0.0-ballot.1",
     "status" : "active",
@@ -107,6 +119,18 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-mtb-systemtherapie-medication-statement.html" : "MII PR MTB Systemtherapie Medication Statement"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-einfache-variante-typ",
+    "version" : "2027.0.0-ballot.1",
+    "status" : "active",
+    "name" : "MII_VS_MTB_Einfache_Variante_Typ",
+    "title" : "MII VS MTB Einfache Variante Typ",
+    "description" : "DNA change types of a simple variant (Sequence Ontology): single and multiple nucleotide variants and small insertions, deletions and duplications.",
+    "systems" : ["http://www.sequenceontology.org"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-mtb-einfache-variante.html" : "MII PR MTB Einfache Variante"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-empfehlung-evidenzgrad",
@@ -203,9 +227,9 @@
     "systems" : ["http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"],
     "uses" : {
     },
+    "StructureDefinition-mii-pr-mtb-brcaness.html" : "MII PR MTB BRCAness",
     "StructureDefinition-mii-pr-mtb-mutationslast.html" : "MII PR MTB Mutationslast",
-    "StructureDefinition-mii-pr-mtb-ploidie.html" : "MII PR MTB Ploidie",
-    "StructureDefinition-mii-pr-mtb-brcaness.html" : "MII PR MTB BRCAness"
+    "StructureDefinition-mii-pr-mtb-ploidie.html" : "MII PR MTB Ploidie"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-ish-method",
@@ -266,20 +290,20 @@
     "systems" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-molekulare-biomarker"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-mtb-molekularer-biomarker.html" : "MII PR MTB Molekularer Biomarker",
-    "StructureDefinition-mii-pr-mtb-immunohistochemistry-her2.html" : "MII PR MTB Immunohistochemistry",
+    "StructureDefinition-mii-pr-mtb-insituhybridization-her2.html" : "MII PR MTB In Situ Hybridization HER2",
+    "StructureDefinition-mii-pr-mtb-hrd-score.html" : "MII PR MTB HRD Score",
     "StructureDefinition-mii-pr-mtb-mikrosatelliteninstabilitaet.html" : "MII PR MTB Mikrosatelliteninstabilität",
+    "StructureDefinition-mii-pr-mtb-brcaness.html" : "MII PR MTB BRCAness",
+    "StructureDefinition-mii-pr-mtb-immunohistochemistry-her2.html" : "MII PR MTB Immunohistochemistry",
+    "StructureDefinition-mii-pr-mtb-immunohistochemistry-phosphorylation.html" : "MII PR MTB Immunohistochemistry Phosphorylation",
+    "StructureDefinition-mii-pr-mtb-molekularer-biomarker.html" : "MII PR MTB Molekularer Biomarker",
     "StructureDefinition-mii-pr-mtb-mutationslast.html" : "MII PR MTB Mutationslast",
     "StructureDefinition-mii-pr-mtb-ploidie.html" : "MII PR MTB Ploidie",
-    "StructureDefinition-mii-pr-mtb-biomarker-her2-status.html" : "MII PR Biomarker Her2 Status",
-    "StructureDefinition-mii-pr-mtb-immunohistochemistry-phosphorylation.html" : "MII PR MTB Immunohistochemistry Phosphorylation",
-    "StructureDefinition-mii-pr-mtb-immunohistochemistry.html" : "MII PR MTB Immunohistochemistry",
-    "StructureDefinition-mii-pr-mtb-hrd-score.html" : "MII PR MTB HRD Score",
     "StructureDefinition-mii-pr-mtb-immunohistochemistry-pdl1.html" : "MII PR MTB Immunohistochemistry",
-    "StructureDefinition-mii-pr-mtb-insituhybridization-her2.html" : "MII PR MTB In Situ Hybridization HER2",
-    "StructureDefinition-mii-pr-mtb-brcaness.html" : "MII PR MTB BRCAness",
+    "StructureDefinition-mii-pr-mtb-biomarker-her2-status.html" : "MII PR Biomarker Her2 Status",
     "StructureDefinition-mii-pr-mtb-insituhybridization.html" : "MII PR MTB In Situ Hybridization",
-    "StructureDefinition-mii-pr-mtb-immunohistochemistry-mmr.html" : "MII PR MTB Immunohistochemistry Mismatch Repair Status"
+    "StructureDefinition-mii-pr-mtb-immunohistochemistry-mmr.html" : "MII PR MTB Immunohistochemistry Mismatch Repair Status",
+    "StructureDefinition-mii-pr-mtb-immunohistochemistry.html" : "MII PR MTB Immunohistochemistry"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-msi",
@@ -454,10 +478,10 @@
     "systems" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund"],
     "uses" : {
     },
-    "ConceptMap-mii-cm-mtb-therapiestatusgrund-sct.html" : "MII CM MTB Therapiestatusgrund SNOMED CT Mapping",
+    "ConceptMap-mii-cm-mtb-therapiestatusgrund-obds.html" : "MII CM MTB Therapiestatusgrund oBDS Mapping",
     "StructureDefinition-mii-pr-mtb-systemische-therapie.html" : "MII PR MTB Systemische Therapie",
-    "StructureDefinition-mii-pr-mtb-systemische-vortherapie.html" : "MII PR MTB Systemische Vortherapie",
-    "ConceptMap-mii-cm-mtb-therapiestatusgrund-obds.html" : "MII CM MTB Therapiestatusgrund oBDS Mapping"
+    "ConceptMap-mii-cm-mtb-therapiestatusgrund-sct.html" : "MII CM MTB Therapiestatusgrund SNOMED CT Mapping",
+    "StructureDefinition-mii-pr-mtb-systemische-vortherapie.html" : "MII PR MTB Systemische Vortherapie"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-tumorausbreitung",
@@ -497,11 +521,11 @@
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ValueSet/mii-vs-onko-verlauf-gesamtbeurteilung",
-    "version" : "2027.0.0-ballot.1",
+    "version" : "2027.0.0",
     "status" : "active",
     "name" : "MII_VS_Onko_Verlauf_Gesamtbeurteilung",
     "title" : "MII VS Onkologie Verlauf Gesamtbeurteilung",
-    "description" : "oBDS-spezifisches ValueSet für die Gesamtbeurteilung im Behandlungsverlauf",
+    "description" : "oBDS-specific value set for the overall assessment of the disease status in the course of treatment.",
     "systems" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-verlauf-gesamtbeurteilung"],
     "uses" : {
     },

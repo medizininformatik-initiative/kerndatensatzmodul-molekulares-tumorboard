@@ -1,9 +1,5 @@
 # Lunresertib + Camonsertib - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Lunresertib + Camonsertib**
-
 ## Beispiel RequestGroup: Lunresertib + Camonsertib
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Therapieempfehlung Kombinationstherapie](StructureDefinition-mii-pr-mtb-therapieempfehlung-kombination.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Therapieempfehlung Kombinationstherapie](StructureDefinition-mii-pr-mtb-therapieempfehlung-kombination.md) version: 2027.0.0-ballot.1
 
 **MII EX MTB Empfehlung Priorität**: 5
 

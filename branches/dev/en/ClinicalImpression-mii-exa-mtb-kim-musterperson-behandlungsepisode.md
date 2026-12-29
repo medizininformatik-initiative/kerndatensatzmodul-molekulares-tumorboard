@@ -1,9 +1,5 @@
 # MTB-Behandlungsepisode Kim Musterperson - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MTB-Behandlungsepisode Kim Musterperson**
-
 ## Example ClinicalImpression: MTB-Behandlungsepisode Kim Musterperson
 
 -------
@@ -32,6 +28,7 @@ Profile: [MII PR MTB Behandlungsepisode](StructureDefinition-mii-pr-mtb-behandlu
 
 **supportingInfo**: 
 
+* [CarePlan: status = active; intent = plan; category = prätherapeutische Tumorkonferenz (Festlegung der Therapiestrategie); created = 2023-03-28](CarePlan-mii-exa-mtb-kim-musterperson-therapieplan.md)
 * [Procedure Computertomographie [CT], nativ](Procedure-PatientKimMusterperson-Procedure-1.md)
 * [Observation Metastatic malignant neoplasm (disorder)](Observation-PatientKimMusterperson-Observation-1.md)
 * [Observation Recurrent](Observation-PatientKimMusterperson-Observation-2.md)
@@ -41,42 +38,42 @@ Profile: [MII PR MTB Behandlungsepisode](StructureDefinition-mii-pr-mtb-behandlu
 * [Observation Status post (contextual qualifier) (qualifier value)](Observation-PatientKimMusterperson-Observation-5.md)
 * [Observation Ascites](Observation-PatientKimMusterperson-Observation-6.md)
 * [Observation Recurrent](Observation-PatientKimMusterperson-Observation-7.md)
-* [Observation Atypical](Observation-PatientKimMusterperson-Observation-8.md)
+* [Observation im linken Oberlappen der Lunge diskrete milchglasartige Trübung](Observation-PatientKimMusterperson-Observation-8.md)
 * [Procedure Computertomographie [CT], nativ](Procedure-PatientKimMusterperson-Procedure-3.md)
 * [Observation Status post (contextual qualifier) (qualifier value)](Observation-PatientKimMusterperson-Observation-9.md)
 * [Observation Status post (contextual qualifier) (qualifier value)](Observation-PatientKimMusterperson-Observation-10.md)
 * [Observation Ascites](Observation-PatientKimMusterperson-Observation-11.md)
 * [Observation Recurrent](Observation-PatientKimMusterperson-Observation-12.md)
-* [Observation Recurrent](Observation-PatientKimMusterperson-Observation-13.md)
-* [Observation Mediastinal lymph node group](Observation-PatientKimMusterperson-Observation-14.md)
-* [Observation Mediastinal lymph node group](Observation-PatientKimMusterperson-Observation-15.md)
+* [Observation regrediente Milchglasinfiltrate im linken Oberlappen](Observation-PatientKimMusterperson-Observation-13.md)
+* [Observation mediastinaler Lymphknoten](Observation-PatientKimMusterperson-Observation-14.md)
+* [Observation mediastinaler Lymphknoten](Observation-PatientKimMusterperson-Observation-15.md)
 * [Procedure Computertomographie [CT], nativ](Procedure-PatientKimMusterperson-Procedure-4.md)
 * [Procedure Resektion von Gewebe in der Bauchregion ohne sichere Organzuordnung: Intraperitoneal](Procedure-PatientKimMusterperson-Procedure-4a.md)
 * [Procedure Uterusexstirpation [Hysterektomie]](Procedure-PatientKimMusterperson-Procedure-4b.md)
 * [Procedure Salpingektomie](Procedure-PatientKimMusterperson-Procedure-4c.md)
 * [Procedure Lokale Exzision und Destruktion von erkranktem Gewebe der Leber (atypische Leberresektion)](Procedure-PatientKimMusterperson-Procedure-4d.md)
-* [Observation Progressive](Observation-PatientKimMusterperson-Observation-16.md)
-* [Observation Entire peritoneal serous membrane of peritoneum](Observation-PatientKimMusterperson-Observation-17.md)
-* [Observation Carcinomatosis of peritoneum](Observation-PatientKimMusterperson-Observation-18.md)
-* [Observation True pelvis](Observation-PatientKimMusterperson-Observation-19.md)
+* [Observation Progredienter Aszites](Observation-PatientKimMusterperson-Observation-16.md)
+* [Observation Peritonealblatt](Observation-PatientKimMusterperson-Observation-17.md)
+* [Observation Peritonealkarzinose](Observation-PatientKimMusterperson-Observation-18.md)
+* [Observation kleinen Becken](Observation-PatientKimMusterperson-Observation-19.md)
 * [Procedure Zytostatische Chemotherapie, Immuntherapie und antiretrovirale Therapie](Procedure-PatientKimMusterperson-SystemicTherapy-1.md)
 * [Procedure Zytostatische Chemotherapie, Immuntherapie und antiretrovirale Therapie](Procedure-PatientKimMusterperson-SystemicTherapy-2.md)
 * [Procedure Zytostatische Chemotherapie, Immuntherapie und antiretrovirale Therapie](Procedure-PatientKimMusterperson-SystemicTherapy-3.md)
 * [Procedure Chemotherapy](Procedure-MTBChemo1Procedure.md)
 * [Procedure Computertomographie [CT], nativ](Procedure-PatientKimMusterperson-Procedure-5.md)
-* [Observation Ascites](Observation-PatientKimMusterperson-Observation-20.md)
-* [Observation True pelvis](Observation-PatientKimMusterperson-Observation-21.md)
-* [Observation Localized enlarged lymph nodes](Observation-PatientKimMusterperson-Observation-22.md)
-* [Observation Lesion](Observation-PatientKimMusterperson-Observation-23.md)
+* [Observation Aszites](Observation-PatientKimMusterperson-Observation-20.md)
+* [Observation im kleinen Becken](Observation-PatientKimMusterperson-Observation-21.md)
+* [Observation zahlenmäßig vermehrten LK im Mediastinum](Observation-PatientKimMusterperson-Observation-22.md)
+* [Observation Läsion](Observation-PatientKimMusterperson-Observation-23.md)
 * [Procedure Chemotherapy](Procedure-MTBChemo2Procedure.md)
 * [Procedure Computertomographie [CT], nativ](Procedure-PatientKimMusterperson-Procedure-6.md)
 * [Observation Ascites](Observation-PatientKimMusterperson-Observation-24.md)
-* [Observation Recurrent](Observation-PatientKimMusterperson-Observation-25.md)
+* [Observation Lokalrezidiv](Observation-PatientKimMusterperson-Observation-25.md)
 * [Procedure Computertomographie [CT], nativ](Procedure-PatientKimMusterperson-Procedure-7.md)
-* [Observation True pelvis](Observation-PatientKimMusterperson-Observation-26.md)
-* [Observation Status post (contextual qualifier) (qualifier value)](Observation-PatientKimMusterperson-Observation-27.md)
-* [Observation Mediastinal lymph node group](Observation-PatientKimMusterperson-Observation-29.md)
-* [Observation Mediastinal lymph node group](Observation-PatientKimMusterperson-Observation-30.md)
+* [Observation kleinen Becken](Observation-PatientKimMusterperson-Observation-26.md)
+* [Observation vormals KM-aufnehmendes Lokalrezidiv im kleinen Becken](Observation-PatientKimMusterperson-Observation-27.md)
+* [Observation mediastinale Lymphknoten](Observation-PatientKimMusterperson-Observation-29.md)
+* [Observation mediastinale Lymphknoten](Observation-PatientKimMusterperson-Observation-30.md)
 
 
 
@@ -149,6 +146,9 @@ Profile: [MII PR MTB Behandlungsepisode](StructureDefinition-mii-pr-mtb-behandlu
     }]
   }],
   "supportingInfo" : [{
+    "reference" : "CarePlan/mii-exa-mtb-kim-musterperson-therapieplan"
+  },
+  {
     "reference" : "Procedure/PatientKimMusterperson-Procedure-1"
   },
   {

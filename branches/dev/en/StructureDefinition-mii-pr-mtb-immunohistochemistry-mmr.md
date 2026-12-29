@@ -1,43 +1,12 @@
 # MII PR MTB Immunohistochemistry Mismatch Repair Status - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MTB Immunohistochemistry Mismatch Repair Status**
-
 ## Resource Profile: MII PR MTB Immunohistochemistry Mismatch Repair Status 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry-mmr | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-12-08 | *Computable Name*:MII_PR_MTB_Immunohistochemistry_MMR |
-
- 
-Immunhistorchemistry report 
 
 -------
 
 ### Content
 
 This profile describes DNA mismatch repair (MMR) and microsatellite instability (MSI) in the IHC report.
-
-### Content
-
-Mapping dataset to FHIR
-
-**Search parameters**
-
-The following search parameters are relevant for the Oncology module, also in combination:
-
-1. The search parameter "_id" MUST be supported:Examples:`GET [base]/Observation?_id=12345`Usage notes: Further information on searching for "_id" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. The search parameter "_profile" MUST be supported:Examples:`GET [base]/Observation?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-msi`Usage notes: Further information on searching for "_profile" can be found in the [FHIR base specification - section "Parameters for all resources"](https://hl7.org/fhir/R4/search.html#all).
-1. The search parameter "status" MUST be supported:Examples:`GET [base]/Observation?status=final`Usage notes: Further information on searching for "status" can be found in the [FHIR base specification - section "token"](https://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "category" MUST be supported:Examples:`GET [base]/Observation?category=http://terminology.hl7.org/CodeSystem/observation-category|laboratory`Usage notes: Further information on searching for "category" can be found in the [FHIR base specification - section "token"](https://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "code" MUST be supported:Examples:`GET [base]/Observation?code=http://snomed.info/sct|1234806008`Usage notes: Further information on searching for "code" can be found in the [FHIR base specification - section "token"](https://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "subject" MUST be supported:Examples:`GET [base]/Observation?subject=Patient/1234`Usage notes: Further information on searching for "subject" can be found in the [FHIR base specification - section "reference"](https://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "encounter" MUST be supported:Examples:`GET [base]/Observation?encounter=Encounter/1234`Usage notes: Further information on searching for "encounter" can be found in the [FHIR base specification - section "reference"](https://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "specimen" MUST be supported:Examples:`GET [base]/Observation?specimen=Specimen/1234`Usage notes: Further information on searching for "specimen" can be found in the [FHIR base specification - section "reference"](https://hl7.org/fhir/R4/search.html#reference).
-
-**Examples**
 
 -------
 
@@ -49,7 +18,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -160,7 +129,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-immuno
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -173,7 +142,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-immuno
   "name" : "MII_PR_MTB_Immunohistochemistry_MMR",
   "title" : "MII PR MTB Immunohistochemistry Mismatch Repair Status",
   "status" : "active",
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

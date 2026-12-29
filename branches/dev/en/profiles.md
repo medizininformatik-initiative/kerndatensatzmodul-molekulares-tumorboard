@@ -1,8 +1,5 @@
 # Profiles - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* **Profiles**
-
 ## Profiles
 
 This page lists the FHIR profiles of the **Molecular Tumor Board** module (naming convention `MII_PR_MTB_<Name>`). The IG Publisher generates the technical detail pages automatically; the complete list is on the [artifacts summary](artifacts.md). The module's extensions are listed on the [Extensions](extensions.md) page.

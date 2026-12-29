@@ -1,9 +1,5 @@
 # MyInsurer - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MyInsurer**
-
 ## Beispiel Organization: MyInsurer
 
 -------
@@ -12,11 +8,14 @@
 
 -------
 
-**type**: Insurance Company
+Example Health Insurance Co. (Insurance Company)
 
-**name**: Example Health Insurance Co.
+-------
 
-**address**: 789 Insurance Blvd Policytown InsureState 98765 DE 
+| | |
+| :--- | :--- |
+| Type: | Insurance Company |
+| Contact Detail | 789 Insurance Blvd Policytown InsureState 98765 DE |
 
 
 

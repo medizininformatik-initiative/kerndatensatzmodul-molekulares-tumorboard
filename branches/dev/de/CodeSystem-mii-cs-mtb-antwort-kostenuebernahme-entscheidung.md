@@ -1,18 +1,6 @@
 # MII CS Antwort Kostenuebernahme Entscheidung - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CS Antwort Kostenuebernahme Entscheidung**
-
 ## CodeSystem: MII CS Antwort Kostenuebernahme Entscheidung 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-antwort-kostenuebernahme-entscheidung | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_CS_MTB_Antwort_Kostenuebernahme_Entscheidung |
-
- 
-Codesystem zum Status der Antwort zur Kostenuebernahme nach DNPM 
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 
@@ -37,7 +25,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "title" : "MII CS Antwort Kostenuebernahme Entscheidung",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

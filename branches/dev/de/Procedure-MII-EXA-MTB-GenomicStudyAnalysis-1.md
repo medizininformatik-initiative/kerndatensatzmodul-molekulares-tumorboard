@@ -1,9 +1,5 @@
 # Beispiel fuer einen GenomicStudyAnalysis - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel fuer einen GenomicStudyAnalysis**
-
 ## Beispiel Procedure: Beispiel fuer einen GenomicStudyAnalysis
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Genomic Study Analysis](StructureDefinition-mii-pr-mtb-genomic-study-analysis.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Genomic Study Analysis](StructureDefinition-mii-pr-mtb-genomic-study-analysis.md) version: 2027.0.0-ballot.1
 
 **Genomic Study Analysis Method Type**: Next-Generation (NGS)/Massively parallel sequencing (MPS)
 

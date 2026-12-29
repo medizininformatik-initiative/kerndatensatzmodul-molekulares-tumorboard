@@ -1,9 +1,5 @@
 # Oncomine Focus Assay Plus - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Oncomine Focus Assay Plus**
-
 ## DeviceDefinition: Oncomine Focus Assay Plus
 
 -------

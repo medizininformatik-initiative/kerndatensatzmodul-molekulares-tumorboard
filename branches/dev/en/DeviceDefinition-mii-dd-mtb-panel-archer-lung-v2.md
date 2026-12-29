@@ -1,9 +1,5 @@
 # FusionPlex Archer Lung V2 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **FusionPlex Archer Lung V2**
-
 ## DeviceDefinition: FusionPlex Archer Lung V2
 
 -------

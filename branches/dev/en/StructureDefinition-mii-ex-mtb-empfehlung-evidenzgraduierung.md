@@ -1,27 +1,16 @@
 # MII EX MTB Empfehlung Evidenzgraduierung - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX MTB Empfehlung Evidenzgraduierung**
-
 ## Extension: MII EX MTB Empfehlung Evidenzgraduierung 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-evidenzgraduierung | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-12-08 | *Computable Name*:MII_EX_MTB_Empfehlung_Evidenzgraduierung |
-
-Evidenzgraduierung der (einzelnen) Empfehlung
 
 **Context of Use**
 
 ### Content
 
-This extension specifies the level of evidence, including an optional additional reference, that was assigned to a recommendation by the Molekulares Tumorboard (molecular tumor board).
+This extension specifies the level of evidence, including an optional additional reference, that was assigned to a recommendation by the molecular tumor board (MTB).
 
 This level of evidence is based on the highest evidence that can be found for a therapy of this kind in a comparable patient cohort at the time of the MTB. It can be assumed that effective therapies will receive a stronger evidence level over time.
 
-### Content
+### Terminology
 
 [mii-cs-mtb-empfehlung-evidenzgrad](CodeSystem-mii-cs-mtb-empfehlung-evidenzgrad.md)
 
@@ -38,7 +27,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -57,7 +46,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-empfeh
   "name" : "MII_EX_MTB_Empfehlung_Evidenzgraduierung",
   "title" : "MII EX MTB Empfehlung Evidenzgraduierung",
   "status" : "active",
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

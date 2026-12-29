@@ -1,18 +1,6 @@
 # MII VS Follow-Up Status - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Follow-Up Status**
-
 ## ValueSet: MII VS Follow-Up Status 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-follow-up-status | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_VS_MTB_Follow_Up_Status |
-
- 
-ValueSet zum Follow-Up Status 
 
  **References** 
 
@@ -43,7 +31,7 @@ ValueSet zum Follow-Up Status
   "title" : "MII VS Follow-Up Status",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

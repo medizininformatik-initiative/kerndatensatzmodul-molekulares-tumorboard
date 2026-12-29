@@ -1,18 +1,6 @@
 # MII CPS MTB CapabilityStatement - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CPS MTB CapabilityStatement**
-
 ## CapabilityStatement: MII CPS MTB CapabilityStatement 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mtb/CapabilityStatement/metadata | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2025-05-09 | *Maschinenlesbarer Name*:MII_CPS_MTB_CapabilityStatement |
-
- 
-Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul MTB der Medizininformatik Initiative zu implementieren. 
 
  [Rohdatei der OpenAPI-/Swagger-Definition](../mii-cps-mtb-capabilitystatement.openapi.json) | [Download](../mii-cps-mtb-capabilitystatement.openapi.json) 
 

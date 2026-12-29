@@ -1,9 +1,5 @@
 # mii-exa-mtb-therapieempfehlung-kombinationstherapie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-mtb-therapieempfehlung-kombinationstherapie**
-
 ## Example RequestGroup: mii-exa-mtb-therapieempfehlung-kombinationstherapie
 
 -------

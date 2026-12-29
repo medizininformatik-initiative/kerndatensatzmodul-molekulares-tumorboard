@@ -1,9 +1,5 @@
 # MTBChemo1Procedure - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MTBChemo1Procedure**
-
 ## Beispiel Procedure: MTBChemo1Procedure
 
 -------
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR MTB Systemische Vortherapie](StructureDefinition-mii-pr-mtb-systemische-vortherapie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Systemische Vortherapie](StructureDefinition-mii-pr-mtb-systemische-vortherapie.md) version: 2027.0.0-ballot.1
 
-**MII EX Onko Systemische Therapie Intention**: kurativ
+**MII EX Onkologie Systemische Therapie Intention**: kurativ
 
 **status**: Completed
 

@@ -1,9 +1,5 @@
 # MTB-NGS-Bericht Kim Musterperson - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MTB-NGS-Bericht Kim Musterperson**
-
 ## Beispiel Procedure: MTB-NGS-Bericht Kim Musterperson
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Genomic Study Analysis](StructureDefinition-mii-pr-mtb-genomic-study-analysis.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Genomic Study Analysis](StructureDefinition-mii-pr-mtb-genomic-study-analysis.md) version: 2027.0.0-ballot.1
 
 **Genomic Study Analysis Method Type**: Immunohistochemistry
 

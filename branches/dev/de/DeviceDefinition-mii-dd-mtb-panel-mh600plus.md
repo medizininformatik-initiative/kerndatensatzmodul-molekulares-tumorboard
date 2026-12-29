@@ -1,9 +1,5 @@
 # MH IVD 600+ - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MH IVD 600+**
-
 ## DeviceDefinition: MH IVD 600+
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Panel DeviceDefinition](StructureDefinition-mii-pr-mtb-panel-devicedefinition.md)
+Profil: [MII PR MTB Panel DeviceDefinition](StructureDefinition-mii-pr-mtb-panel-devicedefinition.md)
 
 > **MII EX MTB Panel Gene List**
 * geneList: [MII VS MTB Panel CGP](ValueSet-mii-vs-mtb-panel-cgp.md)

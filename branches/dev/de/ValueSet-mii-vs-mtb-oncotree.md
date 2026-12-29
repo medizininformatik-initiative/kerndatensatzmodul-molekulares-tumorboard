@@ -1,18 +1,6 @@
 # MII VS OncoTree ValueSet - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS OncoTree ValueSet**
-
 ## ValueSet: MII VS OncoTree ValueSet 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-oncotree | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_VS_MTB_OncoTree |
-
- 
-ValueSet der MSKCC OncoTree Klassifikationen 
 
  **References** 
 
@@ -45,7 +33,7 @@ No Expansion for this valueset (Unknown Code System)
   "title" : "MII VS OncoTree ValueSet",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

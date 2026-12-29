@@ -1,24 +1,12 @@
 # MII PR MTB Immunohistochemistry - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MTB Immunohistochemistry**
-
 ## Resource Profile: MII PR MTB Immunohistochemistry 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry-pdl1 | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-12-08 | *Computable Name*:MII_PR_MTB_Immunohistochemistry_PDL1 |
-
- 
-Immunhistorchemistry report 
 
 -------
 
 ### Content
 
-This profile describes a PD-L1 test in the IHC report. PD-L1 (Programmed-Death Ligand 1) refers to an immunohistochemical detection of the protein. In particular, the expression pattern on cancer cells as well as the ratio among them is determined. For this purpose
+This profile describes a PD-L1 test in the IHC report. PD-L1 (Programmed-Death Ligand 1) refers to an immunohistochemical detection of the protein. In particular, the expression pattern on cancer cells as well as the ratio among them is determined.
 
 The following scores are represented under `Observation.component`:
 
@@ -31,25 +19,6 @@ The following scores are represented under `Observation.component`:
 
 The PD-L1 resource can be included in a molecular pathology report. It can serve as the basis for therapeutic implications.
 
-### Content
-
-Mapping dataset to FHIR <–
-
-—>
-
-**Search parameters**
-
-The following search parameters are relevant for the Oncology module, including in combination:
-
-1. The search parameter "_id" MUST be supported:Examples:`GET [base]/Observation?_id=12345`Usage notes: Further information on searching for "_id" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. The search parameter "code" MUST be supported:Examples:`GET [base]/Observation?code=http://snomed.info/sct|1234806008`Usage notes: Further information on searching for "code" can be found in the [FHIR base specification - section "token"](https://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "focus" MUST be supported:Examples:`GET [base]/Observation?focus=Condition/example-mii-mtb-diagnose`Usage notes: Further information on searching for "focus" can be found in the [FHIR base specification - section "reference"](https://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "date" MUST be supported:Examples:`GET [base]/Observation?date=2024-02-08`Usage notes: Further information on searching for "date" can be found in the [FHIR base specification - section "date"](https://hl7.org/fhir/R4/search.html#date).
-1. The search parameter "interpretation" MUST be supported:Examples:`GET [base]/Observation?interpretation=http://hl7.org/fhir/uv/genomics-reporting/ValueSet/high-low-codes-vs|high`Usage notes: Further information on searching for "interpretation" can be found in the [FHIR base specification - section "token"](https://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "specimen" MUST be supported:Examples:`GET [base]/Observation?specimen=Specimen/1234`Usage notes: Further information on searching for "specimen" can be found in the [FHIR base specification - section "reference"](https://hl7.org/fhir/R4/search.html#reference).
-
-**Examples**
-
 -------
 
 **Usages:**
@@ -60,7 +29,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -171,7 +140,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-immuno
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -184,7 +153,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-immuno
   "name" : "MII_PR_MTB_Immunohistochemistry_PDL1",
   "title" : "MII PR MTB Immunohistochemistry",
   "status" : "active",
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

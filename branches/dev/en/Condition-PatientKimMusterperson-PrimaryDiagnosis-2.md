@@ -1,9 +1,5 @@
 # PatientKimMusterperson-PrimaryDiagnosis-2 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **PatientKimMusterperson-PrimaryDiagnosis-2**
-
 ## Example Condition: PatientKimMusterperson-PrimaryDiagnosis-2
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Diagnose Primärtumor](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-diagnose-primaertumor.html)
+Profile: [MII PR Onkologie Diagnose Primärtumor](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0/StructureDefinition-mii-pr-onko-diagnose-primaertumor.html)
 
 **Condition Asserted Date**: 2021-06-10
 
@@ -79,6 +75,7 @@ Profile: [MII PR Onkologie Diagnose Primärtumor](https://medizininformatik-init
   "bodySite" : [{
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
+      "version" : "2019",
       "code" : "C56.9",
       "display" : "Ovar"
     }]

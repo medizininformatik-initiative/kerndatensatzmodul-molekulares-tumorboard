@@ -1,18 +1,6 @@
 # MII VS MTB Interpretation High/Low - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS MTB Interpretation High/Low**
-
 ## ValueSet: MII VS MTB Interpretation High/Low 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-interpretation-high-low | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-12-08 | *Computable Name*:MII_VS_MTB_Interpretation_High_Low |
-
- 
-Interpretation qualitativer Biomarker-Ergebnisse als hoch/niedrig (High/Low aus HL7 v3 ObservationInterpretation). Ersetzt das in Genomics Reporting STU3 entfallene high-low-codes-vs (STU2). 
 
  **References** 
 
@@ -45,7 +33,7 @@ Interpretation qualitativer Biomarker-Ergebnisse als hoch/niedrig (High/Low aus 
   "title" : "MII VS MTB Interpretation High/Low",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

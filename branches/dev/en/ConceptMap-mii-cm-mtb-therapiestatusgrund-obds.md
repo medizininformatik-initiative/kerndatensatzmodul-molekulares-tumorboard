@@ -1,18 +1,6 @@
 # MII CM MTB Therapiestatusgrund oBDS Mapping - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CM MTB Therapiestatusgrund oBDS Mapping**
-
 ## ConceptMap: MII CM MTB Therapiestatusgrund oBDS Mapping 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ConceptMap/mii-cm-mtb-therapiestatusgrund-obds | *Version*:2027.0.0-ballot.1 |
-| Active as of 2025-05-01 | *Computable Name*:MII CM MTB Therapiestatusgrund oBDS Mapping |
-
- 
-Mapping der Codes zur Begründung des Therapiestatus nach oBDS 
 
 
 

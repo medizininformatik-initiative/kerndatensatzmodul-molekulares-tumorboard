@@ -1,17 +1,6 @@
 # MII EX MTB Leitlinienbehandlung Status - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EX MTB Leitlinienbehandlung Status**
-
 ## Extension: MII EX MTB Leitlinienbehandlung Status 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-leitlinienbehandlung-status | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_EX_MTB_Leitlinienbehandlung_Status |
-
-Status der Behandlung nach Leitlinie
 
 **Context of Use**
 
@@ -21,7 +10,7 @@ Dieses Erweiterung beschreibt den Status der Leitlinienbehandlung. Es handelt si
 
 Die Ausschöpfung der Therapien ist bspw. ein Kriterium zum Einschluss ins Modellvorhaben Genomsequenzierung nach SGB V §64e.
 
-### Inhalt
+### Terminologie
 
 [mii-cs-mtb-leitlinienbehandlung-status](CodeSystem-mii-cs-mtb-leitlinienbehandlung-status.md)
 
@@ -41,7 +30,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 *  [Differential-Tabelle](#tabs-diff) 
 *  [Snapshot-Tabelle](#tabs-snap) 
 *  [Statistiken/Referenzen](#tabs-summ) 
-*  [AlleAll](#tabs-all) 
+*  [Alle](#tabs-all) 
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
 
@@ -53,11 +42,7 @@ Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibili
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
 
-** Summary **
-
-Simple Extension with the type Coding: Status der Behandlung nach Leitlinie
-
- **Differential-AnsichtDifferential View** 
+ **Differential-Ansicht** 
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
 
@@ -70,10 +55,6 @@ Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibili
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
-
-** Summary **
-
-Simple Extension with the type Coding: Status der Behandlung nach Leitlinie
 
  
 
@@ -92,7 +73,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-l
   "name" : "MII_EX_MTB_Leitlinienbehandlung_Status",
   "title" : "MII EX MTB Leitlinienbehandlung Status",
   "status" : "active",
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

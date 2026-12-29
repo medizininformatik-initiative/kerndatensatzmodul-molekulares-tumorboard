@@ -1,9 +1,5 @@
 # Follow-Up Prozess zur Überprüfung der durchgeführten Therapien & Kostenübernahmen - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* ****Follow-Up Prozess zur Überprüfung der durchgeführten Therapien & Kostenübernahmen/b>
-
 ## Beispiel ClinicalImpression: Follow-Up Prozess zur Überprüfung der durchgeführten Therapien & Kostenübernahmen
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Clinical Impresssion](StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Clinical Impresssion](StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.md) version: 2027.0.0-ballot.1
 
 **status**: Completed
 

@@ -1,18 +1,6 @@
 # MII PR MTB Systemtherapie Medication Statement - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MTB Systemtherapie Medication Statement**
-
 ## Ressourcenprofil: MII PR MTB Systemtherapie Medication Statement 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_PR_MTB_Systemische_Therapie_Medication_Statement |
-
- 
-Medication Statement zur MTB-Systemtherapie mit Wirkstoff und Dosis 
 
 -------
 
@@ -24,31 +12,11 @@ Systemische Therapie Medication Statement gehört zur Systemischen Therapie um M
 
 Das partOf Element verweist immer auf die übergeordnete Systemische Therapie Procedure.
 
-### Inhalt
-
-Mapping Datensatz zu FHIR
-
-**Suchparameter**
-
-Folgende Suchparameter sind für das Modul Onkologie relevant, auch in Kombination:
-
-1. Der Suchparameter "_id" MUSS unterstützt werden:Beispiele:`GET [base]/MedicationStatement?_id=12345`Anwendungshinweise: Weitere Informationen zur Suche nach "_id" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. Der Suchparameter "_profile" MUSS unterstützt werden:Beispiele:`GET [base]/MedicationStatement?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement`Anwendungshinweise: Weitere Informationen zur Suche nach "_profile" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. Der Suchparameter "based-on" MUSS unterstützt werden:Beispiele:`GET [base]/MedicationStatement?based-on=MII_PR_MTB_Therapieempfehlung/example`Anwendungshinweise: Weitere Informationen zur Suche nach "MedicationStatement.basedOn" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Reference Search"](http://hl7.org/fhir/R4/search.html#reference).
-1. Der Suchparameter "part-of" MUSS unterstützt werden:Beispiele:`GET [base]/MedicationStatement?part-of=MII_PR_MTB_Systemische_Therapie/example`Anwendungshinweise: Weitere Informationen zur Suche nach "MedicationStatement.partOf" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Reference Search"](http://hl7.org/fhir/R4/search.html#reference).
-1. Der Suchparameter "status" MUSS unterstützt werden:Beispiele:`GET [base]/MedicationStatement?status=completed`Anwendungshinweise: Weitere Informationen zur Suche nach "MedicationStatement.status" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Token Search"](http://hl7.org/fhir/R4/search.html#token).
-1. Der Suchparameter "medication" MUSS unterstützt werden:Beispiele:`GET [base]/MedicationStatement?medication=completed`Anwendungshinweise: Weitere Informationen zur Suche nach "MedicationStatement.medication" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Token Search"](http://hl7.org/fhir/R4/search.html#token).
-1. Der Suchparameter "effective" MUSS unterstützt werden:Beispiele:`GET [base]/MedicationStatement?effective=2022-01-01`Anwendungshinweise: Weitere Informationen zur Suche nach "MedicationStatement.effective" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Date Search"](http://hl7.org/fhir/R4/search.html#date).
-1. Der Suchparameter "note" MUSS unterstützt werden:Beispiele:`GET [base]/MedicationStatement?note=diesdas`Anwendungshinweise: Weitere Informationen zur Suche nach "MedicationStatement.outcome" finden sich in der [FHIR-Basisspezifikation - Abschnitt "String Search"](http://hl7.org/fhir/R4/search.html#string).
-1. Der Suchparameter "dosisdichte" MUSS unterstützt werden:Beispiele:`GET [base]/MedicationStatement?dosisdichte=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-dosisdichte|>50%`Anwendungshinweise: Weitere Informationen zur Suche nach "MedicationStatement.dosage[Dosisdichte]" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Token Search"](http://hl7.org/fhir/R4/search.html#token).
-
-**Beispiele**
-
 -------
 
 **Usages:**
 
-* Examples for this Profile: [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-1](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-1.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-2](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-2.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-3](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-3.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-4](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-4.md)... Show 3 more, [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-5](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-5.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-6](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-6.md) and [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1.md)
+* Examples for this Profil: [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-1](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-1.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-2](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-2.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-3](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-3.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-4](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-4.md)... Show 3 more, [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-5](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-5.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-6](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-6.md) and [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-systemtherapie-medication-statement.json)
 
@@ -66,7 +34,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Onko_Systemische_Therapie_Medikation](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-systemische-therapie-medikation.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Onko_Systemische_Therapie_Medikation](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0/StructureDefinition-mii-pr-onko-systemische-therapie-medikation.html) 
 
 #### Terminology Bindings (Differential)
 
@@ -74,11 +42,7 @@ Diese Struktur ist abgeleitet von [MII_PR_Onko_Systemische_Therapie_Medikation](
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Onko_Systemische_Therapie_Medikation](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-systemische-therapie-medikation.html) 
-
-** Summary **
-
-Must-Support: 1 element
+Diese Struktur ist abgeleitet von [MII_PR_Onko_Systemische_Therapie_Medikation](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0/StructureDefinition-mii-pr-onko-systemische-therapie-medikation.html) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -88,7 +52,7 @@ Must-Support: 1 element
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [MII_PR_Onko_Systemische_Therapie_Medikation](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-systemische-therapie-medikation.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Onko_Systemische_Therapie_Medikation](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0/StructureDefinition-mii-pr-onko-systemische-therapie-medikation.html) 
 
 #### Terminology Bindings (Differential)
 
@@ -98,11 +62,7 @@ Diese Struktur ist abgeleitet von [MII_PR_Onko_Systemische_Therapie_Medikation](
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Onko_Systemische_Therapie_Medikation](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-systemische-therapie-medikation.html) 
-
-** Summary **
-
-Must-Support: 1 element
+Diese Struktur ist abgeleitet von [MII_PR_Onko_Systemische_Therapie_Medikation](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0/StructureDefinition-mii-pr-onko-systemische-therapie-medikation.html) 
 
  
 
@@ -168,7 +128,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-s
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },
@@ -232,7 +192,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-s
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-29"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -245,7 +205,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-s
   "name" : "MII_PR_MTB_Systemische_Therapie_Medication_Statement",
   "title" : "MII PR MTB Systemtherapie Medication Statement",
   "status" : "active",
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

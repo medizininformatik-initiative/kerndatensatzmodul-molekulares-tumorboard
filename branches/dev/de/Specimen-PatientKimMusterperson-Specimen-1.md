@@ -1,9 +1,5 @@
 # PatientKimMusterperson-Specimen-1 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PatientKimMusterperson-Specimen-1**
-
 ## Beispiel Specimen: PatientKimMusterperson-Specimen-1
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Patho Specimen](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.patho@2027.0.0-ballot&canonical=https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen)
+Profil: [MII PR Patho Specimen](https://medizininformatik-initiative.github.io/kerndatensatzmodul-PathologieBefund/2027.0.0/StructureDefinition-mii-pr-patho-specimen.html)
 
 **identifier**: Z 230201/23
 

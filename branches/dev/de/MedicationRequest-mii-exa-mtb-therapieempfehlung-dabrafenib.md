@@ -1,9 +1,5 @@
 # mii-exa-mtb-therapieempfehlung-dabrafenib - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-mtb-therapieempfehlung-dabrafenib**
-
 ## Beispiel MedicationRequest: mii-exa-mtb-therapieempfehlung-dabrafenib
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Therapieempfehlung Systemische Therapie](StructureDefinition-mii-pr-mtb-therapieempfehlung.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Therapieempfehlung Systemische Therapie](StructureDefinition-mii-pr-mtb-therapieempfehlung.md) version: 2027.0.0-ballot.1
 
 **status**: Active
 

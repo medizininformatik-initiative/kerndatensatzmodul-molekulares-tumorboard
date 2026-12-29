@@ -1,24 +1,12 @@
 # MII PR MTB Anwort Kostenuebernahme - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MTB Anwort Kostenuebernahme**
-
 ## Resource Profile: MII PR MTB Anwort Kostenuebernahme 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antwort-kostenuebernahme | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-12-08 | *Computable Name*:MII_PR_MTB_Antwort_Kostenuebernahme |
-
- 
-Antwort auf Antrag Kostenübernahme 
 
 -------
 
 ### Content
 
-This profile describes the response to the application for Kostenübernahme (cost coverage) (`MII_PR_Antrag_Kostenuebernahme`). They are based on the Financial resource ClaimResponse. CAVE: The lifecycle status of a Financial resource does not correspond to the familiar workflows. The Financial resources maintain their own ValueSet with their own semantic meanings (see https://hl7.org/fhir/R4/valueset-fm-status.html). A ClaimResponse should therefore normally always be `active` as long as it has not been withdrawn.
+This profile describes the response to the application for cost coverage (`MII_PR_Antrag_Kostenuebernahme`). They are based on the Financial resource ClaimResponse. CAVE: The lifecycle status of a Financial resource does not correspond to the familiar workflows. The Financial resources maintain their own ValueSet with their own semantic meanings (see https://hl7.org/fhir/R4/valueset-fm-status.html). A ClaimResponse should therefore normally always be `active` as long as it has not been withdrawn.
 
 ### Relationships to other resources
 
@@ -29,24 +17,6 @@ This profile describes the response to the application for Kostenübernahme (cos
 
 1. Both the decision and the reason for rejection are stored here as extensions. As an alternative, the regular FHIR R5 backport of the`ClaimResponse.decision`element added in R5 could serve as a replacement.
 1. As with the Claim, based on retrospective data capture the ExplanationOfBenefit resource would be conceivable as a combination of Claims and ClaimResponses
-
-### Content
-
-Mapping dataset to FHIR
-
-**Search parameters**
-
-The following search parameters are relevant for the Oncology module, also in combination:
-
-1. The search parameter "_id" MUST be supported:Examples:`GET [base]/ClaimResponse?_id=12345`Usage notes: Further information on searching for "_id" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. The search parameter "_profile" MUST be supported:Examples:`GET [base]/ClaimResponse?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antwort-kostenuebernahme`Usage notes: Further information on searching for "_profile" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. The search parameter "use" MUST be supported:Examples:`GET [base]/ClaimResponse?use=claim`Usage notes: Further information on searching for "ClaimResponse.use" can be found in the [FHIR base specification - section "Token Search"](http://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "patient" MUST be supported:Examples:`GET [base]/ClaimResponse?patient=Patient/example`Usage notes: Further information on searching for "ClaimResponse.patient" can be found in the [FHIR base specification - section "Reference Search"](http://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "created" MUST be supported:Examples:`GET [base]/ClaimResponse?created=eq2022-01-01`Usage notes: Further information on searching for "ClaimResponse.created" can be found in the [FHIR base specification - section "Date Search"](http://hl7.org/fhir/R4/search.html#date).
-1. The search parameter "request" MUST be supported:Examples:`GET [base]/ClaimResponse?request=MII_PR_MTB_Antrag_Kostenuebernahme/example`Usage notes: Further information on searching for "ClaimResponse.request" can be found in the [FHIR base specification - section "Reference Search"](http://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "outcome" MUST be supported:Examples:`GET [base]/ClaimResponse?outcome=complete`Usage notes: Further information on searching for "ClaimResponse.outcome" can be found in the [FHIR base specification - section "Token Search"](http://hl7.org/fhir/R4/search.html#token).
-
-**Examples**
 
 -------
 
@@ -59,7 +29,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -78,7 +48,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-antwor
   "name" : "MII_PR_MTB_Antwort_Kostenuebernahme",
   "title" : "MII PR MTB Anwort Kostenuebernahme",
   "status" : "active",
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

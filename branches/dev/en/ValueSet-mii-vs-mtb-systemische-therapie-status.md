@@ -1,18 +1,6 @@
 # MII VS MTB Systemtherapie Status - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS MTB Systemtherapie Status**
-
 ## ValueSet: MII VS MTB Systemtherapie Status 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-systemische-therapie-status | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-12-08 | *Computable Name*:MII_VS_MTB_Systemische_Therapie_Status |
-
- 
-Einschränkung der Status für Systemtherapie 
 
  **References** 
 
@@ -43,7 +31,7 @@ Einschränkung der Status für Systemtherapie
   "title" : "MII VS MTB Systemtherapie Status",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

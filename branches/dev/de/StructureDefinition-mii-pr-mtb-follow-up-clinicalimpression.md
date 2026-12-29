@@ -1,18 +1,6 @@
 # MII PR MTB Clinical Impresssion - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MTB Clinical Impresssion**
-
 ## Ressourcenprofil: MII PR MTB Clinical Impresssion 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_PR_MTB_Follow_Up_ClinicalImpression |
-
- 
-Follow-Up als Prozess des Einholens von Informationen über durchgeführte Therapien & Kostenuebernahmen 
 
 -------
 
@@ -24,30 +12,12 @@ Dieses Profil beschreibt Informationen über den administrativen Vorgang "Follow
 
 Die Follow-up ClinicalImpression verweisen alle unter ClinicalImpression.previous auf die Behandlungsepisode
 
-### Inhalt
-
-Mapping Datensatz zu FHIR
-
-**Suchparameter**
-
-Folgende Suchparameter sind für das Modul MTB relevant, auch in Kombination:
-
-1. Der Suchparameter "_id" MUSS unterstützt werden:Beispiele:`GET [base]/ClinicalImpression?_id=12345`Anwendungshinweise: Weitere Informationen zur Suche nach "_id" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. Der Suchparameter "_profile" MUSS unterstützt werden:Beispiele:`GET [base]/ClinicalImpression?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression`Anwendungshinweise: Weitere Informationen zur Suche nach "_profile" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. Der Suchparameter "status" MUSS unterstützt werden:Beispiele:`GET [base]/ClinicalImpression?status=completed`Anwendungshinweise: Weitere Informationen zur Suche nach "ClinicalImpression.status" finden sich in der [FHIR-Basisspezifikation - Abschnitt "token"](http://hl7.org/fhir/R4/search.html#token).
-1. Der Suchparameter "statusReason" MUSS unterstützt werden:Beispiele:`GET [base]/ClinicalImpression?statusReson=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund|payment-refused`Anwendungshinweise: Weitere Informationen zur Suche nach "ClinicalImpression.statusReason" finden sich in der [FHIR-Basisspezifikation - Abschnitt "token"](http://hl7.org/fhir/R4/search.html#token).
-1. Der Suchparameter "subject" MUSS unterstützt werden:Beispiele:`GET [base]/ClinicalImpression?subject=Patient/example`Anwendungshinweise: Weitere Informationen zur Suche nach "ClinicalImpression.subject" finden sich in der [FHIR-Basisspezifikation - Abschnitt "reference"](http://hl7.org/fhir/R4/search.html#reference).
-1. Der Suchparameter "investigation" MUSS unterstützt werden:Beispiele:`GET [base]/ClinicalImpression?investigation=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-follow-up-status|ongoing`Anwendungshinweise: Weitere Informationen zur Suche nach "ClinicalImpression.investigation" finden sich in der [FHIR-Basisspezifikation - Abschnitt "token"](http://hl7.org/fhir/R4/search.html#token).
-1. Der Suchparameter "supporting-info" MUSS unterstützt werden:Beispiele:`GET [base]/ClinicalImpression?supporting-info=MII_PR_MTB_Systemische_Therapie/example`Anwendungshinweise: Weitere Informationen zur Suche nach "ClinicalImpression.supportingInfo" finden sich in der [FHIR-Basisspezifikation - Abschnitt "reference"](http://hl7.org/fhir/R4/search.html#reference).
-
-**Beispiele**
-
 -------
 
 **Usages:**
 
-* Examples for this Profile: [ClinicalImpression/MII-EXA-MTB-Follow-Up-ClinicalImpression-1](ClinicalImpression-MII-EXA-MTB-Follow-Up-ClinicalImpression-1.md) and [ClinicalImpression/MII-EXA-MTB-Follow-Up-ClinicalImpression-Beispiel-1](ClinicalImpression-MII-EXA-MTB-Follow-Up-ClinicalImpression-Beispiel-1.md)
-* CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
+* Examples for this Profil: [ClinicalImpression/MII-EXA-MTB-Follow-Up-ClinicalImpression-1](ClinicalImpression-MII-EXA-MTB-Follow-Up-ClinicalImpression-1.md) and [ClinicalImpression/MII-EXA-MTB-Follow-Up-ClinicalImpression-Beispiel-1](ClinicalImpression-MII-EXA-MTB-Follow-Up-ClinicalImpression-Beispiel-1.md)
+* CapabilityStatements using this Profil: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.json)
 
@@ -75,23 +45,6 @@ Diese Struktur ist abgeleitet von [ClinicalImpression](http://hl7.org/fhir/R4/cl
 
 Diese Struktur ist abgeleitet von [ClinicalImpression](http://hl7.org/fhir/R4/clinicalimpression.html) 
 
-** Summary **
-
-Mandatory: 2 elements(2 nested mandatory elements)
- Must-Support: 13 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR MTB Behandlungsepisode (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode)](StructureDefinition-mii-pr-mtb-behandlungsepisode.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ClinicalImpression.supportingInfo
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -112,23 +65,6 @@ Diese Struktur ist abgeleitet von [ClinicalImpression](http://hl7.org/fhir/R4/cl
 
 Diese Struktur ist abgeleitet von [ClinicalImpression](http://hl7.org/fhir/R4/clinicalimpression.html) 
 
-** Summary **
-
-Mandatory: 2 elements(2 nested mandatory elements)
- Must-Support: 13 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR MTB Behandlungsepisode (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode)](StructureDefinition-mii-pr-mtb-behandlungsepisode.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ClinicalImpression.supportingInfo
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.csv), [Excel](../StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.xlsx), [Schematron](../StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.sch) 
@@ -146,7 +82,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-f
   "name" : "MII_PR_MTB_Follow_Up_ClinicalImpression",
   "title" : "MII PR MTB Clinical Impresssion",
   "status" : "active",
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

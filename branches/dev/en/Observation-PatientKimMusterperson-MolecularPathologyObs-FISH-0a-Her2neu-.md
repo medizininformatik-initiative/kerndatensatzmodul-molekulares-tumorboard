@@ -1,9 +1,5 @@
 # Example In Situ Hybridization HER2/ERBB2 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Example In Situ Hybridization HER2/ERBB2**
-
 ## Example Observation: Example In Situ Hybridization HER2/ERBB2
 
 -------

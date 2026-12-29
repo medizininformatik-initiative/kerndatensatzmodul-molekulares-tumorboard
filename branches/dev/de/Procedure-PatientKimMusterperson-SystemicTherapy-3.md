@@ -1,9 +1,5 @@
 # PatientKimMusterperson-SystemicTherapy-3 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PatientKimMusterperson-SystemicTherapy-3**
-
 ## Beispiel Procedure: PatientKimMusterperson-SystemicTherapy-3
 
 -------
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR Onkologie Systemische Therapie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-systemische-therapie.html)
+Profil: [MII PR Onkologie Systemische Therapie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0/StructureDefinition-mii-pr-onko-systemische-therapie.html)
 
-**MII EX Onko Systemische Therapie Intention**: kurativ
+**MII EX Onkologie Systemische Therapie Intention**: kurativ
 
-**MII EX Onko Systemische Therapie Stellung zur OP**: adjuvant
+**MII EX Onkologie Systemische Therapie Stellung zur OP**: adjuvant
 
 **status**: Completed
 

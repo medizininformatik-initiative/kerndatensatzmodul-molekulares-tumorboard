@@ -1,9 +1,5 @@
 # PatientKimMusterperson-MolecularPathologyObservation-3-WT1 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PatientKimMusterperson-MolecularPathologyObservation-3-WT1**
-
 ## Beispiel Observation: PatientKimMusterperson-MolecularPathologyObservation-3-WT1
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Immunohistochemistry](StructureDefinition-mii-pr-mtb-immunohistochemistry.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Immunohistochemistry](StructureDefinition-mii-pr-mtb-immunohistochemistry.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 

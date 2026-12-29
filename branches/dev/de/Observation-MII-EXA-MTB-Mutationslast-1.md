@@ -1,9 +1,5 @@
 # Beispiel Mutationslast in Tumorprobe (MTB) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel Mutationslast in Tumorprobe (MTB)**
-
 ## Beispiel Observation: Beispiel Mutationslast in Tumorprobe (MTB)
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Mutationslast](StructureDefinition-mii-pr-mtb-mutationslast.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Mutationslast](StructureDefinition-mii-pr-mtb-mutationslast.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 

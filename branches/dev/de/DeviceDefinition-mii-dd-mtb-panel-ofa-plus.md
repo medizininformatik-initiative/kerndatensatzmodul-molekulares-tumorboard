@@ -1,9 +1,5 @@
 # Oncomine Focus Assay Plus - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Oncomine Focus Assay Plus**
-
 ## DeviceDefinition: Oncomine Focus Assay Plus
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Panel DeviceDefinition](StructureDefinition-mii-pr-mtb-panel-devicedefinition.md)
+Profil: [MII PR MTB Panel DeviceDefinition](StructureDefinition-mii-pr-mtb-panel-devicedefinition.md)
 
 > **MII EX MTB Panel Gene List**
 * geneList: [MII VS MTB Panel OFA plus](ValueSet-mii-vs-mtb-panel-ofa-plus.md)

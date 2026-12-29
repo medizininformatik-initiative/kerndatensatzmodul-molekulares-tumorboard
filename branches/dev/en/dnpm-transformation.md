@@ -1,9 +1,5 @@
 # DNPM Transformation - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **DNPM Transformation**
-
 ## DNPM Transformation
 
 This page describes the transformation of [DNPM DIP](https://dnpm-dip.net/) MTB patient records into MII-CDS-conformant FHIR bundles using [FHIR StructureMaps](https://www.hl7.org/fhir/R4/structuremap.html) and the [Matchbox](https://matchbox.health/) FHIR server.

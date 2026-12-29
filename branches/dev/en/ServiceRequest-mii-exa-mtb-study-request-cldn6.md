@@ -1,9 +1,5 @@
 # Phase 1/2 CLDN6 CAR-T-Zell-Studie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Phase 1/2 CLDN6 CAR-T-Zell-Studie**
-
 ## Example ServiceRequest: Phase 1/2 CLDN6 CAR-T-Zell-Studie
 
 -------
@@ -22,13 +18,13 @@ Profile: [MII PR MTB Studieneinschluss Anfrage](StructureDefinition-mii-pr-mtb-s
 
 **intent**: Proposal
 
-**category**: Clinical trial (procedure)
+**category**: Clinical trial
 
-**code**: Referral to clinical trial (procedure)
+**code**: Referral to clinical trial
 
 **subject**: [Kim Musterperson (no stated gender), DoB: 1956-03-14](Patient-PatientKimMusterperson.md)
 
-**supportingInfo**: [ResearchStudy: identifier = https://www.medizininformatik-initiative.de/fhir/modul-mtb/sid/nct#MII_NS_MTB_NCT#04503278; status = active; primaryPurposeType = treatment; phase = phase-1; condition = Solid tumor configuration; keyword = ; period = 2020-09-16 --> 2040-01](ResearchStudy-mii-exa-mtb-study-cldn6.md)
+**supportingInfo**: [ResearchStudy: identifier = https://clinicaltrials.gov/nctid#ClinicalTrials.gov#NCT04503278; status = active; primaryPurposeType = treatment; phase = phase-1; condition = Solid tumor configuration; keyword = Non-small cell lung cancer (NSCLC); period = 2020-09-16 --> 2040-01](ResearchStudy-mii-exa-mtb-study-cldn6.md)
 
 
 
@@ -58,14 +54,14 @@ Profile: [MII PR MTB Studieneinschluss Anfrage](StructureDefinition-mii-pr-mtb-s
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "110465008",
-      "display" : "Clinical trial (procedure)"
+      "display" : "Clinical trial"
     }]
   }],
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "702475000",
-      "display" : "Referral to clinical trial (procedure)"
+      "display" : "Referral to clinical trial"
     }]
   },
   "subject" : {

@@ -76,6 +76,9 @@
           </item>
         </investigation>
         <supportingInfo>
+          <reference value="CarePlan/mii-exa-mtb-kim-musterperson-therapieplan"/>
+        </supportingInfo>
+        <supportingInfo>
           <reference value="Procedure/PatientKimMusterperson-Procedure-1"/>
         </supportingInfo>
         <supportingInfo>
@@ -3896,6 +3899,7 @@
         <medicationCodeableConcept>
           <coding>
             <system value="http://fhir.de/CodeSystem/bfarm/atc"/>
+            <version value="2023"/>
             <code value="L01XA02"/>
           </coding>
         </medicationCodeableConcept>
@@ -3948,6 +3952,7 @@
         <medicationCodeableConcept>
           <coding>
             <system value="http://fhir.de/CodeSystem/bfarm/atc"/>
+            <version value="2023"/>
             <code value="L01DB01"/>
           </coding>
         </medicationCodeableConcept>
@@ -4030,6 +4035,7 @@
         <medicationCodeableConcept>
           <coding>
             <system value="http://fhir.de/CodeSystem/bfarm/atc"/>
+            <version value="2023"/>
             <code value="L01XA02"/>
           </coding>
         </medicationCodeableConcept>
@@ -4082,6 +4088,7 @@
         <medicationCodeableConcept>
           <coding>
             <system value="http://fhir.de/CodeSystem/bfarm/atc"/>
+            <version value="2023"/>
             <code value="L01DB01"/>
           </coding>
         </medicationCodeableConcept>
@@ -4164,6 +4171,7 @@
         <medicationCodeableConcept>
           <coding>
             <system value="http://fhir.de/CodeSystem/bfarm/atc"/>
+            <version value="2023"/>
             <code value="L01XA02"/>
           </coding>
         </medicationCodeableConcept>
@@ -4216,6 +4224,7 @@
         <medicationCodeableConcept>
           <coding>
             <system value="http://fhir.de/CodeSystem/bfarm/atc"/>
+            <version value="2023"/>
             <code value="L01DB01"/>
           </coding>
         </medicationCodeableConcept>
@@ -4298,6 +4307,7 @@
         <medicationCodeableConcept>
           <coding>
             <system value="http://fhir.de/CodeSystem/bfarm/atc"/>
+            <version value="2023"/>
             <code value="L01XA02"/>
           </coding>
         </medicationCodeableConcept>
@@ -4350,6 +4360,7 @@
         <medicationCodeableConcept>
           <coding>
             <system value="http://fhir.de/CodeSystem/bfarm/atc"/>
+            <version value="2023"/>
             <code value="L01DB01"/>
           </coding>
         </medicationCodeableConcept>
@@ -4432,6 +4443,7 @@
         <medicationCodeableConcept>
           <coding>
             <system value="http://fhir.de/CodeSystem/bfarm/atc"/>
+            <version value="2023"/>
             <code value="L01XA02"/>
           </coding>
         </medicationCodeableConcept>
@@ -4484,6 +4496,7 @@
         <medicationCodeableConcept>
           <coding>
             <system value="http://fhir.de/CodeSystem/bfarm/atc"/>
+            <version value="2023"/>
             <code value="L01DB01"/>
           </coding>
         </medicationCodeableConcept>
@@ -4566,6 +4579,7 @@
         <medicationCodeableConcept>
           <coding>
             <system value="http://fhir.de/CodeSystem/bfarm/atc"/>
+            <version value="2023"/>
             <code value="L01XA02"/>
           </coding>
         </medicationCodeableConcept>
@@ -4618,6 +4632,7 @@
         <medicationCodeableConcept>
           <coding>
             <system value="http://fhir.de/CodeSystem/bfarm/atc"/>
+            <version value="2023"/>
             <code value="L01DB01"/>
           </coding>
         </medicationCodeableConcept>
@@ -5343,6 +5358,22 @@
           <code>
             <coding>
               <system value="http://loinc.org"/>
+              <code value="48019-4"/>
+              <display value="DNA change type"/>
+            </coding>
+          </code>
+          <valueCodeableConcept>
+            <coding>
+              <system value="http://www.sequenceontology.org"/>
+              <code value="SO:0001483"/>
+              <display value="SNV"/>
+            </coding>
+          </valueCodeableConcept>
+        </component>
+        <component>
+          <code>
+            <coding>
+              <system value="http://loinc.org"/>
               <code value="48005-3"/>
               <display value="Amino acid change (pHGVS)"/>
             </coding>
@@ -5478,6 +5509,22 @@
               <system value="http://www.genenames.org/geneId"/>
               <code value="HGNC:8979"/>
               <display value="PIK3R1"/>
+            </coding>
+          </valueCodeableConcept>
+        </component>
+        <component>
+          <code>
+            <coding>
+              <system value="http://loinc.org"/>
+              <code value="48019-4"/>
+              <display value="DNA change type"/>
+            </coding>
+          </code>
+          <valueCodeableConcept>
+            <coding>
+              <system value="http://www.sequenceontology.org"/>
+              <code value="SO:0001483"/>
+              <display value="SNV"/>
             </coding>
           </valueCodeableConcept>
         </component>
@@ -5644,6 +5691,22 @@
         <component>
           <code>
             <coding>
+              <system value="http://loinc.org"/>
+              <code value="48019-4"/>
+              <display value="DNA change type"/>
+            </coding>
+          </code>
+          <valueCodeableConcept>
+            <coding>
+              <system value="http://www.sequenceontology.org"/>
+              <code value="SO:0001742"/>
+              <display value="copy_number_gain"/>
+            </coding>
+          </valueCodeableConcept>
+        </component>
+        <component>
+          <code>
+            <coding>
               <system value="http://bwhc.de/mtb/genetics-copy-number-variant"/>
               <code value="type"/>
             </coding>
@@ -5704,14 +5767,14 @@
           <coding>
             <system value="http://snomed.info/sct"/>
             <code value="110465008"/>
-            <display value="Clinical trial (procedure)"/>
+            <display value="Clinical trial"/>
           </coding>
         </category>
         <code>
           <coding>
             <system value="http://snomed.info/sct"/>
             <code value="702475000"/>
-            <display value="Referral to clinical trial (procedure)"/>
+            <display value="Referral to clinical trial"/>
           </coding>
         </code>
         <subject>
@@ -5740,8 +5803,8 @@
           <status value="generated"/>
         </text>
         <identifier>
-          <system value="https://www.medizininformatik-initiative.de/fhir/modul-mtb/sid/nct"/>
-          <value value="04503278"/>
+          <system value="https://clinicaltrials.gov/nctid"/>
+          <value value="NCT04503278"/>
         </identifier>
         <status value="active"/>
         <primaryPurposeType>
@@ -5856,7 +5919,188 @@
         <id value="mii-exa-mtb-study-cldn6-eligibility-criteria"/>
         <language value="de"/>
         <text>
-          <status value="generated"/>
+          <status value="extensions"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><a name="Group_mii-exa-mtb-study-cldn6-eligibility-criteria"> </a>
+  <table class="narrative-table">
+    <tbody>
+<tr>
+
+
+<th colspan="2" scope="row" class="row-header"><a name="metadata"> </a>Metadata</th>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Type</th>
+
+
+
+<td class="content-container">Person</td>
+
+
+</tr>
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Actual</th>
+
+
+
+<td class="content-container">false</td>
+
+
+</tr>
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Quantity</th>
+
+
+
+<td class="content-container">145</td>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+  <th colspan="2" scope="row" class="row-header">Generated using version 0.5.8 of the sample-content-ig Liquid templates</th>
+</tr>
+
+    </tbody>
+  </table>
+</div>
         </text>
         <type value="person"/>
         <actual value="false"/>
@@ -5914,7 +6158,152 @@
         <id value="mii-exa-mtb-study-cldn6-eligibility-criteria-age-groups"/>
         <language value="de"/>
         <text>
-          <status value="generated"/>
+          <status value="extensions"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><a name="Group_mii-exa-mtb-study-cldn6-eligibility-criteria-age-groups"> </a>
+  <table class="narrative-table">
+    <tbody>
+<tr>
+
+
+<th colspan="2" scope="row" class="row-header"><a name="metadata"> </a>Metadata</th>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Type</th>
+
+
+
+<td class="content-container">Person</td>
+
+
+</tr>
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Actual</th>
+
+
+
+<td class="content-container">false</td>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+  <th colspan="2" scope="row" class="row-header">Generated using version 0.5.8 of the sample-content-ig Liquid templates</th>
+</tr>
+
+    </tbody>
+  </table>
+</div>
         </text>
         <type value="person"/>
         <actual value="false"/>
@@ -5958,7 +6347,139 @@
         <id value="mii-exa-mtb-study-cldn6-comparison-group-0"/>
         <language value="de"/>
         <text>
-          <status value="generated"/>
+          <status value="extensions"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><a name="Group_mii-exa-mtb-study-cldn6-comparison-group-0"> </a>
+  <table class="narrative-table">
+    <tbody>
+<tr>
+
+
+<th colspan="2" scope="row" class="row-header"><a name="metadata"> </a>Metadata</th>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Type</th>
+
+
+
+<td class="content-container">Person</td>
+
+
+</tr>
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Actual</th>
+
+
+
+<td class="content-container">false</td>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+  <th colspan="2" scope="row" class="row-header">Generated using version 0.5.8 of the sample-content-ig Liquid templates</th>
+</tr>
+
+    </tbody>
+  </table>
+</div>
         </text>
         <type value="person"/>
         <actual value="false"/>
@@ -6022,7 +6543,139 @@
         <id value="mii-exa-mtb-study-cldn6-comparison-group-1"/>
         <language value="de"/>
         <text>
-          <status value="generated"/>
+          <status value="extensions"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><a name="Group_mii-exa-mtb-study-cldn6-comparison-group-1"> </a>
+  <table class="narrative-table">
+    <tbody>
+<tr>
+
+
+<th colspan="2" scope="row" class="row-header"><a name="metadata"> </a>Metadata</th>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Type</th>
+
+
+
+<td class="content-container">Person</td>
+
+
+</tr>
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Actual</th>
+
+
+
+<td class="content-container">false</td>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+  <th colspan="2" scope="row" class="row-header">Generated using version 0.5.8 of the sample-content-ig Liquid templates</th>
+</tr>
+
+    </tbody>
+  </table>
+</div>
         </text>
         <type value="person"/>
         <actual value="false"/>
@@ -6455,8 +7108,8 @@
           <status value="generated"/>
         </text>
         <identifier>
-          <system value="https://www.medizininformatik-initiative.de/fhir/modul-mtb/sid/nct"/>
-          <value value="04713514"/>
+          <system value="https://clinicaltrials.gov/nctid"/>
+          <value value="NCT04713514"/>
         </identifier>
         <status value="active"/>
       </ResearchStudy>
@@ -6487,14 +7140,14 @@
           <coding>
             <system value="http://snomed.info/sct"/>
             <code value="110465008"/>
-            <display value="Clinical trial (procedure)"/>
+            <display value="Clinical trial"/>
           </coding>
         </category>
         <code>
           <coding>
             <system value="http://snomed.info/sct"/>
             <code value="702475000"/>
-            <display value="Referral to clinical trial (procedure)"/>
+            <display value="Referral to clinical trial"/>
           </coding>
         </code>
         <subject>
@@ -6551,14 +7204,14 @@
           <coding>
             <system value="http://snomed.info/sct"/>
             <code value="110465008"/>
-            <display value="Clinical trial (procedure)"/>
+            <display value="Clinical trial"/>
           </coding>
         </category>
         <code>
           <coding>
             <system value="http://snomed.info/sct"/>
             <code value="702475000"/>
-            <display value="Referral to clinical trial (procedure)"/>
+            <display value="Referral to clinical trial"/>
           </coding>
         </code>
         <subject>
@@ -7040,9 +7693,6 @@
         <addresses>
           <reference value="Condition/PatientKimMusterperson-PrimaryDiagnosis-2"/>
         </addresses>
-        <supportingInfo>
-          <reference value="ClinicalImpression/mii-exa-mtb-kim-musterperson-behandlungsepisode"/>
-        </supportingInfo>
         <activity>
           <outcomeReference>
             <reference value="Procedure/MTBChemo2Procedure"/>
@@ -7309,6 +7959,7 @@
         <bodySite>
           <coding>
             <system value="http://terminology.hl7.org/CodeSystem/icd-o-3"/>
+            <version value="2019"/>
             <code value="C56.9"/>
             <display value="Ovar"/>
           </coding>
@@ -7478,6 +8129,7 @@
         <bodySite>
           <coding>
             <system value="http://terminology.hl7.org/CodeSystem/icd-o-3"/>
+            <version value="2019"/>
             <code value="C56.9"/>
             <display value="Ovar"/>
           </coding>

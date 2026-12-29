@@ -1,9 +1,5 @@
 # Empfehlung Human-genetische Beratung - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Empfehlung Human-genetische Beratung**
-
 ## Beispiel ServiceRequest: Empfehlung Human-genetische Beratung
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Human-genetische Beratung Auftrag](StructureDefinition-mii-pr-mtb-humangenetische-beratung-auftrag.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Human-genetische Beratung Auftrag](StructureDefinition-mii-pr-mtb-humangenetische-beratung-auftrag.md) version: 2027.0.0-ballot.1
 
 **status**: Completed
 

@@ -1,9 +1,5 @@
 # Beispiel fuer BRAF Mutation MTB Diagnostische Implikation - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel fuer BRAF Mutation MTB Diagnostische Implikation**
-
 ## Beispiel Observation: Beispiel fuer BRAF Mutation MTB Diagnostische Implikation
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Diagnostische Implikation](StructureDefinition-mii-pr-mtb-diagnostische-implikation.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Diagnostische Implikation](StructureDefinition-mii-pr-mtb-diagnostische-implikation.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 

@@ -1,18 +1,6 @@
 # MII VS Empfehlung Status Begründung - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Empfehlung Status Begründung**
-
 ## ValueSet: MII VS Empfehlung Status Begründung 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-empfehlung-status-begruendung | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_VS_MTB_Empfehlung_StatusBegruendung |
-
- 
-ValueSet für Begründung bei fehlender Empfehlung im MTB-Beschluss 
 
  **References** 
 
@@ -43,7 +31,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "title" : "MII VS Empfehlung Status Begründung",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

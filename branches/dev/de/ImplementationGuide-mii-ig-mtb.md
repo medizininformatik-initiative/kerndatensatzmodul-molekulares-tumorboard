@@ -1,8 +1,5 @@
 # MII ImplementationGuide Ressource - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **MII ImplementationGuide Ressource**
-
 ## MII ImplementationGuide Ressource
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -57,6 +54,10 @@ Dieser IG enthält die folgenden Abhängigkeiten von anderen IGs.
 
 
 
+
+
+
+
 > **Woher die Versionen kommen.** Jedes Paket der Tabelle ist direkt in [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-molekulares-tumorboard/blob/main/sushi-config.yaml) (`dependencies:`) gepinnt — auch `hl7.terminology.r4` (THO) und `hl7.fhir.uv.extensions.r4`, und diese beiden mit Bedacht: Die [Automatik des IG Publishers](https://build.fhir.org/ig/FHIR/ig-guidance/versions.html#automatic-packages) liest ausschließlich die **eigene** Abhängigkeitsliste dieses Leitfadens; ohne direkten Pin würde jeder Build stillschweigend das jeweils aktuellste THO-/Extensions-Release injizieren — eine allein im MII-Meta-Paket gepinnte Version kann den Build nicht steuern (verifiziert im Publisher-Quellcode des gepinnten Release). Eine wöchentliche Prüfung warnt, wenn diese beiden Pins von den Vorgaben des gepinnten Meta-Pakets abweichen; die von einem konkreten Build verwendeten Versionen stehen in dessen `qa-versions.json`.
 
 ### Globale Profile
@@ -71,33 +72,48 @@ This publication includes IP covered under the following statements.
 
 * BfArM - Bundesinstitut für Arzneimittel und Medizinprodukte
 
-* [ATC](https://simplifier.net/resolve?scope=de.gematik.isik@5.1.2&canonical=http://fhir.de/CodeSystem/bfarm/atc): [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md), [MII_PR_MTB_Systemische_Therapie_Medication_Statement](StructureDefinition-mii-pr-mtb-systemtherapie-medication-statement.md)... Show 32 more, [MII_PR_MTB_Therapieempfehlung](StructureDefinition-mii-pr-mtb-therapieempfehlung.md), [MedicationRequest/mii-exa-mtb-medication-request-carboplatin](MedicationRequest-mii-exa-mtb-medication-request-carboplatin.md), [MedicationRequest/mii-exa-mtb-medication-request-mirvetuximab](MedicationRequest-mii-exa-mtb-medication-request-mirvetuximab.md), [MedicationRequest/mii-exa-mtb-medication-request-trastuzumab-deruxtecan](MedicationRequest-mii-exa-mtb-medication-request-trastuzumab-deruxtecan.md), [MedicationRequest/mii-exa-mtb-therapieempfehlung-dabrafenib](MedicationRequest-mii-exa-mtb-therapieempfehlung-dabrafenib.md), [MedicationRequest/mii-exa-mtb-therapieempfehlung-trametinib](MedicationRequest-mii-exa-mtb-therapieempfehlung-trametinib.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-1](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-1.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-2](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-2.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-3](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-3.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-4](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-4.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-5](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-5.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-6](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-6.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1.md), [MedicationStatement/MTBChemo1MedicationStatement1-1](MedicationStatement-MTBChemo1MedicationStatement1-1.md), [MedicationStatement/MTBChemo1MedicationStatement1-2](MedicationStatement-MTBChemo1MedicationStatement1-2.md), [MedicationStatement/MTBChemo1MedicationStatement2-1](MedicationStatement-MTBChemo1MedicationStatement2-1.md), [MedicationStatement/MTBChemo1MedicationStatement2-2](MedicationStatement-MTBChemo1MedicationStatement2-2.md), [MedicationStatement/MTBChemo1MedicationStatement3-1](MedicationStatement-MTBChemo1MedicationStatement3-1.md), [MedicationStatement/MTBChemo1MedicationStatement3-2](MedicationStatement-MTBChemo1MedicationStatement3-2.md), [MedicationStatement/MTBChemo1MedicationStatement4-1](MedicationStatement-MTBChemo1MedicationStatement4-1.md), [MedicationStatement/MTBChemo1MedicationStatement4-2](MedicationStatement-MTBChemo1MedicationStatement4-2.md), [MedicationStatement/MTBChemo1MedicationStatement5-1](MedicationStatement-MTBChemo1MedicationStatement5-1.md), [MedicationStatement/MTBChemo1MedicationStatement5-2](MedicationStatement-MTBChemo1MedicationStatement5-2.md), [MedicationStatement/MTBChemo1MedicationStatement6-1](MedicationStatement-MTBChemo1MedicationStatement6-1.md), [MedicationStatement/MTBChemo1MedicationStatement6-2](MedicationStatement-MTBChemo1MedicationStatement6-2.md), [MedicationStatement/MTBChemo2MedicationStatement1](MedicationStatement-MTBChemo2MedicationStatement1.md), [MedicationStatement/MTBChemo2MedicationStatement2](MedicationStatement-MTBChemo2MedicationStatement2.md), [MedicationStatement/MTBChemo2MedicationStatement3](MedicationStatement-MTBChemo2MedicationStatement3.md), [MedicationStatement/MTBChemo2MedicationStatement4](MedicationStatement-MTBChemo2MedicationStatement4.md), [MedicationStatement/MTBChemo2MedicationStatement5](MedicationStatement-MTBChemo2MedicationStatement5.md), [MedicationStatement/MTBChemo2MedicationStatement6](MedicationStatement-MTBChemo2MedicationStatement6.md) and [Observation/mii-exa-mtb-kim-musterperson-TherapeutischeImplikation-PIK3R1](Observation-mii-exa-mtb-kim-musterperson-TherapeutischeImplikation-PIK3R1.md)
+* [ATC](https://simplifier.net/resolve?scope=de.gematik.ti@1.3.1&canonical=http://fhir.de/CodeSystem/bfarm/atc): [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md), [MII_PR_MTB_Systemische_Therapie_Medication_Statement](StructureDefinition-mii-pr-mtb-systemtherapie-medication-statement.md)... Show 32 more, [MII_PR_MTB_Therapieempfehlung](StructureDefinition-mii-pr-mtb-therapieempfehlung.md), [MedicationRequest/mii-exa-mtb-medication-request-carboplatin](MedicationRequest-mii-exa-mtb-medication-request-carboplatin.md), [MedicationRequest/mii-exa-mtb-medication-request-mirvetuximab](MedicationRequest-mii-exa-mtb-medication-request-mirvetuximab.md), [MedicationRequest/mii-exa-mtb-medication-request-trastuzumab-deruxtecan](MedicationRequest-mii-exa-mtb-medication-request-trastuzumab-deruxtecan.md), [MedicationRequest/mii-exa-mtb-therapieempfehlung-dabrafenib](MedicationRequest-mii-exa-mtb-therapieempfehlung-dabrafenib.md), [MedicationRequest/mii-exa-mtb-therapieempfehlung-trametinib](MedicationRequest-mii-exa-mtb-therapieempfehlung-trametinib.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-1](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-1.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-2](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-2.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-3](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-3.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-4](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-4.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-5](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-5.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-6](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-6.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1.md), [MedicationStatement/MTBChemo1MedicationStatement1-1](MedicationStatement-MTBChemo1MedicationStatement1-1.md), [MedicationStatement/MTBChemo1MedicationStatement1-2](MedicationStatement-MTBChemo1MedicationStatement1-2.md), [MedicationStatement/MTBChemo1MedicationStatement2-1](MedicationStatement-MTBChemo1MedicationStatement2-1.md), [MedicationStatement/MTBChemo1MedicationStatement2-2](MedicationStatement-MTBChemo1MedicationStatement2-2.md), [MedicationStatement/MTBChemo1MedicationStatement3-1](MedicationStatement-MTBChemo1MedicationStatement3-1.md), [MedicationStatement/MTBChemo1MedicationStatement3-2](MedicationStatement-MTBChemo1MedicationStatement3-2.md), [MedicationStatement/MTBChemo1MedicationStatement4-1](MedicationStatement-MTBChemo1MedicationStatement4-1.md), [MedicationStatement/MTBChemo1MedicationStatement4-2](MedicationStatement-MTBChemo1MedicationStatement4-2.md), [MedicationStatement/MTBChemo1MedicationStatement5-1](MedicationStatement-MTBChemo1MedicationStatement5-1.md), [MedicationStatement/MTBChemo1MedicationStatement5-2](MedicationStatement-MTBChemo1MedicationStatement5-2.md), [MedicationStatement/MTBChemo1MedicationStatement6-1](MedicationStatement-MTBChemo1MedicationStatement6-1.md), [MedicationStatement/MTBChemo1MedicationStatement6-2](MedicationStatement-MTBChemo1MedicationStatement6-2.md), [MedicationStatement/MTBChemo2MedicationStatement1](MedicationStatement-MTBChemo2MedicationStatement1.md), [MedicationStatement/MTBChemo2MedicationStatement2](MedicationStatement-MTBChemo2MedicationStatement2.md), [MedicationStatement/MTBChemo2MedicationStatement3](MedicationStatement-MTBChemo2MedicationStatement3.md), [MedicationStatement/MTBChemo2MedicationStatement4](MedicationStatement-MTBChemo2MedicationStatement4.md), [MedicationStatement/MTBChemo2MedicationStatement5](MedicationStatement-MTBChemo2MedicationStatement5.md), [MedicationStatement/MTBChemo2MedicationStatement6](MedicationStatement-MTBChemo2MedicationStatement6.md) and [Observation/mii-exa-mtb-kim-musterperson-TherapeutischeImplikation-PIK3R1](Observation-mii-exa-mtb-kim-musterperson-TherapeutischeImplikation-PIK3R1.md)
 
 
 * BfArM 1994 - 2024 - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM)
 
-* [Alpha-ID](https://simplifier.net/resolve?scope=de.gematik.isik@5.1.2&canonical=http://fhir.de/CodeSystem/bfarm/alpha-id): [MII_PR_MTB_Diagnose_Primaertumor](StructureDefinition-mii-pr-mtb-diagnose-primaertumor.md)
-* [OPS](https://simplifier.net/resolve?scope=de.gematik.isik@5.1.2&canonical=http://fhir.de/CodeSystem/bfarm/ops): [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md), [MII_PR_MTB_Systemische_Therapie](StructureDefinition-mii-pr-mtb-systemische-therapie.md)... Show 17 more, [MII_PR_MTB_Systemische_Vortherapie](StructureDefinition-mii-pr-mtb-systemische-vortherapie.md), [Procedure/MII-EXA-MTB-Systemische-Therapie-1](Procedure-MII-EXA-MTB-Systemische-Therapie-1.md), [Procedure/MII-EXA-MTB-Systemtherapie-Beispiel-1](Procedure-MII-EXA-MTB-Systemtherapie-Beispiel-1.md), [Procedure/PatientKimMusterperson-Procedure-1](Procedure-PatientKimMusterperson-Procedure-1.md), [Procedure/PatientKimMusterperson-Procedure-2](Procedure-PatientKimMusterperson-Procedure-2.md), [Procedure/PatientKimMusterperson-Procedure-3](Procedure-PatientKimMusterperson-Procedure-3.md), [Procedure/PatientKimMusterperson-Procedure-4](Procedure-PatientKimMusterperson-Procedure-4.md), [Procedure/PatientKimMusterperson-Procedure-4a](Procedure-PatientKimMusterperson-Procedure-4a.md), [Procedure/PatientKimMusterperson-Procedure-4b](Procedure-PatientKimMusterperson-Procedure-4b.md), [Procedure/PatientKimMusterperson-Procedure-4c](Procedure-PatientKimMusterperson-Procedure-4c.md), [Procedure/PatientKimMusterperson-Procedure-4d](Procedure-PatientKimMusterperson-Procedure-4d.md), [Procedure/PatientKimMusterperson-Procedure-5](Procedure-PatientKimMusterperson-Procedure-5.md), [Procedure/PatientKimMusterperson-Procedure-6](Procedure-PatientKimMusterperson-Procedure-6.md), [Procedure/PatientKimMusterperson-Procedure-7](Procedure-PatientKimMusterperson-Procedure-7.md), [Procedure/PatientKimMusterperson-SystemicTherapy-1](Procedure-PatientKimMusterperson-SystemicTherapy-1.md), [Procedure/PatientKimMusterperson-SystemicTherapy-2](Procedure-PatientKimMusterperson-SystemicTherapy-2.md) and [Procedure/PatientKimMusterperson-SystemicTherapy-3](Procedure-PatientKimMusterperson-SystemicTherapy-3.md)
+* [Alpha-ID](https://simplifier.net/resolve?scope=de.gematik.ti@1.3.1&canonical=http://fhir.de/CodeSystem/bfarm/alpha-id): [MII_PR_MTB_Diagnose_Primaertumor](StructureDefinition-mii-pr-mtb-diagnose-primaertumor.md)
+* [OPS](https://simplifier.net/resolve?scope=de.gematik.ti@1.3.1&canonical=http://fhir.de/CodeSystem/bfarm/ops): [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md), [MII_PR_MTB_Systemische_Therapie](StructureDefinition-mii-pr-mtb-systemische-therapie.md)... Show 17 more, [MII_PR_MTB_Systemische_Vortherapie](StructureDefinition-mii-pr-mtb-systemische-vortherapie.md), [Procedure/MII-EXA-MTB-Systemische-Therapie-1](Procedure-MII-EXA-MTB-Systemische-Therapie-1.md), [Procedure/MII-EXA-MTB-Systemtherapie-Beispiel-1](Procedure-MII-EXA-MTB-Systemtherapie-Beispiel-1.md), [Procedure/PatientKimMusterperson-Procedure-1](Procedure-PatientKimMusterperson-Procedure-1.md), [Procedure/PatientKimMusterperson-Procedure-2](Procedure-PatientKimMusterperson-Procedure-2.md), [Procedure/PatientKimMusterperson-Procedure-3](Procedure-PatientKimMusterperson-Procedure-3.md), [Procedure/PatientKimMusterperson-Procedure-4](Procedure-PatientKimMusterperson-Procedure-4.md), [Procedure/PatientKimMusterperson-Procedure-4a](Procedure-PatientKimMusterperson-Procedure-4a.md), [Procedure/PatientKimMusterperson-Procedure-4b](Procedure-PatientKimMusterperson-Procedure-4b.md), [Procedure/PatientKimMusterperson-Procedure-4c](Procedure-PatientKimMusterperson-Procedure-4c.md), [Procedure/PatientKimMusterperson-Procedure-4d](Procedure-PatientKimMusterperson-Procedure-4d.md), [Procedure/PatientKimMusterperson-Procedure-5](Procedure-PatientKimMusterperson-Procedure-5.md), [Procedure/PatientKimMusterperson-Procedure-6](Procedure-PatientKimMusterperson-Procedure-6.md), [Procedure/PatientKimMusterperson-Procedure-7](Procedure-PatientKimMusterperson-Procedure-7.md), [Procedure/PatientKimMusterperson-SystemicTherapy-1](Procedure-PatientKimMusterperson-SystemicTherapy-1.md), [Procedure/PatientKimMusterperson-SystemicTherapy-2](Procedure-PatientKimMusterperson-SystemicTherapy-2.md) and [Procedure/PatientKimMusterperson-SystemicTherapy-3](Procedure-PatientKimMusterperson-SystemicTherapy-3.md)
+
+
+* Copyright World Health Organization (WHO). All Rights Reserved.
+
+* [International Classification of Diseases for Oncology (ICD-O) - 3rd Edition, 2nd Revision 2019](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.base@2027.0.0&canonical=http://terminology.hl7.org/CodeSystem/icd-o-3): [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md), [Condition/PatientKimMusterperson-PrimaryDiagnosis-2](Condition-PatientKimMusterperson-PrimaryDiagnosis-2.md) and [Condition/mii-exa-mtb-kim-diagnose](Condition-mii-exa-mtb-kim-diagnose.md)
 
 
 * IFA GmbH
 
-* [PZN](https://simplifier.net/resolve?scope=de.gematik.isik@5.1.2&canonical=http://fhir.de/CodeSystem/ifa/pzn): [MII_PR_MTB_Systemische_Therapie_Medication_Statement](StructureDefinition-mii-pr-mtb-systemtherapie-medication-statement.md) and [MII_PR_MTB_Therapieempfehlung](StructureDefinition-mii-pr-mtb-therapieempfehlung.md)
+* [PZN](https://simplifier.net/resolve?scope=de.gematik.ti@1.3.1&canonical=http://fhir.de/CodeSystem/ifa/pzn): [MII_PR_MTB_Systemische_Therapie_Medication_Statement](StructureDefinition-mii-pr-mtb-systemtherapie-medication-statement.md) and [MII_PR_MTB_Therapieempfehlung](StructureDefinition-mii-pr-mtb-therapieempfehlung.md)
 
 
 * ISO maintains the copyright on the country codes, and controls its use carefully. For further details see the ISO 3166 web page: [https://www.iso.org/iso-3166-country-codes.html](https://www.iso.org/iso-3166-country-codes.html)
 
-* [ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code](http://terminology.hl7.org/6.5.0/CodeSystem-ISO3166Part1.html): [DNPM_LM_CarePlan](StructureDefinition-dnpm-lm-care-plan.md), [DNPM_LM_NGSReport](StructureDefinition-dnpm-lm-ngs-report.md)... Show 132 more, [DNPM_LM_PatientRecord](StructureDefinition-dnpm-lm-patient-record.md), [MII CM MTB Therapiestatusgrund SNOMED CT Mapping](ConceptMap-mii-cm-mtb-therapiestatusgrund-sct.md), [MII CM MTB Therapiestatusgrund oBDS Mapping](ConceptMap-mii-cm-mtb-therapiestatusgrund-obds.md), [MII_CPS_MTB_CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md), [MII_CS_MTB_Antrag_Kostenuebernahme_Antragsstadium](CodeSystem-mii-cs-mtb-antrag-kostenuebernahme-antragsstadium.md), [MII_CS_MTB_Antwort_Kostenuebernahme_Ablehnungsgrund](CodeSystem-mii-cs-mtb-antwort-kostenuebernahme-ablehnungsgrund.md), [MII_CS_MTB_Antwort_Kostenuebernahme_Entscheidung](CodeSystem-mii-cs-mtb-antwort-kostenuebernahme-entscheidung.md), [MII_CS_MTB_AuftragBegruendung](CodeSystem-mii-cs-mtb-auftrag-begruendung.md), [MII_CS_MTB_BestimmungsmethodeTumorzellgehalt](CodeSystem-mii-cs-mtb-bestimmungsmethode-tumorzellgehalt.md), [MII_CS_MTB_Dosisdichte](CodeSystem-mii-cs-mtb-dosisdichte.md), [MII_CS_MTB_Empfehlung_Evidenzgrad](CodeSystem-mii-cs-mtb-empfehlung-evidenzgrad.md), [MII_CS_MTB_Empfehlung_EvidenzgradZusatzverweis](CodeSystem-mii-cs-mtb-empfehlung-evidenzgrad-zusatzverweis.md), [MII_CS_MTB_Empfehlung_StatusBegruendung](CodeSystem-mii-cs-mtb-empfehlung-status-begruendung.md), [MII_CS_MTB_Follow_Up_Status](CodeSystem-mii-cs-mtb-follow-up-status.md), [MII_CS_MTB_GenomicStudyAnalysis_DeviceFunction](CodeSystem-mii-cs-mtb-genomicanalysis-devicefunction.md), [MII_CS_MTB_Genomic_Analysis_Method_Type](CodeSystem-mii-cs-mtb-genomic-analysis-method-type.md), [MII_CS_MTB_Leitlinienbehandlung_Status](CodeSystem-mii-cs-mtb-leitlinienbehandlung-status.md), [MII_CS_MTB_MSI_Method_Type](CodeSystem-mii-cs-mtb-msi-method-type.md), [MII_CS_MTB_Molekulare_Biomarker](CodeSystem-mii-cs-mtb-molekulare-biomarker.md), [MII_CS_MTB_Panel_Capability](CodeSystem-mii-cs-mtb-panel-capability.md), [MII_CS_MTB_Response_Befund_Beurteilung](CodeSystem-mii-cs-mtb-response-befund-beurteilung.md), [MII_CS_MTB_Response_Befund_Beurteilungsmethode](CodeSystem-mii-cs-mtb-response-befund-beurteilungsmethode.md), [MII_CS_MTB_Therapiestatusgrund](CodeSystem-mii-cs-mtb-therapiestatusgrund.md), [MII_CS_MTB_Zulassungsstatus](CodeSystem-mii-cs-mtb-zulassungsstatus.md), [MII_EX_MTB_Antrag_Kostenuebernahme_Antragsstadium](StructureDefinition-mii-ex-mtb-antrag-kostenuebernahme-antragsstadium.md), [MII_EX_MTB_Antwort_Kostenuebernahme_Ablehnungsgrund](StructureDefinition-mii-ex-mtb-antwort-kostenuebernahme-ablehnungsgrund.md), [MII_EX_MTB_Antwort_Kostenuebernahme_Entscheidung](StructureDefinition-mii-ex-mtb-antwort-kostenuebernahme-entscheidung.md), [MII_EX_MTB_Diagnose](StructureDefinition-mii-ex-mtb-diagnose.md), [MII_EX_MTB_Empfehlung_Evidenzgraduierung](StructureDefinition-mii-ex-mtb-empfehlung-evidenzgraduierung.md), [MII_EX_MTB_Empfehlung_Prioritaet](StructureDefinition-mii-ex-mtb-empfehlung-prioritaet.md), [MII_EX_MTB_Empfehlung_Publikation](StructureDefinition-mii-ex-mtb-empfehlung-publikation.md), [MII_EX_MTB_GenomicStudyAnalysis_QC](StructureDefinition-mii-ex-mtb-genomic-study-analysis-qc.md), [MII_EX_MTB_Leitlinie_Dokumentation](StructureDefinition-mii-ex-mtb-leitlinie-dokumentation.md), [MII_EX_MTB_Leitlinienbehandlung_Status](StructureDefinition-mii-ex-mtb-leitlinienbehandlung-status.md), [MII_EX_MTB_NGS_Bericht_Genomic_Study](StructureDefinition-mii-ex-mtb-ngs-bericht-genomic-study.md), [MII_EX_MTB_Panel_Gene_List](StructureDefinition-mii-ex-mtb-panel-gene-list.md), [MII_IG_MTB_DE](index.md), [MII_LM_MTB](StructureDefinition-mii-lm-mtb.md), [MII_NS_MTB_NCT](NamingSystem-mii-ns-mtb-nct.md), [MII_NS_Studie_DRKS](NamingSystem-mii-ns-studie-drks.md), [MII_NS_Studie_EudraCT](NamingSystem-mii-ns-studie-eudract.md), [MII_PR_MTB_Antrag_Kostenuebernahme](StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.md), [MII_PR_MTB_Antwort_Kostenuebernahme](StructureDefinition-mii-pr-mtb-antwort-kostenuebernahme.md), [MII_PR_MTB_BIOMARKER_HER2_STATUS](StructureDefinition-mii-pr-mtb-biomarker-her2-status.md), [MII_PR_MTB_BRCAness](StructureDefinition-mii-pr-mtb-brcaness.md), [MII_PR_MTB_Behandlungsepisode](StructureDefinition-mii-pr-mtb-behandlungsepisode.md), [MII_PR_MTB_Biomarker_InSituHybridization](StructureDefinition-mii-pr-mtb-insituhybridization.md), [MII_PR_MTB_Biopsie_Auftrag](StructureDefinition-mii-pr-mtb-biopsie-auftrag.md), [MII_PR_MTB_Consent_Given](StructureDefinition-mii-pr-mtb-consent-given.md), [MII_PR_MTB_Copy_Number_Variant](StructureDefinition-mii-pr-mtb-copy-number-variant.md), [MII_PR_MTB_DNA_Fusion](StructureDefinition-mii-pr-mtb-dna-fusion.md), [MII_PR_MTB_Diagnose_Primaertumor](StructureDefinition-mii-pr-mtb-diagnose-primaertumor.md), [MII_PR_MTB_Diagnostische_Implikation](StructureDefinition-mii-pr-mtb-diagnostische-implikation.md), [MII_PR_MTB_Einfache_Variante](StructureDefinition-mii-pr-mtb-einfache-variante.md), [MII_PR_MTB_Follow_Up_ClinicalImpression](StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.md), [MII_PR_MTB_Genomic_Study](StructureDefinition-mii-pr-mtb-genomic-study.md), [MII_PR_MTB_Genomic_Study_Analysis](StructureDefinition-mii-pr-mtb-genomic-study-analysis.md), [MII_PR_MTB_Genomic_Study_Device](StructureDefinition-genomic-study-device.md), [MII_PR_MTB_HRD_Score](StructureDefinition-mii-pr-mtb-hrd-score.md), [MII_PR_MTB_Histologie_Evaluation_Auftrag](StructureDefinition-mii-pr-mtb-histologie-evaluation-auftrag.md), [MII_PR_MTB_Humangenetische_Beratung_Auftrag](StructureDefinition-mii-pr-mtb-humangenetische-beratung-auftrag.md), [MII_PR_MTB_IMMUNOHISTOCHEMISTRY_HER2](StructureDefinition-mii-pr-mtb-immunohistochemistry-her2.md), [MII_PR_MTB_INSITUHYBRIDIZATION_HER2](StructureDefinition-mii-pr-mtb-insituhybridization-her2.md), [MII_PR_MTB_Immunohistochemistry](StructureDefinition-mii-pr-mtb-immunohistochemistry.md), [MII_PR_MTB_Immunohistochemistry_MMR](StructureDefinition-mii-pr-mtb-immunohistochemistry-mmr.md), [MII_PR_MTB_Immunohistochemistry_MSI](StructureDefinition-mii-pr-mtb-msi.md), [MII_PR_MTB_Immunohistochemistry_PDL1](StructureDefinition-mii-pr-mtb-immunohistochemistry-pdl1.md), [MII_PR_MTB_Immunohistochemistry_Phosphorylation](StructureDefinition-mii-pr-mtb-immunohistochemistry-phosphorylation.md), [MII_PR_MTB_Mikrosatelliteninstabilitaet](StructureDefinition-mii-pr-mtb-mikrosatelliteninstabilitaet.md), [MII_PR_MTB_Molecular_Pathology_Report](StructureDefinition-mii-pr-mtb-molecular-pathology-report.md), [MII_PR_MTB_Molekularer_Biomarker](StructureDefinition-mii-pr-mtb-molekularer-biomarker.md), [MII_PR_MTB_Mutationslast](StructureDefinition-mii-pr-mtb-mutationslast.md), [MII_PR_MTB_NGS_Bericht](StructureDefinition-mii-pr-mtb-ngs-bericht.md), [MII_PR_MTB_Oncotree](StructureDefinition-mii-pr-mtb-oncotree.md), [MII_PR_MTB_Panel_DeviceDefinition](StructureDefinition-mii-pr-mtb-panel-devicedefinition.md), [MII_PR_MTB_Ploidie](StructureDefinition-mii-pr-mtb-ploidie.md), [MII_PR_MTB_RNA_Fusion](StructureDefinition-mii-pr-mtb-rna-fusion.md), [MII_PR_MTB_RNA_Seq](StructureDefinition-mii-pr-mtb-rna-seq.md), [MII_PR_MTB_Response_Befund](StructureDefinition-mii-pr-mtb-response-befund.md), [MII_PR_MTB_Studie](StructureDefinition-mii-pr-mtb-studie.md), [MII_PR_MTB_Studieneinschluss_Anfrage](StructureDefinition-mii-pr-mtb-studieneinschluss-anfrage.md), [MII_PR_MTB_Systemische_Therapie](StructureDefinition-mii-pr-mtb-systemische-therapie.md), [MII_PR_MTB_Systemische_Therapie_Medication_Statement](StructureDefinition-mii-pr-mtb-systemtherapie-medication-statement.md), [MII_PR_MTB_Systemische_Vortherapie](StructureDefinition-mii-pr-mtb-systemische-vortherapie.md), [MII_PR_MTB_Therapeutische_Implikation](StructureDefinition-mii-pr-mtb-therapeutische-implikation.md), [MII_PR_MTB_Therapieempfehlung](StructureDefinition-mii-pr-mtb-therapieempfehlung.md), [MII_PR_MTB_Therapieempfehlung_Kombination](StructureDefinition-mii-pr-mtb-therapieempfehlung-kombination.md), [MII_PR_MTB_Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md), [MII_PR_MTB_Tumorausbreitung](StructureDefinition-mii-pr-mtb-tumorausbreitung.md), [MII_PR_MTB_Tumorzellgehalt](StructureDefinition-mii-pr-mtb-tumorzellgehalt.md), [MII_PR_MTB_WHO_Grad_Tumor_ZNS](StructureDefinition-mii-pr-mtb-who-grad-tumor-zns.md), [MII_VS_MTB_Antrag_Kostenuebernahme_Antragsstadium](ValueSet-mii-vs-mtb-antrag-kostenuebernahme-antragsstadium.md), [MII_VS_MTB_Antrag_Kostenuebernahme_Type](ValueSet-mii-vs-mtb-antrag-kostenuebernahme.md), [MII_VS_MTB_Antwort_Kostenuebernahme_Ablehnungsgrund](ValueSet-mii-vs-mtb-antwort-kostenuebernahme-ablehnungsgrund.md), [MII_VS_MTB_Antwort_Kostenuebernahme_Entscheidung](ValueSet-mii-vs-mtb-antwort-kostenuebernahme-entscheidung.md), [MII_VS_MTB_AuftragBegruendung](ValueSet-mii-vs-mtb-auftrag-begruendung.md), [MII_VS_MTB_BestimmungsmethodeTumorzellgehalt](ValueSet-mii-vs-mtb-bestimmungsmethode-tumorzellgehalt.md), [MII_VS_MTB_Beurteilungsmethode](ValueSet-mii-vs-mtb-response-befund-beurteilungsmethode.md), [MII_VS_MTB_Dosisdichte](ValueSet-mii-vs-mtb-dosisdichte.md), [MII_VS_MTB_Empfehlung_Evidenzgrad](ValueSet-mii-vs-mtb-empfehlung-evidenzgrad.md), [MII_VS_MTB_Empfehlung_EvidenzgradZusatzverweis](ValueSet-mii-vs-mtb-empfehlung-evidenzgrad-zusatzverweis.md), [MII_VS_MTB_Empfehlung_StatusBegruendung](ValueSet-mii-vs-mtb-empfehlung-status-begruendung.md), [MII_VS_MTB_Follow_Up_Grund_Nicht_Umsetzung](ValueSet-mii-vs-mtb-follow-up-grund-nicht-umsetzung.md), [MII_VS_MTB_Follow_Up_Status](ValueSet-mii-vs-mtb-follow-up-status.md), [MII_VS_MTB_Genomic_Analysis_Method_Type](ValueSet-mii-vs-mtb-genomic-analysis-method-type.md), [MII_VS_MTB_HRD_Interpretation](ValueSet-mii-vs-mtb-hrd-interpretation.md), [MII_VS_MTB_ISH_Method](ValueSet-mii-vs-mtb-ish-method.md), [MII_VS_MTB_Immunhistochemistry_Specific_Codes](ValueSet-mii-vs-mtb-immunohistochemistry-specific-codes.md), [MII_VS_MTB_Interpretation_High_Low](ValueSet-mii-vs-mtb-interpretation-high-low.md), [MII_VS_MTB_Leitlinienbehandlung_Status](ValueSet-mii-vs-mtb-leitlinienbehandlung-status.md), [MII_VS_MTB_MMR_Expression](ValueSet-mii-vs-mtb-mmr-expression.md), [MII_VS_MTB_MMR_Proficiency](ValueSet-mii-vs-mtb-mmr-proficiency.md), [MII_VS_MTB_MSI_Method_Type](ValueSet-mii-vs-mtb-msi-method-type.md), [MII_VS_MTB_Microsatellite_Instability](ValueSet-mii-vs-mtb-msi.md), [MII_VS_MTB_Molekulare_Biomarker](ValueSet-mii-vs-mtb-molekulare-biomarker.md), [MII_VS_MTB_OncoTree](ValueSet-mii-vs-mtb-oncotree.md), [MII_VS_MTB_Panel_ArcherLungV2](ValueSet-mii-vs-mtb-panel-archer-lung-v2.md), [MII_VS_MTB_Panel_BasicNgs](ValueSet-mii-vs-mtb-panel-basic-ngs.md), [MII_VS_MTB_Panel_Capability](ValueSet-mii-vs-mtb-panel-capability.md), [MII_VS_MTB_Panel_Cgp](ValueSet-mii-vs-mtb-panel-cgp.md), [MII_VS_MTB_Panel_Dhs3501z](ValueSet-mii-vs-mtb-panel-dhs-3501z.md), [MII_VS_MTB_Panel_Ofa](ValueSet-mii-vs-mtb-panel-ofa.md), [MII_VS_MTB_Panel_OfaPlus](ValueSet-mii-vs-mtb-panel-ofa-plus.md), [MII_VS_MTB_Panel_TcmNgs](ValueSet-mii-vs-mtb-panel-tcm-ngs.md), [MII_VS_MTB_Panel_Tso500Fusion](ValueSet-mii-vs-mtb-panel-tso-500-fusion.md), [MII_VS_MTB_Panel_Tso500Snv](ValueSet-mii-vs-mtb-panel-tso-500-snv.md), [MII_VS_MTB_Response_Befund_Beurteilung](ValueSet-mii-vs-mtb-response-befund-beurteilung.md), [MII_VS_MTB_Systemische_Therapie_Status](ValueSet-mii-vs-mtb-systemische-therapie-status.md), [MII_VS_MTB_Therapiestatusgrund](ValueSet-mii-vs-mtb-therapiestatusgrund.md), [MII_VS_MTB_Tumorausbreitung](ValueSet-mii-vs-mtb-tumorausbreitung.md), [MII_VS_MTB_WHO_Grad_Tumor_ZNS](ValueSet-mii-vs-mtb-who-grad-tumor-zns.md) and [MII_VS_MTB_Zulassungsstatus](ValueSet-mii-vs-mtb-zulassungsstatus.md)
+* [ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code](http://terminology.hl7.org/6.5.0/CodeSystem-ISO3166Part1.html): [DNPM_LM_CarePlan](StructureDefinition-dnpm-lm-care-plan.md), [DNPM_LM_NGSReport](StructureDefinition-dnpm-lm-ngs-report.md)... Show 131 more, [DNPM_LM_PatientRecord](StructureDefinition-dnpm-lm-patient-record.md), [MII CM MTB Therapiestatusgrund SNOMED CT Mapping](ConceptMap-mii-cm-mtb-therapiestatusgrund-sct.md), [MII CM MTB Therapiestatusgrund oBDS Mapping](ConceptMap-mii-cm-mtb-therapiestatusgrund-obds.md), [MII_CPS_MTB_CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md), [MII_CS_MTB_Antrag_Kostenuebernahme_Antragsstadium](CodeSystem-mii-cs-mtb-antrag-kostenuebernahme-antragsstadium.md), [MII_CS_MTB_Antwort_Kostenuebernahme_Ablehnungsgrund](CodeSystem-mii-cs-mtb-antwort-kostenuebernahme-ablehnungsgrund.md), [MII_CS_MTB_Antwort_Kostenuebernahme_Entscheidung](CodeSystem-mii-cs-mtb-antwort-kostenuebernahme-entscheidung.md), [MII_CS_MTB_AuftragBegruendung](CodeSystem-mii-cs-mtb-auftrag-begruendung.md), [MII_CS_MTB_BestimmungsmethodeTumorzellgehalt](CodeSystem-mii-cs-mtb-bestimmungsmethode-tumorzellgehalt.md), [MII_CS_MTB_Dosisdichte](CodeSystem-mii-cs-mtb-dosisdichte.md), [MII_CS_MTB_Empfehlung_Evidenzgrad](CodeSystem-mii-cs-mtb-empfehlung-evidenzgrad.md), [MII_CS_MTB_Empfehlung_EvidenzgradZusatzverweis](CodeSystem-mii-cs-mtb-empfehlung-evidenzgrad-zusatzverweis.md), [MII_CS_MTB_Empfehlung_StatusBegruendung](CodeSystem-mii-cs-mtb-empfehlung-status-begruendung.md), [MII_CS_MTB_Follow_Up_Status](CodeSystem-mii-cs-mtb-follow-up-status.md), [MII_CS_MTB_GenomicStudyAnalysis_DeviceFunction](CodeSystem-mii-cs-mtb-genomicanalysis-devicefunction.md), [MII_CS_MTB_Genomic_Analysis_Method_Type](CodeSystem-mii-cs-mtb-genomic-analysis-method-type.md), [MII_CS_MTB_Leitlinienbehandlung_Status](CodeSystem-mii-cs-mtb-leitlinienbehandlung-status.md), [MII_CS_MTB_MSI_Method_Type](CodeSystem-mii-cs-mtb-msi-method-type.md), [MII_CS_MTB_Molekulare_Biomarker](CodeSystem-mii-cs-mtb-molekulare-biomarker.md), [MII_CS_MTB_Panel_Capability](CodeSystem-mii-cs-mtb-panel-capability.md), [MII_CS_MTB_Response_Befund_Beurteilung](CodeSystem-mii-cs-mtb-response-befund-beurteilung.md), [MII_CS_MTB_Response_Befund_Beurteilungsmethode](CodeSystem-mii-cs-mtb-response-befund-beurteilungsmethode.md), [MII_CS_MTB_Therapiestatusgrund](CodeSystem-mii-cs-mtb-therapiestatusgrund.md), [MII_CS_MTB_Zulassungsstatus](CodeSystem-mii-cs-mtb-zulassungsstatus.md), [MII_EX_MTB_Antrag_Kostenuebernahme_Antragsstadium](StructureDefinition-mii-ex-mtb-antrag-kostenuebernahme-antragsstadium.md), [MII_EX_MTB_Antwort_Kostenuebernahme_Ablehnungsgrund](StructureDefinition-mii-ex-mtb-antwort-kostenuebernahme-ablehnungsgrund.md), [MII_EX_MTB_Antwort_Kostenuebernahme_Entscheidung](StructureDefinition-mii-ex-mtb-antwort-kostenuebernahme-entscheidung.md), [MII_EX_MTB_Diagnose](StructureDefinition-mii-ex-mtb-diagnose.md), [MII_EX_MTB_Empfehlung_Evidenzgraduierung](StructureDefinition-mii-ex-mtb-empfehlung-evidenzgraduierung.md), [MII_EX_MTB_Empfehlung_Prioritaet](StructureDefinition-mii-ex-mtb-empfehlung-prioritaet.md), [MII_EX_MTB_Empfehlung_Publikation](StructureDefinition-mii-ex-mtb-empfehlung-publikation.md), [MII_EX_MTB_GenomicStudyAnalysis_QC](StructureDefinition-mii-ex-mtb-genomic-study-analysis-qc.md), [MII_EX_MTB_Leitlinie_Dokumentation](StructureDefinition-mii-ex-mtb-leitlinie-dokumentation.md), [MII_EX_MTB_Leitlinienbehandlung_Status](StructureDefinition-mii-ex-mtb-leitlinienbehandlung-status.md), [MII_EX_MTB_NGS_Bericht_Genomic_Study](StructureDefinition-mii-ex-mtb-ngs-bericht-genomic-study.md), [MII_EX_MTB_Panel_Gene_List](StructureDefinition-mii-ex-mtb-panel-gene-list.md), [MII_IG_MTB_DE](index.md), [MII_LM_MTB](StructureDefinition-mii-lm-mtb.md), [MII_PR_MTB_Antrag_Kostenuebernahme](StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.md), [MII_PR_MTB_Antwort_Kostenuebernahme](StructureDefinition-mii-pr-mtb-antwort-kostenuebernahme.md), [MII_PR_MTB_BIOMARKER_HER2_STATUS](StructureDefinition-mii-pr-mtb-biomarker-her2-status.md), [MII_PR_MTB_BRCAness](StructureDefinition-mii-pr-mtb-brcaness.md), [MII_PR_MTB_Behandlungsepisode](StructureDefinition-mii-pr-mtb-behandlungsepisode.md), [MII_PR_MTB_Biomarker_InSituHybridization](StructureDefinition-mii-pr-mtb-insituhybridization.md), [MII_PR_MTB_Biopsie_Auftrag](StructureDefinition-mii-pr-mtb-biopsie-auftrag.md), [MII_PR_MTB_Consent_Given](StructureDefinition-mii-pr-mtb-consent-given.md), [MII_PR_MTB_Copy_Number_Variant](StructureDefinition-mii-pr-mtb-copy-number-variant.md), [MII_PR_MTB_DNA_Fusion](StructureDefinition-mii-pr-mtb-dna-fusion.md), [MII_PR_MTB_Diagnose_Primaertumor](StructureDefinition-mii-pr-mtb-diagnose-primaertumor.md), [MII_PR_MTB_Diagnostische_Implikation](StructureDefinition-mii-pr-mtb-diagnostische-implikation.md), [MII_PR_MTB_Einfache_Variante](StructureDefinition-mii-pr-mtb-einfache-variante.md), [MII_PR_MTB_Follow_Up_ClinicalImpression](StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.md), [MII_PR_MTB_Genomic_Study](StructureDefinition-mii-pr-mtb-genomic-study.md), [MII_PR_MTB_Genomic_Study_Analysis](StructureDefinition-mii-pr-mtb-genomic-study-analysis.md), [MII_PR_MTB_Genomic_Study_Device](StructureDefinition-genomic-study-device.md), [MII_PR_MTB_HRD_Score](StructureDefinition-mii-pr-mtb-hrd-score.md), [MII_PR_MTB_Histologie_Evaluation_Auftrag](StructureDefinition-mii-pr-mtb-histologie-evaluation-auftrag.md), [MII_PR_MTB_Humangenetische_Beratung_Auftrag](StructureDefinition-mii-pr-mtb-humangenetische-beratung-auftrag.md), [MII_PR_MTB_IMMUNOHISTOCHEMISTRY_HER2](StructureDefinition-mii-pr-mtb-immunohistochemistry-her2.md), [MII_PR_MTB_INSITUHYBRIDIZATION_HER2](StructureDefinition-mii-pr-mtb-insituhybridization-her2.md), [MII_PR_MTB_Immunohistochemistry](StructureDefinition-mii-pr-mtb-immunohistochemistry.md), [MII_PR_MTB_Immunohistochemistry_MMR](StructureDefinition-mii-pr-mtb-immunohistochemistry-mmr.md), [MII_PR_MTB_Immunohistochemistry_MSI](StructureDefinition-mii-pr-mtb-msi.md), [MII_PR_MTB_Immunohistochemistry_PDL1](StructureDefinition-mii-pr-mtb-immunohistochemistry-pdl1.md), [MII_PR_MTB_Immunohistochemistry_Phosphorylation](StructureDefinition-mii-pr-mtb-immunohistochemistry-phosphorylation.md), [MII_PR_MTB_Mikrosatelliteninstabilitaet](StructureDefinition-mii-pr-mtb-mikrosatelliteninstabilitaet.md), [MII_PR_MTB_Molecular_Pathology_Report](StructureDefinition-mii-pr-mtb-molecular-pathology-report.md), [MII_PR_MTB_Molekularer_Biomarker](StructureDefinition-mii-pr-mtb-molekularer-biomarker.md), [MII_PR_MTB_Mutationslast](StructureDefinition-mii-pr-mtb-mutationslast.md), [MII_PR_MTB_NGS_Bericht](StructureDefinition-mii-pr-mtb-ngs-bericht.md), [MII_PR_MTB_Oncotree](StructureDefinition-mii-pr-mtb-oncotree.md), [MII_PR_MTB_Panel_DeviceDefinition](StructureDefinition-mii-pr-mtb-panel-devicedefinition.md), [MII_PR_MTB_Ploidie](StructureDefinition-mii-pr-mtb-ploidie.md), [MII_PR_MTB_RNA_Fusion](StructureDefinition-mii-pr-mtb-rna-fusion.md), [MII_PR_MTB_RNA_Seq](StructureDefinition-mii-pr-mtb-rna-seq.md), [MII_PR_MTB_Response_Befund](StructureDefinition-mii-pr-mtb-response-befund.md), [MII_PR_MTB_Studie](StructureDefinition-mii-pr-mtb-studie.md), [MII_PR_MTB_Studieneinschluss_Anfrage](StructureDefinition-mii-pr-mtb-studieneinschluss-anfrage.md), [MII_PR_MTB_Systemische_Therapie](StructureDefinition-mii-pr-mtb-systemische-therapie.md), [MII_PR_MTB_Systemische_Therapie_Medication_Statement](StructureDefinition-mii-pr-mtb-systemtherapie-medication-statement.md), [MII_PR_MTB_Systemische_Vortherapie](StructureDefinition-mii-pr-mtb-systemische-vortherapie.md), [MII_PR_MTB_Therapeutische_Implikation](StructureDefinition-mii-pr-mtb-therapeutische-implikation.md), [MII_PR_MTB_Therapieempfehlung](StructureDefinition-mii-pr-mtb-therapieempfehlung.md), [MII_PR_MTB_Therapieempfehlung_Kombination](StructureDefinition-mii-pr-mtb-therapieempfehlung-kombination.md), [MII_PR_MTB_Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md), [MII_PR_MTB_Tumorausbreitung](StructureDefinition-mii-pr-mtb-tumorausbreitung.md), [MII_PR_MTB_Tumorzellgehalt](StructureDefinition-mii-pr-mtb-tumorzellgehalt.md), [MII_PR_MTB_WHO_Grad_Tumor_ZNS](StructureDefinition-mii-pr-mtb-who-grad-tumor-zns.md), [MII_VS_MTB_Antrag_Kostenuebernahme_Antragsstadium](ValueSet-mii-vs-mtb-antrag-kostenuebernahme-antragsstadium.md), [MII_VS_MTB_Antrag_Kostenuebernahme_Type](ValueSet-mii-vs-mtb-antrag-kostenuebernahme.md), [MII_VS_MTB_Antwort_Kostenuebernahme_Ablehnungsgrund](ValueSet-mii-vs-mtb-antwort-kostenuebernahme-ablehnungsgrund.md), [MII_VS_MTB_Antwort_Kostenuebernahme_Entscheidung](ValueSet-mii-vs-mtb-antwort-kostenuebernahme-entscheidung.md), [MII_VS_MTB_AuftragBegruendung](ValueSet-mii-vs-mtb-auftrag-begruendung.md), [MII_VS_MTB_BestimmungsmethodeTumorzellgehalt](ValueSet-mii-vs-mtb-bestimmungsmethode-tumorzellgehalt.md), [MII_VS_MTB_Beurteilungsmethode](ValueSet-mii-vs-mtb-response-befund-beurteilungsmethode.md), [MII_VS_MTB_Copy_Number_Variant_Typ](ValueSet-mii-vs-mtb-copy-number-variant-typ.md), [MII_VS_MTB_Dosisdichte](ValueSet-mii-vs-mtb-dosisdichte.md), [MII_VS_MTB_Einfache_Variante_Typ](ValueSet-mii-vs-mtb-einfache-variante-typ.md), [MII_VS_MTB_Empfehlung_Evidenzgrad](ValueSet-mii-vs-mtb-empfehlung-evidenzgrad.md), [MII_VS_MTB_Empfehlung_EvidenzgradZusatzverweis](ValueSet-mii-vs-mtb-empfehlung-evidenzgrad-zusatzverweis.md), [MII_VS_MTB_Empfehlung_StatusBegruendung](ValueSet-mii-vs-mtb-empfehlung-status-begruendung.md), [MII_VS_MTB_Follow_Up_Grund_Nicht_Umsetzung](ValueSet-mii-vs-mtb-follow-up-grund-nicht-umsetzung.md), [MII_VS_MTB_Follow_Up_Status](ValueSet-mii-vs-mtb-follow-up-status.md), [MII_VS_MTB_Genomic_Analysis_Method_Type](ValueSet-mii-vs-mtb-genomic-analysis-method-type.md), [MII_VS_MTB_HRD_Interpretation](ValueSet-mii-vs-mtb-hrd-interpretation.md), [MII_VS_MTB_ISH_Method](ValueSet-mii-vs-mtb-ish-method.md), [MII_VS_MTB_Immunhistochemistry_Specific_Codes](ValueSet-mii-vs-mtb-immunohistochemistry-specific-codes.md), [MII_VS_MTB_Interpretation_High_Low](ValueSet-mii-vs-mtb-interpretation-high-low.md), [MII_VS_MTB_Leitlinienbehandlung_Status](ValueSet-mii-vs-mtb-leitlinienbehandlung-status.md), [MII_VS_MTB_MMR_Expression](ValueSet-mii-vs-mtb-mmr-expression.md), [MII_VS_MTB_MMR_Proficiency](ValueSet-mii-vs-mtb-mmr-proficiency.md), [MII_VS_MTB_MSI_Method_Type](ValueSet-mii-vs-mtb-msi-method-type.md), [MII_VS_MTB_Microsatellite_Instability](ValueSet-mii-vs-mtb-msi.md), [MII_VS_MTB_Molekulare_Biomarker](ValueSet-mii-vs-mtb-molekulare-biomarker.md), [MII_VS_MTB_OncoTree](ValueSet-mii-vs-mtb-oncotree.md), [MII_VS_MTB_Panel_ArcherLungV2](ValueSet-mii-vs-mtb-panel-archer-lung-v2.md), [MII_VS_MTB_Panel_BasicNgs](ValueSet-mii-vs-mtb-panel-basic-ngs.md), [MII_VS_MTB_Panel_Capability](ValueSet-mii-vs-mtb-panel-capability.md), [MII_VS_MTB_Panel_Cgp](ValueSet-mii-vs-mtb-panel-cgp.md), [MII_VS_MTB_Panel_Dhs3501z](ValueSet-mii-vs-mtb-panel-dhs-3501z.md), [MII_VS_MTB_Panel_Ofa](ValueSet-mii-vs-mtb-panel-ofa.md), [MII_VS_MTB_Panel_OfaPlus](ValueSet-mii-vs-mtb-panel-ofa-plus.md), [MII_VS_MTB_Panel_TcmNgs](ValueSet-mii-vs-mtb-panel-tcm-ngs.md), [MII_VS_MTB_Panel_Tso500Fusion](ValueSet-mii-vs-mtb-panel-tso-500-fusion.md), [MII_VS_MTB_Panel_Tso500Snv](ValueSet-mii-vs-mtb-panel-tso-500-snv.md), [MII_VS_MTB_Response_Befund_Beurteilung](ValueSet-mii-vs-mtb-response-befund-beurteilung.md), [MII_VS_MTB_Systemische_Therapie_Status](ValueSet-mii-vs-mtb-systemische-therapie-status.md), [MII_VS_MTB_Therapiestatusgrund](ValueSet-mii-vs-mtb-therapiestatusgrund.md), [MII_VS_MTB_Tumorausbreitung](ValueSet-mii-vs-mtb-tumorausbreitung.md), [MII_VS_MTB_WHO_Grad_Tumor_ZNS](ValueSet-mii-vs-mtb-who-grad-tumor-zns.md) and [MII_VS_MTB_Zulassungsstatus](ValueSet-mii-vs-mtb-zulassungsstatus.md)
 
 
 * The Sequence Ontology: A tool for the unification of genome annotations. Eilbeck K., Lewis S.E., Mungall C.J., Yandell M., Stein L., Durbin R., Ashburner M. [Genome Biology (2005) 6:R44](http://genomebiology.com/2005/6/5/R44) Please also include the version of SO used.Sequence Ontology data and data products are licensed under the [Creative Commons Attribution 4.0 Unported License](https://creativecommons.org/licenses/by/4.0/legalcode) .
 
-* [Sequence Ontology](http://terminology.hl7.org/6.5.0/CodeSystem-SO.html): [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md), [Observation/MII-EXA-MTB-RNA-Fusion-1](Observation-MII-EXA-MTB-RNA-Fusion-1.md) and [Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-1](Procedure-mii-exa-mtb-kim-musterperson-genomic-study-analysis-1.md)
+* [Sequence Ontology](http://terminology.hl7.org/6.5.0/CodeSystem-SO.html): [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md), [MII_PR_MTB_Copy_Number_Variant](StructureDefinition-mii-pr-mtb-copy-number-variant.md)... Show 10 more, [MII_PR_MTB_Einfache_Variante](StructureDefinition-mii-pr-mtb-einfache-variante.md), [MII_VS_MTB_Copy_Number_Variant_Typ](ValueSet-mii-vs-mtb-copy-number-variant-typ.md), [MII_VS_MTB_Einfache_Variante_Typ](ValueSet-mii-vs-mtb-einfache-variante-typ.md), [Observation/MII-EXA-MTB-Copy-Number-Variant-1](Observation-MII-EXA-MTB-Copy-Number-Variant-1.md), [Observation/MII-EXA-MTB-Einfache-Variante](Observation-MII-EXA-MTB-Einfache-Variante.md), [Observation/MII-EXA-MTB-RNA-Fusion-1](Observation-MII-EXA-MTB-RNA-Fusion-1.md), [Observation/mii-exa-mtb-kim-musterperson-CNVariante-CCNE1](Observation-mii-exa-mtb-kim-musterperson-CNVariante-CCNE1.md), [Observation/mii-exa-mtb-kim-musterperson-EinfacheVariante-PIK3R1](Observation-mii-exa-mtb-kim-musterperson-EinfacheVariante-PIK3R1.md), [Observation/mii-exa-mtb-kim-musterperson-EinfacheVariante-TP53](Observation-mii-exa-mtb-kim-musterperson-EinfacheVariante-TP53.md) and [Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-1](Procedure-mii-exa-mtb-kim-musterperson-genomic-study-analysis-1.md)
 
 
 * The UCUM codes, UCUM table (regardless of format), and UCUM Specification are copyright 1999-2009, Regenstrief Institute, Inc. and the Unified Codes for Units of Measures (UCUM) Organization. All rights reserved. [https://ucum.org/trac/wiki/TermsOfUse](https://ucum.org/trac/wiki/TermsOfUse)
 
 * [Unified Code for Units of Measure (UCUM)](http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/CodeSystem-v3-ucum.html): [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md), [Group/mii-exa-mtb-study-cldn6-eligibility-criteria](Group-mii-exa-mtb-study-cldn6-eligibility-criteria.md)... Show 45 more, [MII_PR_MTB_Therapieempfehlung](StructureDefinition-mii-pr-mtb-therapieempfehlung.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-1](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-1.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-2](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-2.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-3](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-3.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-4](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-4.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-5](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-5.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-6](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-6.md), [MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1](MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1.md), [MedicationStatement/MTBChemo1MedicationStatement1-1](MedicationStatement-MTBChemo1MedicationStatement1-1.md), [MedicationStatement/MTBChemo1MedicationStatement1-2](MedicationStatement-MTBChemo1MedicationStatement1-2.md), [MedicationStatement/MTBChemo1MedicationStatement2-1](MedicationStatement-MTBChemo1MedicationStatement2-1.md), [MedicationStatement/MTBChemo1MedicationStatement2-2](MedicationStatement-MTBChemo1MedicationStatement2-2.md), [MedicationStatement/MTBChemo1MedicationStatement3-1](MedicationStatement-MTBChemo1MedicationStatement3-1.md), [MedicationStatement/MTBChemo1MedicationStatement3-2](MedicationStatement-MTBChemo1MedicationStatement3-2.md), [MedicationStatement/MTBChemo1MedicationStatement4-1](MedicationStatement-MTBChemo1MedicationStatement4-1.md), [MedicationStatement/MTBChemo1MedicationStatement4-2](MedicationStatement-MTBChemo1MedicationStatement4-2.md), [MedicationStatement/MTBChemo1MedicationStatement5-1](MedicationStatement-MTBChemo1MedicationStatement5-1.md), [MedicationStatement/MTBChemo1MedicationStatement5-2](MedicationStatement-MTBChemo1MedicationStatement5-2.md), [MedicationStatement/MTBChemo1MedicationStatement6-1](MedicationStatement-MTBChemo1MedicationStatement6-1.md), [MedicationStatement/MTBChemo1MedicationStatement6-2](MedicationStatement-MTBChemo1MedicationStatement6-2.md), [MedicationStatement/MTBChemo2MedicationStatement1](MedicationStatement-MTBChemo2MedicationStatement1.md), [MedicationStatement/MTBChemo2MedicationStatement2](MedicationStatement-MTBChemo2MedicationStatement2.md), [MedicationStatement/MTBChemo2MedicationStatement3](MedicationStatement-MTBChemo2MedicationStatement3.md), [MedicationStatement/MTBChemo2MedicationStatement4](MedicationStatement-MTBChemo2MedicationStatement4.md), [MedicationStatement/MTBChemo2MedicationStatement5](MedicationStatement-MTBChemo2MedicationStatement5.md), [MedicationStatement/MTBChemo2MedicationStatement6](MedicationStatement-MTBChemo2MedicationStatement6.md), [Observation/MII-EXA-MTB-Copy-Number-Variant-1](Observation-MII-EXA-MTB-Copy-Number-Variant-1.md), [Observation/MII-EXA-MTB-DNA-Fusion-1](Observation-MII-EXA-MTB-DNA-Fusion-1.md), [Observation/MII-EXA-MTB-Einfache-Variante](Observation-MII-EXA-MTB-Einfache-Variante.md), [Observation/MII-EXA-MTB-Mikrosatelliteninstabilitaet-1](Observation-MII-EXA-MTB-Mikrosatelliteninstabilitaet-1.md), [Observation/MII-EXA-MTB-Mutationslast-1](Observation-MII-EXA-MTB-Mutationslast-1.md), [Observation/MII-EXA-MTB-RNA-Fusion-1](Observation-MII-EXA-MTB-RNA-Fusion-1.md), [Observation/MTBObservationCA125-1](Observation-MTBObservationCA125-1.md), [Observation/MTBObservationCA125-2](Observation-MTBObservationCA125-2.md), [Observation/MTBObservationCA125-3](Observation-MTBObservationCA125-3.md), [Observation/MTBObservationCA125-4](Observation-MTBObservationCA125-4.md), [Observation/MTBObservationCA125-5](Observation-MTBObservationCA125-5.md), [Observation/MTBObservationCA125-6](Observation-MTBObservationCA125-6.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-0b-Folat-Ra](Observation-PatientKimMusterperson-MolecularPathologyObservation-0b-Folat-Ra.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-4-ER](Observation-PatientKimMusterperson-MolecularPathologyObservation-4-ER.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-5-PR](Observation-PatientKimMusterperson-MolecularPathologyObservation-5-PR.md), [Observation/PatientKimMusterperson-Observation-16](Observation-PatientKimMusterperson-Observation-16.md), [Observation/mii-exa-mtb-kim-musterperson-CNVariante-CCNE1](Observation-mii-exa-mtb-kim-musterperson-CNVariante-CCNE1.md), [Observation/mii-exa-mtb-kim-tumorzellgehalt-aszites](Observation-mii-exa-mtb-kim-tumorzellgehalt-aszites.md) and [Specimen/PatientKimMusterperson-Specimen-1](Specimen-PatientKimMusterperson-Specimen-1.md)
+
+
+* This artifact includes content from Anatomical Therapeutic Chemical (ATC) classification system. ATC codes are copyright World Health Organization (WHO) Collaborating Centre for Drug Statistics Methodology. Terms & Conditions in https://www.whocc.no/use_of_atc_ddd/
+
+* [WHO ATC](http://terminology.hl7.org/6.5.0/CodeSystem-v3-WC.html): [MII_PR_MTB_Systemische_Therapie_Medication_Statement](StructureDefinition-mii-pr-mtb-systemtherapie-medication-statement.md) and [MII_PR_MTB_Therapieempfehlung](StructureDefinition-mii-pr-mtb-therapieempfehlung.md)
+
+
+* This artifact includes content from EDQM Standard Terms. EDQM Standard Terms are copyright European Directorate for the Quality of Medicines. Terms & Conditions in https://www.edqm.eu/en/standard-terms-database
+
+* : [MII_PR_MTB_Systemische_Therapie_Medication_Statement](StructureDefinition-mii-pr-mtb-systemtherapie-medication-statement.md) and [MII_PR_MTB_Therapieempfehlung](StructureDefinition-mii-pr-mtb-therapieempfehlung.md)
 
 
 * This material contains content from [LOINC](http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the [license](http://loinc.org/license). LOINC® is a registered United States trademark of Regenstrief Institute, Inc.
@@ -112,15 +128,15 @@ This publication includes IP covered under the following statements.
 
 * This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: [https://terminology.hl7.org/license.html](https://terminology.hl7.org/license.html)
 
-* [Claim Type Codes](http://terminology.hl7.org/7.3.0/CodeSystem-claim-type.html): [MII_PR_MTB_Antrag_Kostenuebernahme](StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.md), [MII_PR_MTB_Antwort_Kostenuebernahme](StructureDefinition-mii-pr-mtb-antwort-kostenuebernahme.md) and [MII_VS_MTB_Antrag_Kostenuebernahme_Type](ValueSet-mii-vs-mtb-antrag-kostenuebernahme.md)
-* [Condition Clinical Status Codes](http://terminology.hl7.org/7.3.0/CodeSystem-condition-clinical.html): [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md), [Condition/PatientKimMusterperson-PrimaryDiagnosis-2](Condition-PatientKimMusterperson-PrimaryDiagnosis-2.md) and [Condition/mii-exa-mtb-kim-diagnose](Condition-mii-exa-mtb-kim-diagnose.md)
-* [ConditionVerificationStatus](http://terminology.hl7.org/7.3.0/CodeSystem-condition-ver-status.html): [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md), [Condition/PatientKimMusterperson-PrimaryDiagnosis-2](Condition-PatientKimMusterperson-PrimaryDiagnosis-2.md), [Condition/mii-exa-mtb-kim-diagnose](Condition-mii-exa-mtb-kim-diagnose.md) and [MII_PR_MTB_Diagnose_Primaertumor](StructureDefinition-mii-pr-mtb-diagnose-primaertumor.md)
-* [Observation Category Codes](http://terminology.hl7.org/7.3.0/CodeSystem-observation-category.html): [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md), [MII_PR_MTB_BIOMARKER_HER2_STATUS](StructureDefinition-mii-pr-mtb-biomarker-her2-status.md)... Show 64 more, [MII_PR_MTB_BRCAness](StructureDefinition-mii-pr-mtb-brcaness.md), [MII_PR_MTB_Biomarker_InSituHybridization](StructureDefinition-mii-pr-mtb-insituhybridization.md), [MII_PR_MTB_Copy_Number_Variant](StructureDefinition-mii-pr-mtb-copy-number-variant.md), [MII_PR_MTB_DNA_Fusion](StructureDefinition-mii-pr-mtb-dna-fusion.md), [MII_PR_MTB_Diagnostische_Implikation](StructureDefinition-mii-pr-mtb-diagnostische-implikation.md), [MII_PR_MTB_Einfache_Variante](StructureDefinition-mii-pr-mtb-einfache-variante.md), [MII_PR_MTB_Genomic_Study](StructureDefinition-mii-pr-mtb-genomic-study.md), [MII_PR_MTB_Genomic_Study_Analysis](StructureDefinition-mii-pr-mtb-genomic-study-analysis.md), [MII_PR_MTB_HRD_Score](StructureDefinition-mii-pr-mtb-hrd-score.md), [MII_PR_MTB_IMMUNOHISTOCHEMISTRY_HER2](StructureDefinition-mii-pr-mtb-immunohistochemistry-her2.md), [MII_PR_MTB_INSITUHYBRIDIZATION_HER2](StructureDefinition-mii-pr-mtb-insituhybridization-her2.md), [MII_PR_MTB_Immunohistochemistry](StructureDefinition-mii-pr-mtb-immunohistochemistry.md), [MII_PR_MTB_Immunohistochemistry_MMR](StructureDefinition-mii-pr-mtb-immunohistochemistry-mmr.md), [MII_PR_MTB_Immunohistochemistry_MSI](StructureDefinition-mii-pr-mtb-msi.md), [MII_PR_MTB_Immunohistochemistry_PDL1](StructureDefinition-mii-pr-mtb-immunohistochemistry-pdl1.md), [MII_PR_MTB_Immunohistochemistry_Phosphorylation](StructureDefinition-mii-pr-mtb-immunohistochemistry-phosphorylation.md), [MII_PR_MTB_Mikrosatelliteninstabilitaet](StructureDefinition-mii-pr-mtb-mikrosatelliteninstabilitaet.md), [MII_PR_MTB_Molekularer_Biomarker](StructureDefinition-mii-pr-mtb-molekularer-biomarker.md), [MII_PR_MTB_Mutationslast](StructureDefinition-mii-pr-mtb-mutationslast.md), [MII_PR_MTB_Ploidie](StructureDefinition-mii-pr-mtb-ploidie.md), [MII_PR_MTB_RNA_Fusion](StructureDefinition-mii-pr-mtb-rna-fusion.md), [MII_PR_MTB_RNA_Seq](StructureDefinition-mii-pr-mtb-rna-seq.md), [MII_PR_MTB_Therapeutische_Implikation](StructureDefinition-mii-pr-mtb-therapeutische-implikation.md), [MII_PR_MTB_Tumorzellgehalt](StructureDefinition-mii-pr-mtb-tumorzellgehalt.md), [Observation/MII-EXA-MTB-BRCAness-1](Observation-MII-EXA-MTB-BRCAness-1.md), [Observation/MII-EXA-MTB-Copy-Number-Variant-1](Observation-MII-EXA-MTB-Copy-Number-Variant-1.md), [Observation/MII-EXA-MTB-DNA-Fusion-1](Observation-MII-EXA-MTB-DNA-Fusion-1.md), [Observation/MII-EXA-MTB-Diagnostische-Implikation-1](Observation-MII-EXA-MTB-Diagnostische-Implikation-1.md), [Observation/MII-EXA-MTB-Einfache-Variante](Observation-MII-EXA-MTB-Einfache-Variante.md), [Observation/MII-EXA-MTB-HRD-Score-1](Observation-MII-EXA-MTB-HRD-Score-1.md), [Observation/MII-EXA-MTB-HRD-Score-2](Observation-MII-EXA-MTB-HRD-Score-2.md), [Observation/MII-EXA-MTB-Mikrosatelliteninstabilitaet-1](Observation-MII-EXA-MTB-Mikrosatelliteninstabilitaet-1.md), [Observation/MII-EXA-MTB-Mutationslast-1](Observation-MII-EXA-MTB-Mutationslast-1.md), [Observation/MII-EXA-MTB-Ploidie-1](Observation-MII-EXA-MTB-Ploidie-1.md), [Observation/MII-EXA-MTB-RNA-Fusion-1](Observation-MII-EXA-MTB-RNA-Fusion-1.md), [Observation/MTBObservationCA125-1](Observation-MTBObservationCA125-1.md), [Observation/MTBObservationCA125-2](Observation-MTBObservationCA125-2.md), [Observation/MTBObservationCA125-3](Observation-MTBObservationCA125-3.md), [Observation/MTBObservationCA125-4](Observation-MTBObservationCA125-4.md), [Observation/MTBObservationCA125-5](Observation-MTBObservationCA125-5.md), [Observation/MTBObservationCA125-6](Observation-MTBObservationCA125-6.md), [Observation/PatientKimMusterperson-MolecularPathologyInterpret-0a-Her2neu](Observation-PatientKimMusterperson-MolecularPathologyInterpret-0a-Her2neu.md), [Observation/PatientKimMusterperson-MolecularPathologyObs-FISH-0a-Her2neu-](Observation-PatientKimMusterperson-MolecularPathologyObs-FISH-0a-Her2neu-.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-0a-Her2neu](Observation-PatientKimMusterperson-MolecularPathologyObservation-0a-Her2neu.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-0b-Folat-Ra](Observation-PatientKimMusterperson-MolecularPathologyObservation-0b-Folat-Ra.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-0c-Trop2](Observation-PatientKimMusterperson-MolecularPathologyObservation-0c-Trop2.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-1-CA125](Observation-PatientKimMusterperson-MolecularPathologyObservation-1-CA125.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-2-Pax8](Observation-PatientKimMusterperson-MolecularPathologyObservation-2-Pax8.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-3-WT1](Observation-PatientKimMusterperson-MolecularPathologyObservation-3-WT1.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-4-ER](Observation-PatientKimMusterperson-MolecularPathologyObservation-4-ER.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-5-PR](Observation-PatientKimMusterperson-MolecularPathologyObservation-5-PR.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-6-p53](Observation-PatientKimMusterperson-MolecularPathologyObservation-6-p53.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-7-p53](Observation-PatientKimMusterperson-MolecularPathologyObservation-7-p53.md), [Observation/mii-exa-mtb-kim-musterperson-CNVariante-CCNE1](Observation-mii-exa-mtb-kim-musterperson-CNVariante-CCNE1.md), [Observation/mii-exa-mtb-kim-musterperson-DiagnostischeImplikation-TP53](Observation-mii-exa-mtb-kim-musterperson-DiagnostischeImplikation-TP53.md), [Observation/mii-exa-mtb-kim-musterperson-EinfacheVariante-PIK3R1](Observation-mii-exa-mtb-kim-musterperson-EinfacheVariante-PIK3R1.md), [Observation/mii-exa-mtb-kim-musterperson-EinfacheVariante-TP53](Observation-mii-exa-mtb-kim-musterperson-EinfacheVariante-TP53.md), [Observation/mii-exa-mtb-kim-musterperson-TherapeutischeImplikation-PIK3R1](Observation-mii-exa-mtb-kim-musterperson-TherapeutischeImplikation-PIK3R1.md), [Procedure/MII-EXA-MTB-GenomicStudy-1](Procedure-MII-EXA-MTB-GenomicStudy-1.md), [Procedure/MII-EXA-MTB-GenomicStudyAnalysis-1](Procedure-MII-EXA-MTB-GenomicStudyAnalysis-1.md), [Procedure/mii-exa-mtb-kim-musterperson-genomic-study](Procedure-mii-exa-mtb-kim-musterperson-genomic-study.md), [Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-1](Procedure-mii-exa-mtb-kim-musterperson-genomic-study-analysis-1.md), [Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-2](Procedure-mii-exa-mtb-kim-musterperson-genomic-study-analysis-2.md) and [Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-3](Procedure-mii-exa-mtb-kim-musterperson-genomic-study-analysis-3.md)
-* [Organization type](http://terminology.hl7.org/7.3.0/CodeSystem-organization-type.html): [BioNTech Cell & Gene Therapies GmbH](Organization-mii-exa-mtb-study-sponsor-biontech.md), [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md), [Example General Hospital](Organization-MyHospital.md) and [Example Health Insurance Co.](Organization-MyInsurer.md)
-* [Process Priority Codes](http://terminology.hl7.org/7.3.0/CodeSystem-processpriority.html): [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md), [Claim/MII-EXA-MTB-Antrag-Kostenuebernahme-1](Claim-MII-EXA-MTB-Antrag-Kostenuebernahme-1.md), [Claim/MII-EXA-MTB-Antrag-Kostenuebernahme-Beispiel-1](Claim-MII-EXA-MTB-Antrag-Kostenuebernahme-Beispiel-1.md) and [MII_PR_MTB_Antrag_Kostenuebernahme](StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.md)
-* [diagnosticServiceSectionId](http://terminology.hl7.org/7.3.0/CodeSystem-v2-0074.html): [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md), [DiagnosticReport/mii-exa-mtb-kim-musterperson-ngs-bericht](DiagnosticReport-mii-exa-mtb-kim-musterperson-ngs-bericht.md)... Show 36 more, [MII_PR_MTB_BIOMARKER_HER2_STATUS](StructureDefinition-mii-pr-mtb-biomarker-her2-status.md), [MII_PR_MTB_BRCAness](StructureDefinition-mii-pr-mtb-brcaness.md), [MII_PR_MTB_Biomarker_InSituHybridization](StructureDefinition-mii-pr-mtb-insituhybridization.md), [MII_PR_MTB_Copy_Number_Variant](StructureDefinition-mii-pr-mtb-copy-number-variant.md), [MII_PR_MTB_DNA_Fusion](StructureDefinition-mii-pr-mtb-dna-fusion.md), [MII_PR_MTB_Diagnostische_Implikation](StructureDefinition-mii-pr-mtb-diagnostische-implikation.md), [MII_PR_MTB_Einfache_Variante](StructureDefinition-mii-pr-mtb-einfache-variante.md), [MII_PR_MTB_HRD_Score](StructureDefinition-mii-pr-mtb-hrd-score.md), [MII_PR_MTB_IMMUNOHISTOCHEMISTRY_HER2](StructureDefinition-mii-pr-mtb-immunohistochemistry-her2.md), [MII_PR_MTB_INSITUHYBRIDIZATION_HER2](StructureDefinition-mii-pr-mtb-insituhybridization-her2.md), [MII_PR_MTB_Immunohistochemistry](StructureDefinition-mii-pr-mtb-immunohistochemistry.md), [MII_PR_MTB_Immunohistochemistry_MMR](StructureDefinition-mii-pr-mtb-immunohistochemistry-mmr.md), [MII_PR_MTB_Immunohistochemistry_MSI](StructureDefinition-mii-pr-mtb-msi.md), [MII_PR_MTB_Immunohistochemistry_PDL1](StructureDefinition-mii-pr-mtb-immunohistochemistry-pdl1.md), [MII_PR_MTB_Immunohistochemistry_Phosphorylation](StructureDefinition-mii-pr-mtb-immunohistochemistry-phosphorylation.md), [MII_PR_MTB_Mikrosatelliteninstabilitaet](StructureDefinition-mii-pr-mtb-mikrosatelliteninstabilitaet.md), [MII_PR_MTB_Molekularer_Biomarker](StructureDefinition-mii-pr-mtb-molekularer-biomarker.md), [MII_PR_MTB_Mutationslast](StructureDefinition-mii-pr-mtb-mutationslast.md), [MII_PR_MTB_Ploidie](StructureDefinition-mii-pr-mtb-ploidie.md), [MII_PR_MTB_RNA_Fusion](StructureDefinition-mii-pr-mtb-rna-fusion.md), [MII_PR_MTB_RNA_Seq](StructureDefinition-mii-pr-mtb-rna-seq.md), [MII_PR_MTB_Therapeutische_Implikation](StructureDefinition-mii-pr-mtb-therapeutische-implikation.md), [Observation/MII-EXA-MTB-BRCAness-1](Observation-MII-EXA-MTB-BRCAness-1.md), [Observation/MII-EXA-MTB-Copy-Number-Variant-1](Observation-MII-EXA-MTB-Copy-Number-Variant-1.md), [Observation/MII-EXA-MTB-DNA-Fusion-1](Observation-MII-EXA-MTB-DNA-Fusion-1.md), [Observation/MII-EXA-MTB-Diagnostische-Implikation-1](Observation-MII-EXA-MTB-Diagnostische-Implikation-1.md), [Observation/MII-EXA-MTB-Einfache-Variante](Observation-MII-EXA-MTB-Einfache-Variante.md), [Observation/MII-EXA-MTB-HRD-Score-1](Observation-MII-EXA-MTB-HRD-Score-1.md), [Observation/MII-EXA-MTB-HRD-Score-2](Observation-MII-EXA-MTB-HRD-Score-2.md), [Observation/MII-EXA-MTB-RNA-Fusion-1](Observation-MII-EXA-MTB-RNA-Fusion-1.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-0a-Her2neu](Observation-PatientKimMusterperson-MolecularPathologyObservation-0a-Her2neu.md), [Observation/mii-exa-mtb-kim-musterperson-CNVariante-CCNE1](Observation-mii-exa-mtb-kim-musterperson-CNVariante-CCNE1.md), [Observation/mii-exa-mtb-kim-musterperson-DiagnostischeImplikation-TP53](Observation-mii-exa-mtb-kim-musterperson-DiagnostischeImplikation-TP53.md), [Observation/mii-exa-mtb-kim-musterperson-EinfacheVariante-PIK3R1](Observation-mii-exa-mtb-kim-musterperson-EinfacheVariante-PIK3R1.md), [Observation/mii-exa-mtb-kim-musterperson-EinfacheVariante-TP53](Observation-mii-exa-mtb-kim-musterperson-EinfacheVariante-TP53.md) and [Observation/mii-exa-mtb-kim-musterperson-TherapeutischeImplikation-PIK3R1](Observation-mii-exa-mtb-kim-musterperson-TherapeutischeImplikation-PIK3R1.md)
-* [ActCode](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActCode.html): [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md) and [Coverage/MyCoverage](Coverage-MyCoverage.md)
-* [ObservationInterpretation](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ObservationInterpretation.html): [MII_PR_MTB_BRCAness](StructureDefinition-mii-pr-mtb-brcaness.md), [MII_PR_MTB_HRD_Score](StructureDefinition-mii-pr-mtb-hrd-score.md)... Show 9 more, [MII_PR_MTB_Mutationslast](StructureDefinition-mii-pr-mtb-mutationslast.md), [MII_PR_MTB_Ploidie](StructureDefinition-mii-pr-mtb-ploidie.md), [MII_VS_MTB_HRD_Interpretation](ValueSet-mii-vs-mtb-hrd-interpretation.md), [MII_VS_MTB_Interpretation_High_Low](ValueSet-mii-vs-mtb-interpretation-high-low.md), [Observation/MII-EXA-MTB-BRCAness-1](Observation-MII-EXA-MTB-BRCAness-1.md), [Observation/MII-EXA-MTB-HRD-Score-1](Observation-MII-EXA-MTB-HRD-Score-1.md), [Observation/MII-EXA-MTB-HRD-Score-2](Observation-MII-EXA-MTB-HRD-Score-2.md), [Observation/MII-EXA-MTB-Mutationslast-1](Observation-MII-EXA-MTB-Mutationslast-1.md) and [Observation/MII-EXA-MTB-Ploidie-1](Observation-MII-EXA-MTB-Ploidie-1.md)
+* [Claim Type Codes](http://terminology.hl7.org/7.5.0/CodeSystem-claim-type.html): [MII_PR_MTB_Antrag_Kostenuebernahme](StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.md), [MII_PR_MTB_Antwort_Kostenuebernahme](StructureDefinition-mii-pr-mtb-antwort-kostenuebernahme.md) and [MII_VS_MTB_Antrag_Kostenuebernahme_Type](ValueSet-mii-vs-mtb-antrag-kostenuebernahme.md)
+* [Condition Clinical Status Codes](http://terminology.hl7.org/7.5.0/CodeSystem-condition-clinical.html): [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md), [Condition/PatientKimMusterperson-PrimaryDiagnosis-2](Condition-PatientKimMusterperson-PrimaryDiagnosis-2.md) and [Condition/mii-exa-mtb-kim-diagnose](Condition-mii-exa-mtb-kim-diagnose.md)
+* [ConditionVerificationStatus](http://terminology.hl7.org/7.5.0/CodeSystem-condition-ver-status.html): [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md), [Condition/PatientKimMusterperson-PrimaryDiagnosis-2](Condition-PatientKimMusterperson-PrimaryDiagnosis-2.md), [Condition/mii-exa-mtb-kim-diagnose](Condition-mii-exa-mtb-kim-diagnose.md) and [MII_PR_MTB_Diagnose_Primaertumor](StructureDefinition-mii-pr-mtb-diagnose-primaertumor.md)
+* [Observation Category Codes](http://terminology.hl7.org/7.5.0/CodeSystem-observation-category.html): [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md), [MII_PR_MTB_BIOMARKER_HER2_STATUS](StructureDefinition-mii-pr-mtb-biomarker-her2-status.md)... Show 64 more, [MII_PR_MTB_BRCAness](StructureDefinition-mii-pr-mtb-brcaness.md), [MII_PR_MTB_Biomarker_InSituHybridization](StructureDefinition-mii-pr-mtb-insituhybridization.md), [MII_PR_MTB_Copy_Number_Variant](StructureDefinition-mii-pr-mtb-copy-number-variant.md), [MII_PR_MTB_DNA_Fusion](StructureDefinition-mii-pr-mtb-dna-fusion.md), [MII_PR_MTB_Diagnostische_Implikation](StructureDefinition-mii-pr-mtb-diagnostische-implikation.md), [MII_PR_MTB_Einfache_Variante](StructureDefinition-mii-pr-mtb-einfache-variante.md), [MII_PR_MTB_Genomic_Study](StructureDefinition-mii-pr-mtb-genomic-study.md), [MII_PR_MTB_Genomic_Study_Analysis](StructureDefinition-mii-pr-mtb-genomic-study-analysis.md), [MII_PR_MTB_HRD_Score](StructureDefinition-mii-pr-mtb-hrd-score.md), [MII_PR_MTB_IMMUNOHISTOCHEMISTRY_HER2](StructureDefinition-mii-pr-mtb-immunohistochemistry-her2.md), [MII_PR_MTB_INSITUHYBRIDIZATION_HER2](StructureDefinition-mii-pr-mtb-insituhybridization-her2.md), [MII_PR_MTB_Immunohistochemistry](StructureDefinition-mii-pr-mtb-immunohistochemistry.md), [MII_PR_MTB_Immunohistochemistry_MMR](StructureDefinition-mii-pr-mtb-immunohistochemistry-mmr.md), [MII_PR_MTB_Immunohistochemistry_MSI](StructureDefinition-mii-pr-mtb-msi.md), [MII_PR_MTB_Immunohistochemistry_PDL1](StructureDefinition-mii-pr-mtb-immunohistochemistry-pdl1.md), [MII_PR_MTB_Immunohistochemistry_Phosphorylation](StructureDefinition-mii-pr-mtb-immunohistochemistry-phosphorylation.md), [MII_PR_MTB_Mikrosatelliteninstabilitaet](StructureDefinition-mii-pr-mtb-mikrosatelliteninstabilitaet.md), [MII_PR_MTB_Molekularer_Biomarker](StructureDefinition-mii-pr-mtb-molekularer-biomarker.md), [MII_PR_MTB_Mutationslast](StructureDefinition-mii-pr-mtb-mutationslast.md), [MII_PR_MTB_Ploidie](StructureDefinition-mii-pr-mtb-ploidie.md), [MII_PR_MTB_RNA_Fusion](StructureDefinition-mii-pr-mtb-rna-fusion.md), [MII_PR_MTB_RNA_Seq](StructureDefinition-mii-pr-mtb-rna-seq.md), [MII_PR_MTB_Therapeutische_Implikation](StructureDefinition-mii-pr-mtb-therapeutische-implikation.md), [MII_PR_MTB_Tumorzellgehalt](StructureDefinition-mii-pr-mtb-tumorzellgehalt.md), [Observation/MII-EXA-MTB-BRCAness-1](Observation-MII-EXA-MTB-BRCAness-1.md), [Observation/MII-EXA-MTB-Copy-Number-Variant-1](Observation-MII-EXA-MTB-Copy-Number-Variant-1.md), [Observation/MII-EXA-MTB-DNA-Fusion-1](Observation-MII-EXA-MTB-DNA-Fusion-1.md), [Observation/MII-EXA-MTB-Diagnostische-Implikation-1](Observation-MII-EXA-MTB-Diagnostische-Implikation-1.md), [Observation/MII-EXA-MTB-Einfache-Variante](Observation-MII-EXA-MTB-Einfache-Variante.md), [Observation/MII-EXA-MTB-HRD-Score-1](Observation-MII-EXA-MTB-HRD-Score-1.md), [Observation/MII-EXA-MTB-HRD-Score-2](Observation-MII-EXA-MTB-HRD-Score-2.md), [Observation/MII-EXA-MTB-Mikrosatelliteninstabilitaet-1](Observation-MII-EXA-MTB-Mikrosatelliteninstabilitaet-1.md), [Observation/MII-EXA-MTB-Mutationslast-1](Observation-MII-EXA-MTB-Mutationslast-1.md), [Observation/MII-EXA-MTB-Ploidie-1](Observation-MII-EXA-MTB-Ploidie-1.md), [Observation/MII-EXA-MTB-RNA-Fusion-1](Observation-MII-EXA-MTB-RNA-Fusion-1.md), [Observation/MTBObservationCA125-1](Observation-MTBObservationCA125-1.md), [Observation/MTBObservationCA125-2](Observation-MTBObservationCA125-2.md), [Observation/MTBObservationCA125-3](Observation-MTBObservationCA125-3.md), [Observation/MTBObservationCA125-4](Observation-MTBObservationCA125-4.md), [Observation/MTBObservationCA125-5](Observation-MTBObservationCA125-5.md), [Observation/MTBObservationCA125-6](Observation-MTBObservationCA125-6.md), [Observation/PatientKimMusterperson-MolecularPathologyInterpret-0a-Her2neu](Observation-PatientKimMusterperson-MolecularPathologyInterpret-0a-Her2neu.md), [Observation/PatientKimMusterperson-MolecularPathologyObs-FISH-0a-Her2neu-](Observation-PatientKimMusterperson-MolecularPathologyObs-FISH-0a-Her2neu-.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-0a-Her2neu](Observation-PatientKimMusterperson-MolecularPathologyObservation-0a-Her2neu.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-0b-Folat-Ra](Observation-PatientKimMusterperson-MolecularPathologyObservation-0b-Folat-Ra.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-0c-Trop2](Observation-PatientKimMusterperson-MolecularPathologyObservation-0c-Trop2.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-1-CA125](Observation-PatientKimMusterperson-MolecularPathologyObservation-1-CA125.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-2-Pax8](Observation-PatientKimMusterperson-MolecularPathologyObservation-2-Pax8.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-3-WT1](Observation-PatientKimMusterperson-MolecularPathologyObservation-3-WT1.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-4-ER](Observation-PatientKimMusterperson-MolecularPathologyObservation-4-ER.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-5-PR](Observation-PatientKimMusterperson-MolecularPathologyObservation-5-PR.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-6-p53](Observation-PatientKimMusterperson-MolecularPathologyObservation-6-p53.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-7-p53](Observation-PatientKimMusterperson-MolecularPathologyObservation-7-p53.md), [Observation/mii-exa-mtb-kim-musterperson-CNVariante-CCNE1](Observation-mii-exa-mtb-kim-musterperson-CNVariante-CCNE1.md), [Observation/mii-exa-mtb-kim-musterperson-DiagnostischeImplikation-TP53](Observation-mii-exa-mtb-kim-musterperson-DiagnostischeImplikation-TP53.md), [Observation/mii-exa-mtb-kim-musterperson-EinfacheVariante-PIK3R1](Observation-mii-exa-mtb-kim-musterperson-EinfacheVariante-PIK3R1.md), [Observation/mii-exa-mtb-kim-musterperson-EinfacheVariante-TP53](Observation-mii-exa-mtb-kim-musterperson-EinfacheVariante-TP53.md), [Observation/mii-exa-mtb-kim-musterperson-TherapeutischeImplikation-PIK3R1](Observation-mii-exa-mtb-kim-musterperson-TherapeutischeImplikation-PIK3R1.md), [Procedure/MII-EXA-MTB-GenomicStudy-1](Procedure-MII-EXA-MTB-GenomicStudy-1.md), [Procedure/MII-EXA-MTB-GenomicStudyAnalysis-1](Procedure-MII-EXA-MTB-GenomicStudyAnalysis-1.md), [Procedure/mii-exa-mtb-kim-musterperson-genomic-study](Procedure-mii-exa-mtb-kim-musterperson-genomic-study.md), [Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-1](Procedure-mii-exa-mtb-kim-musterperson-genomic-study-analysis-1.md), [Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-2](Procedure-mii-exa-mtb-kim-musterperson-genomic-study-analysis-2.md) and [Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-3](Procedure-mii-exa-mtb-kim-musterperson-genomic-study-analysis-3.md)
+* [Organization type](http://terminology.hl7.org/7.5.0/CodeSystem-organization-type.html): [BioNTech Cell & Gene Therapies GmbH](Organization-mii-exa-mtb-study-sponsor-biontech.md), [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md), [Example General Hospital](Organization-MyHospital.md) and [Example Health Insurance Co.](Organization-MyInsurer.md)
+* [Process Priority Codes](http://terminology.hl7.org/7.5.0/CodeSystem-processpriority.html): [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md), [Claim/MII-EXA-MTB-Antrag-Kostenuebernahme-1](Claim-MII-EXA-MTB-Antrag-Kostenuebernahme-1.md), [Claim/MII-EXA-MTB-Antrag-Kostenuebernahme-Beispiel-1](Claim-MII-EXA-MTB-Antrag-Kostenuebernahme-Beispiel-1.md) and [MII_PR_MTB_Antrag_Kostenuebernahme](StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.md)
+* [diagnosticServiceSectionId](http://terminology.hl7.org/7.5.0/CodeSystem-v2-0074.html): [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md), [DiagnosticReport/mii-exa-mtb-kim-musterperson-ngs-bericht](DiagnosticReport-mii-exa-mtb-kim-musterperson-ngs-bericht.md)... Show 36 more, [MII_PR_MTB_BIOMARKER_HER2_STATUS](StructureDefinition-mii-pr-mtb-biomarker-her2-status.md), [MII_PR_MTB_BRCAness](StructureDefinition-mii-pr-mtb-brcaness.md), [MII_PR_MTB_Biomarker_InSituHybridization](StructureDefinition-mii-pr-mtb-insituhybridization.md), [MII_PR_MTB_Copy_Number_Variant](StructureDefinition-mii-pr-mtb-copy-number-variant.md), [MII_PR_MTB_DNA_Fusion](StructureDefinition-mii-pr-mtb-dna-fusion.md), [MII_PR_MTB_Diagnostische_Implikation](StructureDefinition-mii-pr-mtb-diagnostische-implikation.md), [MII_PR_MTB_Einfache_Variante](StructureDefinition-mii-pr-mtb-einfache-variante.md), [MII_PR_MTB_HRD_Score](StructureDefinition-mii-pr-mtb-hrd-score.md), [MII_PR_MTB_IMMUNOHISTOCHEMISTRY_HER2](StructureDefinition-mii-pr-mtb-immunohistochemistry-her2.md), [MII_PR_MTB_INSITUHYBRIDIZATION_HER2](StructureDefinition-mii-pr-mtb-insituhybridization-her2.md), [MII_PR_MTB_Immunohistochemistry](StructureDefinition-mii-pr-mtb-immunohistochemistry.md), [MII_PR_MTB_Immunohistochemistry_MMR](StructureDefinition-mii-pr-mtb-immunohistochemistry-mmr.md), [MII_PR_MTB_Immunohistochemistry_MSI](StructureDefinition-mii-pr-mtb-msi.md), [MII_PR_MTB_Immunohistochemistry_PDL1](StructureDefinition-mii-pr-mtb-immunohistochemistry-pdl1.md), [MII_PR_MTB_Immunohistochemistry_Phosphorylation](StructureDefinition-mii-pr-mtb-immunohistochemistry-phosphorylation.md), [MII_PR_MTB_Mikrosatelliteninstabilitaet](StructureDefinition-mii-pr-mtb-mikrosatelliteninstabilitaet.md), [MII_PR_MTB_Molekularer_Biomarker](StructureDefinition-mii-pr-mtb-molekularer-biomarker.md), [MII_PR_MTB_Mutationslast](StructureDefinition-mii-pr-mtb-mutationslast.md), [MII_PR_MTB_Ploidie](StructureDefinition-mii-pr-mtb-ploidie.md), [MII_PR_MTB_RNA_Fusion](StructureDefinition-mii-pr-mtb-rna-fusion.md), [MII_PR_MTB_RNA_Seq](StructureDefinition-mii-pr-mtb-rna-seq.md), [MII_PR_MTB_Therapeutische_Implikation](StructureDefinition-mii-pr-mtb-therapeutische-implikation.md), [Observation/MII-EXA-MTB-BRCAness-1](Observation-MII-EXA-MTB-BRCAness-1.md), [Observation/MII-EXA-MTB-Copy-Number-Variant-1](Observation-MII-EXA-MTB-Copy-Number-Variant-1.md), [Observation/MII-EXA-MTB-DNA-Fusion-1](Observation-MII-EXA-MTB-DNA-Fusion-1.md), [Observation/MII-EXA-MTB-Diagnostische-Implikation-1](Observation-MII-EXA-MTB-Diagnostische-Implikation-1.md), [Observation/MII-EXA-MTB-Einfache-Variante](Observation-MII-EXA-MTB-Einfache-Variante.md), [Observation/MII-EXA-MTB-HRD-Score-1](Observation-MII-EXA-MTB-HRD-Score-1.md), [Observation/MII-EXA-MTB-HRD-Score-2](Observation-MII-EXA-MTB-HRD-Score-2.md), [Observation/MII-EXA-MTB-RNA-Fusion-1](Observation-MII-EXA-MTB-RNA-Fusion-1.md), [Observation/PatientKimMusterperson-MolecularPathologyObservation-0a-Her2neu](Observation-PatientKimMusterperson-MolecularPathologyObservation-0a-Her2neu.md), [Observation/mii-exa-mtb-kim-musterperson-CNVariante-CCNE1](Observation-mii-exa-mtb-kim-musterperson-CNVariante-CCNE1.md), [Observation/mii-exa-mtb-kim-musterperson-DiagnostischeImplikation-TP53](Observation-mii-exa-mtb-kim-musterperson-DiagnostischeImplikation-TP53.md), [Observation/mii-exa-mtb-kim-musterperson-EinfacheVariante-PIK3R1](Observation-mii-exa-mtb-kim-musterperson-EinfacheVariante-PIK3R1.md), [Observation/mii-exa-mtb-kim-musterperson-EinfacheVariante-TP53](Observation-mii-exa-mtb-kim-musterperson-EinfacheVariante-TP53.md) and [Observation/mii-exa-mtb-kim-musterperson-TherapeutischeImplikation-PIK3R1](Observation-mii-exa-mtb-kim-musterperson-TherapeutischeImplikation-PIK3R1.md)
+* [ActCode](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html): [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md) and [Coverage/MyCoverage](Coverage-MyCoverage.md)
+* [ObservationInterpretation](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ObservationInterpretation.html): [MII_PR_MTB_BRCAness](StructureDefinition-mii-pr-mtb-brcaness.md), [MII_PR_MTB_HRD_Score](StructureDefinition-mii-pr-mtb-hrd-score.md)... Show 9 more, [MII_PR_MTB_Mutationslast](StructureDefinition-mii-pr-mtb-mutationslast.md), [MII_PR_MTB_Ploidie](StructureDefinition-mii-pr-mtb-ploidie.md), [MII_VS_MTB_HRD_Interpretation](ValueSet-mii-vs-mtb-hrd-interpretation.md), [MII_VS_MTB_Interpretation_High_Low](ValueSet-mii-vs-mtb-interpretation-high-low.md), [Observation/MII-EXA-MTB-BRCAness-1](Observation-MII-EXA-MTB-BRCAness-1.md), [Observation/MII-EXA-MTB-HRD-Score-1](Observation-MII-EXA-MTB-HRD-Score-1.md), [Observation/MII-EXA-MTB-HRD-Score-2](Observation-MII-EXA-MTB-HRD-Score-2.md), [Observation/MII-EXA-MTB-Mutationslast-1](Observation-MII-EXA-MTB-Mutationslast-1.md) and [Observation/MII-EXA-MTB-Ploidie-1](Observation-MII-EXA-MTB-Ploidie-1.md)
 
 
 * Unless otherwise noted, the contents of the FDA website (www.fda.gov) — both text and graphics — are not copyrighted. They are in the public domain and may be republished, reprinted and otherwise used freely by anyone without the need to obtain permission from FDA. Credit to the U.S. Food and Drug Administration as the source is appreciated but not required.
@@ -130,7 +146,7 @@ This publication includes IP covered under the following statements.
 
 * WHO, BfArM 1994 - 2024 - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM)
 
-* [ICD-10-GM](https://simplifier.net/resolve?scope=de.gematik.isik@5.1.2&canonical=http://fhir.de/CodeSystem/bfarm/icd-10-gm): [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md), [Condition/PatientKimMusterperson-PrimaryDiagnosis-2](Condition-PatientKimMusterperson-PrimaryDiagnosis-2.md), [Condition/mii-exa-mtb-kim-diagnose](Condition-mii-exa-mtb-kim-diagnose.md) and [MII_PR_MTB_Diagnose_Primaertumor](StructureDefinition-mii-pr-mtb-diagnose-primaertumor.md)
+* [ICD-10-GM](https://simplifier.net/resolve?scope=de.gematik.ti@1.3.1&canonical=http://fhir.de/CodeSystem/bfarm/icd-10-gm): [Bundle/mii-exa-mtb-kim-musterperson-bundle](Bundle-mii-exa-mtb-kim-musterperson-bundle.md), [Condition/PatientKimMusterperson-PrimaryDiagnosis-2](Condition-PatientKimMusterperson-PrimaryDiagnosis-2.md), [Condition/mii-exa-mtb-kim-diagnose](Condition-mii-exa-mtb-kim-diagnose.md) and [MII_PR_MTB_Diagnose_Primaertumor](StructureDefinition-mii-pr-mtb-diagnose-primaertumor.md)
 
 
 ### IG-Parametereinstellungen und Expansionsparameter
@@ -326,49 +342,43 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     "id" : "de_medizininformatikinitiative_kerndatensatz_base",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/modul-base/ImplementationGuide/mii-ig-base",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.base",
-    "version" : "2027.0.0-ballot"
-  },
-  {
-    "id" : "de_medizininformatikinitiative_kerndatensatz_biobank",
-    "uri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ImplementationGuide/mii-ig-biobank",
-    "packageId" : "de.medizininformatikinitiative.kerndatensatz.biobank",
-    "version" : "2027.0.0-ballot"
+    "version" : "2027.0.0"
   },
   {
     "id" : "de_medizininformatikinitiative_kerndatensatz_medikation",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ImplementationGuide/mii-ig-medikation",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.medikation",
-    "version" : "2027.0.0-ballot"
+    "version" : "2027.0.0"
   },
   {
     "id" : "de_medizininformatikinitiative_kerndatensatz_meta",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.meta",
-    "version" : "2027.0.0-ballot"
+    "version" : "2027.0.0"
   },
   {
     "id" : "de_medizininformatikinitiative_kerndatensatz_molgen",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ImplementationGuide/mii-ig-molgen",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.molgen",
-    "version" : "2027.0.0-ballot.1"
+    "version" : "2027.0.2"
   },
   {
     "id" : "de_medizininformatikinitiative_kerndatensatz_onkologie",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ImplementationGuide/mii-ig-onko-de",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.onkologie",
-    "version" : "2027.0.0-ballot.1"
+    "version" : "2027.0.0"
   },
   {
     "id" : "de_medizininformatikinitiative_kerndatensatz_patho",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ImplementationGuide/mii-ig-modul-patho",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.patho",
-    "version" : "2027.0.0-ballot"
+    "version" : "2027.0.0"
   },
   {
     "id" : "de_medizininformatikinitiative_kerndatensatz_studie",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/ImplementationGuide/mii-ig-studie",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.studie",
-    "version" : "2027.0.0-ballot"
+    "version" : "2027.0.0"
   },
   {
     "id" : "hl7_fhir_uv_genomics_reporting",
@@ -380,7 +390,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     "id" : "hl7_fhir_uv_crmi",
     "uri" : "http://hl7.org/fhir/uv/crmi/ImplementationGuide/hl7.fhir.uv.crmi",
     "packageId" : "hl7.fhir.uv.crmi",
-    "version" : "2.0.0"
+    "version" : "3.0.0-ballot"
   },
   {
     "id" : "hl7_fhir_uv_xver_r5_r4",
@@ -392,643 +402,16 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     "id" : "hl7_terminology_r4",
     "uri" : "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
     "packageId" : "hl7.terminology.r4",
-    "version" : "7.3.0"
+    "version" : "7.5.0"
   },
   {
     "id" : "hl7_fhir_uv_extensions_r4",
     "uri" : "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
     "packageId" : "hl7.fhir.uv.extensions.r4",
-    "version" : "5.3.0"
+    "version" : "5.4.1"
   }],
   "definition" : {
     "extension" : [{
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "copyrightyear"
-      },
-      {
-        "url" : "value",
-        "valueString" : "2024+"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "releaselabel"
-      },
-      {
-        "url" : "value",
-        "valueString" : "ballot"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "i18n-default-lang"
-      },
-      {
-        "url" : "value",
-        "valueString" : "en"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "i18n-lang"
-      },
-      {
-        "url" : "value",
-        "valueString" : "de"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "translation-sources"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/translations/de"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludexml"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludejson"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludettl"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludemap"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "init"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "progress"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "context"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "tx"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "pin-canonicals"
-      },
-      {
-        "url" : "value",
-        "valueString" : "pin-all"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-expansion-params"
-      },
-      {
-        "url" : "value",
-        "valueString" : "../../input/resources/Parameters-expansion-manifest.json"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "pin-manifest"
-      },
-      {
-        "url" : "value",
-        "valueString" : "mii-param-mtb-manifest"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "no-validate"
-      },
-      {
-        "url" : "value",
-        "valueString" : "ValueSet/mii-vs-mtb-panel-ofa"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "no-validate"
-      },
-      {
-        "url" : "value",
-        "valueString" : "ValueSet/mii-vs-mtb-panel-ofa-plus"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "no-validate"
-      },
-      {
-        "url" : "value",
-        "valueString" : "ValueSet/mii-vs-mtb-panel-dhs-3501z"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "no-validate"
-      },
-      {
-        "url" : "value",
-        "valueString" : "ValueSet/mii-vs-mtb-panel-cgp"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "no-validate"
-      },
-      {
-        "url" : "value",
-        "valueString" : "ValueSet/mii-vs-mtb-panel-archer-lung-v2"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "no-validate"
-      },
-      {
-        "url" : "value",
-        "valueString" : "ValueSet/mii-vs-mtb-panel-tcm-ngs"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "no-validate"
-      },
-      {
-        "url" : "value",
-        "valueString" : "ValueSet/mii-vs-mtb-panel-basic-ngs"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "no-validate"
-      },
-      {
-        "url" : "value",
-        "valueString" : "ValueSet/mii-vs-mtb-panel-tso-500-snv"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "no-validate"
-      },
-      {
-        "url" : "value",
-        "valueString" : "ValueSet/mii-vs-mtb-panel-tso-500-fusion"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "suppress-mappings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/v3"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "suppress-mappings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/v3/cda"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "special-url"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://dnpm-dip.net/fhir/StructureDefinition/dnpm-lm-care-plan"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "special-url"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://dnpm-dip.net/fhir/StructureDefinition/dnpm-lm-ngs-report"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "special-url"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://dnpm-dip.net/fhir/StructureDefinition/dnpm-lm-patient-record"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "special-url"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/modul-mtb/CapabilityStatement/metadata"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "autoload-resources"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-liquid"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template/liquid"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-liquid"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/liquid"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-qa"
-      },
-      {
-        "url" : "value",
-        "valueString" : "temp/qa"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-temp"
-      },
-      {
-        "url" : "value",
-        "valueString" : "temp/pages"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-output"
-      },
-      {
-        "url" : "value",
-        "valueString" : "output"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-suppressed-warnings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/ignoreWarnings.txt"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-history"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/history.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "template-html"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template-page.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "template-md"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template-page-md.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-contact"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-context"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-copyright"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-jurisdiction"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-license"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-publisher"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-version"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-wg"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "active-tables"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "fmm-definition"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/fhir/versions.html#maturity"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "propagate-status"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludelogbinaryformat"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "tabbed-snapshots"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "wantGen-ttl"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "wantGen-ttl-html"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters",
       "valueReference" : {
         "reference" : "Parameters/expansion-parameters"
@@ -1036,7 +419,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     },
     {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency",
-      "valueCode" : "hl7.fhir.uv.tools.r4#1.1.2"
+      "valueCode" : "hl7.fhir.uv.tools.r4#1.3.1"
     },
     {
       "extension" : [{
@@ -1404,7 +787,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     {
       "extension" : [{
         "url" : "code",
-        "valueCode" : "path-liquid"
+        "valueCode" : "path-liquid-template"
       },
       {
         "url" : "value",
@@ -1415,11 +798,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     {
       "extension" : [{
         "url" : "code",
-        "valueCode" : "path-liquid"
+        "valueCode" : "path-liquid-template"
       },
       {
         "url" : "value",
         "valueString" : "input/liquid"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "input/images-source"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "template/images-source"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -1901,6 +1306,10 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "DeviceDefinition-mii-dd-mtb-panel-basic-ngs.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-panel-devicedefinition"
       }],
       "reference" : {
         "reference" : "DeviceDefinition/mii-dd-mtb-panel-basic-ngs"
@@ -2483,6 +1892,10 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "DeviceDefinition-mii-dd-mtb-panel-master.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-panel-devicedefinition"
       }],
       "reference" : {
         "reference" : "DeviceDefinition/mii-dd-mtb-panel-master"
@@ -2642,6 +2055,10 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "DeviceDefinition-mii-dd-mtb-panel-archer-lung-v2.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-panel-devicedefinition"
       }],
       "reference" : {
         "reference" : "DeviceDefinition/mii-dd-mtb-panel-archer-lung-v2"
@@ -2738,6 +2155,10 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "DeviceDefinition-mii-dd-mtb-panel-mh600plus.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-panel-devicedefinition"
       }],
       "reference" : {
         "reference" : "DeviceDefinition/mii-dd-mtb-panel-mh600plus"
@@ -3320,54 +2741,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       "name" : "MII LM Molekulares Tumorboard",
       "description" : "MII Logical Model Modul Molekulares Tumorboard",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "NamingSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "NamingSystem-mii-ns-mtb-nct.html"
-      }],
-      "reference" : {
-        "reference" : "NamingSystem/mii-ns-mtb-nct"
-      },
-      "name" : "MII NS MTB NCT",
-      "description" : "NamingSystem für Identifikatoren des Nationalen Centrums für Tumorerkrankungen (NCT)",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "NamingSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "NamingSystem-mii-ns-studie-drks.html"
-      }],
-      "reference" : {
-        "reference" : "NamingSystem/mii-ns-studie-drks"
-      },
-      "name" : "MII NS Studie DRKS",
-      "description" : "NamingSystem für Identifikatoren des Deutschen Register Klinischer Studien (DRKS)",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "NamingSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "NamingSystem-mii-ns-studie-eudract.html"
-      }],
-      "reference" : {
-        "reference" : "NamingSystem/mii-ns-studie-eudract"
-      },
-      "name" : "MII NS Studie EudraCT",
-      "description" : "NamingSystem für Identifikatoren der European Union Drug Regulating Authorities Clinical Trials (EudraCT)",
       "exampleBoolean" : false
     },
     {
@@ -4488,6 +3861,38 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       "name" : "MII VS MTB Antrag Kostenuebernahme",
       "description" : "MII Logical Model Modul Molekulares Tumorboard",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-mii-vs-mtb-copy-number-variant-typ.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/mii-vs-mtb-copy-number-variant-typ"
+      },
+      "name" : "MII VS MTB Copy Number Variant Typ",
+      "description" : "DNA change types of a copy number variant (Sequence Ontology): copy number variation and its two directions.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-mii-vs-mtb-einfache-variante-typ.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/mii-vs-mtb-einfache-variante-typ"
+      },
+      "name" : "MII VS MTB Einfache Variante Typ",
+      "description" : "DNA change types of a simple variant (Sequence Ontology): single and multiple nucleotide variants and small insertions, deletions and duplications.",
       "exampleBoolean" : false
     },
     {
@@ -5828,6 +5233,10 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "DeviceDefinition-mii-dd-mtb-panel-ofa.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-panel-devicedefinition"
       }],
       "reference" : {
         "reference" : "DeviceDefinition/mii-dd-mtb-panel-ofa"
@@ -5844,6 +5253,10 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "DeviceDefinition-mii-dd-mtb-panel-ofa-plus.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-panel-devicedefinition"
       }],
       "reference" : {
         "reference" : "DeviceDefinition/mii-dd-mtb-panel-ofa-plus"
@@ -6851,6 +6264,10 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "DeviceDefinition-mii-dd-mtb-panel-dhs-3501z.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-panel-devicedefinition"
       }],
       "reference" : {
         "reference" : "DeviceDefinition/mii-dd-mtb-panel-dhs-3501z"
@@ -6867,6 +6284,10 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "DeviceDefinition-mii-dd-mtb-panel-cgp.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-panel-devicedefinition"
       }],
       "reference" : {
         "reference" : "DeviceDefinition/mii-dd-mtb-panel-cgp"
@@ -6883,6 +6304,10 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "DeviceDefinition-mii-dd-mtb-panel-tcm-ngs.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-panel-devicedefinition"
       }],
       "reference" : {
         "reference" : "DeviceDefinition/mii-dd-mtb-panel-tcm-ngs"
@@ -6979,6 +6404,10 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "DeviceDefinition-mii-dd-mtb-panel-tso-500.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-panel-devicedefinition"
       }],
       "reference" : {
         "reference" : "DeviceDefinition/mii-dd-mtb-panel-tso-500"
@@ -7011,6 +6440,10 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "DeviceDefinition-mii-dd-mtb-panel-wgs.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-panel-devicedefinition"
       }],
       "reference" : {
         "reference" : "DeviceDefinition/mii-dd-mtb-panel-wgs"
@@ -7020,10 +6453,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "exampleBoolean" : false
     }],
     "page" : {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-        "valueUrl" : "toc.html"
-      }],
       "nameUrl" : "toc.html",
       "title" : "Table of Contents",
       "_title" : {
@@ -7041,10 +6470,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       "generation" : "html",
       "page" : [{
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "index.html"
-        }],
         "nameUrl" : "index.html",
         "title" : "Home",
         "_title" : {
@@ -7063,10 +6488,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "guidance.html"
-        }],
         "nameUrl" : "guidance.html",
         "title" : "Guidance",
         "_title" : {
@@ -7084,10 +6505,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         },
         "generation" : "markdown",
         "page" : [{
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "researcher-guidance.html"
-          }],
           "nameUrl" : "researcher-guidance.html",
           "title" : "Guidance for Researchers",
           "_title" : {
@@ -7106,10 +6523,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "implementer-guidance.html"
-          }],
           "nameUrl" : "implementer-guidance.html",
           "title" : "Guidance for Implementers",
           "_title" : {
@@ -7128,10 +6541,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "uml-diagrams.html"
-          }],
           "nameUrl" : "uml-diagrams.html",
           "title" : "UML Diagrams",
           "_title" : {
@@ -7150,10 +6559,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "anwendungsszenarien.html"
-          }],
           "nameUrl" : "anwendungsszenarien.html",
           "title" : "Application Scenarios",
           "_title" : {
@@ -7172,10 +6577,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "dnpm-transformation.html"
-          }],
           "nameUrl" : "dnpm-transformation.html",
           "title" : "DNPM Transformation",
           "_title" : {
@@ -7194,10 +6595,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "panel-katalog.html"
-          }],
           "nameUrl" : "panel-katalog.html",
           "title" : "Panel Catalog",
           "_title" : {
@@ -7217,10 +6614,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         }]
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "security-and-privacy.html"
-        }],
         "nameUrl" : "security-and-privacy.html",
         "title" : "Security and Privacy",
         "_title" : {
@@ -7239,10 +6632,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "profiles.html"
-        }],
         "nameUrl" : "profiles.html",
         "title" : "Profiles",
         "_title" : {
@@ -7261,10 +6650,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "extensions.html"
-        }],
         "nameUrl" : "extensions.html",
         "title" : "Extensions",
         "_title" : {
@@ -7283,10 +6668,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "capability-statements.html"
-        }],
         "nameUrl" : "capability-statements.html",
         "title" : "Capability Statements",
         "_title" : {
@@ -7305,10 +6686,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "logical-models.html"
-        }],
         "nameUrl" : "logical-models.html",
         "title" : "Logical Models",
         "_title" : {
@@ -7327,10 +6704,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "value-sets.html"
-        }],
         "nameUrl" : "value-sets.html",
         "title" : "Value Sets",
         "_title" : {
@@ -7349,10 +6722,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "code-systems.html"
-        }],
         "nameUrl" : "code-systems.html",
         "title" : "Code Systems",
         "_title" : {
@@ -7371,10 +6740,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "examples.html"
-        }],
         "nameUrl" : "examples.html",
         "title" : "Examples",
         "_title" : {
@@ -7393,10 +6758,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "downloads.html"
-        }],
         "nameUrl" : "downloads.html",
         "title" : "Downloads",
         "_title" : {
@@ -7415,10 +6776,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "changes.html"
-        }],
         "nameUrl" : "changes.html",
         "title" : "Changelog",
         "_title" : {
@@ -7437,10 +6794,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "metadata.html"
-        }],
         "nameUrl" : "metadata.html",
         "title" : "Metadata Overview",
         "_title" : {
@@ -7459,10 +6812,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "version-history.html"
-        }],
         "nameUrl" : "version-history.html",
         "title" : "Versioning",
         "_title" : {
@@ -7481,10 +6830,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "ImplementationGuide-mii-ig-mtb.html"
-        }],
         "nameUrl" : "ImplementationGuide-mii-ig-mtb.html",
         "title" : "MII ImplementationGuide Resource",
         "_title" : {
@@ -7503,10 +6848,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "translationinfo.html"
-        }],
         "nameUrl" : "translationinfo.html",
         "title" : "Translation Information",
         "_title" : {
@@ -7579,7 +6920,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     },
     {
       "code" : "path-pages",
-      "value" : "template/config"
+      "value" : "input/assets"
     },
     {
       "code" : "path-pages",

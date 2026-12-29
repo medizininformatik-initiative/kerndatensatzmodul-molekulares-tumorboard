@@ -1,9 +1,5 @@
 # NCT04503278 L1 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **NCT04503278 L1**
-
 ## Beispiel Location: NCT04503278 L1
 
 -------
@@ -12,16 +8,14 @@
 
 -------
 
-**name**: Charité - Universitätsmedizin Berlin - Campus Benjamin Franklin
+Charité - Universitätsmedizin Berlin - Campus Benjamin Franklin
 
-**address**: Berlin 12200 Germany 
+-------
 
-### Positions
-
-| | | |
-| :--- | :--- | :--- |
-| - | **Longitude** | **Latitude** |
-| * | 13.41053 | 52.52437 |
+| | |
+| :--- | :--- |
+| Address: | Berlin 12200 Germany |
+| Position: | 52.52437, 13.41053 |
 
 
 

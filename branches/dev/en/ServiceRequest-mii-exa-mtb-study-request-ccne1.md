@@ -1,9 +1,5 @@
 # CCNE1 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **CCNE1**
-
 ## Example ServiceRequest: CCNE1
 
 -------
@@ -20,9 +16,9 @@ Profile: [MII PR MTB Studieneinschluss Anfrage](StructureDefinition-mii-pr-mtb-s
 
 **intent**: Proposal
 
-**category**: Clinical trial (procedure)
+**category**: Clinical trial
 
-**code**: Referral to clinical trial (procedure)
+**code**: Referral to clinical trial
 
 **subject**: [Kim Musterperson (no stated gender), DoB: 1956-03-14](Patient-PatientKimMusterperson.md)
 
@@ -49,14 +45,14 @@ Profile: [MII PR MTB Studieneinschluss Anfrage](StructureDefinition-mii-pr-mtb-s
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "110465008",
-      "display" : "Clinical trial (procedure)"
+      "display" : "Clinical trial"
     }]
   }],
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "702475000",
-      "display" : "Referral to clinical trial (procedure)"
+      "display" : "Referral to clinical trial"
     }]
   },
   "subject" : {

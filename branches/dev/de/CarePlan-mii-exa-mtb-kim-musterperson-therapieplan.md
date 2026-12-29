@@ -1,9 +1,5 @@
 # MTB-Beschluss Kim Musterperson - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MTB-Beschluss Kim Musterperson**
-
 ## Beispiel CarePlan: MTB-Beschluss Kim Musterperson
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md) version: 2027.0.0-ballot.1
 
 **status**: Active
 
@@ -26,15 +22,13 @@ Profile: [MII PR MTB Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.m
 
 **addresses**: [Condition Bösartige Neubildung: Peritoneum, nicht näher bezeichnet](Condition-PatientKimMusterperson-PrimaryDiagnosis-2.md)
 
-**supportingInfo**: [ClinicalImpression: status = completed; effective[x] = 2023-01-20 --> 2023-03-28](ClinicalImpression-mii-exa-mtb-kim-musterperson-behandlungsepisode.md)
-
 > **activity****outcomeReference**: [Procedure Chemotherapy](Procedure-MTBChemo2Procedure.md)**reference**: [MedicationRequest: extension = 1,m1A,http://doi.org#10.1200/JCO.2022.40.16_suppl.5512,http://www.ncbi.nlm.nih.gov/pubmed#38055253; status = completed; intent = proposal; medication[x] = MIRVETUXIMAB SORAVTANSINE; authoredOn = 2023-03-28](MedicationRequest-mii-exa-mtb-medication-request-mirvetuximab.md)
 
-> **activity****reference**: [ServiceRequest Referral to clinical trial (procedure)](ServiceRequest-mii-exa-mtb-study-request-cldn6.md)
+> **activity****reference**: [ServiceRequest Referral to clinical trial](ServiceRequest-mii-exa-mtb-study-request-cldn6.md)
 
-> **activity****reference**: [ServiceRequest Referral to clinical trial (procedure)](ServiceRequest-mii-exa-mtb-study-request-tedova.md)
+> **activity****reference**: [ServiceRequest Referral to clinical trial](ServiceRequest-mii-exa-mtb-study-request-tedova.md)
 
-> **activity****reference**: [ServiceRequest Referral to clinical trial (procedure)](ServiceRequest-mii-exa-mtb-study-request-ccne1.md)
+> **activity****reference**: [ServiceRequest Referral to clinical trial](ServiceRequest-mii-exa-mtb-study-request-ccne1.md)
 
 > **activity****reference**: [MedicationRequest: extension = 3,m1B,http://www.ncbi.nlm.nih.gov/pubmed#35665782,http://www.ncbi.nlm.nih.gov/pubmed#37870536,http://doi.org#10.1200/JCO.2023.41.17_suppl.LBA3000; status = draft; intent = proposal; medication[x] = Trastuzumab deruxtecan; authoredOn = 2023-03-28](MedicationRequest-mii-exa-mtb-medication-request-trastuzumab-deruxtecan.md)
 
@@ -75,9 +69,6 @@ Profile: [MII PR MTB Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.m
   "created" : "2023-03-28",
   "addresses" : [{
     "reference" : "Condition/PatientKimMusterperson-PrimaryDiagnosis-2"
-  }],
-  "supportingInfo" : [{
-    "reference" : "ClinicalImpression/mii-exa-mtb-kim-musterperson-behandlungsepisode"
   }],
   "activity" : [{
     "outcomeReference" : [{

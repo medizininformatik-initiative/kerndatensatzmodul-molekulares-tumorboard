@@ -1,39 +1,12 @@
 # MII PR MTB Molecular Pathology Report - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MTB Molecular Pathology Report**
-
 ## Resource Profile: MII PR MTB Molecular Pathology Report 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-molecular-pathology-report | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-12-08 | *Computable Name*:MII_PR_MTB_Molecular_Pathology_Report |
-
- 
-Molecular pathology report 
 
 -------
 
 ### Content
 
 This profile describes the molecular pathology report.
-
-### Content
-
-Mapping of the data set to FHIR
-
-**Search parameters**
-
-The following search parameters are relevant for the Oncology module, including in combination:
-
-1. The search parameter "_id" MUST be supported:Examples:`GET [base]/Observation?_id=12345`Usage notes: Further information on searching by "_id" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. The search parameter "_profile" MUST be supported:Examples:`GET [base]/DiagnosticReport?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-molecular-pathology-report`Usage notes: Further information on searching by "_profile" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. The search parameter "subject" MUST be supported:Examples:`GET [base]/DiagnosticReport?subject=Patient/example-mii-mtb-patient`Usage notes: Further information on searching by "subject" can be found in the [FHIR base specification - section "reference"](https://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "issued" MUST be supported:Examples:`GET [base]/DiagnosticReport?issued=2025-05-22`Usage notes: Further information on searching by "issued" can be found in the [FHIR base specification - section "date"](https://hl7.org/fhir/R4/search.html#date).
-
-**Examples**
 
 -------
 
@@ -46,7 +19,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -65,7 +38,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-molecu
   "name" : "MII_PR_MTB_Molecular_Pathology_Report",
   "title" : "MII PR MTB Molecular Pathology Report",
   "status" : "active",
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

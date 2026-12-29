@@ -1,28 +1,16 @@
 # MII PR MTB Behandlungsepisode - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MTB Behandlungsepisode**
-
 ## Resource Profile: MII PR MTB Behandlungsepisode 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-12-08 | *Computable Name*:MII_PR_MTB_Behandlungsepisode |
-
- 
-Aktueller Krankheitszustand und bisherige Behandlungsmaßnahmen 
 
 -------
 
 ### Content
 
-This profile describes the current Behandlungsepisode (treatment episode) including the current health status, prior therapies, molecular pathology report and NGS-Bericht (NGS report).
+This profile describes the current treatment episode including the current health status, prior therapies, molecular pathology report and NGS report.
 
 It serves as a bracket intended to complement the case concept, since the MTB can cover, in addition to the classic in-house patients, each of the following patient journeys:
 
-* The patient is cared for from beginning to end at the same university hospital, both in accordance with guidelines (oncology) and at the Molekulares Tumorboard (molecular tumor board) (diagnosis, therapy and follow-up)
+* The patient is cared for from beginning to end at the same university hospital, both in accordance with guidelines (oncology) and at the molecular tumor board (MTB) (diagnosis, therapy and follow-up)
 * The patient is treated externally in accordance with guidelines, and once those options are exhausted, the remainder of the therapy takes place at the university hospital
 * The patient never presents in person at the university hospital; instead, the case is only discussed at the MTB
 * Arbitrary combinations of prior therapies and subsequent therapies.
@@ -33,23 +21,6 @@ As an alternative, the use of the `EpisodeOfCare` resource was considered. Howev
 
 Therefore, using the `ClinicalImpression` resource seemed more sensible to us, even though the `ClinicalImpression` here captures a time **period** and not a **point** in time. It thus contains references to the state of the patient at the time of inclusion as well as references to the diagnostics and treatments performed and to interdisciplinary conferences for further treatment planning.
 
-### Content
-
-Mapping dataset to FHIR
-
-**Search parameters**
-
-The following search parameters are relevant for this module, including in combination:
-
-1. The search parameter "_id" MUST be supported:Examples:`GET [base]/ClinicalImpression?_id=12345`Usage notes: Further information on searching by "_id" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. The search parameter "_profile" MUST be supported:Examples:`GET [base]/ClinicalImpression?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode`Usage notes: Further information on searching by "_profile" can be found in the [FHIR base specification - section "Token Search"](https://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "period-end" MUST be supported:Examples:`GET [base]/ClinicalImpression?period-end=eq2025-01-01`Usage notes: Further information on searching by "period-end" can be found in the [FHIR base specification - section "Date Search"](https://hl7.org/fhir/R4/search.html#date).
-1. The search parameter "problem" MUST be supported:Examples:`GET [base]/ClinicalImpression?problem=Condition/example`Usage notes: Further information on searching by "problem" can be found in the [FHIR base specification - section "Reference Search"](https://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "investigation" MUST be supported:Examples:`GET [base]/ClinicalImpression?investigation=DiagnosticReport/example`Usage notes: Further information on searching by "investigation" can be found in the [FHIR base specification - section "Reference Search"](https://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "supporting-info" MUST be supported:Examples:`GET [base]/ClinicalImpression?supporting-info=DiagnosticReport/example`Usage notes: Further information on searching by "supporting-info" can be found in the [FHIR base specification - section "Reference Search"](https://hl7.org/fhir/R4/search.html#reference).
-
-TODO: SP guideline treatment status extension
-
 **Examples**
 
 Example: MTB case decision for Kim Musterperson dated 2023-03-28 (see [Scenarios](guidance.md))
@@ -58,7 +29,7 @@ Example: MTB case decision for Kim Musterperson dated 2023-03-28 (see [Scenarios
 
 **Usages:**
 
-* Refer to this Profile: [MII PR MTB Clinical Impresssion](StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.md) and [MII PR MTB Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md)
+* Refer to this Profile: [MII PR MTB Clinical Impresssion](StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.md)
 * Examples for this Profile: [ClinicalImpression/mii-exa-mtb-behandlungsepisode-1](ClinicalImpression-mii-exa-mtb-behandlungsepisode-1.md) and [ClinicalImpression/mii-exa-mtb-kim-musterperson-behandlungsepisode](ClinicalImpression-mii-exa-mtb-kim-musterperson-behandlungsepisode.md)
 * CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
@@ -66,7 +37,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -85,7 +56,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-behand
   "name" : "MII_PR_MTB_Behandlungsepisode",
   "title" : "MII PR MTB Behandlungsepisode",
   "status" : "active",
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

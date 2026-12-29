@@ -1,9 +1,5 @@
 # Beispiel fuer einen Antrag auf Kostenuebernahme - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Beispiel fuer einen Antrag auf Kostenuebernahme**
-
 ## Example Claim: Beispiel fuer einen Antrag auf Kostenuebernahme
 
 -------
@@ -24,7 +20,7 @@ Profile: [MII PR MTB Antrag Kostenuebernahme](StructureDefinition-mii-pr-mtb-ant
 
 **created**: 2024-07-07
 
-**provider**: [Organization Example General Hospital](Organization-MyHospital.md)
+**provider**: [Example General Hospital (Healthcare Provider)](Organization-MyHospital.md)
 
 **priority**: Normal
 
@@ -42,7 +38,7 @@ Profile: [MII PR MTB Antrag Kostenuebernahme](StructureDefinition-mii-pr-mtb-ant
 | | | | |
 | :--- | :--- | :--- | :--- |
 | - | **Sequence** | **Provider** | **Responsible** |
-| * | 1 | [Organization Example General Hospital](Organization-MyHospital.md) | true |
+| * | 1 | [Example General Hospital (Healthcare Provider)](Organization-MyHospital.md) | true |
 
 ### Insurances
 

@@ -1,9 +1,5 @@
 # TP53 Einfache Variante - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **TP53 Einfache Variante**
-
 ## Example Observation: TP53 Einfache Variante
 
 -------
@@ -25,6 +21,8 @@ Profile: [MII PR MTB Einfache Variante](StructureDefinition-mii-pr-mtb-einfache-
 **value**: Present
 
 > **component****code**: Gene studied [ID]**value**: TP53
+
+> **component****code**: DNA change type**value**: SNV
 
 > **component****code**: Amino acid change (pHGVS)**value**: NP_000537.3:p.Arg213Ter
 
@@ -83,6 +81,22 @@ Profile: [MII PR MTB Einfache Variante](StructureDefinition-mii-pr-mtb-einfache-
         "system" : "http://www.genenames.org/geneId",
         "code" : "HGNC:11998",
         "display" : "TP53"
+      }]
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "http://loinc.org",
+        "code" : "48019-4",
+        "display" : "DNA change type"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://www.sequenceontology.org",
+        "code" : "SO:0001483",
+        "display" : "SNV"
       }]
     }
   },

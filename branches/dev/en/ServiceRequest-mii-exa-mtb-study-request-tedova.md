@@ -1,9 +1,5 @@
 # TEDOVA - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **TEDOVA**
-
 ## Example ServiceRequest: TEDOVA
 
 -------
@@ -20,13 +16,13 @@ Profile: [MII PR MTB Studieneinschluss Anfrage](StructureDefinition-mii-pr-mtb-s
 
 **intent**: Proposal
 
-**category**: Clinical trial (procedure)
+**category**: Clinical trial
 
-**code**: Referral to clinical trial (procedure)
+**code**: Referral to clinical trial
 
 **subject**: [Kim Musterperson (no stated gender), DoB: 1956-03-14](Patient-PatientKimMusterperson.md)
 
-**supportingInfo**: [ResearchStudy: identifier = https://www.medizininformatik-initiative.de/fhir/modul-mtb/sid/nct#MII_NS_MTB_NCT#04713514; status = active](ResearchStudy-mii-exa-mtb-study-tedova.md)
+**supportingInfo**: [ResearchStudy: identifier = https://clinicaltrials.gov/nctid#ClinicalTrials.gov#NCT04713514; status = active](ResearchStudy-mii-exa-mtb-study-tedova.md)
 
 
 
@@ -49,14 +45,14 @@ Profile: [MII PR MTB Studieneinschluss Anfrage](StructureDefinition-mii-pr-mtb-s
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "110465008",
-      "display" : "Clinical trial (procedure)"
+      "display" : "Clinical trial"
     }]
   }],
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "702475000",
-      "display" : "Referral to clinical trial (procedure)"
+      "display" : "Referral to clinical trial"
     }]
   },
   "subject" : {

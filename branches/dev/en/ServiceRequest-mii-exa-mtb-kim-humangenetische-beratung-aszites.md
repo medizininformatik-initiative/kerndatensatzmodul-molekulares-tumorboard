@@ -1,9 +1,5 @@
 # Empfehlung Human-genetische Beratung - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Empfehlung Human-genetische Beratung**
-
 ## Example ServiceRequest: Empfehlung Human-genetische Beratung
 
 -------

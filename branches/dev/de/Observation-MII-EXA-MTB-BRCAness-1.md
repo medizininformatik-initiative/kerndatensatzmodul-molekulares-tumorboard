@@ -1,9 +1,5 @@
 # Beispiel fuer BRCAness-Analyse - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel fuer BRCAness-Analyse**
-
 ## Beispiel Observation: Beispiel fuer BRCAness-Analyse
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB BRCAness](StructureDefinition-mii-pr-mtb-brcaness.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB BRCAness](StructureDefinition-mii-pr-mtb-brcaness.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 

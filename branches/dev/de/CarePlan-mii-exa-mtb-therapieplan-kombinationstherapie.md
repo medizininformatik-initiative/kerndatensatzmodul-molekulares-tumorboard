@@ -1,9 +1,5 @@
 # mii-exa-mtb-therapieplan-kombinationstherapie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-mtb-therapieplan-kombinationstherapie**
-
 ## Beispiel CarePlan: mii-exa-mtb-therapieplan-kombinationstherapie
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md) version: 2027.0.0-ballot.1
 
 **status**: Active
 

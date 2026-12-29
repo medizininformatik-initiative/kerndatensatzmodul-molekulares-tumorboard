@@ -1,9 +1,5 @@
 # Anleitung für Implementierende - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Anleitung**](guidance.md)
-* **Anleitung für Implementierende**
-
 ## Anleitung für Implementierende
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -18,9 +14,9 @@ Die folgende Übersicht zeigt die Profile des Moduls, ihre Inhalte und ihre Vere
 
 ### Profile: Beziehungen und Referenzen
 
-Die folgende Übersicht stellt die Referenzen der Ressourcen untereinander dar. Die Bilddatei kann zur besseren Darstellung [einzeln](MII-Kerndatensatz-Molekulares-Tumorboard-Beziehungen-und-Referenzen.svg) betrachtet und heruntergeladen werden (Bereitstellung als `.svg`).
+Die folgende Übersicht zeigt, welches Profil auf welches andere Profil verweist (die in den Profilen eingeschränkten Referenzziele), eingefärbt nach Herkunftsmodul wie das Diagramm des logischen Modells. Die Bilddatei kann zur besseren Darstellung [einzeln](MII_MTB_References.svg) betrachtet und heruntergeladen werden (Bereitstellung als `.svg`).
 
-![](MII-Kerndatensatz-Molekulares-Tumorboard-Beziehungen-und-Referenzen.svg)
+![](MII_MTB_References.svg)
 
 ### QA und Validierung
 
@@ -178,14 +174,13 @@ Die folgenden SNOMED CT Codes sind korrekt, aber neuer als die auf dem Terminolo
 
 | | | |
 | :--- | :--- | :--- |
-| `de.medizininformatikinitiative.kerndatensatz.meta` | 2027.0.0-ballot | MII Kerndatensatz Meta |
-| `de.medizininformatikinitiative.kerndatensatz.base` | 2027.0.0-ballot | MII Kerndatensatz Basis |
-| `de.medizininformatikinitiative.kerndatensatz.onkologie` | 2027.0.0-ballot.1 | MII Modul Onkologie |
-| `de.medizininformatikinitiative.kerndatensatz.molgen` | 2027.0.0-ballot.1 | MII Modul Molekulargenetik |
-| `de.medizininformatikinitiative.kerndatensatz.patho` | 2027.0.0-ballot | MII Modul Pathologie |
-| `de.medizininformatikinitiative.kerndatensatz.medikation` | 2027.0.0-ballot | MII Modul Medikation |
-| `de.medizininformatikinitiative.kerndatensatz.biobank` | 2027.0.0-ballot | MII Modul Biobank |
-| `de.medizininformatikinitiative.kerndatensatz.studie` | 2027.0.0-ballot | MII Modul Studie |
+| `de.medizininformatikinitiative.kerndatensatz.meta` | 2027.0.0 | MII Kerndatensatz Meta |
+| `de.medizininformatikinitiative.kerndatensatz.base` | 2027.0.0 | MII Kerndatensatz Basis |
+| `de.medizininformatikinitiative.kerndatensatz.onkologie` | 2027.0.0 | MII Modul Onkologie |
+| `de.medizininformatikinitiative.kerndatensatz.molgen` | 2027.0.2 | MII Modul Molekulargenetik |
+| `de.medizininformatikinitiative.kerndatensatz.patho` | 2027.0.0 | MII Modul Pathologie |
+| `de.medizininformatikinitiative.kerndatensatz.medikation` | 2027.0.0 | MII Modul Medikation |
+| `de.medizininformatikinitiative.kerndatensatz.studie` | 2027.0.0 | MII Modul Studie |
 | `hl7.fhir.uv.genomics-reporting` | 3.0.0 | HL7 Genomics Reporting IG |
 
 Die frühere Abhängigkeit auf `de.medizininformatikinitiative.kerndatensatz.consent` wurde entfernt: Kein Artefakt dieses Moduls konsumiert das Consent-Paket — das Aufklärungs-Profil des Moduls (`mii-pr-mtb-consent-given`) leitet direkt von `Observation` ab.

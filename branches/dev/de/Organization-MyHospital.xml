@@ -4,7 +4,7 @@
   <id value="MyHospital"/>
   <language value="de"/>
   <text>
-    <status value="generated"/><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Organization MyHospital</b></p><a name="de-MyHospital"> </a><a name="de-hcMyHospital"> </a><p><b>type</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/organization-type prov}">Healthcare Provider</span></p><p><b>name</b>: Example General Hospital</p><p><b>address</b>: 1234 Health St Medicity CareState 12345 DE </p></div>
+    <status value="generated"/><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Organization MyHospital</b></p><a name="de-MyHospital"> </a><a name="de-hcMyHospital"> </a><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Example General Hospital (Healthcare Provider)</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="The kind(s) of organization that this is">Type:</td><td colspan="3"><span title="Codes:{http://terminology.hl7.org/CodeSystem/organization-type prov}">Healthcare Provider</span></td></tr><tr><td style="background-color: #f3f5da" title="Ways to contact the organization">Contact Detail</td><td colspan="3">1234 Health St Medicity CareState 12345 DE </td></tr></table></div>
   </text>
   <type>
     <coding>

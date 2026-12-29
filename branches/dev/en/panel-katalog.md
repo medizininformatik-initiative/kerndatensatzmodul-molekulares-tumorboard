@@ -1,9 +1,5 @@
 # Panel Catalog - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Panel Catalog**
-
 ## Panel Catalog
 
 > **Written during migration - review before release.** New page (2026-09-14) describing the panel product catalog introduced with `MII_PR_MTB_Panel_DeviceDefinition`; includes a call for community feedback.

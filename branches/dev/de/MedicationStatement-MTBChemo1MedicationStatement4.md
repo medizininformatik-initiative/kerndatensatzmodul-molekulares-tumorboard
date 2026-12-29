@@ -1,9 +1,5 @@
 # MTBChemo1MedicationStatement4 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MTBChemo1MedicationStatement4**
-
 ## Beispiel MedicationStatement: MTBChemo1MedicationStatement4
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Medikation MedicationStatement](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot/StructureDefinition-mii-pr-medikation-medication-statement.html)
+Profil: [MII PR Medikation MedicationStatement](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0/StructureDefinition-mii-pr-medikation-medication-statement.html)
 
 **partOf**: [Procedure Chemotherapy](Procedure-MTBChemo1Procedure.md)
 

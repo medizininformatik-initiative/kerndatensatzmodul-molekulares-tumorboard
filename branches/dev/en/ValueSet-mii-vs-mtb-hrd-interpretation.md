@@ -1,18 +1,6 @@
 # MII VS MTB HRD Interpretation - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS MTB HRD Interpretation**
-
 ## ValueSet: MII VS MTB HRD Interpretation 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-hrd-interpretation | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-12-08 | *Computable Name*:MII_VS_MTB_HRD_Interpretation |
-
- 
-Interpretation des HRD-Scores als hoch, intermediär oder niedrig (H/I/L aus HL7 v3 ObservationInterpretation). 
 
  **References** 
 
@@ -43,7 +31,7 @@ Interpretation des HRD-Scores als hoch, intermediär oder niedrig (H/I/L aus HL7
   "title" : "MII VS MTB HRD Interpretation",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

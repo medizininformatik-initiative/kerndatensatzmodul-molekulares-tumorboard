@@ -1,41 +1,12 @@
 # MII PR MTB NGS-Bericht - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MTB NGS-Bericht**
-
 ## Resource Profile: MII PR MTB NGS-Bericht 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ngs-bericht | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-12-08 | *Computable Name*:MII_PR_MTB_NGS_Bericht |
-
- 
-NGS-Bericht zu einer Probe 
 
 -------
 
 ### Content
 
-This profile describes the NGS-Bericht (NGS report), which references the patient and the specimen and contains several Observations as result elements. The metadata of the report (devices, kits, library) are coded via GenomicStudy / GenomicStudyAnalysis.
-
-### Content
-
-Mapping dataset to FHIR
-
-**Search parameters**
-
-The following search parameters are relevant for the Oncology module, also in combination:
-
-1. The search parameter "_id" MUST be supported:Examples:`GET [base]/DiagnosticReport?_id=1234`Usage notes: Further information on searching for "_id" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. The search parameter "_profile" MUST be supported:Examples:`GET [base]/DiagnosticReport?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ngs-bericht`Usage notes: Further information on searching for "_profile" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. The search parameter "subject" MUST be supported:Examples:`GET [base]/DiagnosticReport?subject=Patient/example-mii-mtb-patient`Usage notes: Further information on searching for "subject" can be found in the [FHIR base specification - section "reference"](https://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "issued" MUST be supported:Examples:`GET [base]/DiagnosticReport?issued=2022-07-13`Usage notes: Further information on searching for "issued" can be found in the [FHIR base specification - section "date"](https://hl7.org/fhir/R4/search.html#date).
-1. The search parameter "specimen" MUST be supported:Examples:`GET [base]/DiagnosticReport?specimen=Specimen/example-mii-mtb-specimen`Usage notes: Further information on searching for "specimen" can be found in the [FHIR base specification - section "reference"](https://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "result" MUST be supported:Examples:`GET [base]/DiagnosticReport?result=Observation/example-mii-mtb-variante-1`Usage notes: Further information on searching for "result" can be found in the [FHIR base specification - section "reference"](https://hl7.org/fhir/R4/search.html#reference).
-
-**Examples**
+This profile describes the NGS report, which references the patient and the specimen and contains several Observations as result elements. The metadata of the report (devices, kits, library) are coded via GenomicStudy / GenomicStudyAnalysis.
 
 -------
 
@@ -48,7 +19,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -67,7 +38,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-ngs-be
   "name" : "MII_PR_MTB_NGS_Bericht",
   "title" : "MII PR MTB NGS-Bericht",
   "status" : "active",
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -982,8 +953,62 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-ngs-be
       "id" : "DiagnosticReport.result:Tumorzellgehalt",
       "path" : "DiagnosticReport.result",
       "sliceName" : "Tumorzellgehalt",
+      "short" : "Tumorzellgehalt",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Tumorzellgehalt"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Tumor cell content"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "definition" : "Verweis auf den Tumorzellgehalt",
+      "_definition" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Verweis auf den Tumorzellgehalt"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Reference to the tumor cell content"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "min" : 0,
       "max" : "1",
+      "type" : [{
+        "code" : "Reference",
+        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorzellgehalt"]
+      }],
       "mustSupport" : true
     }]
   }

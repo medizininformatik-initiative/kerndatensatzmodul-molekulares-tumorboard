@@ -1,9 +1,5 @@
 # PIK3R1 Einfache Variante - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PIK3R1 Einfache Variante**
-
 ## Beispiel Observation: PIK3R1 Einfache Variante
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Einfache Variante](StructureDefinition-mii-pr-mtb-einfache-variante.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Einfache Variante](StructureDefinition-mii-pr-mtb-einfache-variante.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 
@@ -25,6 +21,8 @@ Profile: [MII PR MTB Einfache Variante](StructureDefinition-mii-pr-mtb-einfache-
 **value**: Present
 
 > **component****code**: Gene studied [ID]**value**: PIK3R1
+
+> **component****code**: DNA change type**value**: SNV
 
 > **component****code**: Amino acid change (pHGVS)**value**: NP_852664.1:p.(Glu160Ter)
 
@@ -83,6 +81,22 @@ Profile: [MII PR MTB Einfache Variante](StructureDefinition-mii-pr-mtb-einfache-
         "system" : "http://www.genenames.org/geneId",
         "code" : "HGNC:8979",
         "display" : "PIK3R1"
+      }]
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "http://loinc.org",
+        "code" : "48019-4",
+        "display" : "DNA change type"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://www.sequenceontology.org",
+        "code" : "SO:0001483",
+        "display" : "SNV"
       }]
     }
   },

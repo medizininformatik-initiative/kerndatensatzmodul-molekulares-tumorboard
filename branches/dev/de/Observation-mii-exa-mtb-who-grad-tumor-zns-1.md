@@ -1,9 +1,5 @@
 # MII PR MTB WHO Grad Tumor ZNS - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MTB WHO Grad Tumor ZNS**
-
 ## Beispiel Observation: MII PR MTB WHO Grad Tumor ZNS
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB WHO Grad Tumor ZNS](StructureDefinition-mii-pr-mtb-who-grad-tumor-zns.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB WHO Grad Tumor ZNS](StructureDefinition-mii-pr-mtb-who-grad-tumor-zns.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 

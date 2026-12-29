@@ -1,9 +1,5 @@
 # PIK3R1 Therapeutische Implikation - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PIK3R1 Therapeutische Implikation**
-
 ## Beispiel Observation: PIK3R1 Therapeutische Implikation
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Therapeutische Implikation](StructureDefinition-mii-pr-mtb-therapeutische-implikation.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Therapeutische Implikation](StructureDefinition-mii-pr-mtb-therapeutische-implikation.md) version: 2027.0.0-ballot.1
 
 **MII EX MTB Empfehlung Evidenzgraduierung**: m3
 

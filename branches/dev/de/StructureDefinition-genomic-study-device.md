@@ -1,18 +1,6 @@
 # Genomic Study Device - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Genomic Study Device**
-
 ## Ressourcenprofil: Genomic Study Device 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/genomic-study-device | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_PR_MTB_Genomic_Study_Device |
-
- 
-Profil für die Abbildung von Geräten, Labormaterialien und Pipelines, die in der Genomic Study Analysis verwendet werden. 
 
 -------
 
@@ -20,29 +8,11 @@ Profil für die Abbildung von Geräten, Labormaterialien und Pipelines, die in d
 
 Dieses Profil beschreibt die Geräte, Labormaterialien und Software-Pipelines, die im Genomic Study Analysis-Profil referenziert werden.
 
-### Inhalt
-
-Mapping Datensatz zu FHIR
-
-**Suchparameter**
-
-Folgende Suchparameter sind für dieses Modul relevant, auch in Kombination:
-
-1. Der Suchparameter "_id" MUSS unterstützt werden:Beispiele:`GET [base]/Device?_id=12345`Anwendungshinweise: Weitere Informationen zur Suche nach "_id" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. Der Suchparameter "_profile" MUSS unterstützt werden:Beispiele:`GET [base]/Device?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-device`Anwendungshinweise: Weitere Informationen zur Suche nach "_profile" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. Der Suchparameter "device-name" MUSS unterstützt werden:Beispiele:`GET [base]/Device?deviceName=NextSeq+2000`Anwendungshinweise: Weitere Informationen zur Suche nach "code" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Token Search".](https://hl7.org/fhir/R4/search.html#token).
-1. Der Suchparameter "manufacturer" MUSS unterstützt werden:Beispiele:`GET [base]/Device?manufacturer=Illumina`Anwendungshinweise: Weitere Informationen zur Suche nach "subject" finden sich in der [FHIR-Basisspezifikation - Abschnitt "reference"](https://hl7.org/fhir/R4/search.html#reference).
-1. Der Suchparameter "type" MUSS unterstützt werden:Beispiele:`GET [base]/Device?type=sequencer`Anwendungshinweise: Weitere Informationen zur Suche nach "encounter" finden sich in der [FHIR-Basisspezifikation - Abschnitt "reference"](https://hl7.org/fhir/R4/search.html#reference).
-
-**Beispiele**
-
-### Preparation Library
-
 -------
 
 **Usages:**
 
-* Examples for this Profile: [Device/MII-EXA-MTB-Device-Sequencer-1](Device-MII-EXA-MTB-Device-Sequencer-1.md)
+* Examples for this Profil: [Device/MII-EXA-MTB-Device-Sequencer-1](Device-MII-EXA-MTB-Device-Sequencer-1.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-genomic-study-device.json)
 
@@ -68,10 +38,6 @@ Diese Struktur ist abgeleitet von [Device](http://hl7.org/fhir/R4/device.html)
 
 Diese Struktur ist abgeleitet von [Device](http://hl7.org/fhir/R4/device.html) 
 
-** Summary **
-
-Must-Support: 6 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -90,10 +56,6 @@ Diese Struktur ist abgeleitet von [Device](http://hl7.org/fhir/R4/device.html)
 
 Diese Struktur ist abgeleitet von [Device](http://hl7.org/fhir/R4/device.html) 
 
-** Summary **
-
-Must-Support: 6 elements
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-genomic-study-device.csv), [Excel](../StructureDefinition-genomic-study-device.xlsx), [Schematron](../StructureDefinition-genomic-study-device.sch) 
@@ -111,7 +73,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-genomic-stud
   "name" : "MII_PR_MTB_Genomic_Study_Device",
   "title" : "Genomic Study Device",
   "status" : "active",
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

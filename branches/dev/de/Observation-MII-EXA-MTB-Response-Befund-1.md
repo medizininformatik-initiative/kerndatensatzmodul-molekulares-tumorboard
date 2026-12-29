@@ -1,9 +1,5 @@
 # 20.08.2023 CT T/A - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **20.08.2023 CT T/A**
-
 ## Beispiel Observation: 20.08.2023 CT T/A
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Response Befund](StructureDefinition-mii-pr-mtb-response-befund.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Response Befund](StructureDefinition-mii-pr-mtb-response-befund.md) version: 2027.0.0-ballot.1
 
 **partOf**: [Procedure Zytostatische Chemotherapie, Immuntherapie und antiretrovirale Therapie](Procedure-MII-EXA-MTB-Systemische-Therapie-1.md)
 

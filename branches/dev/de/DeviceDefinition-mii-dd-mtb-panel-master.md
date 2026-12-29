@@ -1,9 +1,5 @@
 # DKTK/MASTER Whole-Genome/-Exome Sequencing - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **DKTK/MASTER Whole-Genome/-Exome Sequencing**
-
 ## DeviceDefinition: DKTK/MASTER Whole-Genome/-Exome Sequencing
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Panel DeviceDefinition](StructureDefinition-mii-pr-mtb-panel-devicedefinition.md)
+Profil: [MII PR MTB Panel DeviceDefinition](StructureDefinition-mii-pr-mtb-panel-devicedefinition.md)
 
 ### DeviceNames
 

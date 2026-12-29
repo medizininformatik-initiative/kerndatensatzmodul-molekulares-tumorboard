@@ -1,9 +1,5 @@
 # Einwilligung zur MTB-Besprechung Kim Musterperson - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Einwilligung zur MTB-Besprechung Kim Musterperson**
-
 ## Beispiel Observation: Einwilligung zur MTB-Besprechung Kim Musterperson
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Consent](StructureDefinition-mii-pr-mtb-consent-given.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Consent](StructureDefinition-mii-pr-mtb-consent-given.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 

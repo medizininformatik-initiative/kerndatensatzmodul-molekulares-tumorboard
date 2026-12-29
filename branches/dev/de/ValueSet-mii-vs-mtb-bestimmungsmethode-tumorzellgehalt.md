@@ -1,18 +1,6 @@
 # MII VS Bestimmungsmethode Tumorzellgehalt - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Bestimmungsmethode Tumorzellgehalt**
-
 ## ValueSet: MII VS Bestimmungsmethode Tumorzellgehalt 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-bestimmungsmethode-tumorzellgehalt | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_VS_MTB_BestimmungsmethodeTumorzellgehalt |
-
- 
-ValueSet für Angewandte Methode zur Bestimmung des Tumorzellgehalts 
 
  **References** 
 
@@ -43,7 +31,7 @@ ValueSet für Angewandte Methode zur Bestimmung des Tumorzellgehalts
   "title" : "MII VS Bestimmungsmethode Tumorzellgehalt",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

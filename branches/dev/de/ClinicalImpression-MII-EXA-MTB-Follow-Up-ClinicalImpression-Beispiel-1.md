@@ -1,9 +1,5 @@
 # Beispiel fuer eine Follow-Up Clinical Impression - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel fuer eine Follow-Up Clinical Impression **
-
 ## Beispiel ClinicalImpression: Beispiel fuer eine Follow-Up Clinical Impression 
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Clinical Impresssion](StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Clinical Impresssion](StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.md) version: 2027.0.0-ballot.1
 
 **status**: Completed
 

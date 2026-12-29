@@ -1,9 +1,5 @@
 # High-Grade Neuroendocrine Carcinoma of the Ovary - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **High-Grade Neuroendocrine Carcinoma of the Ovary**
-
 ## Beispiel Observation: High-Grade Neuroendocrine Carcinoma of the Ovary
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Oncotree Klassifikation](StructureDefinition-mii-pr-mtb-oncotree.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Oncotree Klassifikation](StructureDefinition-mii-pr-mtb-oncotree.md) version: 2027.0.0-ballot.1
 
 **status**: Final
 

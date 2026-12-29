@@ -1,18 +1,6 @@
 # MII PR MTB Histologie-Evaluation Auftrag - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MTB Histologie-Evaluation Auftrag**
-
 ## Resource Profile: MII PR MTB Histologie-Evaluation Auftrag 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-histologie-evaluation-auftrag | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-12-08 | *Computable Name*:MII_PR_MTB_Histologie_Evaluation_Auftrag |
-
- 
-Auftrag zur (erneuten) Histologie-Evaluation 
 
 -------
 
@@ -32,21 +20,7 @@ The status of a histology evaluation request refers to its state of implementati
 | `active` | Being implemented |
 | `completed` | Completed or discontinued (patient deceased) |
 
-**Note: The status should be semantically aligned with that of the decided Therapieplan (therapy plan) (see [Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md)).**
-
-### Content
-
-Mapping of the data set to FHIR
-
-**Search parameters**
-
-The following search parameters are relevant for this module, including in combination:
-
-1. The search parameter "_id" MUST be supported:Examples:`GET [base]/ServiceRequest?_id=12345`Usage notes: Further information on searching by "_id" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. The search parameter "_profile" MUST be supported:Examples:`GET [base]/ServiceRequest?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biopsie-auftrag`Usage notes: Further information on searching by "_profile" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. The search parameter "code" MUST be supported:Examples:`GET [base]/ServiceRequest?code=http://snomed.info/sct|183825009`Usage notes: Further information on searching by "code" can be found in the [FHIR base specification - section "Token Search"](http://hl7.org/fhir/R4/search.html#token)
-1. The search parameter "reason-reference" MUST be supported:Examples:`GET [base]/ServiceRequest?reason-reference=Observation/example`Usage notes: Further information on searching by "reason-reference" can be found in the [FHIR base specification - section "Reference Search"](http://hl7.org/fhir/R4/search.html#reference)
-1. The search parameter "specimen" MUST be supported:Examples:`GET [base]/ServiceRequest?specimen=Specimen/example`Usage notes: Further information on searching by "specimen" can be found in the [FHIR base specification - section "Reference Search"](http://hl7.org/fhir/R4/search.html#reference)
+**Note: The status should be semantically aligned with that of the decided therapy plan (see [Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md)).**
 
 **Examples**
 
@@ -64,7 +38,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -83,7 +57,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-histol
   "name" : "MII_PR_MTB_Histologie_Evaluation_Auftrag",
   "title" : "MII PR MTB Histologie-Evaluation Auftrag",
   "status" : "active",
-  "date" : "2026-12-08T11:57:45+00:00",
+  "date" : "2026-12-29T20:27:50+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

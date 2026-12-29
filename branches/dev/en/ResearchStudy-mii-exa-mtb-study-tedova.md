@@ -1,9 +1,5 @@
 # TEDOVA - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **TEDOVA**
-
 ## Example ResearchStudy: TEDOVA
 
 -------
@@ -14,7 +10,7 @@
 
 Profile: [MII PR MTB Studie](StructureDefinition-mii-pr-mtb-studie.md) version: 2027.0.0-ballot.1
 
-**identifier**: [MII_NS_MTB_NCT](NamingSystem-mii-ns-mtb-nct.md)/04713514
+**identifier**: [ClinicalTrials.gov](http://terminology.hl7.org/7.5.0/NamingSystem-ClinicalTrials-Gov.html)/NCT04713514
 
 **status**: Active
 
@@ -30,8 +26,8 @@ Profile: [MII PR MTB Studie](StructureDefinition-mii-pr-mtb-studie.md) version: 
     "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie|2027.0.0-ballot.1"]
   },
   "identifier" : [{
-    "system" : "https://www.medizininformatik-initiative.de/fhir/modul-mtb/sid/nct",
-    "value" : "04713514"
+    "system" : "https://clinicaltrials.gov/nctid",
+    "value" : "NCT04713514"
   }],
   "status" : "active"
 }

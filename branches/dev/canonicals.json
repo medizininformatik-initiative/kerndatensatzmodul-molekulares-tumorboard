@@ -1,4 +1,20 @@
 [{
+  "id" : "mii-exa-mtb-study-cldn6-comparison-group-0",
+  "type" : "Group"
+},
+{
+  "id" : "mii-exa-mtb-study-cldn6-comparison-group-1",
+  "type" : "Group"
+},
+{
+  "id" : "mii-exa-mtb-study-cldn6-eligibility-criteria-age-groups",
+  "type" : "Group"
+},
+{
+  "id" : "mii-exa-mtb-study-cldn6-eligibility-criteria",
+  "type" : "Group"
+},
+{
   "id" : "dnpm-lm-care-plan",
   "type" : "StructureDefinition",
   "url" : "https://dnpm-dip.net/fhir/StructureDefinition/dnpm-lm-care-plan",
@@ -174,32 +190,78 @@
   "name" : "MII CM MTB Therapiestatusgrund SNOMED CT Mapping"
 },
 {
+  "id" : "mii-dd-mtb-panel-archer-lung-v2",
+  "type" : "DeviceDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/DeviceDefinition/mii-dd-mtb-panel-archer-lung-v2"
+},
+{
+  "id" : "mii-dd-mtb-panel-basic-ngs",
+  "type" : "DeviceDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/DeviceDefinition/mii-dd-mtb-panel-basic-ngs"
+},
+{
+  "id" : "mii-dd-mtb-panel-cgp",
+  "type" : "DeviceDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/DeviceDefinition/mii-dd-mtb-panel-cgp"
+},
+{
+  "id" : "mii-dd-mtb-panel-dhs-3501z",
+  "type" : "DeviceDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/DeviceDefinition/mii-dd-mtb-panel-dhs-3501z"
+},
+{
+  "id" : "mii-dd-mtb-panel-master",
+  "type" : "DeviceDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/DeviceDefinition/mii-dd-mtb-panel-master"
+},
+{
+  "id" : "mii-dd-mtb-panel-mh600plus",
+  "type" : "DeviceDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/DeviceDefinition/mii-dd-mtb-panel-mh600plus"
+},
+{
+  "id" : "mii-dd-mtb-panel-ofa",
+  "type" : "DeviceDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/DeviceDefinition/mii-dd-mtb-panel-ofa"
+},
+{
+  "id" : "mii-dd-mtb-panel-ofa-plus",
+  "type" : "DeviceDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/DeviceDefinition/mii-dd-mtb-panel-ofa-plus"
+},
+{
+  "id" : "mii-dd-mtb-panel-tcm-ngs",
+  "type" : "DeviceDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/DeviceDefinition/mii-dd-mtb-panel-tcm-ngs"
+},
+{
+  "id" : "mii-dd-mtb-panel-tso-500",
+  "type" : "DeviceDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/DeviceDefinition/mii-dd-mtb-panel-tso-500"
+},
+{
+  "id" : "mii-dd-mtb-panel-wgs",
+  "type" : "DeviceDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/DeviceDefinition/mii-dd-mtb-panel-wgs"
+},
+{
+  "id" : "mii-exa-mtb-study-cldn6-evidence-variable-0",
+  "type" : "EvidenceVariable",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/EvidenceVariable/mii-exa-mtb-study-cldn6-evidence-variable-0",
+  "version" : "2027.0.0-ballot.1"
+},
+{
+  "id" : "mii-exa-mtb-study-cldn6-evidence-variable-1",
+  "type" : "EvidenceVariable",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/EvidenceVariable/mii-exa-mtb-study-cldn6-evidence-variable-1",
+  "version" : "2027.0.0-ballot.1"
+},
+{
   "id" : "mii-ig-mtb",
   "type" : "ImplementationGuide",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ImplementationGuide/mii-ig-mtb",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_IG_MTB_DE"
-},
-{
-  "id" : "mii-ns-mtb-nct",
-  "type" : "NamingSystem",
-  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/NamingSystem/mii-ns-mtb-nct",
-  "version" : "2027.0.0-ballot.1",
-  "name" : "MII_NS_MTB_NCT"
-},
-{
-  "id" : "mii-ns-studie-drks",
-  "type" : "NamingSystem",
-  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/NamingSystem/mii-ns-studie-drks",
-  "version" : "2027.0.0-ballot.1",
-  "name" : "MII_NS_Studie_DRKS"
-},
-{
-  "id" : "mii-ns-studie-eudract",
-  "type" : "NamingSystem",
-  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/NamingSystem/mii-ns-studie-eudract",
-  "version" : "2027.0.0-ballot.1",
-  "name" : "MII_NS_Studie_EudraCT"
 },
 {
   "id" : "genomic-study-device",
@@ -685,11 +747,25 @@
   "name" : "MII_VS_MTB_BestimmungsmethodeTumorzellgehalt"
 },
 {
+  "id" : "mii-vs-mtb-copy-number-variant-typ",
+  "type" : "ValueSet",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-copy-number-variant-typ",
+  "version" : "2027.0.0-ballot.1",
+  "name" : "MII_VS_MTB_Copy_Number_Variant_Typ"
+},
+{
   "id" : "mii-vs-mtb-dosisdichte",
   "type" : "ValueSet",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-dosisdichte",
   "version" : "2027.0.0-ballot.1",
   "name" : "MII_VS_MTB_Dosisdichte"
+},
+{
+  "id" : "mii-vs-mtb-einfache-variante-typ",
+  "type" : "ValueSet",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-einfache-variante-typ",
+  "version" : "2027.0.0-ballot.1",
+  "name" : "MII_VS_MTB_Einfache_Variante_Typ"
 },
 {
   "id" : "mii-vs-mtb-empfehlung-evidenzgrad",

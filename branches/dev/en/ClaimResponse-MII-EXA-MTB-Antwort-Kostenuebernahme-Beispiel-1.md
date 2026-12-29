@@ -1,9 +1,5 @@
 # Beispiel fuer eine Antwort auf den Antrag auf Kostenuebernahme - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Beispiel fuer eine Antwort auf den Antrag auf Kostenuebernahme**
-
 ## Example ClaimResponse: Beispiel fuer eine Antwort auf den Antrag auf Kostenuebernahme
 
 -------
@@ -28,7 +24,7 @@ Profile: [MII PR MTB Anwort Kostenuebernahme](StructureDefinition-mii-pr-mtb-ant
 
 **created**: 2024-07-07
 
-**insurer**: [Organization Example Health Insurance Co.](Organization-MyInsurer.md)
+**insurer**: [Example Health Insurance Co. (Insurance Company)](Organization-MyInsurer.md)
 
 **request**: [Claim: status = active; type = institutional; use = claim; created = 2024-07-07; priority = Normal](Claim-MII-EXA-MTB-Antrag-Kostenuebernahme-Beispiel-1.md)
 

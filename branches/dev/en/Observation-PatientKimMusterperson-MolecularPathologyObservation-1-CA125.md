@@ -1,9 +1,5 @@
 # PatientKimMusterperson-MolecularPathologyObservation-1-CA125 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **PatientKimMusterperson-MolecularPathologyObservation-1-CA125**
-
 ## Example Observation: PatientKimMusterperson-MolecularPathologyObservation-1-CA125
 
 -------

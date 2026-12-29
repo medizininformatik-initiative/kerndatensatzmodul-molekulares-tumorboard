@@ -1,9 +1,5 @@
 # PatientKimMusterperson-Observation-10 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PatientKimMusterperson-Observation-10**
-
 ## Beispiel Observation: PatientKimMusterperson-Observation-10
 
 -------
