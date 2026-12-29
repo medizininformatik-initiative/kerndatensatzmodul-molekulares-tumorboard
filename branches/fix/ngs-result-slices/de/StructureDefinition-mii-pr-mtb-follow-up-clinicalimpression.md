@@ -82,7 +82,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-f
   "name" : "MII_PR_MTB_Follow_Up_ClinicalImpression",
   "title" : "MII PR MTB Clinical Impresssion",
   "status" : "active",
-  "date" : "2026-12-29T19:01:12+00:00",
+  "date" : "2026-12-29T19:25:08+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

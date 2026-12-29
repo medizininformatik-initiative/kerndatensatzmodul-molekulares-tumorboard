@@ -39,6 +39,8 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 Diese Struktur ist abgeleitet von [MII_PR_MolGen_Variante](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.2/StructureDefinition-mii-pr-molgen-variante.html) 
 
+#### Constraints
+
 #### Terminology Bindings
 
 #### Constraints
@@ -54,6 +56,8 @@ Diese Struktur ist abgeleitet von [MII_PR_MolGen_Variante](https://medizininform
  **Differential-Ansicht** 
 
 Diese Struktur ist abgeleitet von [MII_PR_MolGen_Variante](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.2/StructureDefinition-mii-pr-molgen-variante.html) 
+
+#### Constraints
 
  **Snapshot-AnsichtView** 
 
@@ -185,7 +189,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-r
   "name" : "MII_PR_MTB_RNA_Seq",
   "title" : "MII PR MTB RNA Seq",
   "status" : "active",
-  "date" : "2026-12-29T19:01:12+00:00",
+  "date" : "2026-12-29T19:25:08+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -240,7 +244,14 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-r
   "differential" : {
     "element" : [{
       "id" : "Observation",
-      "path" : "Observation"
+      "path" : "Observation",
+      "constraint" : [{
+        "key" : "mii-mtb-rnaseq-1",
+        "severity" : "error",
+        "human" : "An RNA-Seq observation carries no DNA change type (component with LOINC 48019-4).",
+        "expression" : "component.where(code.coding.where(system = 'http://loinc.org' and code = '48019-4').exists()).empty()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-rna-seq"
+      }]
     },
     {
       "id" : "Observation.meta",
@@ -303,12 +314,6 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-r
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       }
-    },
-    {
-      "id" : "Observation.component:coding-change-type",
-      "path" : "Observation.component",
-      "sliceName" : "coding-change-type",
-      "max" : "0"
     },
     {
       "id" : "Observation.component:variation-code",

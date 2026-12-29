@@ -70,7 +70,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-a
   "name" : "MII_EX_MTB_Antrag_Kostenuebernahme_Antragsstadium",
   "title" : "MII EX MTB Antrag Kostenuebernahme Antragsstadium",
   "status" : "active",
-  "date" : "2026-12-29T19:01:12+00:00",
+  "date" : "2026-12-29T19:25:08+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

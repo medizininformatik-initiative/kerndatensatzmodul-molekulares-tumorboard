@@ -8,13 +8,13 @@
 
 -------
 
-**url**: [EvidenceVariable: extension = ; url = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/EvidenceVariable/mii-exa-mtb-study-cldn6-evidence-variable-0; version = 2027.0.0-ballot.1; status = active; date = 2026-12-29 19:01:12+0000; publisher = Medizininformatik-Initiative; contact = Medizininformatik-Initiative (https://www.medizininformatik-initiative.de)](EvidenceVariable-mii-exa-mtb-study-cldn6-evidence-variable-0.md)
+**url**: [EvidenceVariable: extension = ; url = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/EvidenceVariable/mii-exa-mtb-study-cldn6-evidence-variable-0; version = 2027.0.0-ballot.1; status = active; date = 2026-12-29 19:25:08+0000; publisher = Medizininformatik-Initiative; contact = Medizininformatik-Initiative (https://www.medizininformatik-initiative.de)](EvidenceVariable-mii-exa-mtb-study-cldn6-evidence-variable-0.md)
 
 **version**: 2027.0.0-ballot.1
 
 **status**: Active
 
-**date**: 2026-12-29 19:01:12+0000
+**date**: 2026-12-29 19:25:08+0000
 
 **publisher**: Medizininformatik-Initiative
 
@@ -45,7 +45,7 @@
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/EvidenceVariable/mii-exa-mtb-study-cldn6-evidence-variable-0",
   "version" : "2027.0.0-ballot.1",
   "status" : "active",
-  "date" : "2026-12-29T19:01:12+00:00",
+  "date" : "2026-12-29T19:25:08+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
