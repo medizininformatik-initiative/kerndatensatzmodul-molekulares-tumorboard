@@ -1,5 +1,4 @@
-<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/RNA-Seq/RNA-Seq-Observation.page.md). TODO:REVIEW -->
----
+***
 
 ### Inhalt
 
@@ -15,3 +14,5 @@ Basierend auf dem Varianten-Profil und dem dnpm-Datensatz soll ein RNA-Seq-Daten
  
 
 ---
+
+<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/RNA-Seq/RNA-Seq-Observation.page.md). TODO:REVIEW -->
