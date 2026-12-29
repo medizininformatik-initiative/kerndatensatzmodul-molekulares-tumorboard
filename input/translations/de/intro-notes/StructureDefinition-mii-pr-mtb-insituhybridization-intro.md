@@ -1,5 +1,4 @@
-<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Molekular-Pathologie-Befund/In-Situ-Hybridization/In-Situ-Hybridization-Observation.page.md). TODO:REVIEW -->
----
+***
 
 ### Inhalt
 
@@ -53,3 +52,5 @@ Für häufige ISH-Untersuchungen existieren spezialisierte Kindprofile:
 ### ValueSet: ISH Methoden
 
 Die zulässigen Methoden stehen in [MII_VS_MTB_ISH_Method](ValueSet-mii-vs-mtb-ish-method.html).
+
+<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Molekular-Pathologie-Befund/In-Situ-Hybridization/In-Situ-Hybridization-Observation.page.md). TODO:REVIEW -->

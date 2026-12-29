@@ -24,73 +24,10 @@
             "reference": "Condition/mii-exa-mtb-kim-diagnose"
           }
         ],
-        "investigation": [
-          {
-            "item": [
-              {
-                "reference": "DiagnosticReport/mii-exa-mtb-kim-musterperson-ngs-bericht"
-              }
-            ],
-            "code": {
-              "coding": [
-                {
-                  "code": "106221001",
-                  "system": "http://snomed.info/sct",
-                  "display": "Genetic finding"
-                }
-              ]
-            }
-          },
-          {
-            "item": [
-              {
-                "reference": "DiagnosticReport/PatientKimMusterperson-MolecularPathologyReport-1"
-              }
-            ],
-            "code": {
-              "coding": [
-                {
-                  "code": "60568-3",
-                  "system": "http://loinc.org",
-                  "display": "Pathology synoptic report"
-                }
-              ]
-            }
-          },
-          {
-            "item": [
-              {
-                "reference": "Observation/mii-exa-onko-allgemeiner-leistungszustand-ecog"
-              }
-            ],
-            "code": {
-              "coding": [
-                {
-                  "code": "424122007",
-                  "system": "http://snomed.info/sct",
-                  "display": "ECOG performance status finding"
-                }
-              ]
-            }
-          },
-          {
-            "item": [
-              {
-                "reference": "Observation/mii-exa-mtb-kim-musterperson-aufklaerung"
-              }
-            ],
-            "code": {
-              "coding": [
-                {
-                  "code": "105511-0",
-                  "system": "http://loinc.org",
-                  "display": "Was consent given"
-                }
-              ]
-            }
-          }
-        ],
         "supportingInfo": [
+          {
+            "reference": "CarePlan/mii-exa-mtb-kim-musterperson-therapieplan"
+          },
           {
             "reference": "Procedure/PatientKimMusterperson-Procedure-1"
           },
@@ -225,6 +162,72 @@
           },
           {
             "reference": "Observation/PatientKimMusterperson-Observation-30"
+          }
+        ],
+        "investigation": [
+          {
+            "item": [
+              {
+                "reference": "DiagnosticReport/mii-exa-mtb-kim-musterperson-ngs-bericht"
+              }
+            ],
+            "code": {
+              "coding": [
+                {
+                  "code": "106221001",
+                  "system": "http://snomed.info/sct",
+                  "display": "Genetic finding"
+                }
+              ]
+            }
+          },
+          {
+            "item": [
+              {
+                "reference": "DiagnosticReport/PatientKimMusterperson-MolecularPathologyReport-1"
+              }
+            ],
+            "code": {
+              "coding": [
+                {
+                  "code": "60568-3",
+                  "system": "http://loinc.org",
+                  "display": "Pathology synoptic report"
+                }
+              ]
+            }
+          },
+          {
+            "item": [
+              {
+                "reference": "Observation/mii-exa-onko-allgemeiner-leistungszustand-ecog"
+              }
+            ],
+            "code": {
+              "coding": [
+                {
+                  "code": "424122007",
+                  "system": "http://snomed.info/sct",
+                  "display": "ECOG performance status finding"
+                }
+              ]
+            }
+          },
+          {
+            "item": [
+              {
+                "reference": "Observation/mii-exa-mtb-kim-musterperson-aufklaerung"
+              }
+            ],
+            "code": {
+              "coding": [
+                {
+                  "code": "105511-0",
+                  "system": "http://loinc.org",
+                  "display": "Was consent given"
+                }
+              ]
+            }
           }
         ],
         "status": "completed",
@@ -3309,8 +3312,8 @@
         "code": {
           "coding": [
             {
-              "code": "CH",
-              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-typ"
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-typ",
+              "code": "CH"
             },
             {
               "system": "http://fhir.de/CodeSystem/bfarm/ops",
@@ -4189,8 +4192,8 @@
               "code": "367336001"
             },
             {
-              "code": "CH",
-              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-typ"
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-typ",
+              "code": "CH"
             }
           ]
         },
@@ -4268,7 +4271,8 @@
           "coding": [
             {
               "system": "http://fhir.de/CodeSystem/bfarm/atc",
-              "code": "L01XA02"
+              "code": "L01XA02",
+              "version": "2023"
             }
           ]
         },
@@ -4329,7 +4333,8 @@
           "coding": [
             {
               "system": "http://fhir.de/CodeSystem/bfarm/atc",
-              "code": "L01DB01"
+              "code": "L01DB01",
+              "version": "2023"
             }
           ]
         },
@@ -4419,7 +4424,8 @@
           "coding": [
             {
               "system": "http://fhir.de/CodeSystem/bfarm/atc",
-              "code": "L01XA02"
+              "code": "L01XA02",
+              "version": "2023"
             }
           ]
         },
@@ -4480,7 +4486,8 @@
           "coding": [
             {
               "system": "http://fhir.de/CodeSystem/bfarm/atc",
-              "code": "L01DB01"
+              "code": "L01DB01",
+              "version": "2023"
             }
           ]
         },
@@ -4570,7 +4577,8 @@
           "coding": [
             {
               "system": "http://fhir.de/CodeSystem/bfarm/atc",
-              "code": "L01XA02"
+              "code": "L01XA02",
+              "version": "2023"
             }
           ]
         },
@@ -4631,7 +4639,8 @@
           "coding": [
             {
               "system": "http://fhir.de/CodeSystem/bfarm/atc",
-              "code": "L01DB01"
+              "code": "L01DB01",
+              "version": "2023"
             }
           ]
         },
@@ -4721,7 +4730,8 @@
           "coding": [
             {
               "system": "http://fhir.de/CodeSystem/bfarm/atc",
-              "code": "L01XA02"
+              "code": "L01XA02",
+              "version": "2023"
             }
           ]
         },
@@ -4782,7 +4792,8 @@
           "coding": [
             {
               "system": "http://fhir.de/CodeSystem/bfarm/atc",
-              "code": "L01DB01"
+              "code": "L01DB01",
+              "version": "2023"
             }
           ]
         },
@@ -4872,7 +4883,8 @@
           "coding": [
             {
               "system": "http://fhir.de/CodeSystem/bfarm/atc",
-              "code": "L01XA02"
+              "code": "L01XA02",
+              "version": "2023"
             }
           ]
         },
@@ -4933,7 +4945,8 @@
           "coding": [
             {
               "system": "http://fhir.de/CodeSystem/bfarm/atc",
-              "code": "L01DB01"
+              "code": "L01DB01",
+              "version": "2023"
             }
           ]
         },
@@ -5023,7 +5036,8 @@
           "coding": [
             {
               "system": "http://fhir.de/CodeSystem/bfarm/atc",
-              "code": "L01XA02"
+              "code": "L01XA02",
+              "version": "2023"
             }
           ]
         },
@@ -5084,7 +5098,8 @@
           "coding": [
             {
               "system": "http://fhir.de/CodeSystem/bfarm/atc",
-              "code": "L01DB01"
+              "code": "L01DB01",
+              "version": "2023"
             }
           ]
         },
@@ -5166,8 +5181,8 @@
               "code": "367336001"
             },
             {
-              "code": "CH",
-              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-typ"
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-typ",
+              "code": "CH"
             }
           ]
         },
@@ -5910,6 +5925,26 @@
               "coding": [
                 {
                   "system": "http://loinc.org",
+                  "code": "48019-4",
+                  "display": "DNA change type"
+                }
+              ]
+            },
+            "valueCodeableConcept": {
+              "coding": [
+                {
+                  "code": "SO:0001483",
+                  "system": "http://www.sequenceontology.org",
+                  "display": "SNV"
+                }
+              ]
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
                   "code": "48005-3",
                   "display": "Amino acid change (pHGVS)"
                 }
@@ -6073,6 +6108,26 @@
                   "code": "HGNC:8979",
                   "system": "http://www.genenames.org/geneId",
                   "display": "PIK3R1"
+                }
+              ]
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "48019-4",
+                  "display": "DNA change type"
+                }
+              ]
+            },
+            "valueCodeableConcept": {
+              "coding": [
+                {
+                  "code": "SO:0001483",
+                  "system": "http://www.sequenceontology.org",
+                  "display": "SNV"
                 }
               ]
             }
@@ -6278,6 +6333,26 @@
             "code": {
               "coding": [
                 {
+                  "system": "http://loinc.org",
+                  "code": "48019-4",
+                  "display": "DNA change type"
+                }
+              ]
+            },
+            "valueCodeableConcept": {
+              "coding": [
+                {
+                  "code": "SO:0001742",
+                  "system": "http://www.sequenceontology.org",
+                  "display": "copy_number_gain"
+                }
+              ]
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
                   "code": "type",
                   "system": "http://bwhc.de/mtb/genetics-copy-number-variant"
                 }
@@ -6371,9 +6446,9 @@
           {
             "coding": [
               {
-                "code": "110465008",
                 "system": "http://snomed.info/sct",
-                "display": "Clinical trial (procedure)"
+                "code": "110465008",
+                "display": "Clinical trial"
               }
             ]
           }
@@ -6381,9 +6456,9 @@
         "code": {
           "coding": [
             {
-              "code": "702475000",
               "system": "http://snomed.info/sct",
-              "display": "Referral to clinical trial (procedure)"
+              "code": "702475000",
+              "display": "Referral to clinical trial"
             }
           ]
         },
@@ -6409,8 +6484,8 @@
         },
         "identifier": [
           {
-            "system": "https://www.medizininformatik-initiative.de/fhir/modul-mtb/sid/nct",
-            "value": "04503278"
+            "system": "https://clinicaltrials.gov/nctid",
+            "value": "NCT04503278"
           }
         ],
         "condition": [
@@ -7089,8 +7164,8 @@
         },
         "identifier": [
           {
-            "system": "https://www.medizininformatik-initiative.de/fhir/modul-mtb/sid/nct",
-            "value": "04713514"
+            "system": "https://clinicaltrials.gov/nctid",
+            "value": "NCT04713514"
           }
         ],
         "status": "active"
@@ -7126,9 +7201,9 @@
           {
             "coding": [
               {
-                "code": "110465008",
                 "system": "http://snomed.info/sct",
-                "display": "Clinical trial (procedure)"
+                "code": "110465008",
+                "display": "Clinical trial"
               }
             ]
           }
@@ -7136,9 +7211,9 @@
         "code": {
           "coding": [
             {
-              "code": "702475000",
               "system": "http://snomed.info/sct",
-              "display": "Referral to clinical trial (procedure)"
+              "code": "702475000",
+              "display": "Referral to clinical trial"
             }
           ]
         },
@@ -7195,9 +7270,9 @@
           {
             "coding": [
               {
-                "code": "110465008",
                 "system": "http://snomed.info/sct",
-                "display": "Clinical trial (procedure)"
+                "code": "110465008",
+                "display": "Clinical trial"
               }
             ]
           }
@@ -7205,9 +7280,9 @@
         "code": {
           "coding": [
             {
-              "code": "702475000",
               "system": "http://snomed.info/sct",
-              "display": "Referral to clinical trial (procedure)"
+              "code": "702475000",
+              "display": "Referral to clinical trial"
             }
           ]
         },
@@ -7734,11 +7809,6 @@
             "reference": "Condition/PatientKimMusterperson-PrimaryDiagnosis-2"
           }
         ],
-        "supportingInfo": [
-          {
-            "reference": "ClinicalImpression/mii-exa-mtb-kim-musterperson-behandlungsepisode"
-          }
-        ],
         "activity": [
           {
             "outcomeReference": [
@@ -8027,9 +8097,10 @@
           {
             "coding": [
               {
-                "code": "C56.9",
                 "system": "http://terminology.hl7.org/CodeSystem/icd-o-3",
-                "display": "Ovar"
+                "code": "C56.9",
+                "display": "Ovar",
+                "version": "2019"
               }
             ]
           }
@@ -8218,9 +8289,10 @@
           {
             "coding": [
               {
-                "code": "C56.9",
                 "system": "http://terminology.hl7.org/CodeSystem/icd-o-3",
-                "display": "Ovar"
+                "code": "C56.9",
+                "display": "Ovar",
+                "version": "2019"
               }
             ]
           }

@@ -152,6 +152,13 @@ Description: "NGS-Bericht zu einer Probe"
 
 
 * result contains Tumorzellgehalt 0..1 MS
+* result[Tumorzellgehalt] ^short = "Tumorzellgehalt"
+* result[Tumorzellgehalt] ^definition = "Verweis auf den Tumorzellgehalt"
+* insert Translation(result[Tumorzellgehalt] ^short, de-DE, Tumorzellgehalt)
+* insert Translation(result[Tumorzellgehalt] ^definition, de-DE, Verweis auf den Tumorzellgehalt)
+* insert Translation(result[Tumorzellgehalt] ^short, en, Tumor cell content)
+* insert Translation(result[Tumorzellgehalt] ^definition, en, Reference to the tumor cell content)
+* result[Tumorzellgehalt] only Reference(MII_PR_MTB_Tumorzellgehalt)
 
 Extension: MII_EX_MTB_NGS_Bericht_Genomic_Study
 Id: mii-ex-mtb-ngs-bericht-genomic-study

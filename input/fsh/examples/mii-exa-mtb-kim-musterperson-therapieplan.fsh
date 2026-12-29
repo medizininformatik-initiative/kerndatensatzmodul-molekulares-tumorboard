@@ -18,9 +18,6 @@ Usage: #example
 // Primärdiagnose (siehe KDS Erweiterungsmodul Onkologie)
 * addresses = Reference(Condition/PatientKimMusterperson-PrimaryDiagnosis-2)
 
-// Behandlungsepisode
-* supportingInfo[Behandlungsepisode] = Reference(mii-exa-mtb-kim-musterperson-behandlungsepisode)
-
 // Prio 1 - Therapieempfehlung: Mirvetuximab soravtansine (m1A)
 * activity[extended][Therapieempfehlung][+].reference = Reference(mii-exa-mtb-medication-request-mirvetuximab)
 * activity[extended][Therapieempfehlung][=].outcomeReference = Reference(MTBChemo2Procedure)

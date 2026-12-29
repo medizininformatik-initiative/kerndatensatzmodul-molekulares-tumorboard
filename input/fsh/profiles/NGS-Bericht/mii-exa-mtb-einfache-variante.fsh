@@ -13,6 +13,9 @@ Description: "Beispiel fuer einfache genetische Variante im BRAF Gen an Hand von
 * valueCodeableConcept = $LNC#LA9633-4 "Present"
 * method = $LNC#LA26398-0 "Sequencing"
 
+* component[coding-change-type].code = $LNC#48019-4 "DNA change type"
+* component[coding-change-type].valueCodeableConcept = $SO#SO:0001483 "SNV"
+
 * subject = Reference(Patient/mii-exa-mtb-patient)
 
 * component[chromosome-identifier].valueCodeableConcept.coding = $LNC#LA21270-6 "Chromosome 17"

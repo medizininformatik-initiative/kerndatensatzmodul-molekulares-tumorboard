@@ -212,49 +212,43 @@
     },
     {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.base",
-      "version": "2027.0.0-ballot",
+      "version": "2027.0.0",
       "uri": "https://www.medizininformatik-initiative.de/fhir/modul-base/ImplementationGuide/mii-ig-base",
       "id": "de_medizininformatikinitiative_kerndatensatz_base"
     },
     {
-      "packageId": "de.medizininformatikinitiative.kerndatensatz.biobank",
-      "version": "2027.0.0-ballot",
-      "uri": "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ImplementationGuide/mii-ig-biobank",
-      "id": "de_medizininformatikinitiative_kerndatensatz_biobank"
-    },
-    {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.medikation",
-      "version": "2027.0.0-ballot",
+      "version": "2027.0.0",
       "uri": "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ImplementationGuide/mii-ig-medikation",
       "id": "de_medizininformatikinitiative_kerndatensatz_medikation"
     },
     {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.meta",
-      "version": "2027.0.0-ballot",
+      "version": "2027.0.0",
       "uri": "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta",
       "id": "de_medizininformatikinitiative_kerndatensatz_meta"
     },
     {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.molgen",
-      "version": "2027.0.0-ballot.1",
+      "version": "2027.0.2",
       "uri": "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ImplementationGuide/mii-ig-molgen",
       "id": "de_medizininformatikinitiative_kerndatensatz_molgen"
     },
     {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.onkologie",
-      "version": "2027.0.0-ballot.1",
+      "version": "2027.0.0",
       "uri": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ImplementationGuide/mii-ig-onko-de",
       "id": "de_medizininformatikinitiative_kerndatensatz_onkologie"
     },
     {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.patho",
+      "version": "2027.0.0",
       "uri": "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ImplementationGuide/mii-ig-modul-patho",
-      "version": "2027.0.0-ballot",
       "id": "de_medizininformatikinitiative_kerndatensatz_patho"
     },
     {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.studie",
-      "version": "2027.0.0-ballot",
+      "version": "2027.0.0",
       "uri": "https://www.medizininformatik-initiative.de/fhir/modul-studie/ImplementationGuide/mii-ig-studie",
       "id": "de_medizininformatikinitiative_kerndatensatz_studie"
     },
@@ -266,7 +260,7 @@
     },
     {
       "packageId": "hl7.fhir.uv.crmi",
-      "version": "2.0.0",
+      "version": "3.0.0-ballot",
       "uri": "http://hl7.org/fhir/uv/crmi/ImplementationGuide/hl7.fhir.uv.crmi",
       "id": "hl7_fhir_uv_crmi"
     },
@@ -278,13 +272,13 @@
     },
     {
       "packageId": "hl7.terminology.r4",
-      "version": "7.3.0",
+      "version": "7.5.0",
       "uri": "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
       "id": "hl7_terminology_r4"
     },
     {
       "packageId": "hl7.fhir.uv.extensions.r4",
-      "version": "5.3.0",
+      "version": "5.4.1",
       "uri": "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
       "id": "hl7_fhir_uv_extensions_r4"
     }
@@ -1110,30 +1104,6 @@
       },
       {
         "reference": {
-          "reference": "NamingSystem/mii-ns-mtb-nct"
-        },
-        "name": "MII NS MTB NCT",
-        "description": "NamingSystem für Identifikatoren des Nationalen Centrums für Tumorerkrankungen (NCT)",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "NamingSystem/mii-ns-studie-drks"
-        },
-        "name": "MII NS Studie DRKS",
-        "description": "NamingSystem für Identifikatoren des Deutschen Register Klinischer Studien (DRKS)",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "NamingSystem/mii-ns-studie-eudract"
-        },
-        "name": "MII NS Studie EudraCT",
-        "description": "NamingSystem für Identifikatoren der European Union Drug Regulating Authorities Clinical Trials (EudraCT)",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
           "reference": "StructureDefinition/mii-pr-mtb-biomarker-her2-status"
         },
         "name": "MII PR Biomarker Her2 Status",
@@ -1690,6 +1660,22 @@
         },
         "name": "MII VS MTB Antrag Kostenuebernahme",
         "description": "MII Logical Model Modul Molekulares Tumorboard",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ValueSet/mii-vs-mtb-copy-number-variant-typ"
+        },
+        "name": "MII VS MTB Copy Number Variant Typ",
+        "description": "DNA change types of a copy number variant (Sequence Ontology): copy number variation and its two directions.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ValueSet/mii-vs-mtb-einfache-variante-typ"
+        },
+        "name": "MII VS MTB Einfache Variante Typ",
+        "description": "DNA change types of a simple variant (Sequence Ontology): single and multiple nucleotide variants and small insertions, deletions and duplications.",
         "exampleBoolean": false
       },
       {

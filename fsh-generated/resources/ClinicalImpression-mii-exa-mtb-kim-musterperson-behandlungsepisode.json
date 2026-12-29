@@ -15,73 +15,10 @@
       "reference": "Condition/mii-exa-mtb-kim-diagnose"
     }
   ],
-  "investigation": [
-    {
-      "item": [
-        {
-          "reference": "DiagnosticReport/mii-exa-mtb-kim-musterperson-ngs-bericht"
-        }
-      ],
-      "code": {
-        "coding": [
-          {
-            "code": "106221001",
-            "system": "http://snomed.info/sct",
-            "display": "Genetic finding"
-          }
-        ]
-      }
-    },
-    {
-      "item": [
-        {
-          "reference": "DiagnosticReport/PatientKimMusterperson-MolecularPathologyReport-1"
-        }
-      ],
-      "code": {
-        "coding": [
-          {
-            "code": "60568-3",
-            "system": "http://loinc.org",
-            "display": "Pathology synoptic report"
-          }
-        ]
-      }
-    },
-    {
-      "item": [
-        {
-          "reference": "Observation/mii-exa-onko-allgemeiner-leistungszustand-ecog"
-        }
-      ],
-      "code": {
-        "coding": [
-          {
-            "code": "424122007",
-            "system": "http://snomed.info/sct",
-            "display": "ECOG performance status finding"
-          }
-        ]
-      }
-    },
-    {
-      "item": [
-        {
-          "reference": "Observation/mii-exa-mtb-kim-musterperson-aufklaerung"
-        }
-      ],
-      "code": {
-        "coding": [
-          {
-            "code": "105511-0",
-            "system": "http://loinc.org",
-            "display": "Was consent given"
-          }
-        ]
-      }
-    }
-  ],
   "supportingInfo": [
+    {
+      "reference": "CarePlan/mii-exa-mtb-kim-musterperson-therapieplan"
+    },
     {
       "reference": "Procedure/PatientKimMusterperson-Procedure-1"
     },
@@ -216,6 +153,72 @@
     },
     {
       "reference": "Observation/PatientKimMusterperson-Observation-30"
+    }
+  ],
+  "investigation": [
+    {
+      "item": [
+        {
+          "reference": "DiagnosticReport/mii-exa-mtb-kim-musterperson-ngs-bericht"
+        }
+      ],
+      "code": {
+        "coding": [
+          {
+            "code": "106221001",
+            "system": "http://snomed.info/sct",
+            "display": "Genetic finding"
+          }
+        ]
+      }
+    },
+    {
+      "item": [
+        {
+          "reference": "DiagnosticReport/PatientKimMusterperson-MolecularPathologyReport-1"
+        }
+      ],
+      "code": {
+        "coding": [
+          {
+            "code": "60568-3",
+            "system": "http://loinc.org",
+            "display": "Pathology synoptic report"
+          }
+        ]
+      }
+    },
+    {
+      "item": [
+        {
+          "reference": "Observation/mii-exa-onko-allgemeiner-leistungszustand-ecog"
+        }
+      ],
+      "code": {
+        "coding": [
+          {
+            "code": "424122007",
+            "system": "http://snomed.info/sct",
+            "display": "ECOG performance status finding"
+          }
+        ]
+      }
+    },
+    {
+      "item": [
+        {
+          "reference": "Observation/mii-exa-mtb-kim-musterperson-aufklaerung"
+        }
+      ],
+      "code": {
+        "coding": [
+          {
+            "code": "105511-0",
+            "system": "http://loinc.org",
+            "display": "Was consent given"
+          }
+        ]
+      }
     }
   ],
   "status": "completed",

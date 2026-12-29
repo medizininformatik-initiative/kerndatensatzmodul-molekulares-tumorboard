@@ -146,7 +146,7 @@ Alias: $OT = http://data.mskcc.org/ontologies/oncotree
 Alias: $bwhc-cnv-type = http://bwhc.de/mtb/genetics-copy-number-variant
 // ── Appended by the template migration (module-template v0.13.2 scaffold
 //    aliases the module lacked; per-definition merge, module definitions win) ──
-Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20250701
+Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115
 Alias: $sct-no-ver = http://snomed.info/sct
 Alias: $loinc = http://loinc.org
 Alias: $icd-10 = http://hl7.org/fhir/sid/icd-10
@@ -205,3 +205,15 @@ Alias: $mii-vs-mtb-panel-tcm-ngs = https://www.medizininformatik-initiative.de/f
 Alias: $mii-vs-mtb-panel-basic-ngs = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-panel-basic-ngs
 Alias: $mii-vs-mtb-panel-tso-500-snv = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-panel-tso-500-snv
 Alias: $mii-vs-mtb-panel-tso-500-fusion = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-panel-tso-500-fusion
+
+// Identifier systems of the study registries (ResearchStudy.identifier), as
+// compiled on the NamingSystems page of the Studie module (2027.0.0).
+// ClinicalTrials.gov is defined centrally in HL7 Terminology (THO), DRKS and
+// EudraCT in the Studie module; this module defines no NamingSystem of its own.
+Alias: $clinicaltrials-gov-nctid = https://clinicaltrials.gov/nctid
+Alias: $mii-ns-studie-drks = https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/drks
+Alias: $mii-ns-studie-eudract = https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/eudract
+
+Alias: $SO = http://www.sequenceontology.org
+Alias: $mii-vs-mtb-einfache-variante-typ = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-einfache-variante-typ
+Alias: $mii-vs-mtb-copy-number-variant-typ = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-copy-number-variant-typ
