@@ -1,5 +1,4 @@
-<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Molekularer-Biomarker/Molekularer-Biomarker-Observation.page.md). TODO:REVIEW -->
----
+***
 
 ### Inhalt
 
@@ -7,3 +6,5 @@ Dieses abstrakte Profil beschreibt einen Molekularen Biomarker im NGS-Bericht. E
 Er ist Grundlage sowohl für die gen-übergreifenden Biomarker wie HRD, MSI, TMB und BRCAness, als auch für Immunhistochemie und In-Situ-Hybridisierung.
 
 ---
+
+<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Molekularer-Biomarker/Molekularer-Biomarker-Observation.page.md). TODO:REVIEW -->

@@ -1,5 +1,4 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Variante/Copy-Number-Variant-Observation.page.md). TODO:REVIEW machine-translated from German. -->
----
+***
 
 ### Content
 
@@ -14,3 +13,5 @@ To account for this fact, the following data points were developed by dnpm in ad
 * Copy-number-neutral loss of heterozygosity
 
 ---
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Variante/Copy-Number-Variant-Observation.page.md). TODO:REVIEW machine-translated from German. -->

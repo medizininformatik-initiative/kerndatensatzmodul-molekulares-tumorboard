@@ -1,5 +1,4 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Therapieplan-MTB-Beschluss/Therapieplan-CarePlan.page.md). TODO:REVIEW machine-translated from German. -->
----
+***
 
 ### Content
 
@@ -26,3 +25,5 @@ The status of a Therapieplan refers to the implementation state of all contained
 Example: decision on the MTB case for Kim Musterperson dated 2023-03-28 (see [scenarios](guidance.html))
 
 ---
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Therapieplan-MTB-Beschluss/Therapieplan-CarePlan.page.md). TODO:REVIEW machine-translated from German. -->
