@@ -1,4 +1,3 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Genetische-Implikationen/Diagnostische-Implikation-Observation.page.md). TODO:REVIEW machine-translated from German. -->
 ---
 
 ### Content
@@ -9,3 +8,5 @@ This particularly concerns the presumed pathogenicities of the present variants 
 Diagnostic implications are knowledge artifacts that can change with the current state of knowledge. This, together with the fact that an evidence item may be updated regularly, led to the Clinical Genomics team's modeling decision to keep the diagnostic implication separate from the actual variant description. This profile is related to the therapeutic implication profile, which is used primarily for the notation of therapy options.
 
 ---
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Genetische-Implikationen/Diagnostische-Implikation-Observation.page.md). TODO:REVIEW machine-translated from German. -->

@@ -1,4 +1,3 @@
-<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Therapieplan-MTB-Beschluss/Studieneinschlussempfehlung/Studieneinschluss-Studie-ResearchStudy.page.md). TODO:REVIEW -->
 ---
 
 ### Inhalt
@@ -20,3 +19,5 @@ In zukünftigen Ausbaustufen kann die lokale Studienpopulation einer Studie übe
 Beispiel: Empfohlene Studie für Kim Musterperson vom 28.03.2023 (siehe [Szenarien](guidance.html))
 
 ---
+
+<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Therapieplan-MTB-Beschluss/Studieneinschlussempfehlung/Studieneinschluss-Studie-ResearchStudy.page.md). TODO:REVIEW -->

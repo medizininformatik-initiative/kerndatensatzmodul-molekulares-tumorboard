@@ -1,4 +1,3 @@
-<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Follow-Up/Systemische-Therapie/Systemische-MTB-Therapie-Procedure.page.md). TODO:REVIEW -->
 ---
 
 ### Inhalt
@@ -12,3 +11,5 @@ Medikamentengaben sind vorzugsweise mit Referenzen auf das Profil MII_PR_MTB_Sys
 Von einer Onkologie-Systemischen Therapie auf Basis des oBDS ist er insofern zu unterscheiden, dass sich diese Procedure-Ressource über `Procedure.basedOn`auf einen MTB-Therapieplan und über `Procedure.extension::causedBy` auf eine spezifische Therapieempfehlung bezieht. 
 
 ---
+
+<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Follow-Up/Systemische-Therapie/Systemische-MTB-Therapie-Procedure.page.md). TODO:REVIEW -->

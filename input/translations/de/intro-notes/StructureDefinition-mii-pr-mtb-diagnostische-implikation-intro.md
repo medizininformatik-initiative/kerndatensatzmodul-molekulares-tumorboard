@@ -1,4 +1,3 @@
-<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Genetische-Implikationen/Diagnostische-Implikation-Observation.page.md). TODO:REVIEW -->
 ---
 
 ### Inhalt
@@ -9,3 +8,5 @@ Hierbei geht es insbesondere um die vermuteten Pathogenitäten der vorliegenden 
 Diagnostische Implikationen sind Wissensartefakte, die sich mit dem aktuellen Wissensstand verändern können. Das, sowie die Tatsache, dass es eine regelmäßiges Update einer Evidenz geben kann, führte zu der Modellierungsentscheidung des Clinical Genomics-Team, die Diegnostische Implikation als getrennt von der eigentlichen Variantenbeschreibung zu führen. Dieses Profil ist verwandt mit dem Therapeutische-Implikations-Profil, dass v.a. für die Notation von Therapieoptionen verwendet wird. 
 
 ---
+
+<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Genetische-Implikationen/Diagnostische-Implikation-Observation.page.md). TODO:REVIEW -->

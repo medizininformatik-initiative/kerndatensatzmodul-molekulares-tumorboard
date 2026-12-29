@@ -1,4 +1,3 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Genetische-Implikationen/Therapeutische-Implikation-Observation.page.md). TODO:REVIEW machine-translated from German. -->
 ---
 
 ### Content
@@ -9,3 +8,5 @@ Therapeutic implications are knowledge artifacts that can change with the curren
  
 
 ---
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Genetische-Implikationen/Therapeutische-Implikation-Observation.page.md). TODO:REVIEW machine-translated from German. -->

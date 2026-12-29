@@ -1,4 +1,3 @@
-<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Genetische-Implikationen/Therapeutische-Implikation-Observation.page.md). TODO:REVIEW -->
 ---
 
 ### Inhalt
@@ -9,3 +8,5 @@ Therapeutische Implikationen sind Wissensartefakte, die sich mit dem aktuellen W
  
 
 ---
+
+<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Genetische-Implikationen/Therapeutische-Implikation-Observation.page.md). TODO:REVIEW -->

@@ -1,4 +1,3 @@
-<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Molekular-Pathologie-Befund/Immunhistochemie/Immunhistochemie-Observation.page.md). TODO:REVIEW -->
 ---
 
 ### Inhalt
@@ -25,3 +24,5 @@ Da es eine Reihe von etablierten Immunistochemien mit spezialisierten Auswertung
 * Methodischer Sonderfall des IHC-Nachweises von phosphorylierten Isoformen
 
 ---
+
+<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Molekular-Pathologie-Befund/Immunhistochemie/Immunhistochemie-Observation.page.md). TODO:REVIEW -->

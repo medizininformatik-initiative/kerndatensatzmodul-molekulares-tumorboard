@@ -1,4 +1,3 @@
-<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Variante/RNA-Fusion-Observation.page.md). TODO:REVIEW -->
 ---
 
 ### Inhalt
@@ -25,3 +24,5 @@ Fuer die Kodierung der Strang-Orientierung (Plus/Minus-Strang) wird die [Sequenc
 System-URL: `http://www.sequenceontology.org`
 
 ---
+
+<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Variante/RNA-Fusion-Observation.page.md). TODO:REVIEW -->

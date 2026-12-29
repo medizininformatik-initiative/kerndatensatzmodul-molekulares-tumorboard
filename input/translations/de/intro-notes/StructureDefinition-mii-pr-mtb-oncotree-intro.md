@@ -1,4 +1,3 @@
-<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Diagnose/Oncotree-Observation.page.md). TODO:REVIEW -->
 ---
 
 ### Inhalt
@@ -14,3 +13,5 @@ Es ist zu beachten, dass die OncoTree-Klassifikation zur Kommentierungsphase noc
 Beispiel: Beschluss MTB-Fall für Kim Musterperson vom 28.03.2023 (siehe [Szenarien](guidance.html))
 
 [mii-vs-mtb-oncotree](ValueSet-mii-vs-mtb-oncotree.html)
+
+<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Diagnose/Oncotree-Observation.page.md). TODO:REVIEW -->

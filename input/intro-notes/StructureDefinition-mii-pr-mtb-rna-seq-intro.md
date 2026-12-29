@@ -1,4 +1,3 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/RNA-Seq/RNA-Seq-Observation.page.md). TODO:REVIEW machine-translated from German. -->
 ---
 
 ### Content
@@ -15,3 +14,5 @@ Based on the variant profile and the dnpm dataset, an RNA-Seq data point is to b
  
 
 ---
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/RNA-Seq/RNA-Seq-Observation.page.md). TODO:REVIEW machine-translated from German. -->

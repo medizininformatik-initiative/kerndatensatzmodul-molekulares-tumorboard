@@ -1,4 +1,3 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Follow-Up/Systemische-Therapie/Systemische-MTB-Therapie-Procedure.page.md). TODO:REVIEW machine-translated from German. -->
 ---
 
 ### Content
@@ -12,3 +11,5 @@ Medication administrations are preferably to be represented with references to t
 It is to be distinguished from an oncology systemic therapy based on the oBDS in that this Procedure resource refers via `Procedure.basedOn` to an MTB therapy plan and via `Procedure.extension::causedBy` to a specific therapy recommendation. 
 
 ---
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Follow-Up/Systemische-Therapie/Systemische-MTB-Therapie-Procedure.page.md). TODO:REVIEW machine-translated from German. -->

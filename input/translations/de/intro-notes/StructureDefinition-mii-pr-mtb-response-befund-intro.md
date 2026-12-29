@@ -1,4 +1,3 @@
-<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Follow-Up/Systemische-Therapie/Befund-Response/Befund-Response-Observation.page.md). TODO:REVIEW -->
 ---
 
 ### Inhalt
@@ -18,3 +17,5 @@ Dieses befüllt sich aber direkt aus den Krebsregisterdaten, wobei auch die Doku
 Dieses Profil soll daher mit Fokus einen Report der Tumorresponse nach RECIST darstellen. 
 
 ---
+
+<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Follow-Up/Systemische-Therapie/Befund-Response/Befund-Response-Observation.page.md). TODO:REVIEW -->

@@ -1,4 +1,3 @@
-<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Therapieplan-MTB-Beschluss/Therapieempfehlung/Therapieempfehlung-MedicationRequest.page.md). TODO:REVIEW -->
 ---
 
 ### Inhalt
@@ -34,3 +33,5 @@ Ein Therapieplan kann unter `CarePlan.activity.reference` auf beliebig viele `Me
 Beispiel: Empfehlung einer systemischen Therapie mit Mirvetuximab Soravtansine für Kim Musterperson vom 28.03.2023 (siehe [Szenarien](guidance.html))
 
 ---
+
+<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Therapieplan-MTB-Beschluss/Therapieempfehlung/Therapieempfehlung-MedicationRequest.page.md). TODO:REVIEW -->

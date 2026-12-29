@@ -1,4 +1,3 @@
-<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Follow-Up/Systemische-Therapie/Systemische-Therapie-Medication-Statement-Medication-Statement.page.md). TODO:REVIEW -->
 ---
 
 ### Inhalt
@@ -10,3 +9,5 @@ In diesem Profil gibt es die zusätzliche Möglichkeit eine Dosisdichte anzugebe
 Das partOf Element verweist immer auf die übergeordnete Systemische Therapie Procedure.
 
 ---
+
+<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Follow-Up/Systemische-Therapie/Systemische-Therapie-Medication-Statement-Medication-Statement.page.md). TODO:REVIEW -->

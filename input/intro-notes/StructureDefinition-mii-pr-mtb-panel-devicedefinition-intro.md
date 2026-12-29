@@ -1,4 +1,3 @@
-<!-- DERIVED:suggestion source=none gate=B -->
 > **Written during migration - review before release.** New modeling proposal
 > (2026-09-14): the panel product catalog as DeviceDefinition templates,
 > generated from the module team's panel metadata inventory. Review before
@@ -23,3 +22,5 @@ generic WGS, FusionPlex Archer Lung V2, TCM NGS, Basic-NGS, TruSight
 Oncology 500) with nine gene-list ValueSets (17–602 genes, coded with stable
 HGNC IDs; displays are the current approved symbols, outdated source symbols
 were remapped and annotated).
+
+<!-- DERIVED:suggestion source=none gate=B -->

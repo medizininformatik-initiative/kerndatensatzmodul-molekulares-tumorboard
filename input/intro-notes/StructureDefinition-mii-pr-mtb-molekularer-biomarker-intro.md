@@ -1,4 +1,3 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Molekularer-Biomarker/Molekularer-Biomarker-Observation.page.md). TODO:REVIEW machine-translated from German. -->
 ---
 
 ### Content
@@ -7,3 +6,5 @@ This abstract profile describes a molecular biomarker in the NGS report. In term
 It is the basis both for the gene-spanning biomarkers such as HRD, MSI, TMB and BRCAness, and for immunohistochemistry and in-situ hybridization.
 
 ---
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Molekularer-Biomarker/Molekularer-Biomarker-Observation.page.md). TODO:REVIEW machine-translated from German. -->

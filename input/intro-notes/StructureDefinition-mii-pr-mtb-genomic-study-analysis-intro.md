@@ -1,4 +1,3 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Genomic-Study/Genomics-Study-Analysis-Procedure.page.md). TODO:REVIEW machine-translated from German. -->
 ---
 
 ### Content
@@ -18,3 +17,5 @@ The GenomicStudyAnalysis is linked to the NGS report via the GenomicStudy.
 The GenomicStudyAnalysis itself contains references to other devices and materials, which are represented in FHIR as Device resources, profiled in [Genomic Study Device](StructureDefinition-genomic-study-device.html).
 
 ---
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Genomic-Study/Genomics-Study-Analysis-Procedure.page.md). TODO:REVIEW machine-translated from German. -->

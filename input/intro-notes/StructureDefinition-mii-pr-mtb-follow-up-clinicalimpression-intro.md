@@ -1,4 +1,3 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Follow-Up/Follow-Up-ClinicalImpression.page.md). TODO:REVIEW machine-translated from German. -->
 ---
 
 ### Content
@@ -11,3 +10,5 @@ In addition, the status of the therapy plan ```ClinicalImpression.investigation`
 The Follow-Up ClinicalImpressions all reference the treatment episode under ClinicalImpression.previous
 
 ---
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Follow-Up/Follow-Up-ClinicalImpression.page.md). TODO:REVIEW machine-translated from German. -->

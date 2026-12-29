@@ -1,4 +1,3 @@
-<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Follow-Up/Antrag-Kostenuebernahme/Antrag-Kostenuebernahme-Claim/Index.page.md). TODO:REVIEW -->
 ---
 
 ### Inhalt
@@ -10,3 +9,5 @@ CAVE: Der Lifecycle-Status einer Financial-Ressource entspricht nicht den bekann
 Das Element "prescription" verweist auf die MedicationRequest, im besten Fall also auf das Profil MII_PR_Medikation_MedicationRequest.
 
 ---
+
+<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Follow-Up/Antrag-Kostenuebernahme/Antrag-Kostenuebernahme-Claim/Index.page.md). TODO:REVIEW -->

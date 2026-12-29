@@ -1,4 +1,3 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Follow-Up/Antrag-Kostenuebernahme/Antwort-Kostenuebernahme-ClaimResponse/Index.page.md). TODO:REVIEW machine-translated from German. -->
 ---
 
 ### Content
@@ -15,3 +14,5 @@ CAVE: The lifecycle status of a Financial resource does not correspond to the fa
 2. As with the Claim, based on retrospective data capture the ExplanationOfBenefit resource would be conceivable as a combination of Claims and ClaimResponses 
 
 ---
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Follow-Up/Antrag-Kostenuebernahme/Antwort-Kostenuebernahme-ClaimResponse/Index.page.md). TODO:REVIEW machine-translated from German. -->

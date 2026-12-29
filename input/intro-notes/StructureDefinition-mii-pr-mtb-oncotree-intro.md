@@ -1,4 +1,3 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Diagnose/Oncotree-Observation.page.md). TODO:REVIEW machine-translated from German. -->
 ---
 
 ### Content
@@ -14,3 +13,5 @@ Note that the OncoTree classification is not yet provided as a standalone CodeSy
 Example: Decision on the MTB case for Kim Musterperson dated 2023-03-28 (see [Scenarios](guidance.html))
 
 [mii-vs-mtb-oncotree](ValueSet-mii-vs-mtb-oncotree.html)
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Diagnose/Oncotree-Observation.page.md). TODO:REVIEW machine-translated from German. -->

@@ -1,4 +1,3 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Diagnose/Diagnose-Primaertumor-Condition.page.md). TODO:REVIEW machine-translated from German. -->
 ---
 
 ### Content
@@ -22,3 +21,5 @@ The MTB diagnosis therefore extends the oncology fields with further data points
 Example: decision on the MTB case for Kim Musterperson dated 2023-03-28 (see [scenarios](guidance.html))
 
 ---
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Diagnose/Diagnose-Primaertumor-Condition.page.md). TODO:REVIEW machine-translated from German. -->

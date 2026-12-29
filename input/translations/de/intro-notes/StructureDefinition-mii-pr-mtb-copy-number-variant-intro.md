@@ -1,4 +1,3 @@
-<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Variante/Copy-Number-Variant-Observation.page.md). TODO:REVIEW -->
 ---
 
 ### Inhalt
@@ -14,3 +13,5 @@ Um dieser Tatsache gerecht zu werten, wurden ergänzend zum HL7 Clinical Genomic
 * copy-number-neutrales Loss-of-Heterozygocity
 
 ---
+
+<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Variante/Copy-Number-Variant-Observation.page.md). TODO:REVIEW -->

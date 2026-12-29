@@ -1,4 +1,3 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Behandlungsepisode-ClinicalImpression.page.md). TODO:REVIEW machine-translated from German. -->
 ---
 
 ### Content
@@ -23,3 +22,5 @@ Therefore, using the `ClinicalImpression` resource seemed more sensible to us, e
 Example: MTB case decision for Kim Musterperson dated 2023-03-28 (see [Scenarios](guidance.html))
 
 ---
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Behandlungsepisode-ClinicalImpression.page.md). TODO:REVIEW machine-translated from German. -->
