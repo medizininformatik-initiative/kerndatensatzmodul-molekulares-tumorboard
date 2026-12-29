@@ -1,5 +1,4 @@
-<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Consent-Observation.page.md). TODO:REVIEW -->
----
+***
 
 ### Inhalt
 
@@ -10,3 +9,5 @@ Formal wäre hier eine `Consent`-Ressource samt `Provenance`-Ressourcen denkbar.
 Um eine Berechnungsgrundlage für die Einwilligungsrate bereitzustellen, wurde der Consent hier vorerst als `Observation` modelliert. 
 
 ---
+
+<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Consent-Observation.page.md). TODO:REVIEW -->

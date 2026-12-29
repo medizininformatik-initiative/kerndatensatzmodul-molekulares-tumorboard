@@ -224,7 +224,7 @@
     },
     {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.meta",
-      "version": "2027.0.0-ballot",
+      "version": "2027.0.0",
       "uri": "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta",
       "id": "de_medizininformatikinitiative_kerndatensatz_meta"
     },
@@ -1100,30 +1100,6 @@
         },
         "name": "MII LM Molekulares Tumorboard",
         "description": "MII Logical Model Modul Molekulares Tumorboard",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "NamingSystem/mii-ns-mtb-nct"
-        },
-        "name": "MII NS MTB NCT",
-        "description": "NamingSystem für Identifikatoren des Nationalen Centrums für Tumorerkrankungen (NCT)",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "NamingSystem/mii-ns-studie-drks"
-        },
-        "name": "MII NS Studie DRKS",
-        "description": "NamingSystem für Identifikatoren des Deutschen Register Klinischer Studien (DRKS)",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "NamingSystem/mii-ns-studie-eudract"
-        },
-        "name": "MII NS Studie EudraCT",
-        "description": "NamingSystem für Identifikatoren der European Union Drug Regulating Authorities Clinical Trials (EudraCT)",
         "exampleBoolean": false
       },
       {

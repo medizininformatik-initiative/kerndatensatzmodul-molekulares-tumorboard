@@ -1,5 +1,4 @@
-<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Follow-Up/Antrag-Kostenuebernahme/Antwort-Kostenuebernahme-ClaimResponse/Index.page.md). TODO:REVIEW -->
----
+***
 
 ### Inhalt
 
@@ -15,3 +14,5 @@ CAVE: Der Lifecycle-Status einer Financial-Ressource entspricht nicht den bekann
 2. Wie auch schon beim Claim wäre auf Basis der retrospektiven Erschließung die ExplanationOfBenefit-Ressource als Kombination von Claims und ClaimResponses denkbar 
 
 ---
+
+<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Follow-Up/Antrag-Kostenuebernahme/Antwort-Kostenuebernahme-ClaimResponse/Index.page.md). TODO:REVIEW -->

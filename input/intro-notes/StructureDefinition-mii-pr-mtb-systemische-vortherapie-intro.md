@@ -1,5 +1,4 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Systemische-Vortherapie-Procedure.page.md). TODO:REVIEW machine-translated from German. -->
----
+***
 
 ### Content
 
@@ -16,3 +15,5 @@ Where possible, data duplication with already existing procedures (e.g. systemic
 Example: Decision on the MTB case for Kim Musterperson dated 2023-03-28 (see [Scenarios](guidance.html))
 
 [mii-cs-mtb-therapiestatusgrund](CodeSystem-mii-cs-mtb-therapiestatusgrund.html)
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Systemische-Vortherapie-Procedure.page.md). TODO:REVIEW machine-translated from German. -->

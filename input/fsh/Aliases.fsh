@@ -206,6 +206,14 @@ Alias: $mii-vs-mtb-panel-basic-ngs = https://www.medizininformatik-initiative.de
 Alias: $mii-vs-mtb-panel-tso-500-snv = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-panel-tso-500-snv
 Alias: $mii-vs-mtb-panel-tso-500-fusion = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-panel-tso-500-fusion
 
+// Identifier systems of the study registries (ResearchStudy.identifier), as
+// compiled on the NamingSystems page of the Studie module (2027.0.0).
+// ClinicalTrials.gov is defined centrally in HL7 Terminology (THO), DRKS and
+// EudraCT in the Studie module; this module defines no NamingSystem of its own.
+Alias: $clinicaltrials-gov-nctid = https://clinicaltrials.gov/nctid
+Alias: $mii-ns-studie-drks = https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/drks
+Alias: $mii-ns-studie-eudract = https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/eudract
+
 Alias: $SO = http://www.sequenceontology.org
 Alias: $mii-vs-mtb-einfache-variante-typ = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-einfache-variante-typ
 Alias: $mii-vs-mtb-copy-number-variant-typ = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-copy-number-variant-typ
