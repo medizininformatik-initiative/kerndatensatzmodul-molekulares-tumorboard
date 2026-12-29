@@ -118,8 +118,6 @@ package "Befunde" as P_Befunde {
 ' ============================================================ Beschluss
 package "MTB-Beschluss" as P_Beschluss {
   class "Therapieplan\n<size:10>CarePlan</size>" as Plan #33CCFF {
-    + supportingInfo: Behandlungsepisode
-    ' ref: mii-pr-mtb-therapieplan#supportingInfo:Behandlungsepisode
     + activity: Therapieempfehlung
     ' ref: mii-pr-mtb-therapieplan#activity:extended/Therapieempfehlung.reference
     + activity: Studieneinschluss
@@ -240,7 +238,6 @@ MolPath --> IHC
 MolPath --> ISH
 N_Focus .. Diagnose
 
-Plan --> Episode
 Plan --> Empf
 Plan --> Kombi
 Kombi --> Empf
