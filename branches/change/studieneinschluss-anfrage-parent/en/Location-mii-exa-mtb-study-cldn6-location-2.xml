@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Location xmlns="http://hl7.org/fhir">
+  <id value="mii-exa-mtb-study-cldn6-location-2"/>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Location mii-exa-mtb-study-cldn6-location-2</b></p><a name="mii-exa-mtb-study-cldn6-location-2"> </a><a name="hcmii-exa-mtb-study-cldn6-location-2"> </a><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Universitätsklinikum Erlangen - Hämatologie &amp; Intrinsische Onkologie - Medizinische Klinik 5</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="Physical location">Address:</td><td colspan="3">Erlangen 91054 Germany </td></tr><tr><td style="background-color: #f3f5da" title="The latitude and longitude of the location (WGS84)">Position:</td><td colspan="3">49.59099, 11.00783</td></tr></table></div>
+  </text>
+  <name value="Universitätsklinikum Erlangen - Hämatologie &amp; Intrinsische Onkologie - Medizinische Klinik 5"/>
+  <address>
+    <city value="Erlangen"/>
+    <postalCode value="91054"/>
+    <country value="Germany"/>
+  </address>
+  <position>
+    <longitude value="11.00783"/>
+    <latitude value="49.59099"/>
+  </position>
+</Location>
