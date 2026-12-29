@@ -172,7 +172,7 @@ The following SNOMED CT codes are correct, but newer than the version available 
 
 | Package | Version | Description |
 |---------|---------|-------------|
-| `de.medizininformatikinitiative.kerndatensatz.meta` | 2027.0.0-ballot | MII Core Dataset Meta |
+| `de.medizininformatikinitiative.kerndatensatz.meta` | 2027.0.0 | MII Core Dataset Meta |
 | `de.medizininformatikinitiative.kerndatensatz.base` | 2027.0.0 | MII Core Dataset Base |
 | `de.medizininformatikinitiative.kerndatensatz.onkologie` | 2027.0.0 | MII Oncology module |
 | `de.medizininformatikinitiative.kerndatensatz.molgen` | 2027.0.2 | MII Molecular Genetics module |

@@ -10,7 +10,8 @@ Description: "bestätigte Primärdiagnose"
 * verificationStatus.coding[primaertumorDiagnosesicherung] = $mii-cs-onko-primaertumor-diagnosesicherung#2 //"klinische Diagnostik"  steht für "Alle Untersuchungstechniken, einschl. Röntgen, Endoskopie, bildgeb. Verfahren, Ultraschall, explorativer Eingriffe(wie Laparotomie) und Autopsie, aber ohne Gewebsuntersuchungen"
 * code.coding  = $ICD10GM|2020#C48.2 "Bösartige Neubildung: Peritoneum, nicht näher bezeichnet"
 // 389026000 | Ascites (disorder) |
-* bodySite = $ICDO3#C56.9 "Ovar" // mögliche Lokalisation des Haupttumors?
+* bodySite.coding[icd-o-3] = $ICDO3#C56.9 "Ovar" // mögliche Lokalisation des Haupttumors?
+* bodySite.coding[icd-o-3].version = "2019"
 
 Instance: mii-exa-onko-allgemeiner-leistungszustand-ecog
 InstanceOf: mii-pr-onko-allgemeiner-leistungszustand-ecog

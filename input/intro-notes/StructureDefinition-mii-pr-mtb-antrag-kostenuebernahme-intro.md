@@ -1,5 +1,4 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Follow-Up/Antrag-Kostenuebernahme/Antrag-Kostenuebernahme-Claim/Index.page.md). TODO:REVIEW machine-translated from German. -->
----
+***
 
 ### Content
 
@@ -10,3 +9,5 @@ CAVE: The lifecycle status of a Financial resource does not correspond to the fa
 The element "prescription" references the MedicationRequest, ideally the profile MII_PR_Medikation_MedicationRequest.
 
 ---
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Follow-Up/Antrag-Kostenuebernahme/Antrag-Kostenuebernahme-Claim/Index.page.md). TODO:REVIEW machine-translated from German. -->

@@ -1,4 +1,3 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Extensions/Leitliniendokumentation-Extension.page.md). TODO:REVIEW machine-translated from German. -->
 ### Content
 
 This extension is used to annotate prior therapies with the corresponding *therapy line* and *approval status*. 
@@ -17,3 +16,5 @@ This requires overarching coordination, in which the MII is happy to participate
 -->
 
 [mii-cs-mtb-zulassungsstatus](CodeSystem-mii-cs-mtb-zulassungsstatus.html)
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Extensions/Leitliniendokumentation-Extension.page.md). TODO:REVIEW machine-translated from German. -->
