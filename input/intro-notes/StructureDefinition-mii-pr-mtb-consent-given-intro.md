@@ -1,5 +1,4 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Consent-Observation.page.md). TODO:REVIEW machine-translated from German. -->
----
+***
 
 ### Content
 
@@ -10,3 +9,5 @@ Formally, a `Consent` resource together with `Provenance` resources would be con
 In order to provide a basis for calculating the consent rate, the consent has for now been modeled here as an `Observation`. 
 
 ---
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Consent-Observation.page.md). TODO:REVIEW machine-translated from German. -->

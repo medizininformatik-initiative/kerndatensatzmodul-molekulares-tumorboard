@@ -1,4 +1,3 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Therapieplan-MTB-Beschluss/Therapieempfehlung/Extensions/Evidenzgraduierung-Extension.page.md). TODO:REVIEW machine-translated from German. -->
 ### Content
 
 This extension specifies the level of evidence, including an optional additional reference, that was assigned to a recommendation by the molecular tumor board (MTB).
@@ -10,3 +9,5 @@ This level of evidence is based on the highest evidence that can be found for a 
 [mii-cs-mtb-empfehlung-evidenzgrad](CodeSystem-mii-cs-mtb-empfehlung-evidenzgrad.html)
 
 [mii-cs-mtb-empfehlung-evidenzgrad-zusatzverweis](CodeSystem-mii-cs-mtb-empfehlung-evidenzgrad-zusatzverweis.html)
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Therapieplan-MTB-Beschluss/Therapieempfehlung/Extensions/Evidenzgraduierung-Extension.page.md). TODO:REVIEW machine-translated from German. -->

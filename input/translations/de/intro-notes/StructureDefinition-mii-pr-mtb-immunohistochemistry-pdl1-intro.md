@@ -1,5 +1,4 @@
-<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Molekular-Pathologie-Befund/Immunhistochemie/Immunhistochemie-PDL1-Observation.page.md). TODO:REVIEW -->
----
+***
 
 ### Inhalt
 
@@ -17,3 +16,5 @@ Folgende Scores sind unter `Observation.component` abgebildet:
 Die PD-L1 Ressource kann in einen Molekularpathologischen Befundbericht eingebunden werden. Sie kann als Grundlage für Therapeutische Implikationen dienen. 
 
 ---
+
+<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Molekular-Pathologie-Befund/Immunhistochemie/Immunhistochemie-PDL1-Observation.page.md). TODO:REVIEW -->

@@ -1,5 +1,4 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Variante/DNA-Fusion-Observation.page.md). TODO:REVIEW machine-translated from German. -->
----
+***
 
 ### Content
 
@@ -13,3 +12,5 @@ MII_PR_MTB_DNA_Fusion.component[five-prime-gene], MII_PR_MTB_DNA_Fusion.componen
 The 3' fusion partner analogously with MII_PR_MTB_DNA_Fusion.component[three-prime-...].
 
 ---
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Variante/DNA-Fusion-Observation.page.md). TODO:REVIEW machine-translated from German. -->

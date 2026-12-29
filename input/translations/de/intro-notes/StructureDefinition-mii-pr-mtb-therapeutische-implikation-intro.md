@@ -1,5 +1,4 @@
-<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Genetische-Implikationen/Therapeutische-Implikation-Observation.page.md). TODO:REVIEW -->
----
+***
 
 ### Inhalt
 Das Profil beschreibt die Annotation der Therapiemöglichkeiten auf Basis molekularer Merkmale (z.B. genetische Varianten, immunhistochemische Nachweise ). Die therapeutische Implikation umfasst dabei die Sicht auf sowohl medikamentöse als auch nicht-medikamentöse Therapieoptionen. 
@@ -9,3 +8,5 @@ Therapeutische Implikationen sind Wissensartefakte, die sich mit dem aktuellen W
  
 
 ---
+
+<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Genetische-Implikationen/Therapeutische-Implikation-Observation.page.md). TODO:REVIEW -->
