@@ -121,8 +121,8 @@ extension:
           display: Tumor Board Review
 dependencies:
   # 2027 pins: every MII module on its latest published version. Finals:
-  # base, medikation, patho, studie 2027.0.0 and molgen 2027.0.2. Still on
-  # ballot: meta (until its repin lands) and onkologie (final not published).
+  # base, medikation, onkologie, patho, studie 2027.0.0 and molgen 2027.0.2.
+  # Still on ballot: meta (until its repin lands).
   # biobank REMOVED (2026-12-29): the only biobank artifact this module
   # references, MII_PR_Biobank_Specimen_Bioprobe_Core, ships with base
   # 2027.0.0. consent REMOVED (2026-09-14): no artifact consumes it —
@@ -133,7 +133,7 @@ dependencies:
   de.medizininformatikinitiative.kerndatensatz.medikation: 2027.0.0
   de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0-ballot
   de.medizininformatikinitiative.kerndatensatz.molgen: 2027.0.2
-  de.medizininformatikinitiative.kerndatensatz.onkologie: 2027.0.0-ballot.1
+  de.medizininformatikinitiative.kerndatensatz.onkologie: 2027.0.0
   de.medizininformatikinitiative.kerndatensatz.patho: 2027.0.0
   de.medizininformatikinitiative.kerndatensatz.studie: 2027.0.0
   hl7.fhir.uv.genomics-reporting: 3.0.0
