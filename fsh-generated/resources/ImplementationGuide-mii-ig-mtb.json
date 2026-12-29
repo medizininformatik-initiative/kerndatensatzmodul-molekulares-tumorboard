@@ -1688,6 +1688,22 @@
       },
       {
         "reference": {
+          "reference": "ValueSet/mii-vs-mtb-copy-number-variant-typ"
+        },
+        "name": "MII VS MTB Copy Number Variant Typ",
+        "description": "DNA change types of a copy number variant (Sequence Ontology): copy number variation and its two directions.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ValueSet/mii-vs-mtb-einfache-variante-typ"
+        },
+        "name": "MII VS MTB Einfache Variante Typ",
+        "description": "DNA change types of a simple variant (Sequence Ontology): single and multiple nucleotide variants and small insertions, deletions and duplications.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
           "reference": "ValueSet/mii-vs-mtb-hrd-interpretation"
         },
         "name": "MII VS MTB HRD Interpretation",

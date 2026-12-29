@@ -176,6 +176,8 @@
 [MII_VS_MTB_Molekulare_Biomarker]: ValueSet-mii-vs-mtb-molekulare-biomarker.html
 [MII_VS_MTB_MSI_Method_Type]: ValueSet-mii-vs-mtb-msi-method-type.html
 [MII_VS_MTB_Antrag_Kostenuebernahme_Type]: ValueSet-mii-vs-mtb-antrag-kostenuebernahme.html
+[MII_VS_MTB_Copy_Number_Variant_Typ]: ValueSet-mii-vs-mtb-copy-number-variant-typ.html
+[MII_VS_MTB_Einfache_Variante_Typ]: ValueSet-mii-vs-mtb-einfache-variante-typ.html
 [MII_VS_MTB_HRD_Interpretation]: ValueSet-mii-vs-mtb-hrd-interpretation.html
 [MII_VS_MTB_Immunhistochemistry_Specific_Codes]: ValueSet-mii-vs-mtb-immunohistochemistry-specific-codes.html
 [MII_VS_MTB_Interpretation_High_Low]: ValueSet-mii-vs-mtb-interpretation-high-low.html
