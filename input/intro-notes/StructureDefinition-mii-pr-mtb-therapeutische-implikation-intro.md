@@ -1,5 +1,4 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Genetische-Implikationen/Therapeutische-Implikation-Observation.page.md). TODO:REVIEW machine-translated from German. -->
----
+***
 
 ### Content
 The profile describes the annotation of therapy options based on molecular characteristics (e.g. genetic variants, immunohistochemical findings). The therapeutic implication covers the view on both medication-based and non-medication-based therapy options. 
@@ -9,3 +8,5 @@ Therapeutic implications are knowledge artifacts that can change with the curren
  
 
 ---
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Genetische-Implikationen/Therapeutische-Implikation-Observation.page.md). TODO:REVIEW machine-translated from German. -->

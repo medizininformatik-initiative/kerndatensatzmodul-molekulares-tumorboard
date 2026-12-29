@@ -209,7 +209,7 @@
         "id": "ResearchStudy.identifier:NCT.system",
         "path": "ResearchStudy.identifier.system",
         "min": 1,
-        "patternUri": "https://www.medizininformatik-initiative.de/fhir/modul-mtb/sid/nct"
+        "patternUri": "https://clinicaltrials.gov/nctid"
       },
       {
         "id": "ResearchStudy.identifier:NCT.value",

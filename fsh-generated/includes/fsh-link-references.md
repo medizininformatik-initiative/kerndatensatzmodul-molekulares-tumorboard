@@ -103,9 +103,6 @@
 [MII_EX_MTB_NGS_Bericht_Genomic_Study]: StructureDefinition-mii-ex-mtb-ngs-bericht-genomic-study.html
 [MII_EX_MTB_Panel_Gene_List]: StructureDefinition-mii-ex-mtb-panel-gene-list.html
 [MII_LM_MTB]: StructureDefinition-mii-lm-mtb.html
-[mii-ns-mtb-nct]: NamingSystem-mii-ns-mtb-nct.html
-[mii-ns-studie-drks]: NamingSystem-mii-ns-studie-drks.html
-[mii-ns-studie-eudract]: NamingSystem-mii-ns-studie-eudract.html
 [MII_PR_MTB_BIOMARKER_HER2_STATUS]: StructureDefinition-mii-pr-mtb-biomarker-her2-status.html
 [MII_PR_MTB_Antrag_Kostenuebernahme]: StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.html
 [MII_PR_MTB_Antwort_Kostenuebernahme]: StructureDefinition-mii-pr-mtb-antwort-kostenuebernahme.html

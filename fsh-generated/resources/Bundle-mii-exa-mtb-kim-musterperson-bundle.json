@@ -6386,9 +6386,9 @@
           {
             "coding": [
               {
-                "code": "110465008",
                 "system": "http://snomed.info/sct",
-                "display": "Clinical trial (procedure)"
+                "code": "110465008",
+                "display": "Clinical trial"
               }
             ]
           }
@@ -6396,9 +6396,9 @@
         "code": {
           "coding": [
             {
-              "code": "702475000",
               "system": "http://snomed.info/sct",
-              "display": "Referral to clinical trial (procedure)"
+              "code": "702475000",
+              "display": "Referral to clinical trial"
             }
           ]
         },
@@ -6424,8 +6424,8 @@
         },
         "identifier": [
           {
-            "system": "https://www.medizininformatik-initiative.de/fhir/modul-mtb/sid/nct",
-            "value": "04503278"
+            "system": "https://clinicaltrials.gov/nctid",
+            "value": "NCT04503278"
           }
         ],
         "condition": [
@@ -7104,8 +7104,8 @@
         },
         "identifier": [
           {
-            "system": "https://www.medizininformatik-initiative.de/fhir/modul-mtb/sid/nct",
-            "value": "04713514"
+            "system": "https://clinicaltrials.gov/nctid",
+            "value": "NCT04713514"
           }
         ],
         "status": "active"
@@ -7141,9 +7141,9 @@
           {
             "coding": [
               {
-                "code": "110465008",
                 "system": "http://snomed.info/sct",
-                "display": "Clinical trial (procedure)"
+                "code": "110465008",
+                "display": "Clinical trial"
               }
             ]
           }
@@ -7151,9 +7151,9 @@
         "code": {
           "coding": [
             {
-              "code": "702475000",
               "system": "http://snomed.info/sct",
-              "display": "Referral to clinical trial (procedure)"
+              "code": "702475000",
+              "display": "Referral to clinical trial"
             }
           ]
         },
@@ -7210,9 +7210,9 @@
           {
             "coding": [
               {
-                "code": "110465008",
                 "system": "http://snomed.info/sct",
-                "display": "Clinical trial (procedure)"
+                "code": "110465008",
+                "display": "Clinical trial"
               }
             ]
           }
@@ -7220,9 +7220,9 @@
         "code": {
           "coding": [
             {
-              "code": "702475000",
               "system": "http://snomed.info/sct",
-              "display": "Referral to clinical trial (procedure)"
+              "code": "702475000",
+              "display": "Referral to clinical trial"
             }
           ]
         },

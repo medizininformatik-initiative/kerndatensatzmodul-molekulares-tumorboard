@@ -120,9 +120,8 @@ extension:
           code: "C93304"
           display: Tumor Board Review
 dependencies:
-  # 2027 pins: every MII module on its latest published version. Finals:
-  # base, medikation, onkologie, patho, studie 2027.0.0 and molgen 2027.0.2.
-  # Still on ballot: meta (until its repin lands).
+  # 2027 pins: every MII module on its final version: base, medikation, meta,
+  # onkologie, patho, studie 2027.0.0 and molgen 2027.0.2.
   # biobank REMOVED (2026-12-29): the only biobank artifact this module
   # references, MII_PR_Biobank_Specimen_Bioprobe_Core, ships with base
   # 2027.0.0. consent REMOVED (2026-09-14): no artifact consumes it —
@@ -131,7 +130,7 @@ dependencies:
   de.basisprofil.r4: 1.6.0
   de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0
   de.medizininformatikinitiative.kerndatensatz.medikation: 2027.0.0
-  de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0-ballot
+  de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0
   de.medizininformatikinitiative.kerndatensatz.molgen: 2027.0.2
   de.medizininformatikinitiative.kerndatensatz.onkologie: 2027.0.0
   de.medizininformatikinitiative.kerndatensatz.patho: 2027.0.0
