@@ -10,7 +10,7 @@
 
 Profil: [MII PR MTB Studie](StructureDefinition-mii-pr-mtb-studie.md) version: 2027.0.0-ballot.1
 
-**identifier**: [ClinicalTrials.gov](http://terminology.hl7.org/7.5.0/NamingSystem-ClinicalTrials-Gov.html)/NCT04503278
+**identifier**: [ClinicalTrials.gov](http://terminology.hl7.org/7.2.0/NamingSystem-ClinicalTrials-Gov.html)/NCT04503278
 
 **status**: Active
 

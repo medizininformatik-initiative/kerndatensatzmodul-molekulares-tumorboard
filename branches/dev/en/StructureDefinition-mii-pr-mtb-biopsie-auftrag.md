@@ -59,7 +59,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-biopsi
   "name" : "MII_PR_MTB_Biopsie_Auftrag",
   "title" : "MII PR MTB Biopsie Auftrag",
   "status" : "active",
-  "date" : "2026-12-29T20:27:50+00:00",
+  "date" : "2026-12-29T20:55:41+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
