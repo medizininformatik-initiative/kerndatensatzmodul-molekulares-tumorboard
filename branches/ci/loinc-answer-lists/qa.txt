@@ -2,8 +2,8 @@ MII_IG_MTB_DE : Validation Results
 =========================================
 
 err = 26, warn = 4529, info = 14972, broken links = 0
-IG Publisher Version: 3.0.11 Out of date - current version is null
-Generated Tue Dec 29 18:21:30 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.mtb#2027.0.0-ballot.1 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb)
+IG Publisher Version: 3.0.11 Out of date - current version is 3.0.12
+Generated Tue Dec 29 18:49:20 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.mtb#2027.0.0-ballot.1 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb)
  Build Errors : 12 / 256 / 0
  /home/runner/work/kerndatensatzmodul-molekulares-tumorboard/kerndatensatzmodul-molekulares-tumorboard/fsh-generated/resources/Bundle-mii-exa-mtb-kim-musterperson-bundle : 8 / 315 / 444
  /home/runner/work/kerndatensatzmodul-molekulares-tumorboard/kerndatensatzmodul-molekulares-tumorboard/fsh-generated/resources/CapabilityStatement-mii-cps-mtb-capabilitystatement : 0 / 45 / 148
@@ -20611,9 +20611,9 @@ INFORMATION: ValueSet/mii-vs-mtb-follow-up-grund-nicht-umsetzung: ValueSet.compo
 WARNING: ValueSet/mii-vs-mtb-follow-up-grund-nicht-umsetzung: ValueSet: Resource has a language (de-DE), and the XHTML has a lang (en), but they differ
 WARNING: Resource: The resource ValueSet/mii-vs-mtb-follow-up-grund-nicht-umsetzung should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-mtb-follow-up-grund-nicht-umsetzung'): Error from http://127.0.0.1:8090/fhir: Error: [1e140aa2-b039-4634-98a2-b6757d3f4522]: A usable code system with URL https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund could not be resolved.
-Information: X-Request-Id: 818790f7-07d9-42d9-a6f0-93d7f07eb6e6
+Information: X-Request-Id: 501368b1-d496-4a3a-b445-9381fd872b08
 WARNING: ValueSet.where(id = 'mii-vs-mtb-follow-up-grund-nicht-umsetzung'): Error from http://127.0.0.1:8090/fhir: Error: [1e140aa2-b039-4634-98a2-b6757d3f4522]: A usable code system with URL https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund could not be resolved.
-Information: X-Request-Id: 660da4b5-1aab-449d-9fc4-96274f3cc60e
+Information: X-Request-Id: 1c9ca116-e179-49ff-abf8-01589545b092
 
 
 == fsh-generated/resources/ValueSet-mii-vs-mtb-follow-up-status.json ==
@@ -20730,9 +20730,9 @@ INFORMATION: ValueSet/mii-vs-mtb-mmr-proficiency: ValueSet.compose.include[0]: T
 WARNING: ValueSet/mii-vs-mtb-mmr-proficiency: ValueSet: Resource has a language (de-DE), and the XHTML has a lang (en), but they differ
 WARNING: Resource: The resource ValueSet/mii-vs-mtb-mmr-proficiency should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-mtb-mmr-proficiency'): Error from http://127.0.0.1:8090/fhir: Error: [afa91d99-23a9-4642-b324-5eb99b71fda3]: A usable code system with URL https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html could not be resolved.
-Information: X-Request-Id: 4d430896-b6ef-4756-a2cc-4c2ed3a56794
+Information: X-Request-Id: ec480f1b-e229-4d8a-aa3c-095a72aced8f
 WARNING: ValueSet.where(id = 'mii-vs-mtb-mmr-proficiency'): Error from http://127.0.0.1:8090/fhir: Error: [afa91d99-23a9-4642-b324-5eb99b71fda3]: A usable code system with URL https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html could not be resolved.
-Information: X-Request-Id: 59a113c8-a99f-4ffb-b549-510420616ba0
+Information: X-Request-Id: 0c5ae18b-cee4-4563-8c2d-4a2b456c722a
 
 
 == fsh-generated/resources/ValueSet-mii-vs-mtb-molekulare-biomarker.json ==
@@ -20774,9 +20774,9 @@ WARNING: ValueSet/mii-vs-mtb-oncotree: ValueSet.compose.include[0].system: No de
 WARNING: ValueSet/mii-vs-mtb-oncotree: ValueSet: Resource has a language (de-DE), and the XHTML has a lang (en), but they differ
 WARNING: Resource: The resource ValueSet/mii-vs-mtb-oncotree should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-mtb-oncotree'): Error from http://127.0.0.1:8090/fhir: Error: [33501f23-81af-4b9a-8015-26dd2630d65e]: A usable code system with URL http://data.mskcc.org/ontologies/oncotree could not be resolved.
-Information: X-Request-Id: 9fcb8e94-4296-4ece-bef7-b9774131c446
+Information: X-Request-Id: c29416e0-254f-4ce8-b2aa-21234bb79410
 WARNING: ValueSet.where(id = 'mii-vs-mtb-oncotree'): Error from http://127.0.0.1:8090/fhir: Error: [33501f23-81af-4b9a-8015-26dd2630d65e]: A usable code system with URL http://data.mskcc.org/ontologies/oncotree could not be resolved.
-Information: X-Request-Id: 3ef69a27-071b-4e42-8f53-e1e7eccfbf8c
+Information: X-Request-Id: d70a5105-2b9e-4b22-adbb-62b6237ca4b2
 
 
 == fsh-generated/resources/ValueSet-mii-vs-mtb-panel-archer-lung-v2.json ==

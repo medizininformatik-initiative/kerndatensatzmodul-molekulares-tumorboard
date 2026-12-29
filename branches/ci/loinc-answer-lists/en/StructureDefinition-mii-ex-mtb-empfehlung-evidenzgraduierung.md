@@ -46,7 +46,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-empfeh
   "name" : "MII_EX_MTB_Empfehlung_Evidenzgraduierung",
   "title" : "MII EX MTB Empfehlung Evidenzgraduierung",
   "status" : "active",
-  "date" : "2026-12-29T18:08:34+00:00",
+  "date" : "2026-12-29T18:33:11+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
