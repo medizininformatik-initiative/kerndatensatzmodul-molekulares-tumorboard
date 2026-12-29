@@ -244,6 +244,11 @@
         "mustSupport": true
       },
       {
+        "id": "Observation.component",
+        "path": "Observation.component",
+        "min": 1
+      },
+      {
         "id": "Observation.component:gene-studied",
         "path": "Observation.component",
         "sliceName": "gene-studied",
@@ -573,6 +578,51 @@
               ]
             }
           ]
+        }
+      },
+      {
+        "id": "Observation.component:coding-change-type",
+        "path": "Observation.component",
+        "sliceName": "coding-change-type",
+        "short": "Type of the DNA change (SNV, MNV, insertion, deletion, indel, duplication)",
+        "_short": {
+          "extension": [
+            {
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Typ der DNA-Veränderung (SNV, MNV, Insertion, Deletion, Indel, Duplikation)"
+                }
+              ],
+              "url": "http://hl7.org/fhir/StructureDefinition/translation"
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Type of the DNA change (SNV, MNV, insertion, deletion, indel, duplication)"
+                }
+              ]
+            }
+          ]
+        },
+        "min": 1
+      },
+      {
+        "id": "Observation.component:coding-change-type.value[x]",
+        "path": "Observation.component.value[x]",
+        "binding": {
+          "strength": "required",
+          "valueSet": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-einfache-variante-typ"
         }
       },
       {

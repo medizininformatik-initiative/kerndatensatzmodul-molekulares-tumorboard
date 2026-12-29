@@ -213,3 +213,7 @@ Alias: $mii-vs-mtb-panel-tso-500-fusion = https://www.medizininformatik-initiati
 Alias: $clinicaltrials-gov-nctid = https://clinicaltrials.gov/nctid
 Alias: $mii-ns-studie-drks = https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/drks
 Alias: $mii-ns-studie-eudract = https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/eudract
+
+Alias: $SO = http://www.sequenceontology.org
+Alias: $mii-vs-mtb-einfache-variante-typ = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-einfache-variante-typ
+Alias: $mii-vs-mtb-copy-number-variant-typ = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-copy-number-variant-typ

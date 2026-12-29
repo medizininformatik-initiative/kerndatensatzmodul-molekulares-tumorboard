@@ -127,3 +127,12 @@ Description: "Copy Number Variant (CNV)"
 * insert Translation(component[copy-number-neutral-loh] ^definition, de-DE, Kopienzahlneutraler Verlust der Heterozygotie)
 * insert Translation(component[copy-number-neutral-loh] ^short, en, Copy number neutral LoH)
 * insert Translation(component[copy-number-neutral-loh] ^definition, en, Copy number neutral Loss of heterozygosity)
+
+// Type of the DNA change. Mandatory and bound to a value set that is disjoint
+// from the one of the other variant profiles: it is what makes the profiles
+// distinguishable (DiagnosticReport.result of the NGS report is sliced by profile).
+* component[coding-change-type] 1..1 MS
+* component[coding-change-type] ^short = "Type of the DNA change: copy number variation, gain or loss"
+* insert Translation(component[coding-change-type] ^short, de-DE, [[Typ der DNA-Veränderung: Kopienzahlvariation, Zugewinn oder Verlust]])
+* insert Translation(component[coding-change-type] ^short, en, [[Type of the DNA change: copy number variation, gain or loss]])
+* component[coding-change-type].valueCodeableConcept from MII_VS_MTB_Copy_Number_Variant_Typ (required)

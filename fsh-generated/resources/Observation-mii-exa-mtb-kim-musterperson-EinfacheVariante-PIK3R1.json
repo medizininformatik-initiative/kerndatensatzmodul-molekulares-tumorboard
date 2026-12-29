@@ -51,6 +51,26 @@
         "coding": [
           {
             "system": "http://loinc.org",
+            "code": "48019-4",
+            "display": "DNA change type"
+          }
+        ]
+      },
+      "valueCodeableConcept": {
+        "coding": [
+          {
+            "code": "SO:0001483",
+            "system": "http://www.sequenceontology.org",
+            "display": "SNV"
+          }
+        ]
+      }
+    },
+    {
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
             "code": "48005-3",
             "display": "Amino acid change (pHGVS)"
           }
