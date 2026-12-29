@@ -1,5 +1,4 @@
-<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Therapieplan-MTB-Beschluss/Weitere-Empfehlungen/Biopsie-Auftrag-ServiceRequest.page.md). TODO:REVIEW -->
----
+***
 
 ### Inhalt
 
@@ -26,3 +25,5 @@ Die Statusangabe eines Auftrags zur Rebiopsie bezieht sich auf dessen Umsetzungs
 Beispiel: Rebiopsie-Auftrag für Kim Musterperson vom 28.03.2023 (siehe [Szenarien](guidance.html))
 
 ---
+
+<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Therapieplan-MTB-Beschluss/Weitere-Empfehlungen/Biopsie-Auftrag-ServiceRequest.page.md). TODO:REVIEW -->

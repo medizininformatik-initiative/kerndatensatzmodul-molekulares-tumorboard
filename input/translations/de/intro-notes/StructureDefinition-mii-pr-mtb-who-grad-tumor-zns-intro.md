@@ -1,5 +1,4 @@
-<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Diagnose/WHO-Grad-ZNS-Observation.page.md). TODO:REVIEW -->
----
+***
 
 ### Inhalt
 
@@ -14,3 +13,5 @@ Es ist mittelfristig geplant, dieses Profil gemeinsam mit anderen onkologisch re
 **Beispiele**
 
 [mii-vs-mtb-who-grad-tumor-zns](ValueSet-mii-vs-mtb-who-grad-tumor-zns.html)
+
+<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Diagnose/WHO-Grad-ZNS-Observation.page.md). TODO:REVIEW -->
