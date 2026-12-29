@@ -1,3 +1,8 @@
+Invariant: mii-mtb-rnaseq-1
+Description: "An RNA-Seq observation carries no DNA change type (component with LOINC 48019-4)."
+Severity: #error
+Expression: "component.where(code.coding.where(system = 'http://loinc.org' and code = '48019-4').exists()).empty()"
+
 Profile: MII_PR_MTB_RNA_Seq
 Parent: MII_PR_MolGen_Variante
 Id: mii-pr-mtb-rna-seq
@@ -63,5 +68,6 @@ Description: "RNA Seq"
 // An expression measurement is not a DNA change. The simple variant and the
 // copy number variant profiles require component[coding-change-type]; excluding
 // it here keeps the three profiles disjoint (DiagnosticReport.result of the NGS
-// report is sliced by profile).
-* component[coding-change-type] 0..0
+// report is sliced by profile). As an invariant, not as a slice with max 0: the
+// HL7 validator accepted a resource carrying the component against a 0..0 slice.
+* obeys mii-mtb-rnaseq-1
