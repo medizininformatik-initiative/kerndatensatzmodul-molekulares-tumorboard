@@ -205,3 +205,7 @@ Alias: $mii-vs-mtb-panel-tcm-ngs = https://www.medizininformatik-initiative.de/f
 Alias: $mii-vs-mtb-panel-basic-ngs = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-panel-basic-ngs
 Alias: $mii-vs-mtb-panel-tso-500-snv = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-panel-tso-500-snv
 Alias: $mii-vs-mtb-panel-tso-500-fusion = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-panel-tso-500-fusion
+
+Alias: $SO = http://www.sequenceontology.org
+Alias: $mii-vs-mtb-einfache-variante-typ = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-einfache-variante-typ
+Alias: $mii-vs-mtb-copy-number-variant-typ = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-copy-number-variant-typ

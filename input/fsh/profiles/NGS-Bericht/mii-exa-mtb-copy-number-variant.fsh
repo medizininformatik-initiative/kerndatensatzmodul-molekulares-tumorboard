@@ -18,6 +18,8 @@ Description: "Beispiel fuer eine Copy Number Variant (CNV)."
 * component[exact-start-end].valueRange.low.value = 43044295
 * component[exact-start-end].valueRange.high.value = 43125364
 
+* component[coding-change-type].code = $LNC#48019-4 "DNA change type"
+* component[coding-change-type].valueCodeableConcept = $SO#SO:0001742 "copy_number_gain"
 * component[copy-number].code = $LNC#82155-3
 * component[copy-number].valueQuantity.value = 3
 * component[copy-number].valueQuantity.code = #1

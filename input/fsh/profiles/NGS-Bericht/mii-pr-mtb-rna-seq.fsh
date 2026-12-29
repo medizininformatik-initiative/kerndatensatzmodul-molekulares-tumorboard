@@ -59,3 +59,9 @@ Description: "RNA Seq"
 * insert Translation(component[cohort-ranking] ^short, de-DE, Kohortenranking)
 * insert Translation(component[cohort-ranking] ^short, en, Cohort ranking)
 * component[cohort-ranking].value[x] only Quantity
+
+// An expression measurement is not a DNA change. The simple variant and the
+// copy number variant profiles require component[coding-change-type]; excluding
+// it here keeps the three profiles disjoint (DiagnosticReport.result of the NGS
+// report is sliced by profile).
+* component[coding-change-type] 0..0
