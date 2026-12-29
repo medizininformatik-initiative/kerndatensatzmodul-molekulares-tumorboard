@@ -146,7 +146,7 @@ Alias: $OT = http://data.mskcc.org/ontologies/oncotree
 Alias: $bwhc-cnv-type = http://bwhc.de/mtb/genetics-copy-number-variant
 // ── Appended by the template migration (module-template v0.13.2 scaffold
 //    aliases the module lacked; per-definition merge, module definitions win) ──
-Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20250701
+Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115
 Alias: $sct-no-ver = http://snomed.info/sct
 Alias: $loinc = http://loinc.org
 Alias: $icd-10 = http://hl7.org/fhir/sid/icd-10
