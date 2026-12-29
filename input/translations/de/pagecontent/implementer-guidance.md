@@ -175,7 +175,7 @@ Die folgenden SNOMED CT Codes sind korrekt, aber neuer als die auf dem Terminolo
 
 | Paket | Version | Beschreibung |
 |-------|---------|--------------|
-| `de.medizininformatikinitiative.kerndatensatz.meta` | 2027.0.0-ballot | MII Kerndatensatz Meta |
+| `de.medizininformatikinitiative.kerndatensatz.meta` | 2027.0.0 | MII Kerndatensatz Meta |
 | `de.medizininformatikinitiative.kerndatensatz.base` | 2027.0.0 | MII Kerndatensatz Basis |
 | `de.medizininformatikinitiative.kerndatensatz.onkologie` | 2027.0.0 | MII Modul Onkologie |
 | `de.medizininformatikinitiative.kerndatensatz.molgen` | 2027.0.2 | MII Modul Molekulargenetik |
