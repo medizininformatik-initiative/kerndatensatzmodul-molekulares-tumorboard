@@ -69,6 +69,8 @@ package "Befunde" as P_Befunde {
     ' ref: mii-pr-mtb-ngs-bericht#result:EinfacheVariante, mii-pr-mtb-ngs-bericht#result:CopyNumberVariant, mii-pr-mtb-ngs-bericht#result:DNAFusion, mii-pr-mtb-ngs-bericht#result:RNAFusion, mii-pr-mtb-ngs-bericht#result:RNASeq
     + result: Biomarker
     ' ref: mii-pr-mtb-ngs-bericht#result:MolekularerBiomarker, mii-pr-mtb-ngs-bericht#result:TumorMutionalBurden, mii-pr-mtb-ngs-bericht#result:MSI, mii-pr-mtb-ngs-bericht#result:Ploidie, mii-pr-mtb-ngs-bericht#result:HRDScore, mii-pr-mtb-ngs-bericht#result:BRCAness, mii-pr-mtb-ngs-bericht#result:MolekularerBiomarkerHER2Status
+    + result: Tumorzellgehalt
+    ' ref: mii-pr-mtb-ngs-bericht#result:Tumorzellgehalt
   }
   class "GenomicStudy\n<size:10>Procedure</size>" as GS #FFEE22 {
     + extension: GenomicStudyAnalysis
@@ -232,6 +234,7 @@ Vortherapie --> Plan
 NGS --> Probe
 NGS --> P_Var
 NGS --> P_Bio
+NGS -[norank]-> TZG
 GS --> GSA
 Panel .. GSA
 MolPath --> IHC
