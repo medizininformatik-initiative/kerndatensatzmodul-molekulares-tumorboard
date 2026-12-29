@@ -120,17 +120,16 @@ extension:
           code: "C93304"
           display: Tumor Board Review
 dependencies:
-  # 2027-BALLOT pins (user decision 2026-09-11): every MII module on its latest
-  # published version — final 2027.0.0-ballot (base/medikation/meta/studie),
-  # post-ballot fix (molgen ballot.1), all on their
-  # final ballot (biobank/patho finals live on Simplifier; packages2 lags). Publish DATES from packages2.fhir.org decide, not
-  # version-string ordering: the finals were published AFTER the rcs. consent REMOVED (2026-09-14): no
-  # artifact consumes it — mii-pr-mtb-consent-given parents plain Observation,
-  # the only namespace hit was a never-used alias. basisprofil 1.6.0 per the
-  # ballot wave (base 2027-ballot pins it). run.log `deps ballot-repin`.
+  # 2027 pins: every MII module on its latest published version. Finals:
+  # base, medikation, patho, studie 2027.0.0 and molgen 2027.0.2. Still on
+  # ballot: meta (until its repin lands) and onkologie (final not published).
+  # biobank REMOVED (2026-12-29): the only biobank artifact this module
+  # references, MII_PR_Biobank_Specimen_Bioprobe_Core, ships with base
+  # 2027.0.0. consent REMOVED (2026-09-14): no artifact consumes it —
+  # mii-pr-mtb-consent-given parents plain Observation. basisprofil 1.6.0 is
+  # the version base 2027.0.0 pins.
   de.basisprofil.r4: 1.6.0
   de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0
-  de.medizininformatikinitiative.kerndatensatz.biobank: 2027.0.0-ballot
   de.medizininformatikinitiative.kerndatensatz.medikation: 2027.0.0
   de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0-ballot
   de.medizininformatikinitiative.kerndatensatz.molgen: 2027.0.2
