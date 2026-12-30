@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Location xmlns="http://hl7.org/fhir">
+  <id value="mii-exa-mtb-study-cldn6-location-0"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Location mii-exa-mtb-study-cldn6-location-0</b></p><a name="mii-exa-mtb-study-cldn6-location-0"> </a><a name="hcmii-exa-mtb-study-cldn6-location-0"> </a><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Peter MacCallum Cancer Centre</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="Physical location">Address:</td><td colspan="3">Melbourne Victoria 3000 Australia </td></tr><tr><td style="background-color: #f3f5da" title="The latitude and longitude of the location (WGS84)">Position:</td><td colspan="3">-37.814, 144.96332</td></tr></table></div><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Location mii-exa-mtb-study-cldn6-location-0</b></p><a name="de-mii-exa-mtb-study-cldn6-location-0"> </a><a name="de-hcmii-exa-mtb-study-cldn6-location-0"> </a><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Peter MacCallum Cancer Centre</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="Physical location">Address:</td><td colspan="3">Melbourne Victoria 3000 Australia </td></tr><tr><td style="background-color: #f3f5da" title="The latitude and longitude of the location (WGS84)">Position:</td><td colspan="3">-37.814, 144.96332</td></tr></table></div></div>
+  </text>
+  <name value="Peter MacCallum Cancer Centre"/>
+  <address>
+    <city value="Melbourne"/>
+    <state value="Victoria"/>
+    <postalCode value="3000"/>
+    <country value="Australia"/>
+  </address>
+  <position>
+    <longitude value="144.96332"/>
+    <latitude value="-37.814"/>
+  </position>
+</Location>

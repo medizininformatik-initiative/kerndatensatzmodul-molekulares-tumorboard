@@ -1,0 +1,49 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "mii-vs-mtb-copy-number-variant-typ",
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: ValueSet mii-vs-mtb-copy-number-variant-typ</b></p><a name=\"mii-vs-mtb-copy-number-variant-typ\"> </a><a name=\"hcmii-vs-mtb-copy-number-variant-typ\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: de-DE</p></div><ul><li>Include these codes as defined in <a href=\"http://terminology.hl7.org/6.5.0/CodeSystem-SO.html\"><code>http://www.sequenceontology.org</code></a><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td>SO:0001019</td><td>copy_number_variation</td></tr><tr><td>SO:0001742</td><td>copy_number_gain</td></tr><tr><td>SO:0001743</td><td>copy_number_loss</td></tr></table></li></ul></div>"
+  },
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-copy-number-variant-typ",
+  "version" : "2027.0.0-ballot.1",
+  "name" : "MII_VS_MTB_Copy_Number_Variant_Typ",
+  "title" : "MII VS MTB Copy Number Variant Typ",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-30T12:38:41+00:00",
+  "publisher" : "Medizininformatik-Initiative",
+  "contact" : [{
+    "name" : "Medizininformatik-Initiative",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.medizininformatik-initiative.de"
+    }]
+  }],
+  "description" : "DNA change types of a copy number variant (Sequence Ontology): copy number variation and its two directions.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DE",
+      "display" : "Germany"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "system" : "http://www.sequenceontology.org",
+      "concept" : [{
+        "code" : "SO:0001019",
+        "display" : "copy_number_variation"
+      },
+      {
+        "code" : "SO:0001742",
+        "display" : "copy_number_gain"
+      },
+      {
+        "code" : "SO:0001743",
+        "display" : "copy_number_loss"
+      }]
+    }]
+  }
+}
