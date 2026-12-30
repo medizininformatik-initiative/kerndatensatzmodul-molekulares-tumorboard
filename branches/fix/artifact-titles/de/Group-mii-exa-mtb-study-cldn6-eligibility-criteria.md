@@ -1,6 +1,6 @@
-# NCT04503278 Eligibility Criteria - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# NCT04503278 Einschlusskriterien - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Group: NCT04503278 Eligibility Criteria
+## Beispiel Group: NCT04503278 Einschlusskriterien
 
 -------
 

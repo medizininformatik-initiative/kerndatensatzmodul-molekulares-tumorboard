@@ -1,6 +1,6 @@
-# MII PR MTB Behandlungsepisode Beispiel - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Beispiel MTB-Behandlungsepisode - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel ClinicalImpression: MII PR MTB Behandlungsepisode Beispiel
+## Beispiel ClinicalImpression: Beispiel MTB-Behandlungsepisode
 
 -------
 

@@ -1,6 +1,6 @@
-# Studie TEDOVA - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Study TEDOVA - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example ResearchStudy: Studie TEDOVA
+## Example ResearchStudy: Study TEDOVA
 
 -------
 

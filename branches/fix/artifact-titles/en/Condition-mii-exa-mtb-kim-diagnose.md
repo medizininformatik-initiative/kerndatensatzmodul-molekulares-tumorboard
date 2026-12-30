@@ -1,6 +1,6 @@
-# Bestätigte Primärdiagnose - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Confirmed primary diagnosis - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Condition: Bestätigte Primärdiagnose
+## Example Condition: Confirmed primary diagnosis
 
 -------
 

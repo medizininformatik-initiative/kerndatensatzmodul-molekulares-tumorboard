@@ -709,8 +709,8 @@
       <reference>
         <reference value="ResearchStudy/mii-exa-mtb-study-cldn6"/>
       </reference>
-      <name value="A Clinical Study of the Safety and Effectiveness of an Investigational Cell Therapy Given With and Without an Investigational RNA-based Vaccine in Patients With Organ Tumors"/>
-      <description value="This is a Phase I, FIH, open-label, multicenter, dose escalation trial with expansion cohorts to evaluate safety and preliminary efficacy of claudin 6 (CLDN6) chimeric antigen receptor T cells (CAR-T) with or without CLDN6 ribonucleic acid lipoplexes (RNA-LPX) in patients with CLDN6-positive relapsed or refractory advanced solid tumors."/>
+      <name value="Klinische Studie zur Sicherheit und Wirksamkeit einer experimentellen Zelltherapie mit und ohne experimentellen RNA-basierten Impfstoff bei Patienten mit Organtumoren"/>
+      <description value="Offene, multizentrische Phase-I-Dosiseskalationsstudie (First in Human) mit Expansionskohorten zur Bewertung der Sicherheit und vorläufigen Wirksamkeit von Claudin-6-(CLDN6-)CAR-T-Zellen mit oder ohne CLDN6-RNA-Lipoplexe (RNA-LPX) bei Patienten mit CLDN6-positiven rezidivierten oder refraktären fortgeschrittenen soliden Tumoren."/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie"/>
     </resource>
     <resource>
@@ -746,140 +746,8 @@
         <reference value="DeviceDefinition/mii-dd-mtb-panel-basic-ngs"/>
       </reference>
       <name value="Basic-NGS Panel"/>
-      <description value="Panel-Template: Basic-NGS Panel. 36 Gene; nur SNVs. TODO:REVIEW Betreiber/Hersteller des Hauspanels ergaenzen."/>
+      <description value="Panel-Template: Basic-NGS Panel. 36 Gene; nur SNVs. TODO:REVIEW Betreiber/Hersteller des Hauspanels ergänzen."/>
       <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/MII-EXA-MTB-DNA-Fusion-1"/>
-      </reference>
-      <name value="Beispiel DNA-Fusion"/>
-      <description value="Beispiel fuer eine DNA-Fusion in Tumorzellen."/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-dna-fusion"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/MII-EXA-MTB-Diagnostische-Implikation-1"/>
-      </reference>
-      <name value="Beispiel fuer BRAF Mutation MTB Diagnostische Implikation"/>
-      <description value="Beispiel fuer diagnostische Implikation im Kontext des Molecular Tumor Boards basierend auf einer BRAF-Mutation."/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnostische-implikation"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/MII-EXA-MTB-BRCAness-1"/>
-      </reference>
-      <name value="Beispiel fuer BRCAness-Analyse"/>
-      <description value="Dieses Beispiel beschreibt eine BRCAness-Analyse, die das Verhalten eines Tumors in Bezug auf BRCA-ähnliche Eigenschaften darstellt."/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-brcaness"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/MII-EXA-MTB-Copy-Number-Variant-1"/>
-      </reference>
-      <name value="Beispiel fuer Copy Number Variant"/>
-      <description value="Beispiel fuer eine Copy Number Variant (CNV)."/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/MII-EXA-MTB-HRD-Score-1"/>
-      </reference>
-      <name value="Beispiel HRD-Score"/>
-      <description value="Beispiel fuer einen HRD-Score, der den Grad der homologen Rekombinationsdefizienz beschreibt."/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/MII-EXA-MTB-HRD-Score-2"/>
-      </reference>
-      <name value="Beispiel HRD-Score (intermediär)"/>
-      <description value="Beispiel fuer einen HRD-Score mit intermediärer Interpretation."/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/MII-EXA-MTB-Mikrosatelliteninstabilitaet-1"/>
-      </reference>
-      <name value="Beispiel Mikrosatelliteninstabilität"/>
-      <description value="Beispiel fuer Mikrosatelliteninstabilität in Tumorzellen aufgrund von MMR-Störung."/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mikrosatelliteninstabilitaet"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/MII-EXA-MTB-Mutationslast-1"/>
-      </reference>
-      <name value="Beispiel Mutationslast in Tumorprobe (MTB)"/>
-      <description value="Beispiel fuer die Mutationslast in einer Tumorprobe mit Bezug zu molekularem Tumorboard."/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mutationslast"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/MII-EXA-MTB-RNA-Fusion-1"/>
-      </reference>
-      <name value="Beispiel RNA-Fusion"/>
-      <description value="Beispiel fuer eine RNA-Fusion (EML4-ALK) in Tumorzellen."/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-rna-fusion"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/mii-exa-mtb-who-grad-tumor-zns-1"/>
-      </reference>
-      <name value="Beispiel WHO-Grad Tumor ZNS"/>
-      <description value="Beispiel für WHO Grad Tumor"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-who-grad-tumor-zns"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Specimen"/>
-      </extension>
-      <reference>
-        <reference value="Specimen/mii-exa-mtb-specimen"/>
-      </reference>
-      <name value="Beispiel-Probe (Tumorgewebe)"/>
-      <description value="Generische Tumorgewebe-Probe als Referenzziel der Profil-Beispiele."/>
-      <exampleBoolean value="true"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Condition"/>
-      </extension>
-      <reference>
-        <reference value="Condition/mii-exa-mtb-kim-diagnose"/>
-      </reference>
-      <name value="Bestätigte Primärdiagnose"/>
-      <description value="Bestätigte Primärdiagnose C48.2 für Kim Musterperson"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnose-primaertumor"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -900,7 +768,7 @@
         <reference value="PractitionerRole/mii-exa-mtb-study-investigator-biontech"/>
       </reference>
       <name value="BioNTech Responsible Person"/>
-      <description value="Investigator: BioNTech Responsible Person, BioNTech SE"/>
+      <description value="Prüfer: BioNTech Responsible Person, BioNTech SE"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -910,8 +778,8 @@
       <reference>
         <reference value="Observation/MII-EXA-MTB-Einfache-Variante"/>
       </reference>
-      <name value="BRAF Variante"/>
-      <description value="Beispiel fuer einfache genetische Variante im BRAF Gen an Hand von NGS."/>
+      <name value="BRAF-Variante"/>
+      <description value="Beispiel für eine einfache genetische Variante im BRAF-Gen anhand von NGS."/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante"/>
     </resource>
     <resource>
@@ -921,7 +789,7 @@
       <reference>
         <reference value="Observation/MTBObservationCA125-1"/>
       </reference>
-      <name value="CA 125 Tumor Marker Observation 1"/>
+      <name value="CA 125 Tumormarker-Messung 1"/>
       <description value="22.04.2022 CA 125 42,3 IU/ml"/>
       <exampleBoolean value="true"/>
     </resource>
@@ -932,7 +800,7 @@
       <reference>
         <reference value="Observation/MTBObservationCA125-2"/>
       </reference>
-      <name value="CA 125 Tumor Marker Observation 2"/>
+      <name value="CA 125 Tumormarker-Messung 2"/>
       <description value="18.07.2022 CA 125 45,8 IU/ml"/>
       <exampleBoolean value="true"/>
     </resource>
@@ -943,7 +811,7 @@
       <reference>
         <reference value="Observation/MTBObservationCA125-3"/>
       </reference>
-      <name value="CA 125 Tumor Marker Observation 3"/>
+      <name value="CA 125 Tumormarker-Messung 3"/>
       <description value="24.10.2022 CA 125 49,7 IU/ml"/>
       <exampleBoolean value="true"/>
     </resource>
@@ -954,7 +822,7 @@
       <reference>
         <reference value="Observation/MTBObservationCA125-4"/>
       </reference>
-      <name value="CA 125 Tumor Marker Observation 4"/>
+      <name value="CA 125 Tumormarker-Messung 4"/>
       <description value="27.12.2022 CA 125 67,2 IU/ml"/>
       <exampleBoolean value="true"/>
     </resource>
@@ -965,7 +833,7 @@
       <reference>
         <reference value="Observation/MTBObservationCA125-5"/>
       </reference>
-      <name value="CA 125 Tumor Marker Observation 5"/>
+      <name value="CA 125 Tumormarker-Messung 5"/>
       <description value="24.03.2023 CA 125 43,7 IU/ml"/>
       <exampleBoolean value="true"/>
     </resource>
@@ -976,7 +844,7 @@
       <reference>
         <reference value="Observation/MTBObservationCA125-6"/>
       </reference>
-      <name value="CA 125 Tumor Marker Observation 6"/>
+      <name value="CA 125 Tumormarker-Messung 6"/>
       <description value="20.06.2023 CA 125 78,2 IU/ml"/>
       <exampleBoolean value="true"/>
     </resource>
@@ -1009,8 +877,8 @@
       <reference>
         <reference value="Observation/mii-exa-mtb-kim-musterperson-CNVariante-CCNE1"/>
       </reference>
-      <name value="CCNE1 Einfache Variante 2"/>
-      <description value="Kopienzahlveränderung bei einer CCNE1-Mutation"/>
+      <name value="CCNE1 Copy Number Variant"/>
+      <description value="Kopienzahlveränderung bei CCNE1"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant"/>
     </resource>
     <resource>
@@ -1026,6 +894,28 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/mii-exa-mtb-kim-diagnose"/>
+      </reference>
+      <name value="Bestätigte Primärdiagnose"/>
+      <description value="Bestätigte Primärdiagnose C48.2 für Kim Musterperson"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnose-primaertumor"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-mtb-kim-musterperson-aufklaerung"/>
+      </reference>
+      <name value="Einwilligung zur MTB-Besprechung Kim Musterperson"/>
+      <description value="Einwilligung von Kim Musterperson zur Besprechung im Molekularen Tumorboard vom 02.01.2023"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-consent-given"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="DeviceDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
@@ -1035,7 +925,7 @@
         <reference value="DeviceDefinition/mii-dd-mtb-panel-master"/>
       </reference>
       <name value="DKTK/MASTER Whole-Genome/-Exome Sequencing"/>
-      <description value="Panel-Template: DKTK/MASTER Whole-Genome/-Exome Sequencing. Analyse im DKTK/MASTER-Programm; genomweit, keine endliche Panelliste (all_assessed). TODO:REVIEW Hersteller/Betreiber ergaenzen (Konsortium, kein Produkt)."/>
+      <description value="Panel-Template: DKTK/MASTER Whole-Genome/-Exome Sequencing. Analyse im DKTK/MASTER-Programm; genomweit, keine endliche Panelliste (all_assessed). TODO:REVIEW Hersteller/Betreiber ergänzen (Konsortium, kein Produkt)."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1076,44 +966,22 @@
         <valueString value="Observation"/>
       </extension>
       <reference>
-        <reference value="Observation/mii-exa-mtb-kim-musterperson-aufklaerung"/>
+        <reference value="Observation/MII-EXA-MTB-BRCAness-1"/>
       </reference>
-      <name value="Einwilligung zur MTB-Besprechung Kim Musterperson"/>
-      <description value="Einwilligung von Kim Musterperson zur Besprechung im Molekularen Tumorboard vom 02.01.2023"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-consent-given"/>
+      <name value="Beispiel BRCAness-Analyse"/>
+      <description value="Dieses Beispiel beschreibt eine BRCAness-Analyse, die das Verhalten eines Tumors in Bezug auf BRCA-ähnliche Eigenschaften darstellt."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-brcaness"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="ServiceRequest"/>
+        <valueString value="Observation"/>
       </extension>
       <reference>
-        <reference value="ServiceRequest/mii-exa-mtb-kim-rebiopsie-aszites"/>
+        <reference value="Observation/MII-EXA-MTB-Copy-Number-Variant-1"/>
       </reference>
-      <name value="Empfehlung Biopsie"/>
-      <description value="Empfehlung erneute Biopsie wegen progrediente Aszites"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biopsie-auftrag"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="ServiceRequest"/>
-      </extension>
-      <reference>
-        <reference value="ServiceRequest/mii-exa-mtb-kim-histologie-evaluation-aszites"/>
-      </reference>
-      <name value="Empfehlung Histologie-Evaluation"/>
-      <description value="Empfehlung erneute histologische Evaluation wegen progrediente Aszites"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-histologie-evaluation-auftrag"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="ServiceRequest"/>
-      </extension>
-      <reference>
-        <reference value="ServiceRequest/mii-exa-mtb-kim-humangenetische-beratung-aszites"/>
-      </reference>
-      <name value="Empfehlung Human-genetische Beratung"/>
-      <description value="Empfehlung erneute Human-genetische Beratung wegen progrediente Aszites"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-humangenetische-beratung-auftrag"/>
+      <name value="Beispiel Copy Number Variant"/>
+      <description value="Beispiel für eine Copy Number Variant (CNV)."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1136,6 +1004,28 @@
       <name value="Beispiel Antwort auf Antrag auf Kostenübernahme"/>
       <description value="Minimales Beispiel für die Antwort der Krankenkasse auf einen Antrag auf Kostenübernahme."/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antwort-kostenuebernahme"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/MII-EXA-MTB-Diagnostische-Implikation-1"/>
+      </reference>
+      <name value="Beispiel Diagnostische Implikation einer BRAF-Mutation"/>
+      <description value="Beispiel für eine diagnostische Implikation im Kontext des Molekularen Tumorboards, basierend auf einer BRAF-Mutation."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnostische-implikation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/MII-EXA-MTB-DNA-Fusion-1"/>
+      </reference>
+      <name value="Beispiel DNA-Fusion"/>
+      <description value="Beispiel für eine DNA-Fusion in Tumorzellen."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-dna-fusion"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1197,10 +1087,32 @@
         <valueString value="Observation"/>
       </extension>
       <reference>
+        <reference value="Observation/MII-EXA-MTB-HRD-Score-1"/>
+      </reference>
+      <name value="Beispiel HRD-Score"/>
+      <description value="Beispiel für einen HRD-Score, der den Grad der homologen Rekombinationsdefizienz beschreibt."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/MII-EXA-MTB-HRD-Score-2"/>
+      </reference>
+      <name value="Beispiel HRD-Score (intermediär)"/>
+      <description value="Beispiel für einen HRD-Score mit intermediärer Interpretation."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
         <reference value="Observation/PatientKimMusterperson-MolecularPathologyObs-FISH-0a-Her2neu-"/>
       </reference>
-      <name value="Example In Situ Hybridization HER2/ERBB2"/>
-      <description value="Example of HER2 in situ hybridization with ratio measurement for patient Kim Musterperson"/>
+      <name value="Beispiel In-situ-Hybridisierung HER2/ERBB2"/>
+      <description value="Beispiel einer HER2-In-situ-Hybridisierung mit Ratio-Messung für Patient Kim Musterperson"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-insituhybridization-her2"/>
     </resource>
     <resource>
@@ -1213,6 +1125,17 @@
       <name value="Beispiel Library-Preparation-Kit"/>
       <description value="Beispiel für ein Library-Preparation-Kit, auf das eine GenomicStudyAnalysis verweist."/>
       <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/MII-EXA-MTB-Mikrosatelliteninstabilitaet-1"/>
+      </reference>
+      <name value="Beispiel Mikrosatelliteninstabilität"/>
+      <description value="Beispiel für Mikrosatelliteninstabilität in Tumorzellen aufgrund einer MMR-Störung."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mikrosatelliteninstabilitaet"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1238,6 +1161,17 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ClinicalImpression"/>
+      </extension>
+      <reference>
+        <reference value="ClinicalImpression/mii-exa-mtb-behandlungsepisode-1"/>
+      </reference>
+      <name value="Beispiel MTB-Behandlungsepisode"/>
+      <description value="Beispiel für den aktuellen Gesundheitszustand und die bisherigen Behandlungsmaßnahmen"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="Patient"/>
       </extension>
       <reference>
@@ -1252,11 +1186,33 @@
         <valueString value="Observation"/>
       </extension>
       <reference>
+        <reference value="Observation/MII-EXA-MTB-Ploidie-1"/>
+      </reference>
+      <name value="Beispiel Ploidie"/>
+      <description value="Beispiel für die Gesamtploidie des Tumors."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ploidie"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
         <reference value="Observation/MII-EXA-MTB-Response-Befund-Beispiel-1"/>
       </reference>
       <name value="Beispiel Response-Befund"/>
       <description value="Minimales Beispiel für eine Response-Beurteilung einer MTB-Therapie."/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/MII-EXA-MTB-RNA-Fusion-1"/>
+      </reference>
+      <name value="Beispiel RNA-Fusion"/>
+      <description value="Beispiel für eine RNA-Fusion (EML4-ALK) in Tumorzellen."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-rna-fusion"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1279,6 +1235,39 @@
       <name value="Beispiel Sequencing-Kit"/>
       <description value="Beispiel für ein Sequencing-Kit, auf das eine GenomicStudyAnalysis verweist."/>
       <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Specimen"/>
+      </extension>
+      <reference>
+        <reference value="Specimen/mii-exa-mtb-specimen"/>
+      </reference>
+      <name value="Beispiel-Probe (Tumorgewebe)"/>
+      <description value="Generische Tumorgewebe-Probe als Referenzziel der Profil-Beispiele."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/MII-EXA-MTB-Mutationslast-1"/>
+      </reference>
+      <name value="Beispiel Mutationslast in einer Tumorprobe"/>
+      <description value="Beispiel für die Mutationslast in einer Tumorprobe mit Bezug zum Molekularen Tumorboard."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mutationslast"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-mtb-who-grad-tumor-zns-1"/>
+      </reference>
+      <name value="Beispiel WHO-Grad Tumor ZNS"/>
+      <description value="Beispiel für einen WHO-Grad eines Tumors."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-who-grad-tumor-zns"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -2460,7 +2449,7 @@
         <reference value="DeviceDefinition/mii-dd-mtb-panel-mh600plus"/>
       </reference>
       <name value="MH IVD 600+"/>
-      <description value="Panel-Template: MH IVD 600+. Laut Katalog 617 Gene; nur SNVs. TODO:REVIEW Quelle nennt 617 Gene, verweist aber auf die CGP-Genliste (602) — pruefen."/>
+      <description value="Panel-Template: MH IVD 600+. Laut Katalog 617 Gene; nur SNVs. TODO:REVIEW Quelle nennt 617 Gene, verweist aber auf die CGP-Genliste (602); zu prüfen."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -2891,17 +2880,6 @@
       <name value="MII PR MTB Behandlungsepisode"/>
       <description value="Behandlungsepisode zum Molekularen Tumorboard: aktueller Krankheitszustand und bisherige Behandlung. Verweist auf Profile des Onkologie-Moduls (ECOG-Leistungszustand; Operation und Strahlentherapie als Vortherapien) sowie auf MTB-Profile: Diagnose Primärtumor und Systemische Vortherapie (beide basieren auf dem Onkologie-Modul), Molekularpathologie-Befund, NGS-Bericht und Therapieplan."/>
       <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="ClinicalImpression"/>
-      </extension>
-      <reference>
-        <reference value="ClinicalImpression/mii-exa-mtb-behandlungsepisode-1"/>
-      </reference>
-      <name value="MII PR MTB Behandlungsepisode Beispiel"/>
-      <description value="Beispiel für aktuellen Gesundheitszustand und bisherige Behandlungsmaßnahmen"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -3905,24 +3883,13 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="ClinicalImpression"/>
-      </extension>
-      <reference>
-        <reference value="ClinicalImpression/mii-exa-mtb-kim-musterperson-behandlungsepisode"/>
-      </reference>
-      <name value="MTB-Behandlungsepisode Kim Musterperson"/>
-      <description value="Molekulares Tumorboard-Behandlungsepisode von Kim Musterperson ab 01.03.2022"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="CarePlan"/>
       </extension>
       <reference>
         <reference value="CarePlan/mii-exa-mtb-kim-musterperson-therapieplan"/>
       </reference>
       <name value="MTB-Beschluss Kim Musterperson"/>
-      <description value="Beschluss MTB-Fall Kim Musterperson vom 28.03.2023"/>
+      <description value="Beschluss im MTB-Fall Kim Musterperson vom 28.03.2023"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan"/>
     </resource>
     <resource>
@@ -3933,7 +3900,7 @@
         <reference value="DiagnosticReport/mii-exa-mtb-kim-musterperson-ngs-bericht"/>
       </reference>
       <name value="MTB-NGS-Bericht Kim Musterperson"/>
-      <description value="Ergebnisse des NGS-Bericht von Kim Musterperson"/>
+      <description value="Ergebnisse des NGS-Berichts von Kim Musterperson"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ngs-bericht"/>
     </resource>
     <resource>
@@ -3943,8 +3910,8 @@
       <reference>
         <reference value="Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-2"/>
       </reference>
-      <name value="MTB-NGS-Bericht Kim Musterperson HLA Status"/>
-      <description value="Diagnostische Prozeduren  NGS-Bericht von Kim Musterperson - HLA-Status - keine näheren Angaben in Beispiel"/>
+      <name value="MTB-NGS-Bericht Kim Musterperson: Analyse HLA-Status"/>
+      <description value="Diagnostische Prozedur zum NGS-Bericht von Kim Musterperson: HLA-Status; keine näheren Angaben im Beispiel"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis"/>
     </resource>
     <resource>
@@ -3955,7 +3922,7 @@
         <reference value="Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-3"/>
       </reference>
       <name value="MTB-NGS-Bericht Kim Musterperson: Analyse Immunhistochemie"/>
-      <description value="Diagnostische Prozeduren - MolPatho-Bericht von Kim Musterperson - Immunhistochemie"/>
+      <description value="Diagnostische Prozedur zum Molekularpathologie-Bericht von Kim Musterperson: Immunhistochemie"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis"/>
     </resource>
     <resource>
@@ -3966,7 +3933,7 @@
         <reference value="Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-1"/>
       </reference>
       <name value="MTB-NGS-Bericht Kim Musterperson: Analyse TSO500"/>
-      <description value="Details zur Analyse NGS-Bericht von Kim Musterperson - TSO500"/>
+      <description value="Details zur Analyse des NGS-Berichts von Kim Musterperson: TSO500"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis"/>
     </resource>
     <resource>
@@ -3977,8 +3944,19 @@
         <reference value="Procedure/mii-exa-mtb-kim-musterperson-genomic-study"/>
       </reference>
       <name value="MTB-NGS-Bericht Kim Musterperson: GenomicStudy"/>
-      <description value="Details zur Durchführung NGS-Bericht von Kim Musterperson"/>
+      <description value="Details zur Durchführung des NGS-Berichts von Kim Musterperson"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ClinicalImpression"/>
+      </extension>
+      <reference>
+        <reference value="ClinicalImpression/mii-exa-mtb-kim-musterperson-behandlungsepisode"/>
+      </reference>
+      <name value="MTB-Behandlungsepisode Kim Musterperson"/>
+      <description value="Behandlungsepisode des Molekularen Tumorboards von Kim Musterperson ab 01.03.2022"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -3987,8 +3965,8 @@
       <reference>
         <reference value="Group/mii-exa-mtb-study-cldn6-eligibility-criteria-age-groups"/>
       </reference>
-      <name value="NCT04503278 Age Group"/>
-      <description value="NCT04503278 Eligibility Criteria Age Group"/>
+      <name value="NCT04503278 Altersgruppe"/>
+      <description value="NCT04503278 Einschlusskriterien Altersgruppe"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -3999,7 +3977,7 @@
         <reference value="EvidenceVariable/mii-exa-mtb-study-cldn6-evidence-variable-0"/>
       </reference>
       <name value="NCT04503278 CLDN6 CAR-T"/>
-      <description value="NCT04503278 CLDN6 CAR-T: Administered as an intravenous (i.v.) infusion"/>
+      <description value="NCT04503278 CLDN6 CAR-T: Verabreichung als intravenöse (i.v.) Infusion"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -4010,7 +3988,7 @@
         <reference value="EvidenceVariable/mii-exa-mtb-study-cldn6-evidence-variable-1"/>
       </reference>
       <name value="NCT04503278 CLDN6 uRNA-LPX/CLDN6 modRNA-LPX"/>
-      <description value="NCT04503278 CLDN6 uRNA-LPX/CLDN6 modRNA-LPX: Administered as an i.v. injection at protocol-specified intervals"/>
+      <description value="NCT04503278 CLDN6 uRNA-LPX/CLDN6 modRNA-LPX: Verabreichung als i.v. Injektion in den im Protokoll festgelegten Abständen"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -4020,8 +3998,8 @@
       <reference>
         <reference value="Group/mii-exa-mtb-study-cldn6-comparison-group-0"/>
       </reference>
-      <name value="NCT04503278 Comparison Group: Part 1 - CLDN6 CAR-T"/>
-      <description value="NCT04503278 CLDN6 CAR-T: Dose escalation in lymphodepleted patients until the MTD and/or RP2D"/>
+      <name value="NCT04503278 Vergleichsgruppe: Teil 1 - CLDN6 CAR-T"/>
+      <description value="NCT04503278 CLDN6 CAR-T: Dosiseskalation bei lymphodepletierten Patienten bis zur MTD und/oder RP2D"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -4031,8 +4009,8 @@
       <reference>
         <reference value="Group/mii-exa-mtb-study-cldn6-comparison-group-1"/>
       </reference>
-      <name value="NCT04503278 Comparison Group: Part 2 Vaccine-modulated - CLDN6 uRNA-LPX/CLDN6 modRNA-LPX"/>
-      <description value="Dose escalation until the MTD and/or RP2D"/>
+      <name value="NCT04503278 Vergleichsgruppe: Teil 2 impfstoffmoduliert - CLDN6 uRNA-LPX/CLDN6 modRNA-LPX"/>
+      <description value="Dosiseskalation bis zur MTD und/oder RP2D"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -4042,7 +4020,7 @@
       <reference>
         <reference value="Group/mii-exa-mtb-study-cldn6-eligibility-criteria"/>
       </reference>
-      <name value="NCT04503278 Eligibility Criteria"/>
+      <name value="NCT04503278 Einschlusskriterien"/>
       <description value="NCT04503278 Eligibility Criteria"/>
       <exampleBoolean value="true"/>
     </resource>
@@ -4053,8 +4031,8 @@
       <reference>
         <reference value="Location/mii-exa-mtb-study-cldn6-location-0"/>
       </reference>
-      <name value="NCT04503278 L0"/>
-      <description value="NCT04503278 Location 0"/>
+      <name value="NCT04503278 S0"/>
+      <description value="NCT04503278 Standort 0"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -4064,8 +4042,8 @@
       <reference>
         <reference value="Location/mii-exa-mtb-study-cldn6-location-1"/>
       </reference>
-      <name value="NCT04503278 L1"/>
-      <description value="NCT04503278 Location 1"/>
+      <name value="NCT04503278 S1"/>
+      <description value="NCT04503278 Standort 1"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -4075,8 +4053,8 @@
       <reference>
         <reference value="Location/mii-exa-mtb-study-cldn6-location-10"/>
       </reference>
-      <name value="NCT04503278 L10"/>
-      <description value="NCT04503278 Location 10"/>
+      <name value="NCT04503278 S10"/>
+      <description value="NCT04503278 Standort 10"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -4086,8 +4064,8 @@
       <reference>
         <reference value="Location/mii-exa-mtb-study-cldn6-location-11"/>
       </reference>
-      <name value="NCT04503278 L11"/>
-      <description value="NCT04503278 Location 11"/>
+      <name value="NCT04503278 S11"/>
+      <description value="NCT04503278 Standort 11"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -4097,8 +4075,8 @@
       <reference>
         <reference value="Location/mii-exa-mtb-study-cldn6-location-2"/>
       </reference>
-      <name value="NCT04503278 L2"/>
-      <description value="NCT04503278 Location 2"/>
+      <name value="NCT04503278 S2"/>
+      <description value="NCT04503278 Standort 2"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -4108,8 +4086,8 @@
       <reference>
         <reference value="Location/mii-exa-mtb-study-cldn6-location-3"/>
       </reference>
-      <name value="NCT04503278 L3"/>
-      <description value="NCT04503278 Location 3"/>
+      <name value="NCT04503278 S3"/>
+      <description value="NCT04503278 Standort 3"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -4119,8 +4097,8 @@
       <reference>
         <reference value="Location/mii-exa-mtb-study-cldn6-location-4"/>
       </reference>
-      <name value="NCT04503278 L4"/>
-      <description value="NCT04503278 Location 4"/>
+      <name value="NCT04503278 S4"/>
+      <description value="NCT04503278 Standort 4"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -4130,8 +4108,8 @@
       <reference>
         <reference value="Location/mii-exa-mtb-study-cldn6-location-5"/>
       </reference>
-      <name value="NCT04503278 L5"/>
-      <description value="NCT04503278 Location 5"/>
+      <name value="NCT04503278 S5"/>
+      <description value="NCT04503278 Standort 5"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -4141,8 +4119,8 @@
       <reference>
         <reference value="Location/mii-exa-mtb-study-cldn6-location-6"/>
       </reference>
-      <name value="NCT04503278 L6"/>
-      <description value="NCT04503278 Location 6"/>
+      <name value="NCT04503278 S6"/>
+      <description value="NCT04503278 Standort 6"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -4152,8 +4130,8 @@
       <reference>
         <reference value="Location/mii-exa-mtb-study-cldn6-location-7"/>
       </reference>
-      <name value="NCT04503278 L7"/>
-      <description value="NCT04503278 Location 7"/>
+      <name value="NCT04503278 S7"/>
+      <description value="NCT04503278 Standort 7"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -4163,8 +4141,8 @@
       <reference>
         <reference value="Location/mii-exa-mtb-study-cldn6-location-8"/>
       </reference>
-      <name value="NCT04503278 L8"/>
-      <description value="NCT04503278 Location 8"/>
+      <name value="NCT04503278 S8"/>
+      <description value="NCT04503278 Standort 8"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -4174,8 +4152,8 @@
       <reference>
         <reference value="Location/mii-exa-mtb-study-cldn6-location-9"/>
       </reference>
-      <name value="NCT04503278 L9"/>
-      <description value="NCT04503278 Location 9"/>
+      <name value="NCT04503278 S9"/>
+      <description value="NCT04503278 Standort 9"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -4236,19 +4214,8 @@
         <reference value="Observation/mii-exa-mtb-kim-musterperson-TherapeutischeImplikation-PIK3R1"/>
       </reference>
       <name value="PIK3R1 Therapeutische Implikation"/>
-      <description value="Therapeutische Bedeutung der festgestellten PIK3R1 Mutation"/>
+      <description value="Therapeutische Bedeutung der festgestellten PIK3R1-Mutation"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapeutische-implikation"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/MII-EXA-MTB-Ploidie-1"/>
-      </reference>
-      <name value="Ploidie Beispiel"/>
-      <description value="Beispiel für die Gesamtploidie des Tumors."/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ploidie"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -4266,6 +4233,39 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ServiceRequest"/>
+      </extension>
+      <reference>
+        <reference value="ServiceRequest/mii-exa-mtb-kim-rebiopsie-aszites"/>
+      </reference>
+      <name value="Empfehlung Biopsie"/>
+      <description value="Empfehlung einer erneuten Biopsie wegen progredientem Aszites"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biopsie-auftrag"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ServiceRequest"/>
+      </extension>
+      <reference>
+        <reference value="ServiceRequest/mii-exa-mtb-kim-histologie-evaluation-aszites"/>
+      </reference>
+      <name value="Empfehlung Histologie-Evaluation"/>
+      <description value="Empfehlung einer erneuten histologischen Evaluation wegen progredientem Aszites"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-histologie-evaluation-auftrag"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ServiceRequest"/>
+      </extension>
+      <reference>
+        <reference value="ServiceRequest/mii-exa-mtb-kim-humangenetische-beratung-aszites"/>
+      </reference>
+      <name value="Empfehlung humangenetische Beratung"/>
+      <description value="Empfehlung einer erneuten humangenetischen Beratung wegen progredientem Aszites"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-humangenetische-beratung-auftrag"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="ResearchStudy"/>
       </extension>
       <reference>
@@ -4273,17 +4273,6 @@
       </reference>
       <name value="Studie CCNE1"/>
       <description value="Studie: CCNE1 ampl. OvCA"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="ResearchStudy"/>
-      </extension>
-      <reference>
-        <reference value="ResearchStudy/mii-exa-mtb-study-tedova"/>
-      </reference>
-      <name value="Studie TEDOVA"/>
-      <description value="Studie: TEDOVA - OSE2101 (Neo-Epitop-Vakzin)+/- Pembrolizumab vs. BSC in Platin-sensitiven rez. Ov-CA"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie"/>
     </resource>
     <resource>
@@ -4305,8 +4294,19 @@
         <reference value="ServiceRequest/mii-exa-mtb-study-request-tedova"/>
       </reference>
       <name value="Studieneinschluss-Anfrage TEDOVA"/>
-      <description value="Studieeinschlussempfehlung: TEDOVA - OSE2101 (Neo-Epitop-Vakzin)+/- Pembrolizumab vs. BSC in Platin-sensitiven rez. Ov-CA"/>
+      <description value="Studieneinschlussempfehlung: TEDOVA - OSE2101 (Neo-Epitop-Vakzin) +/- Pembrolizumab vs. BSC bei platinsensitivem rezidiviertem Ovarialkarzinom"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ResearchStudy"/>
+      </extension>
+      <reference>
+        <reference value="ResearchStudy/mii-exa-mtb-study-tedova"/>
+      </reference>
+      <name value="Studie TEDOVA"/>
+      <description value="Studie: TEDOVA - OSE2101 (Neo-Epitop-Vakzin) +/- Pembrolizumab vs. BSC bei platinsensitivem rezidiviertem Ovarialkarzinom"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -4333,7 +4333,7 @@
         <reference value="DeviceDefinition/mii-dd-mtb-panel-tcm-ngs"/>
       </reference>
       <name value="TCM NGS Panel"/>
-      <description value="Panel-Template: TCM NGS Panel. 409 Gene; SNVs + Fusionen. TODO:REVIEW Betreiber/Hersteller des Hauspanels ergaenzen."/>
+      <description value="Panel-Template: TCM NGS Panel. 409 Gene; SNVs + Fusionen. TODO:REVIEW Betreiber/Hersteller des Hauspanels ergänzen."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -4388,7 +4388,7 @@
         <reference value="Observation/mii-exa-mtb-kim-musterperson-DiagnostischeImplikation-TP53"/>
       </reference>
       <name value="TP53 Diagnostische Implikation"/>
-      <description value="Diagnostische Bedeutung der festgestellten TP53 Mutation"/>
+      <description value="Diagnostische Bedeutung der festgestellten TP53-Mutation"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnostische-implikation"/>
     </resource>
     <resource>
@@ -4424,7 +4424,7 @@
         <reference value="DeviceDefinition/mii-dd-mtb-panel-tso-500"/>
       </reference>
       <name value="TruSight Oncology 500"/>
-      <description value="Panel-Template: TruSight Oncology 500. 523 SNV-Gene, 55 Fusions-Gene; misst u. a. auch TMB/MSI. TODO:REVIEW Version (vermutlich v2) und vollstaendige Faehigkeiten bestaetigen."/>
+      <description value="Panel-Template: TruSight Oncology 500. 523 SNV-Gene, 55 Fusions-Gene; misst u. a. auch TMB/MSI. TODO:REVIEW Version (vermutlich v2) und vollständige Fähigkeiten bestätigen."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -4435,7 +4435,7 @@
         <reference value="Observation/mii-exa-mtb-kim-tumorzellgehalt-aszites"/>
       </reference>
       <name value="Tumorzellgehalt Aszites"/>
-      <description value="Tumorzellgehalt progrediente Aszites (20ml/700ml maligne Tumorzellen)"/>
+      <description value="Tumorzellgehalt des progredienten Aszites (20 ml/700 ml maligne Tumorzellen)"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorzellgehalt"/>
     </resource>
     <resource>
@@ -4449,7 +4449,7 @@
         <reference value="DeviceDefinition/mii-dd-mtb-panel-wgs"/>
       </reference>
       <name value="Whole Genome Sequencing (generisch)"/>
-      <description value="Panel-Template: Whole Genome Sequencing (generisch). Genomweite Sequenzierung; keine endliche Panelliste (all_assessed). TODO:REVIEW generisches Verfahren, kein Produkt — behalten oder streichen."/>
+      <description value="Panel-Template: Whole Genome Sequencing (generisch). Genomweite Sequenzierung; keine endliche Panelliste (all_assessed). TODO:REVIEW generisches Verfahren, kein Produkt; behalten oder streichen."/>
       <exampleBoolean value="false"/>
     </resource>
     <page>

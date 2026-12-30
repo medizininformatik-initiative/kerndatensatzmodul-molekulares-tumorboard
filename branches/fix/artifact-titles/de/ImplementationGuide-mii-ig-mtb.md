@@ -1083,7 +1083,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "ResearchStudy/mii-exa-mtb-study-cldn6"
       },
       "name" : "A Clinical Study of the Safety and Effectiveness of an Investigational Cell Therapy Given With and Without an Investigational RNA-based Vaccine in Patients With Organ Tumors",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Klinische Studie zur Sicherheit und Wirksamkeit einer experimentellen Zelltherapie mit und ohne experimentellen RNA-basierten Impfstoff bei Patienten mit Organtumoren"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "description" : "This is a Phase I, FIH, open-label, multicenter, dose escalation trial with expansion cohorts to evaluate safety and preliminary efficacy of claudin 6 (CLDN6) chimeric antigen receptor T cells (CAR-T) with or without CLDN6 ribonucleic acid lipoplexes (RNA-LPX) in patients with CLDN6-positive relapsed or refractory advanced solid tumors.",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Offene, multizentrische Phase-I-Dosiseskalationsstudie (First in Human) mit Expansionskohorten zur Bewertung der Sicherheit und vorläufigen Wirksamkeit von Claudin-6-(CLDN6-)CAR-T-Zellen mit oder ohne CLDN6-RNA-Lipoplexe (RNA-LPX) bei Patienten mit CLDN6-positiven rezidivierten oder refraktären fortgeschrittenen soliden Tumoren."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie"
     },
     {
@@ -1099,7 +1125,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "MedicationRequest/mii-exa-mtb-medication-request-adavosertib"
       },
       "name" : "Adavosertib",
-      "description" : "Therapieempfehlung: Adavosertib",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Adavosertib"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Therapy recommendation: Adavosertib",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Therapieempfehlung: Adavosertib"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung"
     },
     {
@@ -1115,7 +1167,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "RequestGroup/mii-exa-mtb-request-group-adavosertib-carboplatin"
       },
       "name" : "Adavosertib +/- Carboplatin",
-      "description" : "Therapieempfehlung Kombinationstherapie: Adavosertib +/- Carboplatin",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Adavosertib +/- Carboplatin"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Therapy recommendation, combination therapy: Adavosertib +/- Carboplatin",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Therapieempfehlung Kombinationstherapie: Adavosertib +/- Carboplatin"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination"
     },
     {
@@ -1135,200 +1213,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "DeviceDefinition/mii-dd-mtb-panel-basic-ngs"
       },
       "name" : "Basic-NGS Panel",
-      "description" : "Panel-Template: Basic-NGS Panel. 36 Gene; nur SNVs. TODO:REVIEW Betreiber/Hersteller des Hauspanels ergaenzen.",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Basic-NGS Panel"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Panel template: Basic-NGS Panel. 36 genes; SNVs only. TODO:REVIEW add the operator/manufacturer of the in-house panel.",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Panel-Template: Basic-NGS Panel. 36 Gene; nur SNVs. TODO:REVIEW Betreiber/Hersteller des Hauspanels ergänzen."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-MII-EXA-MTB-DNA-Fusion-1.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/MII-EXA-MTB-DNA-Fusion-1"
-      },
-      "name" : "Beispiel DNA-Fusion",
-      "description" : "Beispiel fuer eine DNA-Fusion in Tumorzellen.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-dna-fusion"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-MII-EXA-MTB-Diagnostische-Implikation-1.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/MII-EXA-MTB-Diagnostische-Implikation-1"
-      },
-      "name" : "Beispiel fuer BRAF Mutation MTB Diagnostische Implikation",
-      "description" : "Beispiel fuer diagnostische Implikation im Kontext des Molecular Tumor Boards basierend auf einer BRAF-Mutation.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnostische-implikation"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-MII-EXA-MTB-BRCAness-1.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/MII-EXA-MTB-BRCAness-1"
-      },
-      "name" : "Beispiel fuer BRCAness-Analyse",
-      "description" : "Dieses Beispiel beschreibt eine BRCAness-Analyse, die das Verhalten eines Tumors in Bezug auf BRCA-ähnliche Eigenschaften darstellt.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-brcaness"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-MII-EXA-MTB-Copy-Number-Variant-1.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/MII-EXA-MTB-Copy-Number-Variant-1"
-      },
-      "name" : "Beispiel fuer Copy Number Variant",
-      "description" : "Beispiel fuer eine Copy Number Variant (CNV).",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-MII-EXA-MTB-HRD-Score-1.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/MII-EXA-MTB-HRD-Score-1"
-      },
-      "name" : "Beispiel HRD-Score",
-      "description" : "Beispiel fuer einen HRD-Score, der den Grad der homologen Rekombinationsdefizienz beschreibt.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-MII-EXA-MTB-HRD-Score-2.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/MII-EXA-MTB-HRD-Score-2"
-      },
-      "name" : "Beispiel HRD-Score (intermediär)",
-      "description" : "Beispiel fuer einen HRD-Score mit intermediärer Interpretation.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-MII-EXA-MTB-Mikrosatelliteninstabilitaet-1.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/MII-EXA-MTB-Mikrosatelliteninstabilitaet-1"
-      },
-      "name" : "Beispiel Mikrosatelliteninstabilität",
-      "description" : "Beispiel fuer Mikrosatelliteninstabilität in Tumorzellen aufgrund von MMR-Störung.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mikrosatelliteninstabilitaet"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-MII-EXA-MTB-Mutationslast-1.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/MII-EXA-MTB-Mutationslast-1"
-      },
-      "name" : "Beispiel Mutationslast in Tumorprobe (MTB)",
-      "description" : "Beispiel fuer die Mutationslast in einer Tumorprobe mit Bezug zu molekularem Tumorboard.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mutationslast"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-MII-EXA-MTB-RNA-Fusion-1.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/MII-EXA-MTB-RNA-Fusion-1"
-      },
-      "name" : "Beispiel RNA-Fusion",
-      "description" : "Beispiel fuer eine RNA-Fusion (EML4-ALK) in Tumorzellen.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-rna-fusion"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-mtb-who-grad-tumor-zns-1.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-mtb-who-grad-tumor-zns-1"
-      },
-      "name" : "Beispiel WHO-Grad Tumor ZNS",
-      "description" : "Beispiel für WHO Grad Tumor",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-who-grad-tumor-zns"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Specimen"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Specimen-mii-exa-mtb-specimen.html"
-      }],
-      "reference" : {
-        "reference" : "Specimen/mii-exa-mtb-specimen"
-      },
-      "name" : "Beispiel-Probe (Tumorgewebe)",
-      "description" : "Generische Tumorgewebe-Probe als Referenzziel der Profil-Beispiele.",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Condition"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Condition-mii-exa-mtb-kim-diagnose.html"
-      }],
-      "reference" : {
-        "reference" : "Condition/mii-exa-mtb-kim-diagnose"
-      },
-      "name" : "Bestätigte Primärdiagnose",
-      "description" : "Bestätigte Primärdiagnose C48.2 für Kim Musterperson",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnose-primaertumor"
     },
     {
       "extension" : [{
@@ -1343,7 +1255,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Organization/mii-exa-mtb-study-sponsor-biontech"
       },
       "name" : "BioNTech Cell & Gene Therapies GmbH",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "BioNTech Cell & Gene Therapies GmbH"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "description" : "Sponsor: BioNTech Cell & Gene Therapies GmbH",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Sponsor: BioNTech Cell & Gene Therapies GmbH"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -1359,7 +1297,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "PractitionerRole/mii-exa-mtb-study-investigator-biontech"
       },
       "name" : "BioNTech Responsible Person",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "BioNTech Responsible Person"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "description" : "Investigator: BioNTech Responsible Person, BioNTech SE",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Prüfer: BioNTech Responsible Person, BioNTech SE"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -1374,8 +1338,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Observation/MII-EXA-MTB-Einfache-Variante"
       },
-      "name" : "BRAF Variante",
-      "description" : "Beispiel fuer einfache genetische Variante im BRAF Gen an Hand von NGS.",
+      "name" : "BRAF variant",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "BRAF-Variante"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Example of a simple genetic variant in the BRAF gene found by NGS.",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel für eine einfache genetische Variante im BRAF-Gen anhand von NGS."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante"
     },
     {
@@ -1390,8 +1380,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Observation/MTBObservationCA125-1"
       },
-      "name" : "CA 125 Tumor Marker Observation 1",
-      "description" : "22.04.2022 CA 125 42,3 IU/ml",
+      "name" : "CA 125 tumor marker observation 1",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "CA 125 Tumormarker-Messung 1"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "2022-04-22 CA 125 42.3 IU/ml",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "22.04.2022 CA 125 42,3 IU/ml"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -1406,8 +1422,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Observation/MTBObservationCA125-2"
       },
-      "name" : "CA 125 Tumor Marker Observation 2",
-      "description" : "18.07.2022 CA 125 45,8 IU/ml",
+      "name" : "CA 125 tumor marker observation 2",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "CA 125 Tumormarker-Messung 2"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "2022-07-18 CA 125 45.8 IU/ml",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "18.07.2022 CA 125 45,8 IU/ml"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -1422,8 +1464,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Observation/MTBObservationCA125-3"
       },
-      "name" : "CA 125 Tumor Marker Observation 3",
-      "description" : "24.10.2022 CA 125 49,7 IU/ml",
+      "name" : "CA 125 tumor marker observation 3",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "CA 125 Tumormarker-Messung 3"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "2022-10-24 CA 125 49.7 IU/ml",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "24.10.2022 CA 125 49,7 IU/ml"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -1438,8 +1506,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Observation/MTBObservationCA125-4"
       },
-      "name" : "CA 125 Tumor Marker Observation 4",
-      "description" : "27.12.2022 CA 125 67,2 IU/ml",
+      "name" : "CA 125 tumor marker observation 4",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "CA 125 Tumormarker-Messung 4"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "2022-12-27 CA 125 67.2 IU/ml",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "27.12.2022 CA 125 67,2 IU/ml"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -1454,8 +1548,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Observation/MTBObservationCA125-5"
       },
-      "name" : "CA 125 Tumor Marker Observation 5",
-      "description" : "24.03.2023 CA 125 43,7 IU/ml",
+      "name" : "CA 125 tumor marker observation 5",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "CA 125 Tumormarker-Messung 5"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "2023-03-24 CA 125 43.7 IU/ml",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "24.03.2023 CA 125 43,7 IU/ml"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -1470,8 +1590,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Observation/MTBObservationCA125-6"
       },
-      "name" : "CA 125 Tumor Marker Observation 6",
-      "description" : "20.06.2023 CA 125 78,2 IU/ml",
+      "name" : "CA 125 tumor marker observation 6",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "CA 125 Tumormarker-Messung 6"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "2023-06-20 CA 125 78.2 IU/ml",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "20.06.2023 CA 125 78,2 IU/ml"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -1487,7 +1633,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "MedicationRequest/mii-exa-mtb-medication-request-camonsertib"
       },
       "name" : "Camonsertib",
-      "description" : "Therapieempfehlung: Camonsertib",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Camonsertib"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Therapy recommendation: Camonsertib",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Therapieempfehlung: Camonsertib"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung"
     },
     {
@@ -1503,7 +1675,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "MedicationRequest/mii-exa-mtb-medication-request-carboplatin"
       },
       "name" : "Carboplatin",
-      "description" : "Therapieempfehlung: Carboplatin",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Carboplatin"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Therapy recommendation: Carboplatin",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Therapieempfehlung: Carboplatin"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung"
     },
     {
@@ -1518,8 +1716,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Observation/mii-exa-mtb-kim-musterperson-CNVariante-CCNE1"
       },
-      "name" : "CCNE1 Einfache Variante 2",
-      "description" : "Kopienzahlveränderung bei einer CCNE1-Mutation",
+      "name" : "CCNE1 copy number variant",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "CCNE1 Copy Number Variant"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Copy number change of CCNE1",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Kopienzahlveränderung bei CCNE1"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant"
     },
     {
@@ -1535,8 +1759,118 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "MedicationRequest/mii-exa-mtb-medication-request-cobimetinib"
       },
       "name" : "Cobimetinib",
-      "description" : "Therapieempfehlung: Cobimetinib, Priorität: 6, Evidenzgrad: m3",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Cobimetinib"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Therapy recommendation: Cobimetinib, priority: 6, level of evidence: m3",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Therapieempfehlung: Cobimetinib, Priorität: 6, Evidenzgrad: m3"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Condition"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Condition-mii-exa-mtb-kim-diagnose.html"
+      }],
+      "reference" : {
+        "reference" : "Condition/mii-exa-mtb-kim-diagnose"
+      },
+      "name" : "Confirmed primary diagnosis",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Bestätigte Primärdiagnose"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Confirmed primary diagnosis C48.2 of Kim Musterperson",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Bestätigte Primärdiagnose C48.2 für Kim Musterperson"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnose-primaertumor"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-mtb-kim-musterperson-aufklaerung.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-mtb-kim-musterperson-aufklaerung"
+      },
+      "name" : "Consent to tumor board discussion, Kim Musterperson",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Einwilligung zur MTB-Besprechung Kim Musterperson"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Consent of Kim Musterperson to the discussion in the molecular tumor board, given on 2023-01-02",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Einwilligung von Kim Musterperson zur Besprechung im Molekularen Tumorboard vom 02.01.2023"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-consent-given"
     },
     {
       "extension" : [{
@@ -1555,7 +1889,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "DeviceDefinition/mii-dd-mtb-panel-master"
       },
       "name" : "DKTK/MASTER Whole-Genome/-Exome Sequencing",
-      "description" : "Panel-Template: DKTK/MASTER Whole-Genome/-Exome Sequencing. Analyse im DKTK/MASTER-Programm; genomweit, keine endliche Panelliste (all_assessed). TODO:REVIEW Hersteller/Betreiber ergaenzen (Konsortium, kein Produkt).",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "DKTK/MASTER Whole-Genome/-Exome Sequencing"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Panel template: DKTK/MASTER Whole-Genome/-Exome Sequencing. Analysis in the DKTK/MASTER programme; genome-wide, no finite panel list (all_assessed). TODO:REVIEW add manufacturer/operator (a consortium, not a product).",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Panel-Template: DKTK/MASTER Whole-Genome/-Exome Sequencing. Analyse im DKTK/MASTER-Programm; genomweit, keine endliche Panelliste (all_assessed). TODO:REVIEW Hersteller/Betreiber ergänzen (Konsortium, kein Produkt)."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : false
     },
     {
@@ -1652,62 +2012,82 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-mtb-kim-musterperson-aufklaerung.html"
+        "valueUri" : "Observation-MII-EXA-MTB-BRCAness-1.html"
       }],
       "reference" : {
-        "reference" : "Observation/mii-exa-mtb-kim-musterperson-aufklaerung"
+        "reference" : "Observation/MII-EXA-MTB-BRCAness-1"
       },
-      "name" : "Einwilligung zur MTB-Besprechung Kim Musterperson",
-      "description" : "Einwilligung von Kim Musterperson zur Besprechung im Molekularen Tumorboard vom 02.01.2023",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-consent-given"
+      "name" : "Example BRCAness analysis",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel BRCAness-Analyse"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "This example describes a BRCAness analysis, which represents the behaviour of a tumor with regard to BRCA-like properties.",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Dieses Beispiel beschreibt eine BRCAness-Analyse, die das Verhalten eines Tumors in Bezug auf BRCA-ähnliche Eigenschaften darstellt."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-brcaness"
     },
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ServiceRequest"
+        "valueString" : "Observation"
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ServiceRequest-mii-exa-mtb-kim-rebiopsie-aszites.html"
+        "valueUri" : "Observation-MII-EXA-MTB-Copy-Number-Variant-1.html"
       }],
       "reference" : {
-        "reference" : "ServiceRequest/mii-exa-mtb-kim-rebiopsie-aszites"
+        "reference" : "Observation/MII-EXA-MTB-Copy-Number-Variant-1"
       },
-      "name" : "Empfehlung Biopsie",
-      "description" : "Empfehlung erneute Biopsie wegen progrediente Aszites",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biopsie-auftrag"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ServiceRequest"
+      "name" : "Example copy number variant",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel Copy Number Variant"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
       },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ServiceRequest-mii-exa-mtb-kim-histologie-evaluation-aszites.html"
-      }],
-      "reference" : {
-        "reference" : "ServiceRequest/mii-exa-mtb-kim-histologie-evaluation-aszites"
+      "description" : "Example of a copy number variant (CNV).",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel für eine Copy Number Variant (CNV)."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
       },
-      "name" : "Empfehlung Histologie-Evaluation",
-      "description" : "Empfehlung erneute histologische Evaluation wegen progrediente Aszites",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-histologie-evaluation-auftrag"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ServiceRequest"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ServiceRequest-mii-exa-mtb-kim-humangenetische-beratung-aszites.html"
-      }],
-      "reference" : {
-        "reference" : "ServiceRequest/mii-exa-mtb-kim-humangenetische-beratung-aszites"
-      },
-      "name" : "Empfehlung Human-genetische Beratung",
-      "description" : "Empfehlung erneute Human-genetische Beratung wegen progrediente Aszites",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-humangenetische-beratung-auftrag"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant"
     },
     {
       "extension" : [{
@@ -1792,6 +2172,90 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         }]
       },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antwort-kostenuebernahme"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-MII-EXA-MTB-Diagnostische-Implikation-1.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/MII-EXA-MTB-Diagnostische-Implikation-1"
+      },
+      "name" : "Example diagnostic implication of a BRAF mutation",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel Diagnostische Implikation einer BRAF-Mutation"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Example of a diagnostic implication in the context of the molecular tumor board, based on a BRAF mutation.",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel für eine diagnostische Implikation im Kontext des Molekularen Tumorboards, basierend auf einer BRAF-Mutation."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnostische-implikation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-MII-EXA-MTB-DNA-Fusion-1.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/MII-EXA-MTB-DNA-Fusion-1"
+      },
+      "name" : "Example DNA fusion",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel DNA-Fusion"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Example of a DNA fusion in tumor cells.",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel für eine DNA-Fusion in Tumorzellen."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-dna-fusion"
     },
     {
       "extension" : [{
@@ -2010,13 +2474,123 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-MII-EXA-MTB-HRD-Score-1.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/MII-EXA-MTB-HRD-Score-1"
+      },
+      "name" : "Example HRD score",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel HRD-Score"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Example of an HRD score, which describes the degree of homologous recombination deficiency.",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel für einen HRD-Score, der den Grad der homologen Rekombinationsdefizienz beschreibt."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-MII-EXA-MTB-HRD-Score-2.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/MII-EXA-MTB-HRD-Score-2"
+      },
+      "name" : "Example HRD score (intermediate)",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel HRD-Score (intermediär)"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Example of an HRD score with an intermediate interpretation.",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel für einen HRD-Score mit intermediärer Interpretation."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Observation-PatientKimMusterperson-MolecularPathologyObs-FISH-0a-Her2neu-.html"
       }],
       "reference" : {
         "reference" : "Observation/PatientKimMusterperson-MolecularPathologyObs-FISH-0a-Her2neu-"
       },
       "name" : "Example In Situ Hybridization HER2/ERBB2",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel In-situ-Hybridisierung HER2/ERBB2"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "description" : "Example of HER2 in situ hybridization with ratio measurement for patient Kim Musterperson",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel einer HER2-In-situ-Hybridisierung mit Ratio-Messung für Patient Kim Musterperson"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-insituhybridization-her2"
     },
     {
@@ -2060,6 +2634,48 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         }]
       },
       "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-MII-EXA-MTB-Mikrosatelliteninstabilitaet-1.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/MII-EXA-MTB-Mikrosatelliteninstabilitaet-1"
+      },
+      "name" : "Example microsatellite instability",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel Mikrosatelliteninstabilität"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Example of microsatellite instability in tumor cells caused by a mismatch repair defect.",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel für Mikrosatelliteninstabilität in Tumorzellen aufgrund einer MMR-Störung."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mikrosatelliteninstabilitaet"
     },
     {
       "extension" : [{
@@ -2148,6 +2764,48 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ClinicalImpression"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ClinicalImpression-mii-exa-mtb-behandlungsepisode-1.html"
+      }],
+      "reference" : {
+        "reference" : "ClinicalImpression/mii-exa-mtb-behandlungsepisode-1"
+      },
+      "name" : "Example MTB treatment episode",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel MTB-Behandlungsepisode"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Example of the current state of health and the treatment so far",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel für den aktuellen Gesundheitszustand und die bisherigen Behandlungsmaßnahmen"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Patient"
       },
       {
@@ -2194,6 +2852,48 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-MII-EXA-MTB-Ploidie-1.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/MII-EXA-MTB-Ploidie-1"
+      },
+      "name" : "Example ploidy",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel Ploidie"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Example of the overall ploidy of the tumor.",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel für die Gesamtploidie des Tumors."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ploidie"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Observation-MII-EXA-MTB-Response-Befund-Beispiel-1.html"
       }],
       "reference" : {
@@ -2228,6 +2928,48 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         }]
       },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-MII-EXA-MTB-RNA-Fusion-1.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/MII-EXA-MTB-RNA-Fusion-1"
+      },
+      "name" : "Example RNA fusion",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel RNA-Fusion"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Example of an RNA fusion (EML4-ALK) in tumor cells.",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel für eine RNA-Fusion (EML4-ALK) in Tumorzellen."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-rna-fusion"
     },
     {
       "extension" : [{
@@ -2316,6 +3058,132 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Specimen"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Specimen-mii-exa-mtb-specimen.html"
+      }],
+      "reference" : {
+        "reference" : "Specimen/mii-exa-mtb-specimen"
+      },
+      "name" : "Example specimen (tumor tissue)",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel-Probe (Tumorgewebe)"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Generic tumor tissue specimen as reference target of the profile examples.",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Generische Tumorgewebe-Probe als Referenzziel der Profil-Beispiele."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-MII-EXA-MTB-Mutationslast-1.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/MII-EXA-MTB-Mutationslast-1"
+      },
+      "name" : "Example tumor mutational burden in a tumor specimen",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel Mutationslast in einer Tumorprobe"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Example of the mutational burden in a tumor specimen in the context of the molecular tumor board.",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel für die Mutationslast in einer Tumorprobe mit Bezug zum Molekularen Tumorboard."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mutationslast"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-mtb-who-grad-tumor-zns-1.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-mtb-who-grad-tumor-zns-1"
+      },
+      "name" : "Example WHO grade of a CNS tumor",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel WHO-Grad Tumor ZNS"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Example of a WHO tumor grade.",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beispiel für einen WHO-Grad eines Tumors."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-who-grad-tumor-zns"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "DeviceDefinition"
       },
       {
@@ -2330,7 +3198,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "DeviceDefinition/mii-dd-mtb-panel-archer-lung-v2"
       },
       "name" : "FusionPlex Archer Lung V2",
-      "description" : "Panel-Template: FusionPlex Archer Lung V2. Fusionsanalyse, 17 Gene.",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "FusionPlex Archer Lung V2"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Panel template: FusionPlex Archer Lung V2. Fusion analysis, 17 genes.",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Panel-Template: FusionPlex Archer Lung V2. Fusionsanalyse, 17 Gene."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : false
     },
     {
@@ -2375,7 +3269,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-mtb-kim-oncotree"
       },
       "name" : "High-Grade Neuroendocrine Carcinoma of the Ovary",
-      "description" : "High-Grade Neuroendocrine Carcinoma of the Ovary (HGONEC) bei Kim Musterperson",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "High-Grade Neuroendocrine Carcinoma of the Ovary"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "High-Grade Neuroendocrine Carcinoma of the Ovary (HGONEC) in Kim Musterperson",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "High-Grade Neuroendocrine Carcinoma of the Ovary (HGONEC) bei Kim Musterperson"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-oncotree"
     },
     {
@@ -6590,8 +7510,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Observation/mii-exa-mtb-kim-tumorausbreitung"
       },
-      "name" : "Lokale Tumorausbreitung",
-      "description" : "Lokale Tumorausbreitung bei Kim Musterperson",
+      "name" : "Local tumor spread",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Lokale Tumorausbreitung"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Local tumor spread in Kim Musterperson",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Lokale Tumorausbreitung bei Kim Musterperson"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorausbreitung"
     },
     {
@@ -6607,7 +7553,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "MedicationRequest/mii-exa-mtb-medication-request-lunresertib"
       },
       "name" : "Lunresertib",
-      "description" : "Therapieempfehlung: Lunresertib",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Lunresertib"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Therapy recommendation: Lunresertib",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Therapieempfehlung: Lunresertib"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung"
     },
     {
@@ -6623,7 +7595,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "RequestGroup/mii-exa-mtb-request-group-lunresertib-camonsertib"
       },
       "name" : "Lunresertib + Camonsertib",
-      "description" : "Therapieempfehlung Kombinationstherapie: Lunresertib + Camonsertib, Priorität: 5, Evidenzgrad: m1B",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Lunresertib + Camonsertib"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Therapy recommendation, combination therapy: Lunresertib + Camonsertib, priority: 5, level of evidence: m1B",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Therapieempfehlung Kombinationstherapie: Lunresertib + Camonsertib, Priorität: 5, Evidenzgrad: m1B"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination"
     },
     {
@@ -6643,7 +7641,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "DeviceDefinition/mii-dd-mtb-panel-mh600plus"
       },
       "name" : "MH IVD 600+",
-      "description" : "Panel-Template: MH IVD 600+. Laut Katalog 617 Gene; nur SNVs. TODO:REVIEW Quelle nennt 617 Gene, verweist aber auf die CGP-Genliste (602) — pruefen.",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MH IVD 600+"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Panel template: MH IVD 600+. 617 genes according to the catalog; SNVs only. TODO:REVIEW the source states 617 genes but refers to the CGP gene list (602); to be checked.",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Panel-Template: MH IVD 600+. Laut Katalog 617 Gene; nur SNVs. TODO:REVIEW Quelle nennt 617 Gene, verweist aber auf die CGP-Genliste (602); zu prüfen."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : false
     },
     {
@@ -7776,22 +8800,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         }]
       },
       "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ClinicalImpression"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ClinicalImpression-mii-exa-mtb-behandlungsepisode-1.html"
-      }],
-      "reference" : {
-        "reference" : "ClinicalImpression/mii-exa-mtb-behandlungsepisode-1"
-      },
-      "name" : "MII PR MTB Behandlungsepisode Beispiel",
-      "description" : "Beispiel für aktuellen Gesundheitszustand und bisherige Behandlungsmaßnahmen",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode"
     },
     {
       "extension" : [{
@@ -10402,24 +11410,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "MedicationRequest/mii-exa-mtb-medication-request-mirvetuximab"
       },
       "name" : "Mirvetuximab soravtansine",
-      "description" : "Therapieempfehlung: Mirvetuximab soravtansine, Priorität: 1, Evidenzgrad: m1A",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Mirvetuximab soravtansine"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Therapy recommendation: Mirvetuximab soravtansine, priority: 1, level of evidence: m1A",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Therapieempfehlung: Mirvetuximab soravtansine, Priorität: 1, Evidenzgrad: m1A"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ClinicalImpression"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ClinicalImpression-mii-exa-mtb-kim-musterperson-behandlungsepisode.html"
-      }],
-      "reference" : {
-        "reference" : "ClinicalImpression/mii-exa-mtb-kim-musterperson-behandlungsepisode"
-      },
-      "name" : "MTB-Behandlungsepisode Kim Musterperson",
-      "description" : "Molekulares Tumorboard-Behandlungsepisode von Kim Musterperson ab 01.03.2022",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode"
     },
     {
       "extension" : [{
@@ -10433,8 +11451,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "CarePlan/mii-exa-mtb-kim-musterperson-therapieplan"
       },
-      "name" : "MTB-Beschluss Kim Musterperson",
-      "description" : "Beschluss MTB-Fall Kim Musterperson vom 28.03.2023",
+      "name" : "MTB decision Kim Musterperson",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MTB-Beschluss Kim Musterperson"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Decision in the tumor board case of Kim Musterperson of 2023-03-28",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beschluss im MTB-Fall Kim Musterperson vom 28.03.2023"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan"
     },
     {
@@ -10449,8 +11493,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "DiagnosticReport/mii-exa-mtb-kim-musterperson-ngs-bericht"
       },
-      "name" : "MTB-NGS-Bericht Kim Musterperson",
-      "description" : "Ergebnisse des NGS-Bericht von Kim Musterperson",
+      "name" : "MTB NGS report Kim Musterperson",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MTB-NGS-Bericht Kim Musterperson"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Results of the NGS report of Kim Musterperson",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Ergebnisse des NGS-Berichts von Kim Musterperson"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ngs-bericht"
     },
     {
@@ -10465,8 +11535,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-2"
       },
-      "name" : "MTB-NGS-Bericht Kim Musterperson HLA Status",
-      "description" : "Diagnostische Prozeduren  NGS-Bericht von Kim Musterperson - HLA-Status - keine näheren Angaben in Beispiel",
+      "name" : "MTB NGS report Kim Musterperson: analysis HLA status",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MTB-NGS-Bericht Kim Musterperson: Analyse HLA-Status"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Diagnostic procedure of the NGS report of Kim Musterperson: HLA status; the example gives no further details",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Diagnostische Prozedur zum NGS-Bericht von Kim Musterperson: HLA-Status; keine näheren Angaben im Beispiel"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis"
     },
     {
@@ -10481,8 +11577,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-3"
       },
-      "name" : "MTB-NGS-Bericht Kim Musterperson: Analyse Immunhistochemie",
-      "description" : "Diagnostische Prozeduren - MolPatho-Bericht von Kim Musterperson - Immunhistochemie",
+      "name" : "MTB NGS report Kim Musterperson: analysis immunohistochemistry",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MTB-NGS-Bericht Kim Musterperson: Analyse Immunhistochemie"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Diagnostic procedure of the molecular pathology report of Kim Musterperson: immunohistochemistry",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Diagnostische Prozedur zum Molekularpathologie-Bericht von Kim Musterperson: Immunhistochemie"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis"
     },
     {
@@ -10497,8 +11619,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-1"
       },
-      "name" : "MTB-NGS-Bericht Kim Musterperson: Analyse TSO500",
-      "description" : "Details zur Analyse NGS-Bericht von Kim Musterperson - TSO500",
+      "name" : "MTB NGS report Kim Musterperson: analysis TSO500",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MTB-NGS-Bericht Kim Musterperson: Analyse TSO500"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Details of the analysis of the NGS report of Kim Musterperson: TSO500",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Details zur Analyse des NGS-Berichts von Kim Musterperson: TSO500"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis"
     },
     {
@@ -10513,9 +11661,77 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Procedure/mii-exa-mtb-kim-musterperson-genomic-study"
       },
-      "name" : "MTB-NGS-Bericht Kim Musterperson: GenomicStudy",
-      "description" : "Details zur Durchführung NGS-Bericht von Kim Musterperson",
+      "name" : "MTB NGS report Kim Musterperson: GenomicStudy",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MTB-NGS-Bericht Kim Musterperson: GenomicStudy"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Details of how the NGS report of Kim Musterperson was performed",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Details zur Durchführung des NGS-Berichts von Kim Musterperson"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ClinicalImpression"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ClinicalImpression-mii-exa-mtb-kim-musterperson-behandlungsepisode.html"
+      }],
+      "reference" : {
+        "reference" : "ClinicalImpression/mii-exa-mtb-kim-musterperson-behandlungsepisode"
+      },
+      "name" : "MTB treatment episode Kim Musterperson",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MTB-Behandlungsepisode Kim Musterperson"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Molecular tumor board treatment episode of Kim Musterperson from 2022-03-01",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Behandlungsepisode des Molekularen Tumorboards von Kim Musterperson ab 01.03.2022"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode"
     },
     {
       "extension" : [{
@@ -10530,7 +11746,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Group/mii-exa-mtb-study-cldn6-eligibility-criteria-age-groups"
       },
       "name" : "NCT04503278 Age Group",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 Altersgruppe"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "description" : "NCT04503278 Eligibility Criteria Age Group",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 Einschlusskriterien Altersgruppe"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -10546,7 +11788,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "EvidenceVariable/mii-exa-mtb-study-cldn6-evidence-variable-0"
       },
       "name" : "NCT04503278 CLDN6 CAR-T",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 CLDN6 CAR-T"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "description" : "NCT04503278 CLDN6 CAR-T: Administered as an intravenous (i.v.) infusion",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 CLDN6 CAR-T: Verabreichung als intravenöse (i.v.) Infusion"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -10562,7 +11830,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "EvidenceVariable/mii-exa-mtb-study-cldn6-evidence-variable-1"
       },
       "name" : "NCT04503278 CLDN6 uRNA-LPX/CLDN6 modRNA-LPX",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 CLDN6 uRNA-LPX/CLDN6 modRNA-LPX"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "description" : "NCT04503278 CLDN6 uRNA-LPX/CLDN6 modRNA-LPX: Administered as an i.v. injection at protocol-specified intervals",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 CLDN6 uRNA-LPX/CLDN6 modRNA-LPX: Verabreichung als i.v. Injektion in den im Protokoll festgelegten Abständen"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -10578,7 +11872,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Group/mii-exa-mtb-study-cldn6-comparison-group-0"
       },
       "name" : "NCT04503278 Comparison Group: Part 1 - CLDN6 CAR-T",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 Vergleichsgruppe: Teil 1 - CLDN6 CAR-T"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "description" : "NCT04503278 CLDN6 CAR-T: Dose escalation in lymphodepleted patients until the MTD and/or RP2D",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 CLDN6 CAR-T: Dosiseskalation bei lymphodepletierten Patienten bis zur MTD und/oder RP2D"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -10594,7 +11914,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Group/mii-exa-mtb-study-cldn6-comparison-group-1"
       },
       "name" : "NCT04503278 Comparison Group: Part 2 Vaccine-modulated - CLDN6 uRNA-LPX/CLDN6 modRNA-LPX",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 Vergleichsgruppe: Teil 2 impfstoffmoduliert - CLDN6 uRNA-LPX/CLDN6 modRNA-LPX"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "description" : "Dose escalation until the MTD and/or RP2D",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Dosiseskalation bis zur MTD und/oder RP2D"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -10610,6 +11956,19 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Group/mii-exa-mtb-study-cldn6-eligibility-criteria"
       },
       "name" : "NCT04503278 Eligibility Criteria",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 Einschlusskriterien"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "description" : "NCT04503278 Eligibility Criteria",
       "exampleBoolean" : true
     },
@@ -10626,7 +11985,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Location/mii-exa-mtb-study-cldn6-location-0"
       },
       "name" : "NCT04503278 L0",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 S0"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "description" : "NCT04503278 Location 0",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 Standort 0"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -10642,7 +12027,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Location/mii-exa-mtb-study-cldn6-location-1"
       },
       "name" : "NCT04503278 L1",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 S1"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "description" : "NCT04503278 Location 1",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 Standort 1"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -10658,7 +12069,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Location/mii-exa-mtb-study-cldn6-location-10"
       },
       "name" : "NCT04503278 L10",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 S10"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "description" : "NCT04503278 Location 10",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 Standort 10"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -10674,7 +12111,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Location/mii-exa-mtb-study-cldn6-location-11"
       },
       "name" : "NCT04503278 L11",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 S11"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "description" : "NCT04503278 Location 11",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 Standort 11"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -10690,7 +12153,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Location/mii-exa-mtb-study-cldn6-location-2"
       },
       "name" : "NCT04503278 L2",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 S2"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "description" : "NCT04503278 Location 2",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 Standort 2"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -10706,7 +12195,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Location/mii-exa-mtb-study-cldn6-location-3"
       },
       "name" : "NCT04503278 L3",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 S3"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "description" : "NCT04503278 Location 3",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 Standort 3"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -10722,7 +12237,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Location/mii-exa-mtb-study-cldn6-location-4"
       },
       "name" : "NCT04503278 L4",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 S4"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "description" : "NCT04503278 Location 4",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 Standort 4"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -10738,7 +12279,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Location/mii-exa-mtb-study-cldn6-location-5"
       },
       "name" : "NCT04503278 L5",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 S5"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "description" : "NCT04503278 Location 5",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 Standort 5"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -10754,7 +12321,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Location/mii-exa-mtb-study-cldn6-location-6"
       },
       "name" : "NCT04503278 L6",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 S6"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "description" : "NCT04503278 Location 6",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 Standort 6"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -10770,7 +12363,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Location/mii-exa-mtb-study-cldn6-location-7"
       },
       "name" : "NCT04503278 L7",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 S7"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "description" : "NCT04503278 Location 7",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 Standort 7"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -10786,7 +12405,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Location/mii-exa-mtb-study-cldn6-location-8"
       },
       "name" : "NCT04503278 L8",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 S8"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "description" : "NCT04503278 Location 8",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 Standort 8"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -10802,7 +12447,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Location/mii-exa-mtb-study-cldn6-location-9"
       },
       "name" : "NCT04503278 L9",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 S9"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "description" : "NCT04503278 Location 9",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "NCT04503278 Standort 9"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -10822,7 +12493,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "DeviceDefinition/mii-dd-mtb-panel-ofa"
       },
       "name" : "Oncomine Focus Assay",
-      "description" : "Panel-Template: Oncomine Focus Assay. DNA + RNA, 52 Gene; SNVs + Fusionen.",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Oncomine Focus Assay"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Panel template: Oncomine Focus Assay. DNA + RNA, 52 genes; SNVs + fusions.",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Panel-Template: Oncomine Focus Assay. DNA + RNA, 52 Gene; SNVs + Fusionen."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : false
     },
     {
@@ -10842,7 +12539,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "DeviceDefinition/mii-dd-mtb-panel-ofa-plus"
       },
       "name" : "Oncomine Focus Assay Plus",
-      "description" : "Panel-Template: Oncomine Focus Assay Plus. 517 Gene; SNVs + Fusionen.",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Oncomine Focus Assay Plus"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Panel template: Oncomine Focus Assay Plus. 517 genes; SNVs + fusions.",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Panel-Template: Oncomine Focus Assay Plus. 517 Gene; SNVs + Fusionen."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : false
     },
     {
@@ -10857,8 +12580,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "ServiceRequest/mii-exa-mtb-study-request-cldn6"
       },
-      "name" : "Phase 1/2 CLDN6 CAR-T-Zell-Studie",
-      "description" : "Studieneinschlussempfehlung: Phase 1/2 CLDN6 CAR-T-Zell-Studie, Priorität: 2.1",
+      "name" : "Phase 1/2 CLDN6 CAR-T cell study",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Phase 1/2 CLDN6 CAR-T-Zell-Studie"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Study enrolment recommendation: phase 1/2 CLDN6 CAR-T cell study, priority: 2.1",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Studieneinschlussempfehlung: Phase 1/2 CLDN6 CAR-T-Zell-Studie, Priorität: 2.1"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage"
     },
     {
@@ -10873,8 +12622,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Observation/mii-exa-mtb-kim-musterperson-EinfacheVariante-PIK3R1"
       },
-      "name" : "PIK3R1 Einfache Variante",
-      "description" : "Nachweis einer PIK3R1-Mutation",
+      "name" : "PIK3R1 simple variant",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "PIK3R1 Einfache Variante"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Detection of a PIK3R1 mutation",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Nachweis einer PIK3R1-Mutation"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante"
     },
     {
@@ -10889,25 +12664,35 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Observation/mii-exa-mtb-kim-musterperson-TherapeutischeImplikation-PIK3R1"
       },
-      "name" : "PIK3R1 Therapeutische Implikation",
-      "description" : "Therapeutische Bedeutung der festgestellten PIK3R1 Mutation",
+      "name" : "PIK3R1 therapeutic implication",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "PIK3R1 Therapeutische Implikation"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Therapeutic significance of the detected PIK3R1 mutation",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Therapeutische Bedeutung der festgestellten PIK3R1-Mutation"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapeutische-implikation"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-MII-EXA-MTB-Ploidie-1.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/MII-EXA-MTB-Ploidie-1"
-      },
-      "name" : "Ploidie Beispiel",
-      "description" : "Beispiel für die Gesamtploidie des Tumors.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ploidie"
     },
     {
       "extension" : [{
@@ -10926,8 +12711,160 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "DeviceDefinition/mii-dd-mtb-panel-dhs-3501z"
       },
       "name" : "Qiagen DHS-3501Z",
-      "description" : "Panel-Template: Qiagen DHS-3501Z. 275 Gene; nur SNVs (keine Fusionsanalyse).",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Qiagen DHS-3501Z"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Panel template: Qiagen DHS-3501Z. 275 genes; SNVs only (no fusion analysis).",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Panel-Template: Qiagen DHS-3501Z. 275 Gene; nur SNVs (keine Fusionsanalyse)."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ServiceRequest"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ServiceRequest-mii-exa-mtb-kim-rebiopsie-aszites.html"
+      }],
+      "reference" : {
+        "reference" : "ServiceRequest/mii-exa-mtb-kim-rebiopsie-aszites"
+      },
+      "name" : "Recommendation: biopsy",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Empfehlung Biopsie"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Recommendation of a renewed biopsy because of progressive ascites",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Empfehlung einer erneuten Biopsie wegen progredientem Aszites"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biopsie-auftrag"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ServiceRequest"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ServiceRequest-mii-exa-mtb-kim-histologie-evaluation-aszites.html"
+      }],
+      "reference" : {
+        "reference" : "ServiceRequest/mii-exa-mtb-kim-histologie-evaluation-aszites"
+      },
+      "name" : "Recommendation: histology evaluation",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Empfehlung Histologie-Evaluation"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Recommendation of a renewed histological evaluation because of progressive ascites",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Empfehlung einer erneuten histologischen Evaluation wegen progredientem Aszites"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-histologie-evaluation-auftrag"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ServiceRequest"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ServiceRequest-mii-exa-mtb-kim-humangenetische-beratung-aszites.html"
+      }],
+      "reference" : {
+        "reference" : "ServiceRequest/mii-exa-mtb-kim-humangenetische-beratung-aszites"
+      },
+      "name" : "Recommendation: human genetic counselling",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Empfehlung humangenetische Beratung"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Recommendation of renewed human genetic counselling because of progressive ascites",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Empfehlung einer erneuten humangenetischen Beratung wegen progredientem Aszites"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-humangenetische-beratung-auftrag"
     },
     {
       "extension" : [{
@@ -10941,24 +12878,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "ResearchStudy/mii-exa-mtb-study-ccne1"
       },
-      "name" : "Studie CCNE1",
-      "description" : "Studie: CCNE1 ampl. OvCA",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ResearchStudy"
+      "name" : "Study CCNE1",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Studie CCNE1"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
       },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ResearchStudy-mii-exa-mtb-study-tedova.html"
-      }],
-      "reference" : {
-        "reference" : "ResearchStudy/mii-exa-mtb-study-tedova"
+      "description" : "Study: CCNE1-amplified ovarian cancer",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Studie: CCNE1 ampl. OvCA"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
       },
-      "name" : "Studie TEDOVA",
-      "description" : "Studie: TEDOVA - OSE2101 (Neo-Epitop-Vakzin)+/- Pembrolizumab vs. BSC in Platin-sensitiven rez. Ov-CA",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie"
     },
     {
@@ -10973,8 +12920,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "ServiceRequest/mii-exa-mtb-study-request-ccne1"
       },
-      "name" : "Studieneinschluss-Anfrage CCNE1",
-      "description" : "Studieneinschlussempfehlung: CCNE1 ampl. OvCA",
+      "name" : "Study enrolment request CCNE1",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Studieneinschluss-Anfrage CCNE1"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Study enrolment recommendation: CCNE1-amplified ovarian cancer",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Studieneinschlussempfehlung: CCNE1 ampl. OvCA"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage"
     },
     {
@@ -10989,9 +12962,77 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "ServiceRequest/mii-exa-mtb-study-request-tedova"
       },
-      "name" : "Studieneinschluss-Anfrage TEDOVA",
-      "description" : "Studieeinschlussempfehlung: TEDOVA - OSE2101 (Neo-Epitop-Vakzin)+/- Pembrolizumab vs. BSC in Platin-sensitiven rez. Ov-CA",
+      "name" : "Study enrolment request TEDOVA",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Studieneinschluss-Anfrage TEDOVA"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Study enrolment recommendation: TEDOVA - OSE2101 (neo-epitope vaccine) +/- pembrolizumab vs. best supportive care in platinum-sensitive recurrent ovarian cancer",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Studieneinschlussempfehlung: TEDOVA - OSE2101 (Neo-Epitop-Vakzin) +/- Pembrolizumab vs. BSC bei platinsensitivem rezidiviertem Ovarialkarzinom"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ResearchStudy"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ResearchStudy-mii-exa-mtb-study-tedova.html"
+      }],
+      "reference" : {
+        "reference" : "ResearchStudy/mii-exa-mtb-study-tedova"
+      },
+      "name" : "Study TEDOVA",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Studie TEDOVA"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Study: TEDOVA - OSE2101 (neo-epitope vaccine) +/- pembrolizumab vs. best supportive care in platinum-sensitive recurrent ovarian cancer",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Studie: TEDOVA - OSE2101 (Neo-Epitop-Vakzin) +/- Pembrolizumab vs. BSC bei platinsensitivem rezidiviertem Ovarialkarzinom"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie"
     },
     {
       "extension" : [{
@@ -11010,7 +13051,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "DeviceDefinition/mii-dd-mtb-panel-cgp"
       },
       "name" : "SureSelect Cancer CGP Assay",
-      "description" : "Panel-Template: SureSelect Cancer CGP Assay. 602 Gene; nur SNVs.",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "SureSelect Cancer CGP Assay"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Panel template: SureSelect Cancer CGP Assay. 602 genes; SNVs only.",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Panel-Template: SureSelect Cancer CGP Assay. 602 Gene; nur SNVs."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : false
     },
     {
@@ -11030,7 +13097,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "DeviceDefinition/mii-dd-mtb-panel-tcm-ngs"
       },
       "name" : "TCM NGS Panel",
-      "description" : "Panel-Template: TCM NGS Panel. 409 Gene; SNVs + Fusionen. TODO:REVIEW Betreiber/Hersteller des Hauspanels ergaenzen.",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "TCM NGS Panel"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Panel template: TCM NGS Panel. 409 genes; SNVs + fusions. TODO:REVIEW add the operator/manufacturer of the in-house panel.",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Panel-Template: TCM NGS Panel. 409 Gene; SNVs + Fusionen. TODO:REVIEW Betreiber/Hersteller des Hauspanels ergänzen."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : false
     },
     {
@@ -11213,8 +13306,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Observation/mii-exa-mtb-kim-musterperson-DiagnostischeImplikation-TP53"
       },
-      "name" : "TP53 Diagnostische Implikation",
-      "description" : "Diagnostische Bedeutung der festgestellten TP53 Mutation",
+      "name" : "TP53 diagnostic implication",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "TP53 Diagnostische Implikation"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Diagnostic significance of the detected TP53 mutation",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Diagnostische Bedeutung der festgestellten TP53-Mutation"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnostische-implikation"
     },
     {
@@ -11229,8 +13348,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Observation/mii-exa-mtb-kim-musterperson-EinfacheVariante-TP53"
       },
-      "name" : "TP53 Einfache Variante",
-      "description" : "Nachweis einer pathogenen TP53-Mutation",
+      "name" : "TP53 simple variant",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "TP53 Einfache Variante"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Detection of a pathogenic TP53 mutation",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Nachweis einer pathogenen TP53-Mutation"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante"
     },
     {
@@ -11246,7 +13391,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "MedicationRequest/mii-exa-mtb-medication-request-trastuzumab-deruxtecan"
       },
       "name" : "Trastuzumab deruxtecan",
-      "description" : "Therapieempfehlung: Trastuzumab deruxtecan, Priorität: 3, Evidenzgrad: m1B",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Trastuzumab deruxtecan"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Therapy recommendation: Trastuzumab deruxtecan, priority: 3, level of evidence: m1B",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Therapieempfehlung: Trastuzumab deruxtecan, Priorität: 3, Evidenzgrad: m1B"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung"
     },
     {
@@ -11266,7 +13437,33 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "DeviceDefinition/mii-dd-mtb-panel-tso-500"
       },
       "name" : "TruSight Oncology 500",
-      "description" : "Panel-Template: TruSight Oncology 500. 523 SNV-Gene, 55 Fusions-Gene; misst u. a. auch TMB/MSI. TODO:REVIEW Version (vermutlich v2) und vollstaendige Faehigkeiten bestaetigen.",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "TruSight Oncology 500"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Panel template: TruSight Oncology 500. 523 SNV genes, 55 fusion genes; also measures TMB/MSI among others. TODO:REVIEW confirm the version (presumably v2) and the complete capabilities.",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Panel-Template: TruSight Oncology 500. 523 SNV-Gene, 55 Fusions-Gene; misst u. a. auch TMB/MSI. TODO:REVIEW Version (vermutlich v2) und vollständige Fähigkeiten bestätigen."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : false
     },
     {
@@ -11281,8 +13478,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Observation/mii-exa-mtb-kim-tumorzellgehalt-aszites"
       },
-      "name" : "Tumorzellgehalt Aszites",
-      "description" : "Tumorzellgehalt progrediente Aszites (20ml/700ml maligne Tumorzellen)",
+      "name" : "Tumor cell content, ascites",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Tumorzellgehalt Aszites"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Tumor cell content of the progressive ascites (20 ml/700 ml malignant tumor cells)",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Tumorzellgehalt des progredienten Aszites (20 ml/700 ml maligne Tumorzellen)"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorzellgehalt"
     },
     {
@@ -11301,8 +13524,34 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "DeviceDefinition/mii-dd-mtb-panel-wgs"
       },
-      "name" : "Whole Genome Sequencing (generisch)",
-      "description" : "Panel-Template: Whole Genome Sequencing (generisch). Genomweite Sequenzierung; keine endliche Panelliste (all_assessed). TODO:REVIEW generisches Verfahren, kein Produkt — behalten oder streichen.",
+      "name" : "Whole Genome Sequencing (generic)",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Whole Genome Sequencing (generisch)"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Panel template: Whole Genome Sequencing (generic). Genome-wide sequencing; no finite panel list (all_assessed). TODO:REVIEW generic method, not a product; keep or remove.",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Panel-Template: Whole Genome Sequencing (generisch). Genomweite Sequenzierung; keine endliche Panelliste (all_assessed). TODO:REVIEW generisches Verfahren, kein Produkt; behalten oder streichen."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : false
     }],
     "page" : {

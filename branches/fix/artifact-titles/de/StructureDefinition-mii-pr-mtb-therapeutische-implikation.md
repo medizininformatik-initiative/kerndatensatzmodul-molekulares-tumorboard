@@ -180,7 +180,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-t
   "name" : "MII_PR_MTB_Therapeutische_Implikation",
   "title" : "MII PR MTB Therapeutische Implikation",
   "status" : "active",
-  "date" : "2026-12-30T14:31:31+00:00",
+  "date" : "2026-12-30T15:01:58+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

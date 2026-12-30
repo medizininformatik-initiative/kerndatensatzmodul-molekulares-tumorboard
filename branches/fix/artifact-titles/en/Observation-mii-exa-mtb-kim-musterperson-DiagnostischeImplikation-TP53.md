@@ -1,6 +1,6 @@
-# TP53 Diagnostische Implikation - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# TP53 diagnostic implication - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: TP53 Diagnostische Implikation
+## Example Observation: TP53 diagnostic implication
 
 -------
 

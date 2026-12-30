@@ -1,6 +1,6 @@
-# Empfehlung Human-genetische Beratung - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Empfehlung humangenetische Beratung - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel ServiceRequest: Empfehlung Human-genetische Beratung
+## Beispiel ServiceRequest: Empfehlung humangenetische Beratung
 
 -------
 

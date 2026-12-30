@@ -1,6 +1,6 @@
-# CCNE1 Einfache Variante 2 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# CCNE1 Copy Number Variant - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Observation: CCNE1 Einfache Variante 2
+## Beispiel Observation: CCNE1 Copy Number Variant
 
 -------
 

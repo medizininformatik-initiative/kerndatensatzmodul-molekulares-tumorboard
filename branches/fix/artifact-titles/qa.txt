@@ -3,7 +3,7 @@ MII_IG_MTB_DE : Validation Results
 
 err = 1, warn = 4283, info = 14998, broken links = 0
 IG Publisher Version: 3.0.11 Out of date - current version is 3.0.12
-Generated Wed Dec 30 14:44:11 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.mtb#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb)
+Generated Wed Dec 30 15:15:49 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.mtb#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb)
  Build Errors : 1 / 10 / 0
  /home/runner/work/kerndatensatzmodul-molekulares-tumorboard/kerndatensatzmodul-molekulares-tumorboard/fsh-generated/resources/Bundle-mii-exa-mtb-kim-musterperson-bundle : 0 / 316 / 443
  /home/runner/work/kerndatensatzmodul-molekulares-tumorboard/kerndatensatzmodul-molekulares-tumorboard/fsh-generated/resources/CapabilityStatement-mii-cps-mtb-capabilitystatement : 0 / 45 / 148
@@ -1413,41 +1413,41 @@ INFORMATION: ImplementationGuide.meta.profile[2]: Pinned the version of http://h
 INFORMATION: ImplementationGuide.definition.resource[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[1].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[2].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[4].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-dna-fusion to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[5].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnostische-implikation to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[6].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-brcaness to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[7].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[8].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[9].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[10].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mikrosatelliteninstabilitaet to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[11].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mutationslast to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[12].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-rna-fusion to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[13].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-who-grad-tumor-zns to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[15].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnose-primaertumor to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[18].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[25].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[26].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[27].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[28].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[33].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-consent-given to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[34].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biopsie-auftrag to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[35].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-histologie-evaluation-auftrag to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[36].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-humangenetische-beratung-auftrag to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[37].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[38].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antwort-kostenuebernahme to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[39].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[40].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[41].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[44].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-insituhybridization-her2 to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[46].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[47].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[49].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[50].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/genomic-study-device to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[54].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-oncotree to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[70].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antwort-kostenuebernahme to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[71].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[109].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[110].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[6].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[13].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[14].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[15].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[16].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[17].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnose-primaertumor to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[18].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-consent-given to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[23].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-brcaness to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[24].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[25].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[26].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antwort-kostenuebernahme to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[27].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnostische-implikation to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[28].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-dna-fusion to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[29].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[30].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[31].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[34].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[35].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[36].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-insituhybridization-her2 to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[38].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mikrosatelliteninstabilitaet to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[39].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[40].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[41].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[43].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ploidie to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[44].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[45].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-rna-fusion to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[46].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/genomic-study-device to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[49].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mutationslast to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[50].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-who-grad-tumor-zns to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[53].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-oncotree to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[69].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antwort-kostenuebernahme to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[70].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[108].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[109].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[111].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[112].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[113].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[114].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry to 2027.0.0
@@ -1457,39 +1457,39 @@ INFORMATION: ImplementationGuide.definition.resource[117].profile[0]: Pinned the
 INFORMATION: ImplementationGuide.definition.resource[118].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[119].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[120].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[121].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[122].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[123].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[124].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[125].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[126].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[127].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[128].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[129].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-molecular-pathology-report to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[130].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[128].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-molecular-pathology-report to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[129].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[139].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-vortherapie to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[140].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-vortherapie to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[141].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-vortherapie to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[147].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[148].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[149].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[155].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorausbreitung to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[156].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[157].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[198].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[289].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[290].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[291].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[292].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ngs-bericht to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[293].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[294].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[295].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[296].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[317].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[318].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[319].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapeutische-implikation to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[320].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ploidie to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[154].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorausbreitung to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[155].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[156].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[287].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[288].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[289].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ngs-bericht to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[290].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[291].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[292].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[293].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[294].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[315].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[316].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[317].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapeutische-implikation to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[319].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biopsie-auftrag to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[320].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-histologie-evaluation-auftrag to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[321].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-humangenetische-beratung-auftrag to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[322].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[323].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[323].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[324].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[325].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[325].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[328].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[329].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[330].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung to 2027.0.0
@@ -20363,9 +20363,9 @@ INFORMATION: ValueSet/mii-vs-mtb-follow-up-grund-nicht-umsetzung: ValueSet.compo
 WARNING: ValueSet/mii-vs-mtb-follow-up-grund-nicht-umsetzung: ValueSet: Resource has a language (de-DE), and the XHTML has a lang (en), but they differ
 WARNING: Resource: The resource ValueSet/mii-vs-mtb-follow-up-grund-nicht-umsetzung should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-mtb-follow-up-grund-nicht-umsetzung'): Error from http://127.0.0.1:8090/fhir: Error: [ca941583-9aa7-4f27-8ab8-99ece572c9d9]: A usable code system with URL https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund could not be resolved.
-Information: X-Request-Id: 8770f4ea-a223-451e-a413-2d75d40f6309
+Information: X-Request-Id: c7dd42dc-eb97-4de3-9d40-7861764df4c4
 WARNING: ValueSet.where(id = 'mii-vs-mtb-follow-up-grund-nicht-umsetzung'): Error from http://127.0.0.1:8090/fhir: Error: [ca941583-9aa7-4f27-8ab8-99ece572c9d9]: A usable code system with URL https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund could not be resolved.
-Information: X-Request-Id: 8a19d587-dc0d-473d-82c2-188bee0e62d6
+Information: X-Request-Id: 400fd800-7d94-4adb-a631-18b046282922
 
 
 == fsh-generated/resources/ValueSet-mii-vs-mtb-follow-up-status.json ==
@@ -20482,9 +20482,9 @@ INFORMATION: ValueSet/mii-vs-mtb-mmr-proficiency: ValueSet.compose.include[0]: T
 WARNING: ValueSet/mii-vs-mtb-mmr-proficiency: ValueSet: Resource has a language (de-DE), and the XHTML has a lang (en), but they differ
 WARNING: Resource: The resource ValueSet/mii-vs-mtb-mmr-proficiency should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-mtb-mmr-proficiency'): Error from http://127.0.0.1:8090/fhir: Error: [72be1a18-88b2-4a4b-be09-69766a536048]: A usable code system with URL https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html could not be resolved.
-Information: X-Request-Id: d9c54f11-32b7-43cf-81e5-ee6ec2613d6d
+Information: X-Request-Id: 9b41b8ab-efed-4f84-bda7-b4950d836fba
 WARNING: ValueSet.where(id = 'mii-vs-mtb-mmr-proficiency'): Error from http://127.0.0.1:8090/fhir: Error: [72be1a18-88b2-4a4b-be09-69766a536048]: A usable code system with URL https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html could not be resolved.
-Information: X-Request-Id: 03bf435c-e48f-4be9-b9ee-e4a97255d022
+Information: X-Request-Id: 7c0deef0-1bc9-4315-9ad8-937e88f2dd30
 
 
 == fsh-generated/resources/ValueSet-mii-vs-mtb-molekulare-biomarker.json ==
@@ -20526,9 +20526,9 @@ WARNING: ValueSet/mii-vs-mtb-oncotree: ValueSet.compose.include[0].system: No de
 WARNING: ValueSet/mii-vs-mtb-oncotree: ValueSet: Resource has a language (de-DE), and the XHTML has a lang (en), but they differ
 WARNING: Resource: The resource ValueSet/mii-vs-mtb-oncotree should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-mtb-oncotree'): Error from http://127.0.0.1:8090/fhir: Error: [b7618aae-d7d6-4aeb-b662-b14a7f54c175]: A usable code system with URL http://data.mskcc.org/ontologies/oncotree could not be resolved.
-Information: X-Request-Id: af478f6a-6784-4c5b-a47c-d381302bd60c
+Information: X-Request-Id: 75944eb4-3b3c-4955-87ae-fed8d6012e79
 WARNING: ValueSet.where(id = 'mii-vs-mtb-oncotree'): Error from http://127.0.0.1:8090/fhir: Error: [b7618aae-d7d6-4aeb-b662-b14a7f54c175]: A usable code system with URL http://data.mskcc.org/ontologies/oncotree could not be resolved.
-Information: X-Request-Id: 25dfee12-8254-4ad9-ba64-3a10b4db9dfa
+Information: X-Request-Id: a8f47c00-b4eb-4ef5-adde-4bd01561576d
 
 
 == fsh-generated/resources/ValueSet-mii-vs-mtb-panel-archer-lung-v2.json ==

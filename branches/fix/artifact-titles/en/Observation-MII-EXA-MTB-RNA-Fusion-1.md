@@ -1,6 +1,6 @@
-# Beispiel RNA-Fusion - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Example RNA fusion - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: Beispiel RNA-Fusion
+## Example Observation: Example RNA fusion
 
 -------
 

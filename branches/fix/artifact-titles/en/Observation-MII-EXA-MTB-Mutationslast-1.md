@@ -1,6 +1,6 @@
-# Beispiel Mutationslast in Tumorprobe (MTB) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Example tumor mutational burden in a tumor specimen - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: Beispiel Mutationslast in Tumorprobe (MTB)
+## Example Observation: Example tumor mutational burden in a tumor specimen
 
 -------
 

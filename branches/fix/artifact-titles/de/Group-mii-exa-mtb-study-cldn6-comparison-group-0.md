@@ -1,6 +1,6 @@
-# NCT04503278 Comparison Group: Part 1 - CLDN6 CAR-T - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# NCT04503278 Vergleichsgruppe: Teil 1 - CLDN6 CAR-T - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Group: NCT04503278 Comparison Group: Part 1 - CLDN6 CAR-T
+## Beispiel Group: NCT04503278 Vergleichsgruppe: Teil 1 - CLDN6 CAR-T
 
 -------
 

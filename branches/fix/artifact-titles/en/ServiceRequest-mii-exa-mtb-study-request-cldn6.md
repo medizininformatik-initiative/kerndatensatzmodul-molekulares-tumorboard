@@ -1,6 +1,6 @@
-# Phase 1/2 CLDN6 CAR-T-Zell-Studie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Phase 1/2 CLDN6 CAR-T cell study - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example ServiceRequest: Phase 1/2 CLDN6 CAR-T-Zell-Studie
+## Example ServiceRequest: Phase 1/2 CLDN6 CAR-T cell study
 
 -------
 

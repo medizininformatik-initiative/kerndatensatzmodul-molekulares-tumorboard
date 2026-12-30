@@ -1,6 +1,6 @@
-# CA 125 Tumor Marker Observation 5 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# CA 125 tumor marker observation 5 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: CA 125 Tumor Marker Observation 5
+## Example Observation: CA 125 tumor marker observation 5
 
 -------
 

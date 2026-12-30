@@ -1,6 +1,6 @@
-# Beispiel fuer BRCAness-Analyse - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Example BRCAness analysis - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: Beispiel fuer BRCAness-Analyse
+## Example Observation: Example BRCAness analysis
 
 -------
 

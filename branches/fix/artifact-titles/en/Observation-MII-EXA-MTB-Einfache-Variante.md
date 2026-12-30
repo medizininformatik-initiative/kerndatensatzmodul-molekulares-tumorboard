@@ -1,6 +1,6 @@
-# BRAF Variante - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# BRAF variant - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: BRAF Variante
+## Example Observation: BRAF variant
 
 -------
 

@@ -1,6 +1,6 @@
-# MTB-NGS-Bericht Kim Musterperson HLA Status - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# MTB NGS report Kim Musterperson: analysis HLA status - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Procedure: MTB-NGS-Bericht Kim Musterperson HLA Status
+## Example Procedure: MTB NGS report Kim Musterperson: analysis HLA status
 
 -------
 

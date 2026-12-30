@@ -182,7 +182,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-i
   "name" : "MII_PR_MTB_IMMUNOHISTOCHEMISTRY_HER2",
   "title" : "MII PR MTB Immunohistochemistry HER2",
   "status" : "active",
-  "date" : "2026-12-30T14:31:31+00:00",
+  "date" : "2026-12-30T15:01:58+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
