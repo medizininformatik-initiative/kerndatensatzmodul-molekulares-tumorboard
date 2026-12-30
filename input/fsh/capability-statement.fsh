@@ -90,6 +90,8 @@ Usage: #definition
 * insert SupportSearchParam(intent, http://hl7.org/fhir/SearchParameter/ServiceRequest-intent, #token, #SHALL)
 * insert SupportSearchParam(category, http://hl7.org/fhir/SearchParameter/ServiceRequest-category ,#token, #SHALL)
 * insert SupportSearchParam(supporting-info, https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-servicerequest-supportinginfo ,#reference, #SHALL)
+// inherited from the studie module (same definitions, so a combined CapabilityStatement can deduplicate by canonical):
+* insert SupportSearchParam(code, http://hl7.org/fhir/SearchParameter/clinical-code, #token, #SHALL)
 // muss man diese hier nochmal extra für ServiceRequest schreiben?
 // Not yet defined as a SearchParameter resource; follows with a fix version (2027.0.x):
 // TODO-SP * insert SupportSearchParam(prioritaet, https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/SearchParameter/mii-sp-meta-mtb-request-group-extension-prioritaet, #number, #SHALL)
@@ -107,6 +109,21 @@ Usage: #definition
 * insert SupportSearchParam(_lastUpdated, http://hl7.org/fhir/SearchParameter/Resource-lastUpdated, #date, #SHALL)
 * insert SupportSearchParam(_profile, http://hl7.org/fhir/SearchParameter/Resource-profile, #uri, #SHALL)
 * insert SupportSearchParam(identifier, http://hl7.org/fhir/SearchParameter/ResearchStudy-identifier, #token, #SHALL)
+// inherited from the studie module (same definitions, so a combined CapabilityStatement can deduplicate by canonical):
+* insert SupportSearchParam(akronym, https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/ResearchStudy-akronym, #string, #SHALL)
+* insert SupportSearchParam(armName, https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/ResearchStudy-armName, #string, #SHALL)
+* insert SupportSearchParam(category, http://hl7.org/fhir/SearchParameter/ResearchStudy-category, #token, #SHALL)
+* insert SupportSearchParam(finanzierung, https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/ResearchStudy-finanzierung, #string, #SHALL)
+* insert SupportSearchParam(label, https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/ResearchStudy-label, #string, #SHALL)
+* insert SupportSearchParam(partOf, http://hl7.org/fhir/SearchParameter/ResearchStudy-partof, #reference, #SHALL)
+* insert SupportSearchParam(rekrutierungsstand, https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/ResearchStudy-rekrutierungsstand, #number, #SHALL)
+* insert SupportSearchParam(rekrutierungsstand-datum, https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/ResearchStudy-rekrutierungsstand-datum, #date, #SHALL)
+* insert SupportSearchParam(rekrutierungsstand-genauigkeit, https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/ResearchStudy-rekrutierungsstand-genauigkeit, #string, #SHALL)
+* insert SupportSearchParam(rekrutierungsstart, https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/ResearchStudy-rekrutierungsstart, #date, #SHALL)
+* insert SupportSearchParam(rekrutierungsziel, https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/ResearchStudy-rekrutierungsziel, #number, #SHALL)
+* insert SupportSearchParam(status, http://hl7.org/fhir/SearchParameter/ResearchStudy-status, #token, #SHALL)
+* insert SupportSearchParam(studienregister, https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/ResearchStudy-studienregister, #reference, #SHALL)
+* insert SupportSearchParam(title, http://hl7.org/fhir/SearchParameter/ResearchStudy-title, #string, #SHALL)
 // hier noch die extensions von mii-pr-mtb-studie?
 
 // * insert SupportSearchParam(specimen, ,#reference, #SHALL) //???
@@ -210,6 +227,15 @@ Usage: #definition
 * insert SupportSearchParam(_profile, http://hl7.org/fhir/SearchParameter/Resource-profile, #uri, #SHALL)
 * insert SupportSearchParam(stage, http://hl7.org/fhir/SearchParameter/Condition-stage, #token, #SHALL)
 * insert SupportSearchParam(morphology-behavior-icdo3, https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-condition-ext-morphology-behavior-icdo3, #token, #SHALL)
+// inherited from the onko module (same definitions, so a combined CapabilityStatement can deduplicate by canonical):
+* insert SupportSearchParam(asserted-date, https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-condition-asserted-date, #date, #SHALL)
+* insert SupportSearchParam(body-site, http://hl7.org/fhir/SearchParameter/Condition-body-site, #token, #SHALL)
+* insert SupportSearchParam(code, http://hl7.org/fhir/SearchParameter/clinical-code, #token, #SHALL)
+* insert SupportSearchParam(encounter, http://hl7.org/fhir/SearchParameter/clinical-encounter, #reference, #SHALL)
+* insert SupportSearchParam(evidence-detail, https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-condition-evidence-detail, #reference, #SHALL)
+* insert SupportSearchParam(recorded-date, http://hl7.org/fhir/SearchParameter/Condition-recorded-date, #date, #SHALL)
+* insert SupportSearchParam(subject, http://hl7.org/fhir/SearchParameter/Condition-subject, #reference, #SHALL)
+* insert SupportSearchParam(verificationStatus, https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-condition-verification-status, #token, #SHALL)
 // Not yet defined as a SearchParameter resource; follows with a fix version (2027.0.x):
 // TODO-SP * insert SupportSearchParam(assessment, https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/SearchParameter/mii-sp-meta-mtb-condition-stage-assessment, #token, #SHALL)
 // TODO-SP * insert SupportSearchParam(leitlinie, https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/SearchParameter/mii-sp-meta-mtb-condition-leitlinie-therapielinie, #number, #SHALL)
@@ -300,6 +326,23 @@ Usage: #definition
 // TODO-SP * insert SupportSearchParam(component-value-range-high, https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/SearchParameter/mii-sp-meta-mtb-observation-valuerange-high, #quantity, #SHALL) //new
 // TODO-SP * insert SupportSearchParam(component-value-range-low,  https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/SearchParameter/mii-sp-meta-mtb-observation-valuerange-low, #quantity, #SHALL) //new
 * insert SupportSearchParam(interpretation, https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-interpretation,  #token, #SHALL)
+// inherited from the molgen module (same definitions, so a combined CapabilityStatement can deduplicate by canonical):
+* insert SupportSearchParam(based-on, http://hl7.org/fhir/SearchParameter/Observation-based-on, #reference, #SHALL)
+* insert SupportSearchParam(code-value-concept, http://hl7.org/fhir/SearchParameter/Observation-code-value-concept, #composite, #SHALL)
+* insert SupportSearchParam(code-value-date, http://hl7.org/fhir/SearchParameter/Observation-code-value-date, #composite, #SHALL)
+* insert SupportSearchParam(code-value-quantity, http://hl7.org/fhir/SearchParameter/Observation-code-value-quantity, #composite, #SHALL)
+* insert SupportSearchParam(code-value-string, http://hl7.org/fhir/SearchParameter/Observation-code-value-string, #composite, #SHALL)
+* insert SupportSearchParam(component-code-value-concept, http://hl7.org/fhir/SearchParameter/Observation-component-code-value-concept, #composite, #SHALL)
+* insert SupportSearchParam(component-code-value-quantity, http://hl7.org/fhir/SearchParameter/Observation-component-code-value-quantity, #composite, #SHALL)
+* insert SupportSearchParam(component-data-absent-reason, http://hl7.org/fhir/SearchParameter/Observation-component-data-absent-reason, #token, #SHALL)
+* insert SupportSearchParam(component-value-quantity, http://hl7.org/fhir/SearchParameter/Observation-component-value-quantity, #quantity, #SHALL)
+* insert SupportSearchParam(data-absent-reason, http://hl7.org/fhir/SearchParameter/Observation-data-absent-reason, #token, #SHALL)
+* insert SupportSearchParam(device, http://hl7.org/fhir/SearchParameter/Observation-device, #reference, #SHALL)
+* insert SupportSearchParam(has-member, http://hl7.org/fhir/SearchParameter/Observation-has-member, #reference, #SHALL)
+* insert SupportSearchParam(patient, http://hl7.org/fhir/SearchParameter/clinical-patient, #reference, #SHALL)
+* insert SupportSearchParam(performer, http://hl7.org/fhir/SearchParameter/Observation-performer, #reference, #SHALL)
+* insert SupportSearchParam(value-date, http://hl7.org/fhir/SearchParameter/Observation-value-date, #date, #SHALL)
+* insert SupportSearchParam(value-string, http://hl7.org/fhir/SearchParameter/Observation-value-string, #string, #SHALL)
 // Not yet defined as a SearchParameter resource; follows with a fix version (2027.0.x):
 // TODO-SP * insert SupportSearchParam(hrd-component-lst, https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/SearchParameter/mii-sp-meta-mtb-hrd-score-lst, #number, #SHALL) //new
 // TODO-SP * insert SupportSearchParam(hrd-component-tai, https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/SearchParameter/mii-sp-meta-mtb-hrd-score-tai, #number, #SHALL) //new
@@ -345,6 +388,11 @@ Usage: #definition
 * insert SupportSearchParam(regions-studied, https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/SearchParameter/GenomicStudyAnalysis-RegionsStudied, #token, #SHALL)
 * insert SupportSearchParam(systemischetherapie-intention, https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-ext-systemischetherapie-intention, #token, #SHALL)
 * insert SupportSearchParam(systemischetherapie-stellungzurop, https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-ext-systemischetherapie-stellungzurop, #token, #SHALL)
+// inherited from the molgen module (same definitions, so a combined CapabilityStatement can deduplicate by canonical):
+* insert SupportSearchParam(performer, http://hl7.org/fhir/SearchParameter/Procedure-performer, #reference, #SHALL)
+// inherited from the onko module (same definitions, so a combined CapabilityStatement can deduplicate by canonical):
+* insert SupportSearchParam(complication, https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-procedure-complication, #token, #SHALL)
+* insert SupportSearchParam(part-of, http://hl7.org/fhir/SearchParameter/Procedure-part-of, #reference, #SHALL)
 
 // * insert SupportSearchParam(operation-intention, https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/SearchParameter/mii-sp-onko-procedure-ext-operation-intention, #token, #SHALL)
 // * insert SupportSearchParam(part-of, http://hl7.org/fhir/SearchParameter/Procedure-part-of, #reference, #SHALL)
@@ -391,6 +439,13 @@ Usage: #definition
 * insert SupportSearchParam(activity-code, http://hl7.org/fhir/SearchParameter/CarePlan-activity-code, #token, #SHALL)
 // * insert SupportSearchParam(activity-detail, , #reference, #SHALL) // gibts noch nicht in MII Meta
 * insert SupportSearchParam(supporting-info, https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-supporting-info, #reference, #SHALL)
+// inherited from the onko module (same definitions, so a combined CapabilityStatement can deduplicate by canonical):
+* insert SupportSearchParam(addresses, https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-careplan-addresses, #reference, #SHALL)
+* insert SupportSearchParam(category, http://hl7.org/fhir/SearchParameter/CarePlan-category, #token, #SHALL)
+* insert SupportSearchParam(encounter, http://hl7.org/fhir/SearchParameter/clinical-encounter, #reference, #SHALL)
+* insert SupportSearchParam(identifier, http://hl7.org/fhir/SearchParameter/clinical-identifier, #token, #SHALL)
+* insert SupportSearchParam(intent, http://hl7.org/fhir/SearchParameter/CarePlan-intent, #token, #SHALL)
+* insert SupportSearchParam(subject, http://hl7.org/fhir/SearchParameter/CarePlan-subject, #reference, #SHALL)
 
 // * insert SupportSearchParam(identifier, http://hl7.org/fhir/SearchParameter/clinical-identifier, #token, #SHALL)
 // * insert SupportSearchParam(intent, http://hl7.org/fhir/SearchParameter/CarePlan-intent, #token, #SHALL)
