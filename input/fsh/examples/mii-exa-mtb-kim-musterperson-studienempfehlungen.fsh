@@ -324,7 +324,7 @@ Usage: #example
 
 Instance: mii-exa-mtb-study-request-tedova
 InstanceOf: MII_PR_MTB_Studieneinschluss_Anfrage
-Title: "TEDOVA"
+Title: "Studieneinschluss-Anfrage TEDOVA"
 Description: "Studieeinschlussempfehlung: TEDOVA - OSE2101 (Neo-Epitop-Vakzin)+/- Pembrolizumab vs. BSC in Platin-sensitiven rez. Ov-CA"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage)
@@ -345,7 +345,7 @@ Usage: #example
 
 Instance: mii-exa-mtb-study-request-ccne1
 InstanceOf: MII_PR_MTB_Studieneinschluss_Anfrage
-Title: "CCNE1"
+Title: "Studieneinschluss-Anfrage CCNE1"
 Description: "Studieneinschlussempfehlung: CCNE1 ampl. OvCA"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage)
