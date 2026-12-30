@@ -40,7 +40,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-empfeh
   "name" : "MII_EX_MTB_Empfehlung_Prioritaet",
   "title" : "MII EX MTB Empfehlung Priorität",
   "status" : "active",
-  "date" : "2026-12-30T15:54:13+00:00",
+  "date" : "2026-12-30T16:44:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

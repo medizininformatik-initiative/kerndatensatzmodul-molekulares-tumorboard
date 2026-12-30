@@ -57,7 +57,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-histol
   "name" : "MII_PR_MTB_Histologie_Evaluation_Auftrag",
   "title" : "MII PR MTB Histologie-Evaluation Auftrag",
   "status" : "active",
-  "date" : "2026-12-30T15:54:13+00:00",
+  "date" : "2026-12-30T16:44:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

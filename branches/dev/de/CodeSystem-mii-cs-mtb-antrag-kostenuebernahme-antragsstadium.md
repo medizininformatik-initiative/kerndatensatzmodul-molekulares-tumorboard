@@ -25,7 +25,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "title" : "MII CS Antrag Kostenuebernahme Antragsstadium",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-30T15:54:13+00:00",
+  "date" : "2026-12-30T16:44:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
