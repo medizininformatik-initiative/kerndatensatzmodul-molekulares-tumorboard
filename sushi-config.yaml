@@ -17,13 +17,13 @@ title: MII IG Kerndatensatz-Modul Molekulares Tumorboard
 description: "FHIR profiles for molecular tumor board (MTB) documentation based on the DNPM dataset (Deutsches Netzwerk für Personalisierte Medizin), complementing the MII core dataset oncology module." # TODO:REVIEW derived (EN description derived from the German-language description/README)
 status: active # draft | active | retired | unknown
 # MII modules use CalVer YYYY.n.n per the MII Module Release Workflow.
-version: "2027.0.0-ballot.1"
+version: "2027.0.0"
 packageId: de.medizininformatikinitiative.kerndatensatz.mtb
 fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 copyrightYear: "2024+"
-releaseLabel: ballot
+releaseLabel: release
 license: CC0-1.0 # https://www.hl7.org/fhir/valueset-spdx-license.html — source licence, NOT the template default
-date: "2026-09-15" # release date of 2027.0.0-ballot.1 (the 2027 ballot line)
+date: "2026-12-30" # release date of 2027.0.0
 # The source declared jurisdiction m49.htm#276; the IG Publisher cannot resolve
 # that form in the page header ("Unknown region code '276'"), so the template's
 # equivalent ISO-3166 form is used. TODO:REVIEW Gate A (announced normalization).
@@ -39,7 +39,7 @@ meta:
 experimental: false
 extension:
   - url: http://hl7.org/fhir/StructureDefinition/resource-approvalDate
-    valueDate: "2026-03-30" # Gate A signed off 2026-09-15 ("wie onko"): approval date of the 2026.0.1 release
+    valueDate: "2026-12-30" # approval date of the 2027.0.0 release (as onkologie: the release date)
   - url: http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability
     valueCode: shareable
   - url: http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability
@@ -55,12 +55,12 @@ extension:
       - url: packageId
         valueId: de.medizininformatikinitiative.kerndatensatz.mtb
       - url: version
-        valueString: "2027.0.0-ballot.1"
+        valueString: "2027.0.0"
       - url: uri
         valueUri: https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb
   - url: http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod
     valuePeriod:
-      start: "2026"
+      start: "2027"
   - url: http://hl7.org/fhir/StructureDefinition/artifact-author
     valueContactDetail:
       telecom:
