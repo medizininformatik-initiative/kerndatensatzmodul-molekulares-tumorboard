@@ -113,7 +113,7 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-brcaness",
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
   "name": "MII_PR_MTB_BRCAness",
   "title": "MII PR MTB BRCAness",
   "status": "active",
@@ -128,7 +128,24 @@
       ]
     }
   ],
-  "description": "Beschreibt die BRCAness, also wie sehr ein Tumor ein Verhalten zeigt, welches BRCA1- oder BRCA2-Mutationen entspricht. Die BRCAness ist ein Indikator für die Wirksamkeit von PARP-Inhibitoren.",
+  "description": "Describes BRCAness, i.e. how much a tumor behaves as if it carried BRCA1 or BRCA2 mutations. BRCAness is an indicator of the efficacy of PARP inhibitors.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Beschreibt die BRCAness, also wie sehr ein Tumor ein Verhalten zeigt, das BRCA1- oder BRCA2-Mutationen entspricht. Die BRCAness ist ein Indikator für die Wirksamkeit von PARP-Inhibitoren."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

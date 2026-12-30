@@ -113,7 +113,7 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-rna-seq",
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
   "name": "MII_PR_MTB_RNA_Seq",
   "title": "MII PR MTB RNA Seq",
   "status": "active",
@@ -128,7 +128,24 @@
       ]
     }
   ],
-  "description": "RNA Seq",
+  "description": "Result of an RNA sequencing analysis (gene expression); carries no DNA change type.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Ergebnis einer RNA-Sequenzierung (Genexpression); trägt keinen DNA-Change-Type."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,
@@ -137,6 +154,19 @@
   "derivation": "constraint",
   "differential": {
     "element": [
+      {
+        "id": "Observation",
+        "path": "Observation",
+        "constraint": [
+          {
+            "key": "mii-mtb-rnaseq-1",
+            "severity": "error",
+            "human": "An RNA-Seq observation carries no DNA change type (component with LOINC 48019-4).",
+            "expression": "component.where(code.coding.where(system = 'http://loinc.org' and code = '48019-4').exists()).empty()",
+            "source": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-rna-seq"
+          }
+        ]
+      },
       {
         "id": "Observation.meta",
         "path": "Observation.meta",

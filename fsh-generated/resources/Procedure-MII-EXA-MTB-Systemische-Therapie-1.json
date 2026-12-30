@@ -3,7 +3,7 @@
   "id": "MII-EXA-MTB-Systemische-Therapie-1",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie|2027.0.0-ballot.1"
+      "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie|2027.0.0"
     ]
   },
   "extension": [
@@ -22,8 +22,8 @@
   "code": {
     "coding": [
       {
-        "code": "CH",
-        "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-typ"
+        "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-typ",
+        "code": "CH"
       },
       {
         "system": "http://fhir.de/CodeSystem/bfarm/ops",

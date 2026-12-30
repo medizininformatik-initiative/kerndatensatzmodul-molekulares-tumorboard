@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Tumorzellgehalt
 Parent: Observation
 Id: mii-pr-mtb-tumorzellgehalt
 Title: "MII PR MTB Tumorzellgehalt"
-Description: "Bestimmter Tumorzellgehalt"
+Description: "Tumor cell content determined for a specimen."
+* insert Translation(^description, de-DE, Für eine Probe bestimmter Tumorzellgehalt.)
 * insert PR_Header
 
 // TODO: Zuordnung prüfen

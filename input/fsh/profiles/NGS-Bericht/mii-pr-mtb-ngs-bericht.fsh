@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_NGS_Bericht
 Parent: DiagnosticReport
 Id: mii-pr-mtb-ngs-bericht
 Title: "MII PR MTB NGS-Bericht"
-Description: "NGS-Bericht zu einer Probe"
+Description: "NGS report on a specimen."
+* insert Translation(^description, de-DE, NGS-Bericht zu einer Probe.)
 * insert PR_Header
 
 * issued MS
@@ -152,12 +153,20 @@ Description: "NGS-Bericht zu einer Probe"
 
 
 * result contains Tumorzellgehalt 0..1 MS
+* result[Tumorzellgehalt] ^short = "Tumorzellgehalt"
+* result[Tumorzellgehalt] ^definition = "Verweis auf den Tumorzellgehalt"
+* insert Translation(result[Tumorzellgehalt] ^short, de-DE, Tumorzellgehalt)
+* insert Translation(result[Tumorzellgehalt] ^definition, de-DE, Verweis auf den Tumorzellgehalt)
+* insert Translation(result[Tumorzellgehalt] ^short, en, Tumor cell content)
+* insert Translation(result[Tumorzellgehalt] ^definition, en, Reference to the tumor cell content)
+* result[Tumorzellgehalt] only Reference(MII_PR_MTB_Tumorzellgehalt)
 
 Extension: MII_EX_MTB_NGS_Bericht_Genomic_Study
 Id: mii-ex-mtb-ngs-bericht-genomic-study
 Context: DiagnosticReport
 Title: "MII EX MTB NGS Bericht Metadaten"
-Description: "Metadaten des NGS-Berichts"
+Description: "Metadata of the NGS report."
+* insert Translation(^description, de-DE, Metadaten des NGS-Berichts.)
 * insert EX_Header($mii-ex-mtb-ngs-bericht-genomic-study)
 
 * value[x] only Reference

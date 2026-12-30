@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Oncotree
 Parent: Observation
 Id: mii-pr-mtb-oncotree
 Title: "MII PR MTB Oncotree Klassifikation"
-Description: "Grad des Tumors nach MSKCC Oncotree Klassifikation"
+Description: "Classification of the tumor according to MSKCC OncoTree."
+* insert Translation(^description, de-DE, Klassifikation des Tumors nach MSKCC OncoTree.)
 * insert PR_Header
 
 // Observation represents OncoTree classification

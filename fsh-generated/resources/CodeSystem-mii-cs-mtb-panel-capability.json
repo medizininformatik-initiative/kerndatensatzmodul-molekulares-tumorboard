@@ -5,7 +5,24 @@
   "name": "MII_CS_MTB_Panel_Capability",
   "id": "mii-cs-mtb-panel-capability",
   "title": "MII CS MTB Panel Capability",
-  "description": "Analytische Faehigkeiten eines Sequenzier-Panels (aus dem Panel-Metadatenkatalog abgeleitet). TODO:REVIEW",
+  "description": "Analytical capabilities of a sequencing panel, derived from the panel metadata catalog.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Analytische Fähigkeiten eines Sequenzier-Panels, abgeleitet aus dem Panel-Metadatenkatalog."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-panel-capability",
   "concept": [
     {
@@ -39,7 +56,7 @@
       "definition": "Detektion genomischer Signaturen (z. B. TMB, HRD)"
     }
   ],
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {

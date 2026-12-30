@@ -1,9 +1,9 @@
-// TODO: In nächster Version sollte nachfolgendes ggf. in Modul Forschungsvorhaben/ Onkologie umziehen
 Profile: MII_PR_MTB_Studie
 Parent: MII_PR_Studie_Studie
 Id: mii-pr-mtb-studie
 Title: "MII PR MTB Studie"
-Description: "Onkologische Studie"
+Description: "Oncological study with the registry identifiers (NCT, EudraCT, DRKS) used in a study recommendation of the tumor board."
+* insert Translation(^description, de-DE, Onkologische Studie mit den Register-Identifikatoren (NCT\, EudraCT\, DRKS\)\, wie sie in einer Studienempfehlung des Tumorboards verwendet wird.)
 * insert PR_Header
 
 * identifier 0..* MS
@@ -14,7 +14,7 @@ Description: "Onkologische Studie"
 * identifier ^slicing.ordered = false
 
 * identifier contains NCT 0..1
-* identifier[NCT].system = $mii-ns-mtb-nct
+* identifier[NCT].system = $clinicaltrials-gov-nctid
 * identifier[NCT].value 1..1 MS
 
 * identifier contains DRKS 0..1

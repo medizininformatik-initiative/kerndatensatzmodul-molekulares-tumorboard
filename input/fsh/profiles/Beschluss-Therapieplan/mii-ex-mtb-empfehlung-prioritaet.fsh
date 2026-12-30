@@ -2,7 +2,8 @@ Extension: MII_EX_MTB_Empfehlung_Prioritaet
 Id: mii-ex-mtb-empfehlung-prioritaet
 Context: MedicationRequest, RequestGroup, ServiceRequest
 Title: "MII EX MTB Empfehlung Priorität"
-Description: "Priorität der (einzelnen) Empfehlung"
+Description: "Priority of the (individual) recommendation."
+* insert Translation(^description, de-DE, Priorität der (einzelnen\) Empfehlung.)
 * insert EX_Header($mii-ex-mtb-empfehlung-prioritaet)
 
 * value[x] only decimal or positiveInt

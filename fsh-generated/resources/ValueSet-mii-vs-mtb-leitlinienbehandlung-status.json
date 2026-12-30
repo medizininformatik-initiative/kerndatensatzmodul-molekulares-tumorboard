@@ -4,9 +4,26 @@
   "name": "MII_VS_MTB_Leitlinienbehandlung_Status",
   "id": "mii-vs-mtb-leitlinienbehandlung-status",
   "title": "MII VS Leitlinienbehandlung Status",
-  "description": "ValueSet zum Status der Behandlung nach Leitlinie",
+  "description": "ValueSet for the status of the treatment according to the clinical guideline.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "ValueSet zum Status der Behandlung nach Leitlinie."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-leitlinienbehandlung-status",
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {

@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Einfache_Variante
 Parent: MII_PR_MolGen_Variante
 Id: mii-pr-mtb-einfache-variante
 Title: "MII PR MTB Einfache Variante"
-Description: "Beschreibt eine gefundene genetische Variante."
+Description: "Describes a detected simple genetic variant with a mandatory DNA change type (for example SNV, insertion or deletion)."
+* insert Translation(^description, de-DE, Beschreibt eine gefundene einfache genetische Variante mit verpflichtendem DNA-Change-Type (zum Beispiel SNV\, Insertion oder Deletion\).)
 * insert PR_Header
 
 * identifier MS
@@ -99,3 +100,12 @@ Description: "Beschreibt eine gefundene genetische Variante."
 * component[variation-code] ^definition = "Code der Variante in einer öffentlichen Datenbank (z.B. ClinVar)."
 * insert Translation(component[variation-code] ^definition, de-DE, Code der Variante in einer oeffentlichen Datenbank - z.B. ClinVar)
 * insert Translation(component[variation-code] ^definition, en, Code of the variant in a public database - e.g. ClinVar)
+
+// Type of the DNA change. Mandatory and bound to a value set that is disjoint
+// from the one of the other variant profiles: it is what makes the profiles
+// distinguishable (DiagnosticReport.result of the NGS report is sliced by profile).
+* component[coding-change-type] 1..1 MS
+* component[coding-change-type] ^short = "Type of the DNA change (SNV, MNV, insertion, deletion, indel, duplication)"
+* insert Translation(component[coding-change-type] ^short, de-DE, [[Typ der DNA-Veränderung (SNV, MNV, Insertion, Deletion, Indel, Duplikation)]])
+* insert Translation(component[coding-change-type] ^short, en, [[Type of the DNA change (SNV, MNV, insertion, deletion, indel, duplication)]])
+* component[coding-change-type].valueCodeableConcept from MII_VS_MTB_Einfache_Variante_Typ (required)

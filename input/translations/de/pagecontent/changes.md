@@ -35,7 +35,7 @@ Kategorien ohne Inhalt werden weggelassen. Geht eine Änderung auf ein Issue ode
 einen Pull-Request zurück, wird darauf verlinkt.
 
 <div class="ig-highlight ig-highlight-red">
-<h5>Breaking Changes MÜSSEN berichtet und erläutert werden</h5>
+<h4>Breaking Changes MÜSSEN berichtet und erläutert werden</h4>
 <p>Ein Versionsabschnitt mit einer Breaking Change ist erst vollständig, wenn
 er ausdrücklich und in diesem Changelog beantwortet:</p>
 <ul>
@@ -83,11 +83,33 @@ werden können.</p>
 
 <!-- Migriert aus dem Simplifier-IG (ReleaseNotes). TODO:REVIEW -->
 
-#### Unveröffentlicht
+#### Version 2027.0.0 (2026-12-30)
+
+Ergebnis der Ballotierung 2027. Diese Version enthält Breaking Changes gegenüber `2027.0.0-ballot.1`; jeder ist unten erläutert.
 
 **Hinzugefügt**
-- HRD-Score: Die Interpretation erlaubt neben hoch/niedrig jetzt auch *intermediär* (`I`), über das neue ValueSet `mii-vs-mtb-hrd-interpretation`.
-- HRD-Score: Die Bindung der Interpretation ist jetzt *extensible*.
+- HRD-Score: Die Interpretation erlaubt neben hoch/niedrig jetzt auch *intermediär* (`I`), über das neue ValueSet `mii-vs-mtb-hrd-interpretation`; die Bindung ist *extensible*.
+- ValueSets `MII_VS_MTB_Einfache_Variante_Typ` (SNV, MNV, Insertion, Deletion, Insertion und Deletion, Duplikation) und `MII_VS_MTB_Copy_Number_Variant_Typ` (Copy Number Variation, Gain, Loss); beide sind Teilmengen der Sequence-Ontology-Bindung der Genomics-Reporting-Komponente und haben keinen Code gemeinsam.
+- Referenz-Diagramm der Profile auf den Seiten *UML-Diagramme* und *Anleitung für Implementierende*: welches Profil auf welches verweist, gruppiert nach Befunden, Behandlungsepisode, MTB-Beschluss und Follow-up.
+- Zeitleiste des Anwendungsszenarios *Kim Musterperson*.
+
+**Geändert**
+- **BREAKING: Variantenprofile tragen einen DNA-Change-Type.** `component[coding-change-type]` (LOINC 48019-4) ist jetzt 1..1 in `MII_PR_MTB_Einfache_Variante` (required-Bindung an `MII_VS_MTB_Einfache_Variante_Typ`) und in `MII_PR_MTB_Copy_Number_Variant` (required-Bindung an `MII_VS_MTB_Copy_Number_Variant_Typ`) und in `MII_PR_MTB_RNA_Seq` ausgeschlossen (0..0). Bisher ergänzten alle drei Profile die MolGen-Variante nur um optionale Elemente, sodass eine Ressource mehreren von ihnen entsprach und die Ergebnis-Slices des NGS-Berichts nicht zu unterscheiden waren. *Bestehende Daten:* Einfache Varianten und Copy Number Variants ohne diese Komponente validieren nicht mehr; RNA-Seq-Observations mit dieser Komponente validieren nicht mehr. *Migration:* Change-Type aus der Notation der Variante ergänzen (zum Beispiel `SO:0001483` SNV, `SO:0001742` Copy Number Gain); die Komponente aus RNA-Seq-Observations entfernen.
+- **BREAKING: `MII_PR_MTB_NGS_Bericht.result[Tumorzellgehalt]`** verweist jetzt auf `MII_PR_MTB_Tumorzellgehalt`; der Slice hatte kein Zielprofil und traf auf jede Referenz zu. *Bestehende Daten:* Berichte, deren Tumorzellgehalt-Observation diesem Profil entspricht, sind nicht betroffen.
+- **BREAKING: ClinicalTrials.gov-Identifier einer Studie.** `MII_PR_MTB_Studie.identifier:NCT.system` ändert sich von `https://www.medizininformatik-initiative.de/fhir/modul-mtb/sid/nct` auf `https://clinicaltrials.gov/nctid` (HL7 Terminology), wie es das Modul Studie 2027.0.0 vorgibt. Das alte System war als Identifier des *Nationalen Centrums für Tumorerkrankungen* beschrieben, der Slice trägt aber ClinicalTrials.gov-Nummern. *Bestehende Daten:* Identifier mit dem alten System bleiben valide (das Slicing ist offen), treffen aber nicht mehr auf den Slice `NCT` zu. *Migration:* System ersetzen und die vollständige Nummer mit Präfix angeben (`NCT04503278`).
+- **BREAKING: `MII_PR_MTB_Studieneinschluss_Anfrage` leitet von `MII_PR_Studie_Studieneinschluss_Anfrage`** des Moduls Studie ab statt von `ServiceRequest` (Canonical unverändert). `subject` ist auf `Reference(Patient)` eingeschränkt; `intent`, `category` und `code` sind geerbte Patterns mit denselben Codes wie bisher, zusätzliche Codings sind damit erlaubt; `supportingInfo:Proband` (0..1, `ResearchSubject`) wird geerbt. *Bestehende Daten:* Anfragen, deren `subject` ein Patient ist, validieren weiterhin; Anfragen mit einem anderen Subject-Typ nicht.
+- **Alle MII-Abhängigkeiten auf ihren veröffentlichten 2027er Versionen:** meta, base, medikation, onkologie, patho und studie `2027.0.0`, molgen `2027.0.2`.
+- **Abhängigkeiten auf die Pins des Meta-Moduls angehoben:** `hl7.fhir.uv.crmi` 2.0.0 → 3.0.0-ballot, `hl7.terminology.r4` 7.3.0 → 7.5.0, `hl7.fhir.uv.extensions.r4` 5.3.0 → 5.4.1.
+- **SNOMED-CT-Pin auf die German Edition 2026-11-15 umgestellt** (`http://snomed.info/sct/11000274103/version/20261115`, basiert auf International 2026-10-01; vorher: International 2025-07-01) im Expansions-Manifest und im `$sct`-Alias, gemäß der MII Terminology Version Policy für v2027.
+- Das Beispiel der Studienbeteiligten nennt das Profil `MII_PR_Studie_Rolle_Beteiligte_Person` (in Studie 2027.0.0 umbenannt, Canonical unverändert).
+- Logical-Model-UML an Logical Model und Profile angeglichen (Panel-Katalog, Farben nach Herkunftsmodul).
+
+**Entfernt**
+- NamingSystem `mii-ns-mtb-nct` (siehe NCT-Identifier oben) sowie die Kopien von `mii-ns-studie-drks` und `mii-ns-studie-eudract`; das Modul Studie 2027.0.0 definiert die beiden letzteren unter derselben ID und URI.
+- Abhängigkeit `de.medizininformatikinitiative.kerndatensatz.biobank`: Das einzige daraus referenzierte Artefakt, `MII_PR_Biobank_Specimen_Bioprobe_Core`, wird mit dem Basismodul 2027.0.0 ausgeliefert.
+
+**Behoben**
+- Einleitungstexte der Artefaktseiten: Reste der früheren Simplifier-Seiten, Suchparameter-Listen und Tippfehler bereinigt; Einleitungshinweise beginnen nicht mehr mit einem HTML-Kommentar.
 
 
 #### Version 2027.0.0-ballot.1 (2026-09-15) — Ballot

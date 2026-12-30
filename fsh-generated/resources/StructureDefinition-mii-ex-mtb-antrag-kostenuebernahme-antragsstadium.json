@@ -2,7 +2,7 @@
   "resourceType": "StructureDefinition",
   "id": "mii-ex-mtb-antrag-kostenuebernahme-antragsstadium",
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-antrag-kostenuebernahme-antragsstadium",
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
   "name": "MII_EX_MTB_Antrag_Kostenuebernahme_Antragsstadium",
   "title": "MII EX MTB Antrag Kostenuebernahme Antragsstadium",
   "status": "active",
@@ -17,7 +17,24 @@
       ]
     }
   ],
-  "description": "Stadium des Antrags zur Kostenuebernahme",
+  "description": "Stage of the cost coverage request.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Stadium des Antrags auf Kostenübernahme."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "complex-type",
   "abstract": false,
@@ -36,7 +53,7 @@
         "id": "Extension",
         "path": "Extension",
         "short": "MII EX MTB Antrag Kostenuebernahme Antragsstadium",
-        "definition": "Stadium des Antrags zur Kostenuebernahme"
+        "definition": "Stage of the cost coverage request."
       },
       {
         "id": "Extension.extension",

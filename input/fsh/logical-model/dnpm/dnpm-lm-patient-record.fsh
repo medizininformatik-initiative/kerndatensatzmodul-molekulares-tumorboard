@@ -12,6 +12,7 @@ Parent: Element
 Id: dnpm-lm-patient-record
 Title: "DNPM Patient Record"
 Description: "Logical Model for the DNPM DIP MTB Patient Record JSON structure (all 19 top-level keys)"
+* insert Translation(^description, de-DE, Logisches Modell für die JSON-Struktur des DNPM-DIP-MTB-Patientendatensatzes (alle 19 Schlüssel der obersten Ebene\))
 * ^url = "https://dnpm-dip.net/fhir/StructureDefinition/dnpm-lm-patient-record"
 * ^status = #active
 

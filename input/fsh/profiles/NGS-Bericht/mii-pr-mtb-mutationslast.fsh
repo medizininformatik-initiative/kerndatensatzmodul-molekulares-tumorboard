@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Mutationslast
 Parent: MII_PR_MTB_Molekularer_Biomarker
 Id: mii-pr-mtb-mutationslast
 Title: "MII PR MTB Mutationslast"
-Description: "Beschreibt die Gesamtzahl von in Krebszellen gefundenen Mutationen pro 1 Mio. Basen."
+Description: "Describes the total number of mutations found in cancer cells per one million bases (tumor mutational burden)."
+* insert Translation(^description, de-DE, Beschreibt die Gesamtzahl der in Krebszellen gefundenen Mutationen pro 1 Mio. Basen (Tumormutationslast\).)
 * insert PR_Header
 
 * status MS

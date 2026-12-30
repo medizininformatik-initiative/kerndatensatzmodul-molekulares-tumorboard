@@ -2,7 +2,8 @@ Extension: MII_EX_MTB_Empfehlung_Evidenzgraduierung
 Id: mii-ex-mtb-empfehlung-evidenzgraduierung
 Context: RequestGroup, MedicationRequest, Observation
 Title: "MII EX MTB Empfehlung Evidenzgraduierung"
-Description: "Evidenzgraduierung der (einzelnen) Empfehlung"
+Description: "Evidence grading of the (individual) recommendation."
+* insert Translation(^description, de-DE, Evidenzgraduierung der (einzelnen\) Empfehlung.)
 * insert EX_Header($mii-ex-mtb-empfehlung-evidenzgraduierung)
 
 * value[x] only CodeableConcept

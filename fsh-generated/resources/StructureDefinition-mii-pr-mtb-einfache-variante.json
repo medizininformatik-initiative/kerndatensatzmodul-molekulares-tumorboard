@@ -113,7 +113,7 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante",
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
   "name": "MII_PR_MTB_Einfache_Variante",
   "title": "MII PR MTB Einfache Variante",
   "status": "active",
@@ -128,7 +128,24 @@
       ]
     }
   ],
-  "description": "Beschreibt eine gefundene genetische Variante.",
+  "description": "Describes a detected simple genetic variant with a mandatory DNA change type (for example SNV, insertion or deletion).",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Beschreibt eine gefundene einfache genetische Variante mit verpflichtendem DNA-Change-Type (zum Beispiel SNV, Insertion oder Deletion)."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,
@@ -242,6 +259,11 @@
           }
         ],
         "mustSupport": true
+      },
+      {
+        "id": "Observation.component",
+        "path": "Observation.component",
+        "min": 1
       },
       {
         "id": "Observation.component:gene-studied",
@@ -573,6 +595,51 @@
               ]
             }
           ]
+        }
+      },
+      {
+        "id": "Observation.component:coding-change-type",
+        "path": "Observation.component",
+        "sliceName": "coding-change-type",
+        "short": "Type of the DNA change (SNV, MNV, insertion, deletion, indel, duplication)",
+        "_short": {
+          "extension": [
+            {
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Typ der DNA-Veränderung (SNV, MNV, Insertion, Deletion, Indel, Duplikation)"
+                }
+              ],
+              "url": "http://hl7.org/fhir/StructureDefinition/translation"
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Type of the DNA change (SNV, MNV, insertion, deletion, indel, duplication)"
+                }
+              ]
+            }
+          ]
+        },
+        "min": 1
+      },
+      {
+        "id": "Observation.component:coding-change-type.value[x]",
+        "path": "Observation.component.value[x]",
+        "binding": {
+          "strength": "required",
+          "valueSet": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-einfache-variante-typ"
         }
       },
       {

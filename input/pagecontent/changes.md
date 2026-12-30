@@ -32,7 +32,7 @@ Leave out the categories with nothing to report. Where a change is driven by an
 issue or a pull request, link it.
 
 <div class="ig-highlight ig-highlight-red">
-<h5>Breaking changes MUST be reported and explained</h5>
+<h4>Breaking changes MUST be reported and explained</h4>
 <p>A version section that contains a breaking change is not complete until it
 answers, explicitly and in this changelog:</p>
 <ul>
@@ -75,11 +75,33 @@ section, so the prose explanation and the technical diff sit side by side.</p>
 
 <!-- Migrated from the Simplifier IG (ReleaseNotes). TODO:REVIEW machine-translated. -->
 
-#### Unreleased
+#### Version 2027.0.0 (2026-12-30)
+
+Result of the 2027 ballot. This version contains breaking changes against `2027.0.0-ballot.1`; each is explained below.
 
 **Added**
-- HRD score: interpretation now allows *Intermediate* (`I`) besides High/Low, via the new ValueSet `mii-vs-mtb-hrd-interpretation`.
-- HRD score: interpretation binding is now *extensible*.
+- HRD score: interpretation now allows *Intermediate* (`I`) besides High/Low, via the new ValueSet `mii-vs-mtb-hrd-interpretation`; the binding is *extensible*.
+- ValueSets `MII_VS_MTB_Einfache_Variante_Typ` (SNV, MNV, insertion, deletion, insertion and deletion, duplication) and `MII_VS_MTB_Copy_Number_Variant_Typ` (copy number variation, gain, loss); both are subsets of the Sequence Ontology binding of the Genomics Reporting component and share no code.
+- Reference diagram of the profiles on the *UML Diagrams* and *Guidance for Implementers* pages: which profile refers to which, grouped by findings, treatment episode, board decision and follow-up.
+- Timeline of the application scenario *Kim Musterperson*.
+
+**Changed**
+- **BREAKING: variant profiles carry a DNA change type.** `component[coding-change-type]` (LOINC 48019-4) is now 1..1 in `MII_PR_MTB_Einfache_Variante` (required binding to `MII_VS_MTB_Einfache_Variante_Typ`) and in `MII_PR_MTB_Copy_Number_Variant` (required binding to `MII_VS_MTB_Copy_Number_Variant_Typ`), and excluded (0..0) in `MII_PR_MTB_RNA_Seq`. Before, all three profiles added only optional elements to the MolGen variant, so one resource conformed to several of them and the result slices of the NGS report could not be told apart. *Existing data:* simple variants and copy number variants without this component no longer validate; RNA-Seq observations that carry it no longer validate. *Migration:* add the change type from the variant's notation (for example `SO:0001483` SNV, `SO:0001742` copy number gain); remove the component from RNA-Seq observations.
+- **BREAKING: `MII_PR_MTB_NGS_Bericht.result[Tumorzellgehalt]`** now references `MII_PR_MTB_Tumorzellgehalt`; the slice had no target profile and matched any reference. *Existing data:* reports whose tumor cell content observation conforms to that profile are unaffected.
+- **BREAKING: ClinicalTrials.gov identifier of a study.** `MII_PR_MTB_Studie.identifier:NCT.system` changes from `https://www.medizininformatik-initiative.de/fhir/modul-mtb/sid/nct` to `https://clinicaltrials.gov/nctid` (HL7 Terminology), as the Studie module 2027.0.0 prescribes. The old system was described as an identifier of the *Nationales Centrum für Tumorerkrankungen* while the slice carries ClinicalTrials.gov numbers. *Existing data:* identifiers with the old system stay valid (the slicing is open) but no longer match the `NCT` slice. *Migration:* replace the system and give the full number including the prefix (`NCT04503278`).
+- **BREAKING: `MII_PR_MTB_Studieneinschluss_Anfrage` derives from `MII_PR_Studie_Studieneinschluss_Anfrage`** of the Studie module instead of plain `ServiceRequest` (canonical unchanged). `subject` is restricted to `Reference(Patient)`; `intent`, `category` and `code` are inherited patterns with the same codes as before, so additional codings are allowed; `supportingInfo:Proband` (0..1, `ResearchSubject`) is inherited. *Existing data:* requests whose `subject` is a Patient still validate; requests with another subject type do not.
+- **All MII dependencies on their published 2027 versions:** meta, base, medikation, onkologie, patho and studie `2027.0.0`, molgen `2027.0.2`.
+- **Dependencies raised to the pins of the Meta module:** `hl7.fhir.uv.crmi` 2.0.0 → 3.0.0-ballot, `hl7.terminology.r4` 7.3.0 → 7.5.0, `hl7.fhir.uv.extensions.r4` 5.3.0 → 5.4.1.
+- **SNOMED CT pin moved to the German Edition 2026-11-15** (`http://snomed.info/sct/11000274103/version/20261115`, based on International 2026-10-01; before: International 2025-07-01) in the expansion manifest and the `$sct` alias, following the MII Terminology Version Policy for v2027.
+- The study-investigator example names the profile `MII_PR_Studie_Rolle_Beteiligte_Person` (renamed in Studie 2027.0.0, canonical unchanged).
+- Logical-model UML brought in line with the logical model and the profiles (panel catalog, colours by module of origin).
+
+**Removed**
+- NamingSystem `mii-ns-mtb-nct` (see the NCT identifier above) and the copies of `mii-ns-studie-drks` and `mii-ns-studie-eudract`; the Studie module 2027.0.0 defines the latter two under the same id and URI.
+- `de.medizininformatikinitiative.kerndatensatz.biobank` dependency: the only artifact this module referenced from it, `MII_PR_Biobank_Specimen_Bioprobe_Core`, ships with the base module 2027.0.0.
+
+**Fixed**
+- Intro texts of the artifact pages: remnants of the former Simplifier pages, search-parameter lists and typos cleaned up; intro notes no longer start with an HTML comment.
 
 
 #### Version 2027.0.0-ballot.1 (2026-09-15) — ballot

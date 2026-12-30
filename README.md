@@ -4,7 +4,7 @@
 
 [![FHIR Project on GitHub.com](https://img.shields.io/badge/FHIR_project_on_GitHub.com-kerndatensatzmodul--molekulares--tumorboard-green)](https://github.com/medizininformatik-initiative/kerndatensatzmodul-molekulares-tumorboard)
 
-[![CI (FHIR Validation)](https://github.com/medizininformatik-initiative/kerndatensatzmodul-molekulares-tumorboard/actions/workflows/main.yml/badge.svg)](https://github.com/medizininformatik-initiative/kerndatensatzmodul-molekulares-tumorboard/actions/workflows/main.yml)
+[![FHIR validation](https://github.com/medizininformatik-initiative/kerndatensatzmodul-molekulares-tumorboard/actions/workflows/validation.yml/badge.svg)](https://github.com/medizininformatik-initiative/kerndatensatzmodul-molekulares-tumorboard/actions/workflows/validation.yml)
 
 Das vorliegende Projekt beschreibt die FHIR-Spezifikation des KDS-Moduls 'Molekulares Tumorboard'. Die hier veröffentlichten FHIR-Profile und Implementation Guides dienen als zentrale und verbindliche Spezifikation für die syntaktische und semantische Kodierung der Modulinhalte.
 

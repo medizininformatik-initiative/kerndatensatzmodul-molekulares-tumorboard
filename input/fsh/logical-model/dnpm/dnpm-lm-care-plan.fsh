@@ -8,6 +8,7 @@ Parent: Element
 Id: dnpm-lm-care-plan
 Title: "DNPM MTB Care Plan"
 Description: "Logical Model for a single entry in the DNPM DIP MTB Patient Record carePlans array"
+* insert Translation(^description, de-DE, Logisches Modell für einen einzelnen Eintrag im Array carePlans des DNPM-DIP-MTB-Patientendatensatzes)
 * ^url = "https://dnpm-dip.net/fhir/StructureDefinition/dnpm-lm-care-plan"
 * ^status = #active
 

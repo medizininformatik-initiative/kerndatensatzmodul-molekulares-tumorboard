@@ -2,7 +2,8 @@ Extension: MII_EX_MTB_Antwort_Kostenuebernahme_Ablehnungsgrund
 Id: mii-ex-mtb-antwort-kostenuebernahme-ablehnungsgrund
 Context: ClaimResponse
 Title: "MII EX MTB Antwort Kostenuebernahme Ablehnungsgrund"
-Description: "Ablehnungsgrund des Antrags auf Kostenuebernahme"
+Description: "Reason for rejecting the cost coverage request."
+* insert Translation(^description, de-DE, Ablehnungsgrund des Antrags auf Kostenübernahme.)
 * insert EX_Header($mii-ex-mtb-antwort-kostenuebernahme-ablehnungsgrund)
 
 * value[x] only CodeableConcept

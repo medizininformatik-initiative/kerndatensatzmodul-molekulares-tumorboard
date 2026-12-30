@@ -43,7 +43,8 @@ Usage: #definition
 * publisher = "Medizininformatik Initiative"
 * contact.telecom.system = #url
 * contact.telecom.value = "https://www.medizininformatik-initiative.de"
-* description = "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul MTB der Medizininformatik Initiative zu implementieren."
+* description = "This CapabilityStatement describes all mandatory interactions a conformant system must support in order to implement the Molecular Tumor Board module of the Medical Informatics Initiative."
+* insert Translation(description, de-DE, Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen\, die ein konformes System unterstützen muss\, um das Modul Molekulares Tumorboard der Medizininformatik-Initiative zu implementieren.)
 * jurisdiction = urn:iso:std:iso:3166#DE "Germany"
 * kind = #requirements
 * fhirVersion = #4.0.1

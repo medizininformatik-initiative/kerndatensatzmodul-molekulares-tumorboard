@@ -1,8 +1,9 @@
 Profile: MII_PR_MTB_Studieneinschluss_Anfrage
-Parent: ServiceRequest
+Parent: MII_PR_Studie_Studieneinschluss_Anfrage
 Id: mii-pr-mtb-studieneinschluss-anfrage
 Title: "MII PR MTB Studieneinschluss Anfrage"
-Description: "Anfrage zum Studieneinschluss"
+Description: "Request for enrolment in a study; derives from the corresponding profile of the Studie module."
+* insert Translation(^description, de-DE, Anfrage zum Studieneinschluss; leitet vom entsprechenden Profil des Moduls Studie ab.)
 * insert PR_Header
 
 * status MS
@@ -25,15 +26,11 @@ Description: "Anfrage zum Studieneinschluss"
 * insert Translation(extension[statusReason] ^short, en, Reason for Rejection)
 * insert Translation(extension[statusReason] ^definition, en, Reason for rejection of study enrollment - e.g. death or study closed)
 
-* intent = #proposal (exactly)
-
 * category 1..1 MS
-* category = $SCT#110465008 "Clinical trial (procedure)" (exactly)
 
 * code 1..1 MS
 * code ^short = "Studieneinschlussempfehlung"
 * code ^definition = "Empfehlung zum Einschluss in eine Studie"
-* code = $SCT#702475000 "Referral to clinical trial (procedure)" (exactly)
 * insert Translation(code ^short, de-DE, Studieneinschlussempfehlung)
 * insert Translation(code ^definition, de-DE, Empfehlung zum Einschluss in eine Studie)
 * insert Translation(code ^short, en, Study Enrollment Recommendation)
@@ -42,14 +39,10 @@ Description: "Anfrage zum Studieneinschluss"
 * reasonReference 0..* MS
 * reasonReference only Reference(MII_PR_MTB_Diagnose_Primaertumor or Condition)
 
-* supportingInfo 0..* MS
-* supportingInfo ^slicing.discriminator.type = #profile
-* supportingInfo ^slicing.discriminator.path = "resolve()"
-* supportingInfo ^slicing.rules = #open
-* supportingInfo ^slicing.description = "Slice für Referenz auf eine Studie"
-* supportingInfo ^slicing.ordered = false
-
-* supportingInfo contains Studie 0..* MS
+// intent (proposal), category and code (SNOMED CT 110465008 / 702475000), the
+// subject and the supportingInfo slicing with its slices Studie and Proband
+// are inherited from the Studie module's profile. Here the slice Studie
+// additionally names this module's study profile.
 * supportingInfo[Studie] only Reference(
     MII_PR_MTB_Studie or
     MII_PR_Studie_Studie or

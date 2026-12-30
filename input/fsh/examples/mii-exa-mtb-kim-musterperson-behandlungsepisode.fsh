@@ -19,6 +19,9 @@ Usage: #example
 // Primärdiagnosie (siehe KDS Erweiterungsmodul Onkologie)
 * problem = Reference(Condition/mii-exa-mtb-kim-diagnose)
 
+// Therapieplan (Beschluss des MTB zu dieser Behandlungsepisode)
+* supportingInfo[Therapieplan] = Reference(mii-exa-mtb-kim-musterperson-therapieplan)
+
 // NGS Bericht
 * investigation[NgsBericht][+].item = Reference(DiagnosticReport/mii-exa-mtb-kim-musterperson-ngs-bericht)
 

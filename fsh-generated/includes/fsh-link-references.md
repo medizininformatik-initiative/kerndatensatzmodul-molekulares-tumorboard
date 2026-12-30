@@ -193,9 +193,6 @@
 [MII_EX_MTB_NGS_Bericht_Genomic_Study]: StructureDefinition-mii-ex-mtb-ngs-bericht-genomic-study.html
 [MII_EX_MTB_Panel_Gene_List]: StructureDefinition-mii-ex-mtb-panel-gene-list.html
 [MII_LM_MTB]: StructureDefinition-mii-lm-mtb.html
-[mii-ns-mtb-nct]: NamingSystem-mii-ns-mtb-nct.html
-[mii-ns-studie-drks]: NamingSystem-mii-ns-studie-drks.html
-[mii-ns-studie-eudract]: NamingSystem-mii-ns-studie-eudract.html
 [MII_PR_MTB_Antrag_Kostenuebernahme]: StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.html
 [MII_PR_MTB_Antwort_Kostenuebernahme]: StructureDefinition-mii-pr-mtb-antwort-kostenuebernahme.html
 [MII_PR_MTB_Behandlungsepisode]: StructureDefinition-mii-pr-mtb-behandlungsepisode.html
@@ -265,6 +262,8 @@
 [MII_VS_MTB_Molekulare_Biomarker]: ValueSet-mii-vs-mtb-molekulare-biomarker.html
 [MII_VS_MTB_MSI_Method_Type]: ValueSet-mii-vs-mtb-msi-method-type.html
 [MII_VS_MTB_Antrag_Kostenuebernahme_Type]: ValueSet-mii-vs-mtb-antrag-kostenuebernahme.html
+[MII_VS_MTB_Copy_Number_Variant_Typ]: ValueSet-mii-vs-mtb-copy-number-variant-typ.html
+[MII_VS_MTB_Einfache_Variante_Typ]: ValueSet-mii-vs-mtb-einfache-variante-typ.html
 [MII_VS_MTB_HRD_Interpretation]: ValueSet-mii-vs-mtb-hrd-interpretation.html
 [MII_VS_MTB_Immunhistochemistry_Specific_Codes]: ValueSet-mii-vs-mtb-immunohistochemistry-specific-codes.html
 [MII_VS_MTB_Interpretation_High_Low]: ValueSet-mii-vs-mtb-interpretation-high-low.html

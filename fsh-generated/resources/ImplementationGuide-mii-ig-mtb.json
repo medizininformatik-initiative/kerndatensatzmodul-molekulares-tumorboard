@@ -11,7 +11,7 @@
   "extension": [
     {
       "url": "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-      "valueDate": "2026-03-30"
+      "valueDate": "2026-12-30"
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
@@ -42,7 +42,7 @@
         },
         {
           "url": "version",
-          "valueString": "2027.0.0-ballot.1"
+          "valueString": "2027.0.0"
         },
         {
           "url": "uri",
@@ -53,7 +53,7 @@
     {
       "url": "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
       "valuePeriod": {
-        "start": "2026"
+        "start": "2027"
       }
     },
     {
@@ -168,12 +168,12 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ImplementationGuide/mii-ig-mtb",
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
   "name": "MII_IG_MTB_DE",
   "title": "MII IG Kerndatensatz-Modul Molekulares Tumorboard",
   "status": "active",
   "experimental": false,
-  "date": "2026-09-15",
+  "date": "2026-12-30",
   "publisher": "Medizininformatik-Initiative",
   "contact": [
     {
@@ -212,49 +212,43 @@
     },
     {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.base",
-      "version": "2027.0.0-ballot",
+      "version": "2027.0.0",
       "uri": "https://www.medizininformatik-initiative.de/fhir/modul-base/ImplementationGuide/mii-ig-base",
       "id": "de_medizininformatikinitiative_kerndatensatz_base"
     },
     {
-      "packageId": "de.medizininformatikinitiative.kerndatensatz.biobank",
-      "version": "2027.0.0-ballot",
-      "uri": "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ImplementationGuide/mii-ig-biobank",
-      "id": "de_medizininformatikinitiative_kerndatensatz_biobank"
-    },
-    {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.medikation",
-      "version": "2027.0.0-ballot",
+      "version": "2027.0.0",
       "uri": "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ImplementationGuide/mii-ig-medikation",
       "id": "de_medizininformatikinitiative_kerndatensatz_medikation"
     },
     {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.meta",
-      "version": "2027.0.0-ballot",
+      "version": "2027.0.0",
       "uri": "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta",
       "id": "de_medizininformatikinitiative_kerndatensatz_meta"
     },
     {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.molgen",
-      "version": "2027.0.0-ballot.1",
+      "version": "2027.0.2",
       "uri": "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ImplementationGuide/mii-ig-molgen",
       "id": "de_medizininformatikinitiative_kerndatensatz_molgen"
     },
     {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.onkologie",
-      "version": "2027.0.0-ballot.1",
+      "version": "2027.0.0",
       "uri": "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/ImplementationGuide/mii-ig-onko-de",
       "id": "de_medizininformatikinitiative_kerndatensatz_onkologie"
     },
     {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.patho",
+      "version": "2027.0.0",
       "uri": "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ImplementationGuide/mii-ig-modul-patho",
-      "version": "2027.0.0-ballot",
       "id": "de_medizininformatikinitiative_kerndatensatz_patho"
     },
     {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.studie",
-      "version": "2027.0.0-ballot",
+      "version": "2027.0.0",
       "uri": "https://www.medizininformatik-initiative.de/fhir/modul-studie/ImplementationGuide/mii-ig-studie",
       "id": "de_medizininformatikinitiative_kerndatensatz_studie"
     },
@@ -266,7 +260,7 @@
     },
     {
       "packageId": "hl7.fhir.uv.crmi",
-      "version": "2.0.0",
+      "version": "3.0.0-ballot",
       "uri": "http://hl7.org/fhir/uv/crmi/ImplementationGuide/hl7.fhir.uv.crmi",
       "id": "hl7_fhir_uv_crmi"
     },
@@ -278,13 +272,13 @@
     },
     {
       "packageId": "hl7.terminology.r4",
-      "version": "7.3.0",
+      "version": "7.5.0",
       "uri": "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
       "id": "hl7_terminology_r4"
     },
     {
       "packageId": "hl7.fhir.uv.extensions.r4",
-      "version": "5.3.0",
+      "version": "5.4.1",
       "uri": "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
       "id": "hl7_fhir_uv_extensions_r4"
     }
@@ -720,7 +714,7 @@
           "reference": "StructureDefinition/genomic-study-device"
         },
         "name": "Genomic Study Device",
-        "description": "Profil für die Abbildung von Geräten, Labormaterialien und Pipelines, die in der Genomic Study Analysis verwendet werden.",
+        "description": "Profile for devices, laboratory materials and pipelines used in the Genomic Study Analysis.",
         "exampleBoolean": false
       },
       {
@@ -1568,7 +1562,7 @@
           "reference": "ConceptMap/mii-cm-mtb-therapiestatusgrund-obds"
         },
         "name": "MII CM MTB Therapiestatusgrund oBDS Mapping",
-        "description": "Mapping der Codes zur Begründung des Therapiestatus nach oBDS",
+        "description": "Mapping of the therapy status reason codes to oBDS.",
         "exampleBoolean": false
       },
       {
@@ -1576,7 +1570,7 @@
           "reference": "ConceptMap/mii-cm-mtb-therapiestatusgrund-sct"
         },
         "name": "MII CM MTB Therapiestatusgrund SNOMED CT Mapping",
-        "description": "Mapping der Codes zur Begründung des Therapiestatus nach SNOMED CT",
+        "description": "Mapping of the therapy status reason codes to SNOMED CT.",
         "exampleBoolean": false
       },
       {
@@ -1584,7 +1578,7 @@
           "reference": "CapabilityStatement/mii-cps-mtb-capabilitystatement"
         },
         "name": "MII CPS MTB CapabilityStatement",
-        "description": "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul MTB der Medizininformatik Initiative zu implementieren.",
+        "description": "This CapabilityStatement describes all mandatory interactions a conformant system must support in order to implement the Molecular Tumor Board module of the Medical Informatics Initiative.",
         "exampleBoolean": false
       },
       {
@@ -1592,7 +1586,7 @@
           "reference": "CodeSystem/mii-cs-mtb-antrag-kostenuebernahme-antragsstadium"
         },
         "name": "MII CS Antrag Kostenuebernahme Antragsstadium",
-        "description": "Codesystem zum Stadium des Antrags zur Kostenuebernahme nach DNPM",
+        "description": "Code system for the stage of a cost coverage request according to DNPM.",
         "exampleBoolean": false
       },
       {
@@ -1600,7 +1594,7 @@
           "reference": "CodeSystem/mii-cs-mtb-antwort-kostenuebernahme-entscheidung"
         },
         "name": "MII CS Antwort Kostenuebernahme Entscheidung",
-        "description": "Codesystem zum Status der Antwort zur Kostenuebernahme nach DNPM",
+        "description": "Code system for the decision on a cost coverage request according to DNPM.",
         "exampleBoolean": false
       },
       {
@@ -1608,7 +1602,7 @@
           "reference": "CodeSystem/mii-cs-mtb-bestimmungsmethode-tumorzellgehalt"
         },
         "name": "MII CS Bestimmungsmethode Tumorzellgehalt",
-        "description": "Angewandte Methode zur Bestimmung des Tumorzellgehalts",
+        "description": "Method used to determine the tumor cell content.",
         "exampleBoolean": false
       },
       {
@@ -1616,7 +1610,7 @@
           "reference": "CodeSystem/mii-cs-mtb-dosisdichte"
         },
         "name": "MII CS Dosisdichte",
-        "description": "Codesystem für die Dosisdichte einer Medikamentengabe",
+        "description": "Code system for the dose density of a medication administration.",
         "exampleBoolean": false
       },
       {
@@ -1624,7 +1618,7 @@
           "reference": "CodeSystem/mii-cs-mtb-empfehlung-evidenzgrad"
         },
         "name": "MII CS Empfehlung Evidenzgrad",
-        "description": "Evidenzgrad einer Empfehlung",
+        "description": "Level of evidence of a recommendation.",
         "exampleBoolean": false
       },
       {
@@ -1632,7 +1626,7 @@
           "reference": "CodeSystem/mii-cs-mtb-empfehlung-evidenzgrad-zusatzverweis"
         },
         "name": "MII CS Empfehlung Evidenzgrad Zusatzverweis",
-        "description": "Zusatzverweis zum Evidenzgrad einer Empfehlung",
+        "description": "Addendum to the level of evidence of a recommendation.",
         "exampleBoolean": false
       },
       {
@@ -1640,7 +1634,7 @@
           "reference": "CodeSystem/mii-cs-mtb-empfehlung-status-begruendung"
         },
         "name": "MII CS Empfehlung Status Begründung",
-        "description": "Begründung bei fehlender Empfehlung im MTB-Beschluss",
+        "description": "Rationale when the tumor board decision contains no recommendation.",
         "exampleBoolean": false
       },
       {
@@ -1648,7 +1642,7 @@
           "reference": "CodeSystem/mii-cs-mtb-follow-up-status"
         },
         "name": "MII CS Follow-Up Status",
-        "description": "Codesystem zum Follow-Up Status",
+        "description": "Code system for the follow-up status.",
         "exampleBoolean": false
       },
       {
@@ -1656,7 +1650,7 @@
           "reference": "CodeSystem/mii-cs-mtb-genomic-analysis-method-type"
         },
         "name": "MII CS Genomic Analysis Method Type",
-        "description": "Codesystem, welches die verwendeten NGS-Methodiken gemäß dnpm-Kodierung high-level auflistet",
+        "description": "Code system listing the NGS methods used, at a high level, according to the DNPM coding.",
         "exampleBoolean": false
       },
       {
@@ -1664,7 +1658,7 @@
           "reference": "CodeSystem/mii-cs-mtb-genomicanalysis-devicefunction"
         },
         "name": "MII CS GenomicAnalysis DeviceType",
-        "description": "Codesystem, welches verschiedene Molekulare Biomarker enthäldie verschiedenen Arten von Geräten und Produkten enthält, die im Rahmen einer NGS-Analyse genutzt werden",
+        "description": "Code system with the kinds of devices and products used in an NGS analysis.",
         "exampleBoolean": false
       },
       {
@@ -1672,7 +1666,7 @@
           "reference": "CodeSystem/mii-cs-mtb-auftrag-begruendung"
         },
         "name": "MII CS Human-genetische Beratung Auftrag Begründung",
-        "description": "Begründung zum Auftrag zur (erneuten) Human-genetischen Beratung",
+        "description": "Rationale for a request for (renewed) human genetic counselling.",
         "exampleBoolean": false
       },
       {
@@ -1680,7 +1674,7 @@
           "reference": "CodeSystem/mii-cs-mtb-antwort-kostenuebernahme-ablehnungsgrund"
         },
         "name": "MII CS Kostenuebernahme Ablehnungsgrund",
-        "description": "Codesystem zum Grund der Ablehnung der Kostenuebernahme nach DNPM",
+        "description": "Code system for the reason a cost coverage request was rejected according to DNPM.",
         "exampleBoolean": false
       },
       {
@@ -1688,7 +1682,7 @@
           "reference": "CodeSystem/mii-cs-mtb-leitlinienbehandlung-status"
         },
         "name": "MII CS Leitlinienbehandlung Status",
-        "description": "Status der Behandlung nach Leitlinie",
+        "description": "Status of the treatment according to the clinical guideline.",
         "exampleBoolean": false
       },
       {
@@ -1696,7 +1690,7 @@
           "reference": "CodeSystem/mii-cs-mtb-molekulare-biomarker"
         },
         "name": "MII CS Molekulare Biomarker",
-        "description": "Codesystem, welches verschiedene Molekulare Biomarker enthält, die nicht in anderen offenen semantischen Standards wie LOINC oder SNOMED-CT abgebildet sind",
+        "description": "Code system with molecular biomarkers that are not covered by other open semantic standards such as LOINC or SNOMED CT.",
         "exampleBoolean": false
       },
       {
@@ -1704,7 +1698,7 @@
           "reference": "CodeSystem/mii-cs-mtb-msi-method-type"
         },
         "name": "MII CS MSI Method Type",
-        "description": "Codesystem, welches die verwendete MSI-Bestimmungsmethode gemäß dnpm-Kodierung auflistet.",
+        "description": "Code system listing the method used to determine microsatellite instability according to the DNPM coding.",
         "exampleBoolean": false
       },
       {
@@ -1712,7 +1706,7 @@
           "reference": "CodeSystem/mii-cs-mtb-panel-capability"
         },
         "name": "MII CS MTB Panel Capability",
-        "description": "Analytische Faehigkeiten eines Sequenzier-Panels (aus dem Panel-Metadatenkatalog abgeleitet). TODO:REVIEW",
+        "description": "Analytical capabilities of a sequencing panel, derived from the panel metadata catalog.",
         "exampleBoolean": false
       },
       {
@@ -1720,7 +1714,7 @@
           "reference": "CodeSystem/mii-cs-mtb-response-befund-beurteilung"
         },
         "name": "MII CS Response Befund Beurteilung",
-        "description": "Codesystem für die Beurteilung des Response Befund",
+        "description": "Code system for the assessment in a response finding.",
         "exampleBoolean": false
       },
       {
@@ -1728,7 +1722,7 @@
           "reference": "CodeSystem/mii-cs-mtb-response-befund-beurteilungsmethode"
         },
         "name": "MII CS Response Befund Beurteilungsmethode",
-        "description": "Codesystem für die Beurteilungsmethode eines Response Befunds",
+        "description": "Code system for the assessment method of a response finding.",
         "exampleBoolean": false
       },
       {
@@ -1736,7 +1730,7 @@
           "reference": "CodeSystem/mii-cs-mtb-therapiestatusgrund"
         },
         "name": "MII CS Therapiestatusgrund",
-        "description": "Codesystem zum Status Grund der Systemischen Therapie nach DNPM",
+        "description": "Code system for the status reason of a systemic therapy according to DNPM.",
         "exampleBoolean": false
       },
       {
@@ -1744,7 +1738,7 @@
           "reference": "CodeSystem/mii-cs-mtb-zulassungsstatus"
         },
         "name": "MII CS Zulassungsstatus",
-        "description": "Angabe zum Zulassungsstatus",
+        "description": "Approval status.",
         "exampleBoolean": false
       },
       {
@@ -1752,7 +1746,7 @@
           "reference": "StructureDefinition/mii-ex-mtb-genomic-study-analysis-qc"
         },
         "name": "MII EX MTB Antrag GenomicsStudyAnalysis Metrics",
-        "description": "Sequenzierbezogenen Metriken der Genomic Study Analysis",
+        "description": "Sequencing-related metrics of the Genomic Study Analysis.",
         "exampleBoolean": false
       },
       {
@@ -1760,7 +1754,7 @@
           "reference": "StructureDefinition/mii-ex-mtb-antrag-kostenuebernahme-antragsstadium"
         },
         "name": "MII EX MTB Antrag Kostenuebernahme Antragsstadium",
-        "description": "Stadium des Antrags zur Kostenuebernahme",
+        "description": "Stage of the cost coverage request.",
         "exampleBoolean": false
       },
       {
@@ -1768,7 +1762,7 @@
           "reference": "StructureDefinition/mii-ex-mtb-antwort-kostenuebernahme-ablehnungsgrund"
         },
         "name": "MII EX MTB Antwort Kostenuebernahme Ablehnungsgrund",
-        "description": "Ablehnungsgrund des Antrags auf Kostenuebernahme",
+        "description": "Reason for rejecting the cost coverage request.",
         "exampleBoolean": false
       },
       {
@@ -1776,7 +1770,7 @@
           "reference": "StructureDefinition/mii-ex-mtb-antwort-kostenuebernahme-entscheidung"
         },
         "name": "MII EX MTB Antwort Kostenuebernahme Entscheidung",
-        "description": "Entscheidung zum Antrag zur Kostenuebernahme",
+        "description": "Decision on the cost coverage request.",
         "exampleBoolean": false
       },
       {
@@ -1784,7 +1778,7 @@
           "reference": "StructureDefinition/mii-ex-mtb-diagnose"
         },
         "name": "MII EX MTB Diagnose",
-        "description": "Onkologische Diagnose",
+        "description": "Oncological diagnosis a study refers to.",
         "exampleBoolean": false
       },
       {
@@ -1792,7 +1786,7 @@
           "reference": "StructureDefinition/mii-ex-mtb-empfehlung-evidenzgraduierung"
         },
         "name": "MII EX MTB Empfehlung Evidenzgraduierung",
-        "description": "Evidenzgraduierung der (einzelnen) Empfehlung",
+        "description": "Evidence grading of the (individual) recommendation.",
         "exampleBoolean": false
       },
       {
@@ -1800,7 +1794,7 @@
           "reference": "StructureDefinition/mii-ex-mtb-empfehlung-prioritaet"
         },
         "name": "MII EX MTB Empfehlung Priorität",
-        "description": "Priorität der (einzelnen) Empfehlung",
+        "description": "Priority of the (individual) recommendation.",
         "exampleBoolean": false
       },
       {
@@ -1808,7 +1802,7 @@
           "reference": "StructureDefinition/mii-ex-mtb-empfehlung-publikation"
         },
         "name": "MII EX MTB Empfehlung Publikation",
-        "description": "Verweis auf Publikation der (einzelnen) Empfehlung",
+        "description": "Reference to a publication supporting the (individual) recommendation.",
         "exampleBoolean": false
       },
       {
@@ -1816,7 +1810,7 @@
           "reference": "StructureDefinition/mii-ex-mtb-leitlinie-dokumentation"
         },
         "name": "MII EX MTB Leitlinie Dokumentation",
-        "description": "Dokumentation zur Leitlinien-konformen Umsetzung der Prozedur",
+        "description": "Documentation of the guideline-conformant conduct of the procedure.",
         "exampleBoolean": false
       },
       {
@@ -1824,7 +1818,7 @@
           "reference": "StructureDefinition/mii-ex-mtb-leitlinienbehandlung-status"
         },
         "name": "MII EX MTB Leitlinienbehandlung Status",
-        "description": "Status der Behandlung nach Leitlinie",
+        "description": "Status of the treatment according to the clinical guideline.",
         "exampleBoolean": false
       },
       {
@@ -1832,7 +1826,7 @@
           "reference": "StructureDefinition/mii-ex-mtb-ngs-bericht-genomic-study"
         },
         "name": "MII EX MTB NGS Bericht Metadaten",
-        "description": "Metadaten des NGS-Berichts",
+        "description": "Metadata of the NGS report.",
         "exampleBoolean": false
       },
       {
@@ -1840,7 +1834,7 @@
           "reference": "StructureDefinition/mii-ex-mtb-panel-gene-list"
         },
         "name": "MII EX MTB Panel Gene List",
-        "description": "Genliste eines Sequenzier-Panels als Kanonische Referenz auf ein ValueSet mit HGNC-Genen, optional nach analytischem Scope (SNV/Fusion) unterschieden.",
+        "description": "Gene list of a sequencing panel as a canonical reference to a ValueSet of HGNC genes, optionally distinguished by analytical scope (SNV/fusion).",
         "exampleBoolean": false
       },
       {
@@ -1848,31 +1842,7 @@
           "reference": "StructureDefinition/mii-lm-mtb"
         },
         "name": "MII LM Molekulares Tumorboard",
-        "description": "MII Logical Model Modul Molekulares Tumorboard",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "NamingSystem/mii-ns-mtb-nct"
-        },
-        "name": "MII NS MTB NCT",
-        "description": "NamingSystem für Identifikatoren des Nationalen Centrums für Tumorerkrankungen (NCT)",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "NamingSystem/mii-ns-studie-drks"
-        },
-        "name": "MII NS Studie DRKS",
-        "description": "NamingSystem für Identifikatoren des Deutschen Register Klinischer Studien (DRKS)",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "NamingSystem/mii-ns-studie-eudract"
-        },
-        "name": "MII NS Studie EudraCT",
-        "description": "NamingSystem für Identifikatoren der European Union Drug Regulating Authorities Clinical Trials (EudraCT)",
+        "description": "Logical model of the MII module Molecular Tumor Board.",
         "exampleBoolean": false
       },
       {
@@ -1880,7 +1850,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme"
         },
         "name": "MII PR MTB Antrag Kostenuebernahme",
-        "description": "Antrag Kostenübernahme",
+        "description": "Cost coverage request to a payer.",
         "exampleBoolean": false
       },
       {
@@ -1888,7 +1858,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-antwort-kostenuebernahme"
         },
         "name": "MII PR MTB Anwort Kostenuebernahme",
-        "description": "Antwort auf Antrag Kostenübernahme",
+        "description": "Response to a cost coverage request.",
         "exampleBoolean": false
       },
       {
@@ -1920,7 +1890,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-biopsie-auftrag"
         },
         "name": "MII PR MTB Biopsie Auftrag",
-        "description": "Auftrag zur (erneuten) Biopsie",
+        "description": "Request for a (renewed) biopsy.",
         "exampleBoolean": false
       },
       {
@@ -1928,7 +1898,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-brcaness"
         },
         "name": "MII PR MTB BRCAness",
-        "description": "Beschreibt die BRCAness, also wie sehr ein Tumor ein Verhalten zeigt, welches BRCA1- oder BRCA2-Mutationen entspricht. Die BRCAness ist ein Indikator für die Wirksamkeit von PARP-Inhibitoren.",
+        "description": "Describes BRCAness, i.e. how much a tumor behaves as if it carried BRCA1 or BRCA2 mutations. BRCAness is an indicator of the efficacy of PARP inhibitors.",
         "exampleBoolean": false
       },
       {
@@ -1936,7 +1906,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression"
         },
         "name": "MII PR MTB Clinical Impresssion",
-        "description": "Follow-Up als Prozess des Einholens von Informationen über durchgeführte Therapien & Kostenuebernahmen",
+        "description": "Follow-up as the process of collecting information on therapies carried out and on cost coverage.",
         "exampleBoolean": false
       },
       {
@@ -1944,7 +1914,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-consent-given"
         },
         "name": "MII PR MTB Consent",
-        "description": "Beschreibt, ob und wann der Consent zum Einschluss ins MTB gegeben wurde.",
+        "description": "Describes whether and when consent to inclusion in the molecular tumor board was given.",
         "exampleBoolean": false
       },
       {
@@ -1952,7 +1922,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-copy-number-variant"
         },
         "name": "MII PR MTB Copy Number Variant",
-        "description": "Copy Number Variant (CNV)",
+        "description": "Copy number variant (CNV) with a mandatory DNA change type (copy number variation, gain or loss).",
         "exampleBoolean": false
       },
       {
@@ -1968,7 +1938,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-diagnostische-implikation"
         },
         "name": "MII PR MTB Diagnostische Implikation",
-        "description": "Beschreibt den Zusammenhang zwischen einem oder mehreren Genotyp/Haplotyp/Varianten und Beweisen für oder gegen eine bestimmte Krankheit.",
+        "description": "Describes the association between one or more genotypes, haplotypes or variants and evidence for or against a particular disease.",
         "exampleBoolean": false
       },
       {
@@ -1976,7 +1946,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-dna-fusion"
         },
         "name": "MII PR MTB DNA Fusion",
-        "description": "DNA-Fusion",
+        "description": "Gene fusion detected at the DNA level.",
         "exampleBoolean": false
       },
       {
@@ -1984,7 +1954,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-einfache-variante"
         },
         "name": "MII PR MTB Einfache Variante",
-        "description": "Beschreibt eine gefundene genetische Variante.",
+        "description": "Describes a detected simple genetic variant with a mandatory DNA change type (for example SNV, insertion or deletion).",
         "exampleBoolean": false
       },
       {
@@ -1992,7 +1962,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-genomic-study"
         },
         "name": "MII PR MTB Genomic Study",
-        "description": "Genomic Study beinhaltet und verweist über GenomicStudyAnalysis auf Details zu den einzelnen Untersuchungen einer NGS-Untersuchung (Sequenzierung, Variant Calling, CNV-Analyse, Fusions-Analysen etc.)",
+        "description": "The Genomic Study bundles an NGS examination and refers, via Genomic Study Analysis, to the details of its individual analyses (sequencing, variant calling, CNV analysis, fusion analyses etc.).",
         "exampleBoolean": false
       },
       {
@@ -2000,7 +1970,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-genomic-study-analysis"
         },
         "name": "MII PR MTB Genomic Study Analysis",
-        "description": "Die Genomic Study Analysis beschreibt die Methodik einer bestimmten molekulargenetischen Untersuchung.",
+        "description": "The Genomic Study Analysis describes the methodology of one particular molecular genetic examination.",
         "exampleBoolean": false
       },
       {
@@ -2008,7 +1978,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-histologie-evaluation-auftrag"
         },
         "name": "MII PR MTB Histologie-Evaluation Auftrag",
-        "description": "Auftrag zur (erneuten) Histologie-Evaluation",
+        "description": "Request for a (renewed) histology evaluation.",
         "exampleBoolean": false
       },
       {
@@ -2016,7 +1986,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-hrd-score"
         },
         "name": "MII PR MTB HRD Score",
-        "description": "Der HRD-Score, welcher den Grad der homologen Rekombinationsdefizienz bei Zellen beschreibt. Code ist LOINC 107286-7 (seit 2025.0.0, aus Rückwärtskompatibilität Pflicht). Die Interpretation erlaubt hoch, intermediär und niedrig.",
+        "description": "The HRD score, which describes the degree of homologous recombination deficiency of cells. The code is LOINC 107286-7 (mandatory since 2025.0.0 for backward compatibility). The interpretation allows high, intermediate and low.",
         "exampleBoolean": false
       },
       {
@@ -2024,7 +1994,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-humangenetische-beratung-auftrag"
         },
         "name": "MII PR MTB Human-genetische Beratung Auftrag",
-        "description": "Auftrag zur (erneuten) Human-genetischen Beratung",
+        "description": "Request for (renewed) human genetic counselling.",
         "exampleBoolean": false
       },
       {
@@ -2112,7 +2082,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-molekularer-biomarker"
         },
         "name": "MII PR MTB Molekularer Biomarker",
-        "description": "Stellt einen gefundenden Biomarker dar. Das Profil ist auf Basis von https://build.fhir.org/ig/HL7/genomics-reporting/StructureDefinition-molecular-biomarker.html nachgebaut.",
+        "description": "Represents a detected biomarker. The profile is modelled on the Molecular Biomarker profile of HL7 Genomics Reporting (https://build.fhir.org/ig/HL7/genomics-reporting/StructureDefinition-molecular-biomarker.html).",
         "exampleBoolean": false
       },
       {
@@ -2120,7 +2090,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-mutationslast"
         },
         "name": "MII PR MTB Mutationslast",
-        "description": "Beschreibt die Gesamtzahl von in Krebszellen gefundenen Mutationen pro 1 Mio. Basen.",
+        "description": "Describes the total number of mutations found in cancer cells per one million bases (tumor mutational burden).",
         "exampleBoolean": false
       },
       {
@@ -2128,7 +2098,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-ngs-bericht"
         },
         "name": "MII PR MTB NGS-Bericht",
-        "description": "NGS-Bericht zu einer Probe",
+        "description": "NGS report on a specimen.",
         "exampleBoolean": false
       },
       {
@@ -2136,7 +2106,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-oncotree"
         },
         "name": "MII PR MTB Oncotree Klassifikation",
-        "description": "Grad des Tumors nach MSKCC Oncotree Klassifikation",
+        "description": "Classification of the tumor according to MSKCC OncoTree.",
         "exampleBoolean": false
       },
       {
@@ -2144,7 +2114,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-panel-devicedefinition"
         },
         "name": "MII PR MTB Panel DeviceDefinition",
-        "description": "Katalog-Template eines Sequenzier-Panel-Produkts (Genpanel): Hersteller, Produktname/Version, analytische Faehigkeiten und Genliste(n). Konkrete Geraete/Kits einer Einrichtung verweisen via Device.definition auf ihr Template.",
+        "description": "Catalog template of a sequencing panel product (gene panel): manufacturer, product name and version, analytical capabilities and gene list(s). The concrete devices or kits of a site refer to their template via Device.definition.",
         "exampleBoolean": false
       },
       {
@@ -2152,7 +2122,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-ploidie"
         },
         "name": "MII PR MTB Ploidie",
-        "description": "Beschreibt die Gesamtploidie des Tumors. Die Ploidie ist ein Indikator für die Tumorproliferation und die Tumoraggressivität.",
+        "description": "Describes the overall ploidy of the tumor. Ploidy is an indicator of tumor proliferation and tumor aggressiveness.",
         "exampleBoolean": false
       },
       {
@@ -2168,7 +2138,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-rna-fusion"
         },
         "name": "MII PR MTB RNA Fusion",
-        "description": "RNA-Fusion",
+        "description": "Gene fusion detected at the RNA level.",
         "exampleBoolean": false
       },
       {
@@ -2176,7 +2146,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-rna-seq"
         },
         "name": "MII PR MTB RNA Seq",
-        "description": "RNA Seq",
+        "description": "Result of an RNA sequencing analysis (gene expression); carries no DNA change type.",
         "exampleBoolean": false
       },
       {
@@ -2184,7 +2154,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-studie"
         },
         "name": "MII PR MTB Studie",
-        "description": "Onkologische Studie",
+        "description": "Oncological study with the registry identifiers (NCT, EudraCT, DRKS) used in a study recommendation of the tumor board.",
         "exampleBoolean": false
       },
       {
@@ -2192,7 +2162,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage"
         },
         "name": "MII PR MTB Studieneinschluss Anfrage",
-        "description": "Anfrage zum Studieneinschluss",
+        "description": "Request for enrolment in a study; derives from the corresponding profile of the Studie module.",
         "exampleBoolean": false
       },
       {
@@ -2224,7 +2194,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-therapeutische-implikation"
         },
         "name": "MII PR MTB Therapeutische Implikation",
-        "description": "Das Profil beschreibt den möglichen Einfluss genetischer Merkmale auf eine medikamentöse oder nicht-medikamentöse Therapie.",
+        "description": "The profile describes the possible influence of genetic characteristics on a drug or non-drug therapy.",
         "exampleBoolean": false
       },
       {
@@ -2256,7 +2226,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-tumorausbreitung"
         },
         "name": "MII PR MTB Tumorausbreitung",
-        "description": "Angabe zur Tumorausbreitung",
+        "description": "Extent of tumor spread.",
         "exampleBoolean": false
       },
       {
@@ -2264,7 +2234,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-tumorzellgehalt"
         },
         "name": "MII PR MTB Tumorzellgehalt",
-        "description": "Bestimmter Tumorzellgehalt",
+        "description": "Tumor cell content determined for a specimen.",
         "exampleBoolean": false
       },
       {
@@ -2272,7 +2242,7 @@
           "reference": "StructureDefinition/mii-pr-mtb-who-grad-tumor-zns"
         },
         "name": "MII PR MTB WHO Grad Tumor ZNS",
-        "description": "Grad des Tumors nach WHO Klassifikation der Tumoren des zentralen Nervensystems (ZNS)",
+        "description": "Tumor grade according to the WHO classification of tumors of the central nervous system (CNS).",
         "exampleBoolean": false
       },
       {
@@ -2280,7 +2250,7 @@
           "reference": "ValueSet/mii-vs-mtb-antrag-kostenuebernahme-antragsstadium"
         },
         "name": "MII VS Antrag Kostenuebernahme Antragsstadium",
-        "description": "ValueSet zum Stadium des Antrags zur Kostenuebernahme",
+        "description": "ValueSet for the stage of the cost coverage request.",
         "exampleBoolean": false
       },
       {
@@ -2288,7 +2258,7 @@
           "reference": "ValueSet/mii-vs-mtb-antwort-kostenuebernahme-entscheidung"
         },
         "name": "MII VS Antwort Kostenuebernahme Entscheidung",
-        "description": "ValueSet zur Entscheidung der Antwort auf den Antrags zur Kostenuebernahme",
+        "description": "ValueSet for the decision in the response to a cost coverage request.",
         "exampleBoolean": false
       },
       {
@@ -2296,7 +2266,7 @@
           "reference": "ValueSet/mii-vs-mtb-auftrag-begruendung"
         },
         "name": "MII VS Auftrag Begründung",
-        "description": "ValueSet für Begründung zum Auftrag zur (erneuten) Untersuchung oder Diagnostik",
+        "description": "ValueSet for the rationale of a request for a (renewed) examination or diagnostic procedure.",
         "exampleBoolean": false
       },
       {
@@ -2304,7 +2274,7 @@
           "reference": "ValueSet/mii-vs-mtb-bestimmungsmethode-tumorzellgehalt"
         },
         "name": "MII VS Bestimmungsmethode Tumorzellgehalt",
-        "description": "ValueSet für Angewandte Methode zur Bestimmung des Tumorzellgehalts",
+        "description": "ValueSet for the method used to determine the tumor cell content.",
         "exampleBoolean": false
       },
       {
@@ -2312,7 +2282,7 @@
           "reference": "ValueSet/mii-vs-mtb-dosisdichte"
         },
         "name": "MII VS Dosisdichte",
-        "description": "ValueSet zur Dosisdichte",
+        "description": "ValueSet for the dose density.",
         "exampleBoolean": false
       },
       {
@@ -2320,7 +2290,7 @@
           "reference": "ValueSet/mii-vs-mtb-empfehlung-evidenzgrad"
         },
         "name": "MII VS Empfehlung Evidenzgrad",
-        "description": "ValueSet für den Evidenzgrad einer Empfehlung",
+        "description": "ValueSet for the level of evidence of a recommendation.",
         "exampleBoolean": false
       },
       {
@@ -2328,7 +2298,7 @@
           "reference": "ValueSet/mii-vs-mtb-empfehlung-evidenzgrad-zusatzverweis"
         },
         "name": "MII VS Empfehlung Evidenzgrad Zusatzverweis",
-        "description": "ValueSet für den Zusatzverweis zum Evidenzgrad einer Empfehlung",
+        "description": "ValueSet for the addendum to the level of evidence of a recommendation.",
         "exampleBoolean": false
       },
       {
@@ -2336,7 +2306,7 @@
           "reference": "ValueSet/mii-vs-mtb-empfehlung-status-begruendung"
         },
         "name": "MII VS Empfehlung Status Begründung",
-        "description": "ValueSet für Begründung bei fehlender Empfehlung im MTB-Beschluss",
+        "description": "ValueSet for the rationale when the tumor board decision contains no recommendation.",
         "exampleBoolean": false
       },
       {
@@ -2344,7 +2314,7 @@
           "reference": "ValueSet/mii-vs-mtb-follow-up-grund-nicht-umsetzung"
         },
         "name": "MII VS Follow-Up Grund Nicht-Umsetzung",
-        "description": "ValueSet zum Follow-Up Grund Nicht-Umsetzung des Therapieplans. Abgeleitet von mii-cs-mtb-systemische-therapie-status-grund",
+        "description": "ValueSet for the reason the therapy plan was not implemented, as recorded at follow-up. Derived from mii-cs-mtb-systemische-therapie-status-grund.",
         "exampleBoolean": false
       },
       {
@@ -2352,7 +2322,7 @@
           "reference": "ValueSet/mii-vs-mtb-follow-up-status"
         },
         "name": "MII VS Follow-Up Status",
-        "description": "ValueSet zum Follow-Up Status",
+        "description": "ValueSet for the follow-up status.",
         "exampleBoolean": false
       },
       {
@@ -2360,7 +2330,7 @@
           "reference": "ValueSet/mii-vs-mtb-genomic-analysis-method-type"
         },
         "name": "MII VS Genomic Analysis Method Type",
-        "description": "ValueSet, dass die ursprünglich vom HL7 Clinical Genomics vorgeschlagenen Antwortmöglichkeiten für Genomic Study Analysis Method Type mit dem vom dnpm dekalrierten Antwortspektrum vereint",
+        "description": "ValueSet that combines the answers originally proposed by HL7 Clinical Genomics for the Genomic Study Analysis method type with the answers declared by DNPM.",
         "exampleBoolean": false
       },
       {
@@ -2368,7 +2338,7 @@
           "reference": "ValueSet/mii-vs-mtb-antwort-kostenuebernahme-ablehnungsgrund"
         },
         "name": "MII VS Kostenuebernahme Ablehnungsgrund",
-        "description": "ValueSet zum Grund der Ablehnung des Antrags zur Kostenuebernahme",
+        "description": "ValueSet for the reason a cost coverage request was rejected.",
         "exampleBoolean": false
       },
       {
@@ -2376,7 +2346,7 @@
           "reference": "ValueSet/mii-vs-mtb-leitlinienbehandlung-status"
         },
         "name": "MII VS Leitlinienbehandlung Status",
-        "description": "ValueSet zum Status der Behandlung nach Leitlinie",
+        "description": "ValueSet for the status of the treatment according to the clinical guideline.",
         "exampleBoolean": false
       },
       {
@@ -2384,7 +2354,7 @@
           "reference": "ValueSet/mii-vs-mtb-msi"
         },
         "name": "MII VS Mikrosatelliteninstabilität",
-        "description": "ValueSet zum MSI-Status auf Basis von Immunhistochemie, basierend auf der LOINC-AnswerList LL1057-0 Stable|Unstable|Indeterminate",
+        "description": "ValueSet for the MSI status by immunohistochemistry, based on the LOINC answer list LL1057-0 (stable, unstable, indeterminate).",
         "exampleBoolean": false
       },
       {
@@ -2392,7 +2362,7 @@
           "reference": "ValueSet/mii-vs-mtb-mmr-proficiency"
         },
         "name": "MII VS Mismatch Repair Protein Proficiency",
-        "description": "ValueSet zum MMR-Protein-Proficiency auf Basis von Immunhistochemie",
+        "description": "ValueSet for mismatch repair proficiency by immunohistochemistry.",
         "exampleBoolean": false
       },
       {
@@ -2400,7 +2370,7 @@
           "reference": "ValueSet/mii-vs-mtb-mmr-expression"
         },
         "name": "MII VS Mismatch Repair Proteins Expression",
-        "description": "ValueSet zum MMR-Protein-Expression auf Basis von Immunhistochemie, basierend auf der LOINC-AnswerList LL3993-4 Intact nuc express|Loss of nuc express|Undet",
+        "description": "ValueSet for the expression of mismatch repair proteins by immunohistochemistry, based on the LOINC answer list LL3993-4 (intact nuclear expression, loss of nuclear expression, undetermined).",
         "exampleBoolean": false
       },
       {
@@ -2408,7 +2378,7 @@
           "reference": "ValueSet/mii-vs-mtb-molekulare-biomarker"
         },
         "name": "MII VS Molekulare Biomarker",
-        "description": "ValueSet zum CS Molekulare Biomarker",
+        "description": "ValueSet for the code system of molecular biomarkers.",
         "exampleBoolean": false
       },
       {
@@ -2416,7 +2386,7 @@
           "reference": "ValueSet/mii-vs-mtb-msi-method-type"
         },
         "name": "MII VS MSI Method Type",
-        "description": "ValueSet zum CS MSI Method Type",
+        "description": "ValueSet for the code system of MSI determination methods.",
         "exampleBoolean": false
       },
       {
@@ -2424,7 +2394,23 @@
           "reference": "ValueSet/mii-vs-mtb-antrag-kostenuebernahme"
         },
         "name": "MII VS MTB Antrag Kostenuebernahme",
-        "description": "MII Logical Model Modul Molekulares Tumorboard",
+        "description": "ValueSet for the type of a cost coverage request (institutional, pharmacy, professional).",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ValueSet/mii-vs-mtb-copy-number-variant-typ"
+        },
+        "name": "MII VS MTB Copy Number Variant Typ",
+        "description": "DNA change types of a copy number variant (Sequence Ontology): copy number variation and its two directions.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ValueSet/mii-vs-mtb-einfache-variante-typ"
+        },
+        "name": "MII VS MTB Einfache Variante Typ",
+        "description": "DNA change types of a simple variant (Sequence Ontology): single and multiple nucleotide variants and small insertions, deletions and duplications.",
         "exampleBoolean": false
       },
       {
@@ -2432,7 +2418,7 @@
           "reference": "ValueSet/mii-vs-mtb-hrd-interpretation"
         },
         "name": "MII VS MTB HRD Interpretation",
-        "description": "Interpretation des HRD-Scores als hoch, intermediär oder niedrig (H/I/L aus HL7 v3 ObservationInterpretation).",
+        "description": "Interpretation of the HRD score as high, intermediate or low (H/I/L from HL7 v3 ObservationInterpretation).",
         "exampleBoolean": false
       },
       {
@@ -2440,7 +2426,7 @@
           "reference": "ValueSet/mii-vs-mtb-immunohistochemistry-specific-codes"
         },
         "name": "MII VS MTB Immunohistochemistry Specific Codes",
-        "description": "Spezifische LOINC und SNOMED Codes für immunhistochemische Untersuchungen. Diese Codes werden für das Slice 'spezifisch' im Immunohistochemistry Profil verwendet.",
+        "description": "Specific LOINC and SNOMED CT codes for immunohistochemical examinations. These codes are used for the slice 'spezifisch' of the Immunohistochemistry profile.",
         "exampleBoolean": false
       },
       {
@@ -2448,7 +2434,7 @@
           "reference": "ValueSet/mii-vs-mtb-interpretation-high-low"
         },
         "name": "MII VS MTB Interpretation High/Low",
-        "description": "Interpretation qualitativer Biomarker-Ergebnisse als hoch/niedrig (High/Low aus HL7 v3 ObservationInterpretation). Ersetzt das in Genomics Reporting STU3 entfallene high-low-codes-vs (STU2).",
+        "description": "Interpretation of qualitative biomarker results as high or low (High/Low from HL7 v3 ObservationInterpretation). Replaces high-low-codes-vs (STU2), which was dropped in Genomics Reporting STU3.",
         "exampleBoolean": false
       },
       {
@@ -2464,7 +2450,7 @@
           "reference": "ValueSet/mii-vs-mtb-panel-archer-lung-v2"
         },
         "name": "MII VS MTB Panel Archer",
-        "description": "Genliste des Panels: FusionPlex Archer Lung V2 (17 Gene, Fusionsanalyse). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId), Displays = aktuelle HGNC-Symbole.",
+        "description": "Gene list of the panel FusionPlex Archer Lung V2 (17 genes, fusion analysis). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols.",
         "exampleBoolean": false
       },
       {
@@ -2472,7 +2458,7 @@
           "reference": "ValueSet/mii-vs-mtb-panel-basic-ngs"
         },
         "name": "MII VS MTB Panel Basic-NGS",
-        "description": "Genliste des Panels: Basic-NGS Panel (36 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId), Displays = aktuelle HGNC-Symbole.",
+        "description": "Gene list of the panel Basic-NGS Panel (36 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols.",
         "exampleBoolean": false
       },
       {
@@ -2480,7 +2466,7 @@
           "reference": "ValueSet/mii-vs-mtb-panel-capability"
         },
         "name": "MII VS MTB Panel Capability",
-        "description": "Analytische Faehigkeiten eines Sequenzier-Panels.",
+        "description": "Analytical capabilities of a sequencing panel.",
         "exampleBoolean": false
       },
       {
@@ -2488,7 +2474,7 @@
           "reference": "ValueSet/mii-vs-mtb-panel-cgp"
         },
         "name": "MII VS MTB Panel CGP",
-        "description": "Genliste des Panels: SureSelect Cancer CGP Assay (602 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId), Displays = aktuelle HGNC-Symbole.",
+        "description": "Gene list of the panel SureSelect Cancer CGP Assay (602 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols.",
         "exampleBoolean": false
       },
       {
@@ -2496,7 +2482,7 @@
           "reference": "ValueSet/mii-vs-mtb-panel-dhs-3501z"
         },
         "name": "MII VS MTB Panel DHS-3501Z",
-        "description": "Genliste des Panels: Qiagen DHS-3501Z (275 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId), Displays = aktuelle HGNC-Symbole.",
+        "description": "Gene list of the panel Qiagen DHS-3501Z (275 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols.",
         "exampleBoolean": false
       },
       {
@@ -2504,7 +2490,7 @@
           "reference": "ValueSet/mii-vs-mtb-panel-ofa"
         },
         "name": "MII VS MTB Panel OFA",
-        "description": "Genliste des Panels: Oncomine Focus Assay (52 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId), Displays = aktuelle HGNC-Symbole.",
+        "description": "Gene list of the panel Oncomine Focus Assay (52 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols.",
         "exampleBoolean": false
       },
       {
@@ -2512,7 +2498,7 @@
           "reference": "ValueSet/mii-vs-mtb-panel-ofa-plus"
         },
         "name": "MII VS MTB Panel OFA plus",
-        "description": "Genliste des Panels: Oncomine Focus Assay Plus (517 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId), Displays = aktuelle HGNC-Symbole.",
+        "description": "Gene list of the panel Oncomine Focus Assay Plus (517 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols.",
         "exampleBoolean": false
       },
       {
@@ -2520,7 +2506,7 @@
           "reference": "ValueSet/mii-vs-mtb-panel-tcm-ngs"
         },
         "name": "MII VS MTB Panel TCM NGS",
-        "description": "Genliste des Panels: TCM NGS Panel (409 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId), Displays = aktuelle HGNC-Symbole.",
+        "description": "Gene list of the panel TCM NGS Panel (409 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols.",
         "exampleBoolean": false
       },
       {
@@ -2528,7 +2514,7 @@
           "reference": "ValueSet/mii-vs-mtb-panel-tso-500-fusion"
         },
         "name": "MII VS MTB Panel TSO 500 Fusions",
-        "description": "Genliste des Panels: TruSight Oncology 500 — Fusions-Genliste (55 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId), Displays = aktuelle HGNC-Symbole.",
+        "description": "Gene list of the panel TruSight Oncology 500, fusion gene list (55 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols.",
         "exampleBoolean": false
       },
       {
@@ -2536,7 +2522,7 @@
           "reference": "ValueSet/mii-vs-mtb-panel-tso-500-snv"
         },
         "name": "MII VS MTB Panel TSO 500 SNVs",
-        "description": "Genliste des Panels: TruSight Oncology 500 — SNV-Genliste (523 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId), Displays = aktuelle HGNC-Symbole.",
+        "description": "Gene list of the panel TruSight Oncology 500, SNV gene list (523 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols.",
         "exampleBoolean": false
       },
       {
@@ -2544,7 +2530,7 @@
           "reference": "ValueSet/mii-vs-mtb-response-befund-beurteilungsmethode"
         },
         "name": "MII VS MTB Response Befund Beurteilungsmethode",
-        "description": "ValueSet Beurteilungsmethode eines Response Befunds",
+        "description": "ValueSet for the assessment method of a response finding.",
         "exampleBoolean": false
       },
       {
@@ -2552,7 +2538,7 @@
           "reference": "ValueSet/mii-vs-mtb-systemische-therapie-status"
         },
         "name": "MII VS MTB Systemtherapie Status",
-        "description": "Einschränkung der Status für Systemtherapie",
+        "description": "Restriction of the status values for a systemic therapy.",
         "exampleBoolean": false
       },
       {
@@ -2560,7 +2546,7 @@
           "reference": "ValueSet/mii-vs-mtb-oncotree"
         },
         "name": "MII VS OncoTree ValueSet",
-        "description": "ValueSet der MSKCC OncoTree Klassifikationen",
+        "description": "ValueSet of the MSKCC OncoTree classifications.",
         "exampleBoolean": false
       },
       {
@@ -2568,7 +2554,7 @@
           "reference": "ValueSet/mii-vs-mtb-response-befund-beurteilung"
         },
         "name": "MII VS Response Befund Beurteilung",
-        "description": "ValueSet Response Befund Beurteilung",
+        "description": "ValueSet for the assessment in a response finding.",
         "exampleBoolean": false
       },
       {
@@ -2576,7 +2562,7 @@
           "reference": "ValueSet/mii-vs-mtb-therapiestatusgrund"
         },
         "name": "MII VS Therapiestatusgrund",
-        "description": "ValueSet zum Therapiestatusgrund",
+        "description": "ValueSet for the status reason of a therapy.",
         "exampleBoolean": false
       },
       {
@@ -2584,7 +2570,7 @@
           "reference": "ValueSet/mii-vs-mtb-tumorausbreitung"
         },
         "name": "MII VS Tumorausbreitung",
-        "description": "ValueSet zur Angabe der Tumorausbreitung",
+        "description": "ValueSet for the extent of tumor spread.",
         "exampleBoolean": false
       },
       {
@@ -2592,7 +2578,7 @@
           "reference": "ValueSet/mii-vs-mtb-who-grad-tumor-zns"
         },
         "name": "MII VS WHO Grad Tumor ZNS",
-        "description": "ValueSet zum Grad eines Tumors nach WHO-Klassifikation der Tumoren des zentralen Nervensystems",
+        "description": "ValueSet for the tumor grade according to the WHO classification of tumors of the central nervous system.",
         "exampleBoolean": false
       },
       {
@@ -2600,7 +2586,7 @@
           "reference": "ValueSet/mii-vs-mtb-zulassungsstatus"
         },
         "name": "MII VS Zulassungsstatus",
-        "description": "ValueSet zum Zulassungsstatus",
+        "description": "ValueSet for the approval status.",
         "exampleBoolean": false
       },
       {
@@ -3129,7 +3115,7 @@
       },
       {
         "code": "releaselabel",
-        "value": "ballot"
+        "value": "release"
       },
       {
         "code": "path-resource",

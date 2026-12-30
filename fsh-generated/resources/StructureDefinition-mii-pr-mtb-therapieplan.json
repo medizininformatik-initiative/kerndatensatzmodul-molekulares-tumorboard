@@ -20,6 +20,7 @@
         "coding": [
           {
             "system": "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+            "version": "3.0.0",
             "code": "package",
             "display": "Package"
           }
@@ -112,7 +113,7 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan",
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
   "name": "MII_PR_MTB_Therapieplan",
   "title": "MII PR MTB Therapieplan",
   "status": "active",
@@ -356,100 +357,6 @@
             }
           ]
         }
-      },
-      {
-        "id": "CarePlan.supportingInfo",
-        "path": "CarePlan.supportingInfo",
-        "slicing": {
-          "discriminator": [
-            {
-              "type": "type",
-              "path": "$this"
-            }
-          ],
-          "rules": "open",
-          "description": "Slice für weitere Informationen",
-          "ordered": false
-        }
-      },
-      {
-        "id": "CarePlan.supportingInfo:Behandlungsepisode",
-        "path": "CarePlan.supportingInfo",
-        "sliceName": "Behandlungsepisode",
-        "short": "Behandlungsepisode",
-        "_short": {
-          "extension": [
-            {
-              "url": "http://hl7.org/fhir/StructureDefinition/translation",
-              "extension": [
-                {
-                  "url": "lang",
-                  "valueCode": "de-DE"
-                },
-                {
-                  "url": "content",
-                  "valueString": "Behandlungsepisode"
-                }
-              ]
-            },
-            {
-              "url": "http://hl7.org/fhir/StructureDefinition/translation",
-              "extension": [
-                {
-                  "url": "lang",
-                  "valueCode": "en"
-                },
-                {
-                  "url": "content",
-                  "valueString": "Treatment Episode"
-                }
-              ]
-            }
-          ]
-        },
-        "definition": "Aktueller Krankheitszustand und bisherige Behandlungsmaßnahmen",
-        "_definition": {
-          "extension": [
-            {
-              "url": "http://hl7.org/fhir/StructureDefinition/translation",
-              "extension": [
-                {
-                  "url": "lang",
-                  "valueCode": "de-DE"
-                },
-                {
-                  "url": "content",
-                  "valueString": "Aktueller Krankheitszustand und bisherige Behandlungsmaßnahmen"
-                }
-              ]
-            },
-            {
-              "url": "http://hl7.org/fhir/StructureDefinition/translation",
-              "extension": [
-                {
-                  "url": "lang",
-                  "valueCode": "en"
-                },
-                {
-                  "url": "content",
-                  "valueString": "Current disease status and previous treatment measures"
-                }
-              ]
-            }
-          ]
-        },
-        "min": 0,
-        "max": "1",
-        "type": [
-          {
-            "code": "Reference",
-            "targetProfile": [
-              "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode",
-              "http://hl7.org/fhir/StructureDefinition/ClinicalImpression"
-            ]
-          }
-        ],
-        "mustSupport": true
       },
       {
         "id": "CarePlan.activity:extended/Therapieempfehlung",

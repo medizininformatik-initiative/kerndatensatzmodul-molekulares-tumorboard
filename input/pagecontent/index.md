@@ -38,21 +38,21 @@ explicitly
 
 | Publication |               |
 |-------------|---------------|
-| Date        | 2026-03-30 |
-| Version     | 2026.0.1 (CalVer `YYYY.n.n`) |
+| Date        | 2026-12-30 |
+| Version     | 2027.0.0 (CalVer `YYYY.n.n`) |
 | Status      | active        |
 | Realm       | DE            |
 
 ### Target audience
 
 <div class="ig-highlight ig-highlight-blue">
-<h5>Implementers</h5>
+<h4>Implementers</h4>
 <p>Data Integration Centers (DIC), software developers and system architects building FHIR-based solutions.<br/>
 → see <a href="profiles.html">Profiles</a> and <a href="logical-models.html">Logical Models</a>.</p>
 </div>
 
 <div class="ig-highlight ig-highlight-green">
-<h5>Researchers</h5>
+<h4>Researchers</h4>
 <p>Scientists using KDS data for medical research.<br/>
 → see <a href="researcher-guidance.html">Guidance for Researchers</a>.</p>
 </div>

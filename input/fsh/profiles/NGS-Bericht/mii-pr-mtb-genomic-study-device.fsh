@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Genomic_Study_Device
 Parent: Device
 Id: genomic-study-device
 Title: "Genomic Study Device"
-Description: "Profil für die Abbildung von Geräten, Labormaterialien und Pipelines, die in der Genomic Study Analysis verwendet werden."
+Description: "Profile for devices, laboratory materials and pipelines used in the Genomic Study Analysis."
+* insert Translation(^description, de-DE, Profil für die Abbildung von Geräten\, Labormaterialien und Pipelines\, die in der Genomic Study Analysis verwendet werden.)
 * insert PR_Header
 
 * manufacturer MS

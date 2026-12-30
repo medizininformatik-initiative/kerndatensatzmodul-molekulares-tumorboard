@@ -113,7 +113,7 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant",
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
   "name": "MII_PR_MTB_Copy_Number_Variant",
   "title": "MII PR MTB Copy Number Variant",
   "status": "active",
@@ -128,7 +128,24 @@
       ]
     }
   ],
-  "description": "Copy Number Variant (CNV)",
+  "description": "Copy number variant (CNV) with a mandatory DNA change type (copy number variation, gain or loss).",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Copy Number Variant (CNV) mit verpflichtendem DNA-Change-Type (Copy Number Variation, Gain oder Loss)."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,
@@ -227,6 +244,11 @@
           }
         ],
         "mustSupport": true
+      },
+      {
+        "id": "Observation.component",
+        "path": "Observation.component",
+        "min": 1
       },
       {
         "id": "Observation.component:gene-studied",
@@ -417,6 +439,51 @@
         "id": "Observation.component:exact-start-end.value[x]",
         "path": "Observation.component.value[x]",
         "mustSupport": true
+      },
+      {
+        "id": "Observation.component:coding-change-type",
+        "path": "Observation.component",
+        "sliceName": "coding-change-type",
+        "short": "Type of the DNA change: copy number variation, gain or loss",
+        "_short": {
+          "extension": [
+            {
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Typ der DNA-Veränderung: Kopienzahlvariation, Zugewinn oder Verlust"
+                }
+              ],
+              "url": "http://hl7.org/fhir/StructureDefinition/translation"
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Type of the DNA change: copy number variation, gain or loss"
+                }
+              ]
+            }
+          ]
+        },
+        "min": 1
+      },
+      {
+        "id": "Observation.component:coding-change-type.value[x]",
+        "path": "Observation.component.value[x]",
+        "binding": {
+          "strength": "required",
+          "valueSet": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-copy-number-variant-typ"
+        }
       },
       {
         "id": "Observation.component:copy-number",

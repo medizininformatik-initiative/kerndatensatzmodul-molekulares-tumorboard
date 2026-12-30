@@ -4,6 +4,7 @@ RuleSet: SystemTherapyMedicationStatement(text, dateTime, procedure, parent, atc
 * partOf[+] = Reference(MedicationStatement/{parent})
 * status = #completed
 * medicationCodeableConcept.coding[atcClassDe] = $ATC_DE{atc}
+* medicationCodeableConcept.coding[atcClassDe].version = "2023"
 * subject = Reference(Patient/PatientKimMusterperson)
 * effectiveDateTime = {dateTime}
 * note.text = {text}

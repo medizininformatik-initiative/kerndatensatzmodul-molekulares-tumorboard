@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_WHO_Grad_Tumor_ZNS
 Parent: Observation
 Id: mii-pr-mtb-who-grad-tumor-zns
 Title: "MII PR MTB WHO Grad Tumor ZNS"
-Description: "Grad des Tumors nach WHO Klassifikation der Tumoren des zentralen Nervensystems (ZNS)"
+Description: "Tumor grade according to the WHO classification of tumors of the central nervous system (CNS)."
+* insert Translation(^description, de-DE, Grad des Tumors nach der WHO-Klassifikation der Tumoren des zentralen Nervensystems (ZNS\).)
 * insert PR_Header
 
 // Observation represents WHO classification

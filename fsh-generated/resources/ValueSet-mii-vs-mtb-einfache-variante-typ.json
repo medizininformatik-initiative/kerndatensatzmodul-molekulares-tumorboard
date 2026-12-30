@@ -1,0 +1,73 @@
+{
+  "resourceType": "ValueSet",
+  "status": "active",
+  "name": "MII_VS_MTB_Einfache_Variante_Typ",
+  "id": "mii-vs-mtb-einfache-variante-typ",
+  "title": "MII VS MTB Einfache Variante Typ",
+  "description": "DNA change types of a simple variant (Sequence Ontology): single and multiple nucleotide variants and small insertions, deletions and duplications.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "DNA-Change-Types einer einfachen Variante (Sequence Ontology): Einzel- und Mehrfach-Nukleotidvarianten sowie kleine Insertionen, Deletionen und Duplikationen."
+          }
+        ]
+      }
+    ]
+  },
+  "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-einfache-variante-typ",
+  "version": "2027.0.0",
+  "publisher": "Medizininformatik Initiative",
+  "contact": [
+    {
+      "telecom": [
+        {
+          "system": "url",
+          "value": "https://www.medizininformatik-initiative.de"
+        }
+      ]
+    }
+  ],
+  "experimental": false,
+  "language": "de-DE",
+  "compose": {
+    "include": [
+      {
+        "system": "http://www.sequenceontology.org",
+        "concept": [
+          {
+            "code": "SO:0001483",
+            "display": "SNV"
+          },
+          {
+            "code": "SO:0002007",
+            "display": "MNV"
+          },
+          {
+            "code": "SO:0000667",
+            "display": "Insertion"
+          },
+          {
+            "code": "SO:0000159",
+            "display": "Deletion"
+          },
+          {
+            "code": "SO:1000032",
+            "display": "Insertion and Deletion"
+          },
+          {
+            "code": "SO:1000035",
+            "display": "Duplication"
+          }
+        ]
+      }
+    ]
+  }
+}

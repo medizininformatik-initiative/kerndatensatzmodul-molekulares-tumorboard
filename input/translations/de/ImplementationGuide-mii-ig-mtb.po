@@ -1202,3 +1202,447 @@ msgstr "Empfehlung des Molekularen Tumorboards für eine medikamentöse systemis
 #: ImplementationGuide.definition.resource.description
 msgid "Therapy plan according to the decision of the molecular tumour board; bundles therapy and study recommendations and requests (rebiopsy, histology re-evaluation, human genetic counselling). Based on the profile MII PR Onkologie Tumorkonferenz of the oncology module."
 msgstr "Therapieplan gemäß Beschluss des Molekularen Tumorboards; bündelt Therapie- und Studienempfehlungen sowie Aufträge (Rebiopsie, Histologie-Reevaluation, humangenetische Beratung). Basiert auf dem Profil MII PR Onkologie Tumorkonferenz des Onkologie-Moduls."
+
+#: ImplementationGuide.definition.resource.description
+msgid "This CapabilityStatement describes all mandatory interactions a conformant system must support in order to implement the Molecular Tumor Board module of the Medical Informatics Initiative."
+msgstr "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen, die ein konformes System unterstützen muss, um das Modul Molekulares Tumorboard der Medizininformatik-Initiative zu implementieren."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Code system for the stage of a cost coverage request according to DNPM."
+msgstr "Codesystem zum Stadium des Antrags auf Kostenübernahme nach DNPM."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Code system for the reason a cost coverage request was rejected according to DNPM."
+msgstr "Codesystem zum Grund der Ablehnung der Kostenübernahme nach DNPM."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Code system for the decision on a cost coverage request according to DNPM."
+msgstr "Codesystem zur Entscheidung über den Antrag auf Kostenübernahme nach DNPM."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Rationale for a request for (renewed) human genetic counselling."
+msgstr "Begründung zum Auftrag zur (erneuten) humangenetischen Beratung."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Method used to determine the tumor cell content."
+msgstr "Angewandte Methode zur Bestimmung des Tumorzellgehalts."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Code system for the dose density of a medication administration."
+msgstr "Codesystem für die Dosisdichte einer Medikamentengabe."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Addendum to the level of evidence of a recommendation."
+msgstr "Zusatzverweis zum Evidenzgrad einer Empfehlung."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Level of evidence of a recommendation."
+msgstr "Evidenzgrad einer Empfehlung."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Rationale when the tumor board decision contains no recommendation."
+msgstr "Begründung bei fehlender Empfehlung im MTB-Beschluss."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Code system for the follow-up status."
+msgstr "Codesystem zum Follow-up-Status."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Code system listing the NGS methods used, at a high level, according to the DNPM coding."
+msgstr "Codesystem, das die verwendeten NGS-Methoden gemäß DNPM-Kodierung auf hoher Ebene auflistet."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Code system with the kinds of devices and products used in an NGS analysis."
+msgstr "Codesystem mit den Arten von Geräten und Produkten, die im Rahmen einer NGS-Analyse genutzt werden."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Status of the treatment according to the clinical guideline."
+msgstr "Status der Behandlung nach Leitlinie."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Code system with molecular biomarkers that are not covered by other open semantic standards such as LOINC or SNOMED CT."
+msgstr "Codesystem mit molekularen Biomarkern, die nicht in anderen offenen semantischen Standards wie LOINC oder SNOMED CT abgebildet sind."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Code system listing the method used to determine microsatellite instability according to the DNPM coding."
+msgstr "Codesystem, das die verwendete MSI-Bestimmungsmethode gemäß DNPM-Kodierung auflistet."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Analytical capabilities of a sequencing panel, derived from the panel metadata catalog."
+msgstr "Analytische Fähigkeiten eines Sequenzier-Panels, abgeleitet aus dem Panel-Metadatenkatalog."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Code system for the assessment in a response finding."
+msgstr "Codesystem für die Beurteilung eines Response-Befunds."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Code system for the assessment method of a response finding."
+msgstr "Codesystem für die Beurteilungsmethode eines Response-Befunds."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Code system for the status reason of a systemic therapy according to DNPM."
+msgstr "Codesystem zum Statusgrund der systemischen Therapie nach DNPM."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Approval status."
+msgstr "Angabe zum Zulassungsstatus."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Mapping of the therapy status reason codes to oBDS."
+msgstr "Mapping der Codes zur Begründung des Therapiestatus nach oBDS."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Mapping of the therapy status reason codes to SNOMED CT."
+msgstr "Mapping der Codes zur Begründung des Therapiestatus nach SNOMED CT."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Logical Model for a single entry in the DNPM DIP MTB Patient Record carePlans array"
+msgstr "Logisches Modell für einen einzelnen Eintrag im Array carePlans des DNPM-DIP-MTB-Patientendatensatzes"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Logical Model for a single entry in the DNPM DIP MTB Patient Record ngsReports array"
+msgstr "Logisches Modell für einen einzelnen Eintrag im Array ngsReports des DNPM-DIP-MTB-Patientendatensatzes"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Logical Model for the DNPM DIP MTB Patient Record JSON structure (all 19 top-level keys)"
+msgstr "Logisches Modell für die JSON-Struktur des DNPM-DIP-MTB-Patientendatensatzes (alle 19 Schlüssel der obersten Ebene)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Logical model of the MII module Molecular Tumor Board."
+msgstr "Logisches Modell des MII-Moduls Molekulares Tumorboard."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Stage of the cost coverage request."
+msgstr "Stadium des Antrags auf Kostenübernahme."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Reason for rejecting the cost coverage request."
+msgstr "Ablehnungsgrund des Antrags auf Kostenübernahme."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Decision on the cost coverage request."
+msgstr "Entscheidung zum Antrag auf Kostenübernahme."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Oncological diagnosis a study refers to."
+msgstr "Onkologische Diagnose, auf die sich eine Studie bezieht."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Evidence grading of the (individual) recommendation."
+msgstr "Evidenzgraduierung der (einzelnen) Empfehlung."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Priority of the (individual) recommendation."
+msgstr "Priorität der (einzelnen) Empfehlung."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Reference to a publication supporting the (individual) recommendation."
+msgstr "Verweis auf eine Publikation zur (einzelnen) Empfehlung."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Sequencing-related metrics of the Genomic Study Analysis."
+msgstr "Sequenzierbezogene Metriken der Genomic Study Analysis."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Documentation of the guideline-conformant conduct of the procedure."
+msgstr "Dokumentation zur leitlinienkonformen Umsetzung der Prozedur."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Metadata of the NGS report."
+msgstr "Metadaten des NGS-Berichts."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Gene list of a sequencing panel as a canonical reference to a ValueSet of HGNC genes, optionally distinguished by analytical scope (SNV/fusion)."
+msgstr "Genliste eines Sequenzier-Panels als kanonische Referenz auf ein ValueSet mit HGNC-Genen, optional nach analytischem Scope (SNV/Fusion) unterschieden."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Profile for devices, laboratory materials and pipelines used in the Genomic Study Analysis."
+msgstr "Profil für die Abbildung von Geräten, Labormaterialien und Pipelines, die in der Genomic Study Analysis verwendet werden."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Cost coverage request to a payer."
+msgstr "Antrag auf Kostenübernahme an einen Kostenträger."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Response to a cost coverage request."
+msgstr "Antwort auf einen Antrag auf Kostenübernahme."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Request for a (renewed) biopsy."
+msgstr "Auftrag zur (erneuten) Biopsie."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Describes BRCAness, i.e. how much a tumor behaves as if it carried BRCA1 or BRCA2 mutations. BRCAness is an indicator of the efficacy of PARP inhibitors."
+msgstr "Beschreibt die BRCAness, also wie sehr ein Tumor ein Verhalten zeigt, das BRCA1- oder BRCA2-Mutationen entspricht. Die BRCAness ist ein Indikator für die Wirksamkeit von PARP-Inhibitoren."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Describes whether and when consent to inclusion in the molecular tumor board was given."
+msgstr "Beschreibt, ob und wann der Consent zum Einschluss ins MTB gegeben wurde."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Copy number variant (CNV) with a mandatory DNA change type (copy number variation, gain or loss)."
+msgstr "Copy Number Variant (CNV) mit verpflichtendem DNA-Change-Type (Copy Number Variation, Gain oder Loss)."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Describes the association between one or more genotypes, haplotypes or variants and evidence for or against a particular disease."
+msgstr "Beschreibt den Zusammenhang zwischen einem oder mehreren Genotypen, Haplotypen oder Varianten und Belegen für oder gegen eine bestimmte Krankheit."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Gene fusion detected at the DNA level."
+msgstr "Auf DNA-Ebene nachgewiesene Genfusion."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Describes a detected simple genetic variant with a mandatory DNA change type (for example SNV, insertion or deletion)."
+msgstr "Beschreibt eine gefundene einfache genetische Variante mit verpflichtendem DNA-Change-Type (zum Beispiel SNV, Insertion oder Deletion)."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Follow-up as the process of collecting information on therapies carried out and on cost coverage."
+msgstr "Follow-up als Prozess des Einholens von Informationen über durchgeführte Therapien und Kostenübernahmen."
+
+#: ImplementationGuide.definition.resource.description
+msgid "The Genomic Study Analysis describes the methodology of one particular molecular genetic examination."
+msgstr "Die Genomic Study Analysis beschreibt die Methodik einer bestimmten molekulargenetischen Untersuchung."
+
+#: ImplementationGuide.definition.resource.description
+msgid "The Genomic Study bundles an NGS examination and refers, via Genomic Study Analysis, to the details of its individual analyses (sequencing, variant calling, CNV analysis, fusion analyses etc.)."
+msgstr "Die Genomic Study bündelt eine NGS-Untersuchung und verweist über die Genomic Study Analysis auf Details zu den einzelnen Analysen (Sequenzierung, Variant Calling, CNV-Analyse, Fusionsanalysen etc.)."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Request for a (renewed) histology evaluation."
+msgstr "Auftrag zur (erneuten) Histologie-Evaluation."
+
+#: ImplementationGuide.definition.resource.description
+msgid "The HRD score, which describes the degree of homologous recombination deficiency of cells. The code is LOINC 107286-7 (mandatory since 2025.0.0 for backward compatibility). The interpretation allows high, intermediate and low."
+msgstr "Der HRD-Score, der den Grad der homologen Rekombinationsdefizienz von Zellen beschreibt. Der Code ist LOINC 107286-7 (seit 2025.0.0 aus Gründen der Rückwärtskompatibilität Pflicht). Die Interpretation erlaubt hoch, intermediär und niedrig."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Request for (renewed) human genetic counselling."
+msgstr "Auftrag zur (erneuten) humangenetischen Beratung."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Represents a detected biomarker. The profile is modelled on the Molecular Biomarker profile of HL7 Genomics Reporting (https://build.fhir.org/ig/HL7/genomics-reporting/StructureDefinition-molecular-biomarker.html)."
+msgstr "Stellt einen gefundenen Biomarker dar. Das Profil ist dem Profil Molecular Biomarker aus HL7 Genomics Reporting nachgebildet (https://build.fhir.org/ig/HL7/genomics-reporting/StructureDefinition-molecular-biomarker.html)."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Describes the total number of mutations found in cancer cells per one million bases (tumor mutational burden)."
+msgstr "Beschreibt die Gesamtzahl der in Krebszellen gefundenen Mutationen pro 1 Mio. Basen (Tumormutationslast)."
+
+#: ImplementationGuide.definition.resource.description
+msgid "NGS report on a specimen."
+msgstr "NGS-Bericht zu einer Probe."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Classification of the tumor according to MSKCC OncoTree."
+msgstr "Klassifikation des Tumors nach MSKCC OncoTree."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Catalog template of a sequencing panel product (gene panel): manufacturer, product name and version, analytical capabilities and gene list(s). The concrete devices or kits of a site refer to their template via Device.definition."
+msgstr "Katalog-Template eines Sequenzier-Panel-Produkts (Genpanel): Hersteller, Produktname und Version, analytische Fähigkeiten und Genliste(n). Konkrete Geräte oder Kits einer Einrichtung verweisen über Device.definition auf ihr Template."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Describes the overall ploidy of the tumor. Ploidy is an indicator of tumor proliferation and tumor aggressiveness."
+msgstr "Beschreibt die Gesamtploidie des Tumors. Die Ploidie ist ein Indikator für die Tumorproliferation und die Tumoraggressivität."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Gene fusion detected at the RNA level."
+msgstr "Auf RNA-Ebene nachgewiesene Genfusion."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Result of an RNA sequencing analysis (gene expression); carries no DNA change type."
+msgstr "Ergebnis einer RNA-Sequenzierung (Genexpression); trägt keinen DNA-Change-Type."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Oncological study with the registry identifiers (NCT, EudraCT, DRKS) used in a study recommendation of the tumor board."
+msgstr "Onkologische Studie mit den Register-Identifikatoren (NCT, EudraCT, DRKS), wie sie in einer Studienempfehlung des Tumorboards verwendet wird."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Request for enrolment in a study; derives from the corresponding profile of the Studie module."
+msgstr "Anfrage zum Studieneinschluss; leitet vom entsprechenden Profil des Moduls Studie ab."
+
+#: ImplementationGuide.definition.resource.description
+msgid "The profile describes the possible influence of genetic characteristics on a drug or non-drug therapy."
+msgstr "Das Profil beschreibt den möglichen Einfluss genetischer Merkmale auf eine medikamentöse oder nicht medikamentöse Therapie."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Extent of tumor spread."
+msgstr "Angabe zur Tumorausbreitung."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Tumor cell content determined for a specimen."
+msgstr "Für eine Probe bestimmter Tumorzellgehalt."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Tumor grade according to the WHO classification of tumors of the central nervous system (CNS)."
+msgstr "Grad des Tumors nach der WHO-Klassifikation der Tumoren des zentralen Nervensystems (ZNS)."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the stage of the cost coverage request."
+msgstr "ValueSet zum Stadium des Antrags auf Kostenübernahme."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the type of a cost coverage request (institutional, pharmacy, professional)."
+msgstr "ValueSet zur Art des Antrags auf Kostenübernahme (stationär, Apotheke, außerklinisch)."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the reason a cost coverage request was rejected."
+msgstr "ValueSet zum Grund der Ablehnung des Antrags auf Kostenübernahme."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the decision in the response to a cost coverage request."
+msgstr "ValueSet zur Entscheidung in der Antwort auf den Antrag auf Kostenübernahme."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the rationale of a request for a (renewed) examination or diagnostic procedure."
+msgstr "ValueSet für die Begründung zum Auftrag zur (erneuten) Untersuchung oder Diagnostik."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the method used to determine the tumor cell content."
+msgstr "ValueSet für die angewandte Methode zur Bestimmung des Tumorzellgehalts."
+
+#: ImplementationGuide.definition.resource.description
+msgid "DNA change types of a copy number variant (Sequence Ontology): copy number variation and its two directions."
+msgstr "DNA-Change-Types eines Copy Number Variant (Sequence Ontology): Copy Number Variation und ihre beiden Richtungen."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the dose density."
+msgstr "ValueSet zur Dosisdichte."
+
+#: ImplementationGuide.definition.resource.description
+msgid "DNA change types of a simple variant (Sequence Ontology): single and multiple nucleotide variants and small insertions, deletions and duplications."
+msgstr "DNA-Change-Types einer einfachen Variante (Sequence Ontology): Einzel- und Mehrfach-Nukleotidvarianten sowie kleine Insertionen, Deletionen und Duplikationen."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the addendum to the level of evidence of a recommendation."
+msgstr "ValueSet für den Zusatzverweis zum Evidenzgrad einer Empfehlung."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the level of evidence of a recommendation."
+msgstr "ValueSet für den Evidenzgrad einer Empfehlung."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the rationale when the tumor board decision contains no recommendation."
+msgstr "ValueSet für die Begründung bei fehlender Empfehlung im MTB-Beschluss."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the reason the therapy plan was not implemented, as recorded at follow-up. Derived from mii-cs-mtb-systemische-therapie-status-grund."
+msgstr "ValueSet zum Grund der Nicht-Umsetzung des Therapieplans im Follow-up. Abgeleitet von mii-cs-mtb-systemische-therapie-status-grund."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the follow-up status."
+msgstr "ValueSet zum Follow-up-Status."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet that combines the answers originally proposed by HL7 Clinical Genomics for the Genomic Study Analysis method type with the answers declared by DNPM."
+msgstr "ValueSet, das die ursprünglich von HL7 Clinical Genomics vorgeschlagenen Antwortmöglichkeiten für den Genomic Study Analysis Method Type mit dem vom DNPM deklarierten Antwortspektrum vereint."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Interpretation of the HRD score as high, intermediate or low (H/I/L from HL7 v3 ObservationInterpretation)."
+msgstr "Interpretation des HRD-Scores als hoch, intermediär oder niedrig (H/I/L aus HL7 v3 ObservationInterpretation)."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Specific LOINC and SNOMED CT codes for immunohistochemical examinations. These codes are used for the slice 'spezifisch' of the Immunohistochemistry profile."
+msgstr "Spezifische LOINC- und SNOMED-CT-Codes für immunhistochemische Untersuchungen. Diese Codes werden für den Slice 'spezifisch' im Profil Immunohistochemistry verwendet."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Interpretation of qualitative biomarker results as high or low (High/Low from HL7 v3 ObservationInterpretation). Replaces high-low-codes-vs (STU2), which was dropped in Genomics Reporting STU3."
+msgstr "Interpretation qualitativer Biomarker-Ergebnisse als hoch oder niedrig (High/Low aus HL7 v3 ObservationInterpretation). Ersetzt das in Genomics Reporting STU3 entfallene high-low-codes-vs (STU2)."
+
+#: ImplementationGuide.definition.resource.description
+msgid "In Situ Hybridization technique methods (FISH, CISH, SISH)"
+msgstr "Methoden der In-situ-Hybridisierung (FISH, CISH, SISH)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the status of the treatment according to the clinical guideline."
+msgstr "ValueSet zum Status der Behandlung nach Leitlinie."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the expression of mismatch repair proteins by immunohistochemistry, based on the LOINC answer list LL3993-4 (intact nuclear expression, loss of nuclear expression, undetermined)."
+msgstr "ValueSet zur Expression der Mismatch-Repair-Proteine auf Basis von Immunhistochemie, basierend auf der LOINC-Answer-List LL3993-4 (erhaltene nukleäre Expression, Verlust der nukleären Expression, unbestimmt)."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for mismatch repair proficiency by immunohistochemistry."
+msgstr "ValueSet zur Mismatch-Repair-Profizienz auf Basis von Immunhistochemie."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the code system of molecular biomarkers."
+msgstr "ValueSet zum Codesystem Molekulare Biomarker."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the code system of MSI determination methods."
+msgstr "ValueSet zum Codesystem der MSI-Bestimmungsmethoden."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the MSI status by immunohistochemistry, based on the LOINC answer list LL1057-0 (stable, unstable, indeterminate)."
+msgstr "ValueSet zum MSI-Status auf Basis von Immunhistochemie, basierend auf der LOINC-Answer-List LL1057-0 (stabil, instabil, unbestimmt)."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet of the MSKCC OncoTree classifications."
+msgstr "ValueSet der MSKCC-OncoTree-Klassifikationen."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Gene list of the panel FusionPlex Archer Lung V2 (17 genes, fusion analysis). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols."
+msgstr "Genliste des Panels FusionPlex Archer Lung V2 (17 Gene, Fusionsanalyse). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId); die Displays sind die aktuellen HGNC-Symbole."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Gene list of the panel Basic-NGS Panel (36 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols."
+msgstr "Genliste des Panels Basic-NGS Panel (36 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId); die Displays sind die aktuellen HGNC-Symbole."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Analytical capabilities of a sequencing panel."
+msgstr "Analytische Fähigkeiten eines Sequenzier-Panels."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Gene list of the panel SureSelect Cancer CGP Assay (602 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols."
+msgstr "Genliste des Panels SureSelect Cancer CGP Assay (602 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId); die Displays sind die aktuellen HGNC-Symbole."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Gene list of the panel Qiagen DHS-3501Z (275 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols."
+msgstr "Genliste des Panels Qiagen DHS-3501Z (275 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId); die Displays sind die aktuellen HGNC-Symbole."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Gene list of the panel Oncomine Focus Assay Plus (517 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols."
+msgstr "Genliste des Panels Oncomine Focus Assay Plus (517 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId); die Displays sind die aktuellen HGNC-Symbole."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Gene list of the panel Oncomine Focus Assay (52 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols."
+msgstr "Genliste des Panels Oncomine Focus Assay (52 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId); die Displays sind die aktuellen HGNC-Symbole."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Gene list of the panel TCM NGS Panel (409 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols."
+msgstr "Genliste des Panels TCM NGS Panel (409 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId); die Displays sind die aktuellen HGNC-Symbole."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Gene list of the panel TruSight Oncology 500, fusion gene list (55 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols."
+msgstr "Genliste des Panels TruSight Oncology 500, Fusions-Genliste (55 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId); die Displays sind die aktuellen HGNC-Symbole."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Gene list of the panel TruSight Oncology 500, SNV gene list (523 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols."
+msgstr "Genliste des Panels TruSight Oncology 500, SNV-Genliste (523 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId); die Displays sind die aktuellen HGNC-Symbole."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the assessment in a response finding."
+msgstr "ValueSet für die Beurteilung eines Response-Befunds."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the assessment method of a response finding."
+msgstr "ValueSet für die Beurteilungsmethode eines Response-Befunds."
+
+#: ImplementationGuide.definition.resource.description
+msgid "Restriction of the status values for a systemic therapy."
+msgstr "Einschränkung der Status für die systemische Therapie."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the status reason of a therapy."
+msgstr "ValueSet zum Therapiestatusgrund."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the extent of tumor spread."
+msgstr "ValueSet zur Angabe der Tumorausbreitung."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the tumor grade according to the WHO classification of tumors of the central nervous system."
+msgstr "ValueSet zum Grad eines Tumors nach der WHO-Klassifikation der Tumoren des zentralen Nervensystems."
+
+#: ImplementationGuide.definition.resource.description
+msgid "ValueSet for the approval status."
+msgstr "ValueSet zum Zulassungsstatus."

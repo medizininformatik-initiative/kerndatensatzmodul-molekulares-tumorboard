@@ -2,7 +2,8 @@ Extension: MII_EX_MTB_Leitlinienbehandlung_Status
 Id: mii-ex-mtb-leitlinienbehandlung-status
 Context: ClinicalImpression
 Title: "MII EX MTB Leitlinienbehandlung Status"
-Description: "Status der Behandlung nach Leitlinie"
+Description: "Status of the treatment according to the clinical guideline."
+* insert Translation(^description, de-DE, Status der Behandlung nach Leitlinie.)
 * insert EX_Header($mii-ex-mtb-leitlinienbehandlung-status)
 
 * value[x] 1..1 MS

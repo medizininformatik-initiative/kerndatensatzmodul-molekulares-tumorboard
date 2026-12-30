@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_DNA_Fusion
 Parent: MII_PR_MolGen_Variante
 Id: mii-pr-mtb-dna-fusion
 Title: "MII PR MTB DNA Fusion"
-Description: "DNA-Fusion"
+Description: "Gene fusion detected at the DNA level."
+* insert Translation(^description, de-DE, Auf DNA-Ebene nachgewiesene Genfusion.)
 * insert PR_Header
 
 * identifier MS

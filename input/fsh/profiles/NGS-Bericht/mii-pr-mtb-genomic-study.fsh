@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Genomic_Study
 Parent: http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study
 Id: mii-pr-mtb-genomic-study
 Title: "MII PR MTB Genomic Study"
-Description: "Genomic Study beinhaltet und verweist über GenomicStudyAnalysis auf Details zu den einzelnen Untersuchungen einer NGS-Untersuchung (Sequenzierung, Variant Calling, CNV-Analyse, Fusions-Analysen etc.)"
+Description: "The Genomic Study bundles an NGS examination and refers, via Genomic Study Analysis, to the details of its individual analyses (sequencing, variant calling, CNV analysis, fusion analyses etc.)."
+* insert Translation(^description, de-DE, Die Genomic Study bündelt eine NGS-Untersuchung und verweist über die Genomic Study Analysis auf Details zu den einzelnen Analysen (Sequenzierung\, Variant Calling\, CNV-Analyse\, Fusionsanalysen etc.\).)
 * insert PR_Header
 
 * identifier MS

@@ -107,17 +107,8 @@ Description: "Therapy plan according to the decision of the molecular tumour boa
 // NOTE: Umgesetzte begleitende Maßnahmen, z.B. Monitoring -> Procedure
 
 
-* supportingInfo ^slicing.discriminator.type = #type
-* supportingInfo ^slicing.discriminator.path = "$this"
-* supportingInfo ^slicing.rules = #open
-* supportingInfo ^slicing.description = "Slice für weitere Informationen"
-* supportingInfo ^slicing.ordered = false
-
-* supportingInfo contains Behandlungsepisode 0..1 MS
-* supportingInfo[Behandlungsepisode] ^short = "Behandlungsepisode"
-* supportingInfo[Behandlungsepisode] ^definition = "Aktueller Krankheitszustand und bisherige Behandlungsmaßnahmen"
-* insert Translation(supportingInfo[Behandlungsepisode] ^short, de-DE, Behandlungsepisode)
-* insert Translation(supportingInfo[Behandlungsepisode] ^definition, de-DE, Aktueller Krankheitszustand und bisherige Behandlungsmaßnahmen)
-* insert Translation(supportingInfo[Behandlungsepisode] ^short, en, Treatment Episode)
-* insert Translation(supportingInfo[Behandlungsepisode] ^definition, en, Current disease status and previous treatment measures)
-* supportingInfo[Behandlungsepisode] only Reference(MII_PR_MTB_Behandlungsepisode or ClinicalImpression)
+// The treatment episode is NOT referenced from here. The parent
+// MII_PR_Onko_Tumorkonferenz (2027.0.0) restricts supportingInfo to the
+// discussed state (Verlauf, TNM, Befund, Observation, DiagnosticReport), so a
+// ClinicalImpression is not allowed. The link is carried by the episode:
+// MII_PR_MTB_Behandlungsepisode.supportingInfo[Therapieplan].

@@ -2,7 +2,7 @@
   "resourceType": "StructureDefinition",
   "id": "mii-pr-mtb-humangenetische-beratung-auftrag",
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-humangenetische-beratung-auftrag",
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
   "name": "MII_PR_MTB_Humangenetische_Beratung_Auftrag",
   "title": "MII PR MTB Human-genetische Beratung Auftrag",
   "status": "active",
@@ -17,7 +17,24 @@
       ]
     }
   ],
-  "description": "Auftrag zur (erneuten) Human-genetischen Beratung",
+  "description": "Request for (renewed) human genetic counselling.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Auftrag zur (erneuten) humangenetischen Beratung."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

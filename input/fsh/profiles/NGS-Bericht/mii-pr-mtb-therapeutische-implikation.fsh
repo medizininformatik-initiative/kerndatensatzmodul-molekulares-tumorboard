@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Therapeutische_Implikation
 Parent: $mii-pr-molgen-therapeutische-implikation
 Id: mii-pr-mtb-therapeutische-implikation
 Title: "MII PR MTB Therapeutische Implikation"
-Description: "Das Profil beschreibt den möglichen Einfluss genetischer Merkmale auf eine medikamentöse oder nicht-medikamentöse Therapie."
+Description: "The profile describes the possible influence of genetic characteristics on a drug or non-drug therapy."
+* insert Translation(^description, de-DE, Das Profil beschreibt den möglichen Einfluss genetischer Merkmale auf eine medikamentöse oder nicht medikamentöse Therapie.)
 * insert PR_Header
 
 * focus MS 

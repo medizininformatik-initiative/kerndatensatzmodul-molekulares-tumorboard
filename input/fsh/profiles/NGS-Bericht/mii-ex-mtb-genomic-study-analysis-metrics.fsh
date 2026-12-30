@@ -2,7 +2,8 @@ Extension: MII_EX_MTB_GenomicStudyAnalysis_QC
 Id: mii-ex-mtb-genomic-study-analysis-qc
 Context: Extension
 Title: "MII EX MTB Antrag GenomicsStudyAnalysis Metrics"
-Description: "Sequenzierbezogenen Metriken der Genomic Study Analysis"
+Description: "Sequencing-related metrics of the Genomic Study Analysis."
+* insert Translation(^description, de-DE, Sequenzierbezogene Metriken der Genomic Study Analysis.)
 * insert EX_Header($mii-ex-mtb-genomic-study-analysis-qc)
 
 

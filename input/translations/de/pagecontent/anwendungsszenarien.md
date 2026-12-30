@@ -18,6 +18,12 @@ Der <a href="#therapieverlauf">Therapieverlauf</a> entspricht einer möglichen T
 
 [Patientin Kim Musterperson, geb. 14.03.1956, wurde mit der Diagnose Bauchfellkrebs vorgestellt und zunächst operativ (atypische Lebersegmentresektion) sowie bildgebend (CT) beurteilt. Sie erhielt daraufhin eine begleitende Erhaltungstherapie mit Niraparib.](https://simplifier.net/guide/mii-ig-modul-onkologie-2024-de/MIIIGModulOnkologie/AnwendungsflleInformationsmodell/BeschreibungvonSzenarienfrdieAnwendungderModule.page.md?version=current) In regelmäßigen CT-Kontrollen und Tumorboard-Besprechungen zeigte sich zunächst ein stabiler Verlauf, bis sich ein Lokalrezidiv, zunehmender Aszites und lymphonodale Metastasierungen manifestierten. Aufgrund der Progression erfolgte eine platinbasierte Erstlinien-Chemotherapie (Carboplatin plus pegliposomales Doxorubicin) gemäß Leitlinienempfehlungen. Nach histologischer Bestätigung der malignen Zellen wurde im molekularen Tumorboard – an zwei Vorstellungen – eine gezielte Therapie erörtert. Hierbei wurde als erste priorisierte Empfehlung die Umstellung auf Mirvetuximab soravtansine beschlossen, was nach positiver Krankenkassengenehmigung umgesetzt wurde.
 
+### Verlauf im Überblick
+
+Der Fall in fünf Phasen, darunter jeweils die FHIR-Profile, mit denen die Phase abgebildet wird (Farben wie in den [UML-Diagrammen](uml-diagrams.html)).
+
+<a target="_blank" href="MII_MTB_Anwendungsszenario_de.svg"><img src="MII_MTB_Anwendungsszenario_de.svg" alt="Zeitleiste des Anwendungsszenarios Kim Musterperson: Vorgeschichte, MTB-Einschluss, Diagnostik, Empfehlungen, Nachbehandlung" width="100%"/></a>
+
 ### Langfassung
 
 [Patientin Kim Musterperson, geb. 14.03.1956, wurde mit der Diagnose Bauchfellkrebs vorgestellt. In der Erstbeurteilung wurde eine atypische Lebersegmentresektion durchgeführt, und erste bildgebende Kontrollen mittels CT sowie verschiedene Tumorboard-Sitzungen erfolgten, um den weiteren Behandlungsverlauf zu beurteilen. Zu Beginn erhielt die Patientin eine begleitende Erhaltungstherapie in Form einer Monotherapie mit Niraparib.](https://simplifier.net/guide/mii-ig-modul-onkologie-2024-de/MIIIGModulOnkologie/AnwendungsflleInformationsmodell/BeschreibungvonSzenarienfrdieAnwendungderModule.page.md?version=current) Über mehrere kontrollierte CT-Untersuchungen und Tumorboard-Diskussionen zeigte sich zunächst ein stabiler Krankheitsverlauf, bis allmählich Anzeichen eines Lokalrezidivs, ein zunehmender Aszites sowie lymphonodale Metastasierungen erkennbar wurden.

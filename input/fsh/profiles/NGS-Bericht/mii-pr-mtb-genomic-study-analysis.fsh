@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Genomic_Study_Analysis
 Parent: MII_PR_MolGen_GenomicStudyAnalysis
 Id: mii-pr-mtb-genomic-study-analysis
 Title: "MII PR MTB Genomic Study Analysis"
-Description: "Die Genomic Study Analysis beschreibt die Methodik einer bestimmten molekulargenetischen Untersuchung."
+Description: "The Genomic Study Analysis describes the methodology of one particular molecular genetic examination."
+* insert Translation(^description, de-DE, Die Genomic Study Analysis beschreibt die Methodik einer bestimmten molekulargenetischen Untersuchung.)
 * insert PR_Header
 
 * extension MS

@@ -87,6 +87,8 @@ Usage: #example
 * subject = Reference(Patient/PatientKimMusterperson)
 * component[gene-studied].code = $LNC#48018-6 "Gene studied [ID]"
 * component[gene-studied].valueCodeableConcept = $HGNC#HGNC:11998 "TP53"
+* component[coding-change-type].code = $LNC#48019-4 "DNA change type"
+* component[coding-change-type].valueCodeableConcept = $SO#SO:0001483 "SNV"
 * component[representative-protein-hgvs].code = $LNC#48005-3 "Amino acid change (pHGVS)"
 * component[representative-protein-hgvs].valueCodeableConcept = $HGVS#NP_000537.3:p.Arg213Ter
 
@@ -119,6 +121,8 @@ Usage: #example
 * subject = Reference(Patient/PatientKimMusterperson)
 * component[gene-studied].code = $LNC#48018-6 "Gene studied [ID]"
 * component[gene-studied].valueCodeableConcept = $HGNC#HGNC:8979 "PIK3R1"
+* component[coding-change-type].code = $LNC#48019-4 "DNA change type"
+* component[coding-change-type].valueCodeableConcept = $SO#SO:0001483 "SNV"
 * component[representative-protein-hgvs].code = $LNC#48005-3 "Amino acid change (pHGVS)"
 * component[representative-protein-hgvs].valueCodeableConcept = $HGVS#NP_852664.1:p.(Glu160Ter)
 // 
@@ -158,6 +162,8 @@ Usage: #example
 * subject = Reference(Patient/PatientKimMusterperson)
 * component[gene-studied].code = $LNC#48018-6 "Gene studied [ID]"
 * component[gene-studied].valueCodeableConcept = $HGNC#HGNC:1589 "CCNE1"
+* component[coding-change-type].code = $LNC#48019-4 "DNA change type"
+* component[coding-change-type].valueCodeableConcept = $SO#SO:0001742 "copy_number_gain"
 * component[cnv-type].code = $bwhc-cnv-type#type
 * component[cnv-type].valueCodeableConcept = $bwhc-cnv-type#high-level-gain "high-level-gain"
 * component[copy-number].code = $LNC#82155-3 "Genomic structural variant copy number"

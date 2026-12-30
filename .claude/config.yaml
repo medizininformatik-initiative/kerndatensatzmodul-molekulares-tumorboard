@@ -63,7 +63,7 @@ versioning:
 
 # CI/CD Configuration
 ci:
-  workflow_name: "CI (FHIR Validation)"
+  workflow_name: "FHIR validation"
   artifact_name: "validation-output"
   timeout_minutes: 10
   poll_interval_seconds: 30

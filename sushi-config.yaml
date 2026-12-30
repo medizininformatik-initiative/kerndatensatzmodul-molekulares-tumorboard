@@ -17,13 +17,13 @@ title: MII IG Kerndatensatz-Modul Molekulares Tumorboard
 description: "FHIR profiles for molecular tumor board (MTB) documentation based on the DNPM dataset (Deutsches Netzwerk für Personalisierte Medizin), complementing the MII core dataset oncology module." # TODO:REVIEW derived (EN description derived from the German-language description/README)
 status: active # draft | active | retired | unknown
 # MII modules use CalVer YYYY.n.n per the MII Module Release Workflow.
-version: "2027.0.0-ballot.1"
+version: "2027.0.0"
 packageId: de.medizininformatikinitiative.kerndatensatz.mtb
 fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 copyrightYear: "2024+"
-releaseLabel: ballot
+releaseLabel: release
 license: CC0-1.0 # https://www.hl7.org/fhir/valueset-spdx-license.html — source licence, NOT the template default
-date: "2026-09-15" # release date of 2027.0.0-ballot.1 (the 2027 ballot line)
+date: "2026-12-30" # release date of 2027.0.0
 # The source declared jurisdiction m49.htm#276; the IG Publisher cannot resolve
 # that form in the page header ("Unknown region code '276'"), so the template's
 # equivalent ISO-3166 form is used. TODO:REVIEW Gate A (announced normalization).
@@ -39,7 +39,7 @@ meta:
 experimental: false
 extension:
   - url: http://hl7.org/fhir/StructureDefinition/resource-approvalDate
-    valueDate: "2026-03-30" # Gate A signed off 2026-09-15 ("wie onko"): approval date of the 2026.0.1 release
+    valueDate: "2026-12-30" # approval date of the 2027.0.0 release (as onkologie: the release date)
   - url: http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability
     valueCode: shareable
   - url: http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability
@@ -55,12 +55,12 @@ extension:
       - url: packageId
         valueId: de.medizininformatikinitiative.kerndatensatz.mtb
       - url: version
-        valueString: "2027.0.0-ballot.1"
+        valueString: "2027.0.0"
       - url: uri
         valueUri: https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb
   - url: http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod
     valuePeriod:
-      start: "2026"
+      start: "2027"
   - url: http://hl7.org/fhir/StructureDefinition/artifact-author
     valueContactDetail:
       telecom:
@@ -120,36 +120,28 @@ extension:
           code: "C93304"
           display: Tumor Board Review
 dependencies:
-  # 2027-BALLOT pins (user decision 2026-09-11): every MII module on its latest
-  # published version — final 2027.0.0-ballot (base/medikation/meta/studie),
-  # post-ballot fix (molgen ballot.1), all on their
-  # final ballot (biobank/patho finals live on Simplifier; packages2 lags). Publish DATES from packages2.fhir.org decide, not
-  # version-string ordering: the finals were published AFTER the rcs. consent REMOVED (2026-09-14): no
-  # artifact consumes it — mii-pr-mtb-consent-given parents plain Observation,
-  # the only namespace hit was a never-used alias. basisprofil 1.6.0 per the
-  # ballot wave (base 2027-ballot pins it). run.log `deps ballot-repin`.
+  # 2027 pins: every MII module on its final version: base, medikation, meta,
+  # onkologie, patho, studie 2027.0.0 and molgen 2027.0.2.
+  # biobank REMOVED (2026-12-29): the only biobank artifact this module
+  # references, MII_PR_Biobank_Specimen_Bioprobe_Core, ships with base
+  # 2027.0.0. consent REMOVED (2026-09-14): no artifact consumes it —
+  # mii-pr-mtb-consent-given parents plain Observation. basisprofil 1.6.0 is
+  # the version base 2027.0.0 pins.
   de.basisprofil.r4: 1.6.0
-  de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0-ballot
-  de.medizininformatikinitiative.kerndatensatz.biobank: 2027.0.0-ballot
-  de.medizininformatikinitiative.kerndatensatz.medikation: 2027.0.0-ballot
-  de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0-ballot
-  de.medizininformatikinitiative.kerndatensatz.molgen: 2027.0.0-ballot.1
-  de.medizininformatikinitiative.kerndatensatz.onkologie: 2027.0.0-ballot.1
-  # patho ships no ImplementationGuide resource in its package, so SUSHI
-  # derives dependsOn.uri from the bare package canonical, which the publisher
-  # flags (BUSINESSRULE: uri should contain /ImplementationGuide/). Explicit
-  # uri override to the patho repo's IG id (mii-ig-modul-patho).
-  de.medizininformatikinitiative.kerndatensatz.patho:
-    uri: https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ImplementationGuide/mii-ig-modul-patho
-    version: 2027.0.0-ballot
-  de.medizininformatikinitiative.kerndatensatz.studie: 2027.0.0-ballot
+  de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0
+  de.medizininformatikinitiative.kerndatensatz.medikation: 2027.0.0
+  de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0
+  de.medizininformatikinitiative.kerndatensatz.molgen: 2027.0.2
+  de.medizininformatikinitiative.kerndatensatz.onkologie: 2027.0.0
+  de.medizininformatikinitiative.kerndatensatz.patho: 2027.0.0
+  de.medizininformatikinitiative.kerndatensatz.studie: 2027.0.0
   hl7.fhir.uv.genomics-reporting: 3.0.0
   # Template machinery (CRMI meta.profile claims + template rulesets/pages),
   # added by the migration, recorded at Gate A:
-  hl7.fhir.uv.crmi: 2.0.0
+  hl7.fhir.uv.crmi: 3.0.0-ballot
   hl7.fhir.uv.xver-r5.r4: 0.1.0
-  hl7.terminology.r4: 7.3.0
-  hl7.fhir.uv.extensions.r4: 5.3.0
+  hl7.terminology.r4: 7.5.0
+  hl7.fhir.uv.extensions.r4: 5.4.1
 pages:
   index.md:
     title: Home
