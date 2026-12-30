@@ -29,8 +29,9 @@ This scaffold references it in `ig.ini`, in one of three forms (decision
   the trade is that a build needs network access and follows `main` rather
   than a pinned version.
 - **Vendored (offline / reproducibility fallback):** a copy lives in
-  `ig-template/`, referenced as `template = #ig-template`, kept in sync from
-  the companion repository's `dev` branch by the `sync-ig-template` workflow.
+  `ig-template/`, referenced as `template = #ig-template`, kept in sync with
+  the companion repository's latest release by the `sync-ig-template` workflow
+  (this template repository itself mirrors its `dev` branch).
   Use it when a build must run offline or byte-stable against a committed copy.
 - **Published (the endgame):** `template = de.medizininformatikinitiative.template#<version>`
   — a pinned `id#version` resolves through the FHIR package server only, so

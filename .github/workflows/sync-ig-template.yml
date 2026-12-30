@@ -1,0 +1,52 @@
+# sync-ig-template.yml — keep the vendored MII IG template current
+#
+# Purpose:   The template package is not on a FHIR package registry yet, so
+#            ig.ini defaults to the template repository's URL (fetched at build
+#            time) and the local folder ig-template/ (template = #ig-template)
+#            is the offline/reproducibility fallback — a vendored mirror. This
+#            caller runs the reusable ci_sync_ig_template.yml, which refreshes
+#            the mirror from the latest release of ig-template-mii-kds and opens
+#            a PR against the default branch when it drifts. This template
+#            repository itself mirrors dev, so its fallback tests the next IG
+#            template release (ADR 0016). The steps live in the template, not
+#            here: a workflow cannot be synced, so fixes arrive with the pin.
+# Triggers:  weekly schedule (Mondays 05:00 UTC), manual workflow_dispatch, and
+#            pull_request (drift CHECK only — never writes on a PR).
+# Toggle:    vars.ENABLE_TEMPLATE_SYNC — ON by default; set the repo variable to
+#            'false' to disable (jobs then skip, which is expected, not an error).
+# Variable:  vars.IG_TEMPLATE_REPO_URL — the clone URL of ig-template-mii-kds
+#            while the repositories are not yet in the target organisation. It
+#            is OPTIONAL: scripts/resolve-ig-template-source.sh probes the URL (the
+#            variable, else the built-in target-org default) and, when it is not
+#            reachable, the job emits a ::notice and skips instead of failing —
+#            so a freshly created module is never born with a red PR check.
+#            docs/recipes/first-run-setup.md step 5 has the `gh variable set`
+#            command.
+# Pin:       a commit SHA of mii-kds-module-template, raised by Dependabot
+#            (group mii-kds-module-template*, ADR 0006).
+# Gated:     never auto-merges. Drift always lands as a reviewable PR.
+#
+# NOTE for a created module: keep this workflow while the vendored folder is the
+# offline fallback. Once you switch ig.ini to the published package
+# (docs/recipes/switch-template-to-published.md), delete this workflow, the
+# ig-template/ folder and scripts/sync-ig-template.sh — the package pin then governs
+# the template version.
+name: Sync IG template
+
+on:
+  schedule:
+    - cron: "0 5 * * 1" # Mondays 05:00 UTC
+  workflow_dispatch:
+  pull_request: # every pull request, whatever branch the module integrates on
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-ig-template
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    uses: medizininformatik-initiative/mii-kds-module-template/.github/workflows/ci_sync_ig_template.yml@24fb6aeb5fddf946405ec79d662286adc3ec95cc # v1.0.3

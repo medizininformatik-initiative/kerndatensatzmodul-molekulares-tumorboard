@@ -95,9 +95,33 @@ Read the output. It prints, in order:
     *template* repo.
   - `.github/workflows/notify-zulip.yml` — announces the *template's* SemVer
     releases (your module announces its own CalVer releases instead).
+  - `.github/workflows/pr-title.yml` — checks the *template's* PR titles for
+    Conventional Commits, which Release Please turns into release notes.
   - `.github/workflows/release-demo.yml` — renders the *template's* Pages demo
     from a SemVer tag. Your module has no such demo: its Pages surface is the
     gated formal-publication output.
+  - `.github/workflows/ci_dotnet_validation.yml`,
+    `.github/workflows/ci_java_validation.yml` — the MII reusable validation
+    workflows this template hosts for every module. Your module's
+    validation workflow calls them here by SHA pin, so a local copy would only go
+    stale.
+  - `.github/workflows/ci_build.yml` — the reusable IG build and preview this
+    template hosts for every module. Your module's IG build workflow can call
+    it by SHA pin instead of carrying its own copy of the build steps.
+  - `.github/workflows/ci_sync_scripts.yml`,
+    `.github/workflows/ci_sync_ig_template.yml` — the reusable syncs this
+    template hosts for every module. Your module's sync workflows call them
+    here by SHA pin, so a fix to the sync reaches your module through
+    Dependabot instead of a copy that never updates.
+  - `.github/actions/zts-packages` — the action this template hosts for FHIR
+    packages that exist only on the BfArM ZTS. Your module's workflows use it
+    here by SHA pin, for the same reason.
+  - `.github/actions/su-termserv-proxy` — the SU-TermServ proxy action this
+    template hosts for every module. Your module's workflows use it here by SHA
+    pin, for the same reason.
+  - `docs/adr` — the template's architecture decision records. They explain
+    the template and the module pipeline and live there only; your module's
+    documentation links to them instead of carrying a copy that drifts.
   - `CHANGELOG.md` — only if present (the template's SemVer changelog).
 - **Post-bootstrap checklist** — the manual steps below.
 
@@ -162,13 +186,23 @@ The bootstrap printed it; the essentials:
    setting and the variable — then nothing serves the preview. Formal
    publication requires the "GitHub Actions" pairing, so pick it if you intend
    to publish. See [workflows.md](../workflows.md).
-3. **Terminology (optional):** add `SU_TERMSERV_CLIENT_CERT` /
+3. **Delete merged branches automatically:** Settings → General → Pull
+   Requests → **"Automatically delete head branches"** (or
+   `gh api -X PATCH repos/<your-org>/<your-module-repo> -F delete_branch_on_merge=true`).
+   Every branch preview under `branches/<branch>/` on `gh-pages` is a full IG
+   (well over 100 MB), and `cleanup-gh-pages.yml` removes a preview only once
+   its branch is gone. Without this setting merged branches stay, and
+   `gh-pages` grows past the 1 GB GitHub Pages limit — from then on every
+   Pages build fails and the site stays on an old state. Released versions are
+   not affected: `go-publish.yml` publishes them at the root and under version
+   paths, not as branch previews.
+4. **Terminology (optional):** add `SU_TERMSERV_CLIENT_CERT` /
    `SU_TERMSERV_CLIENT_KEY` / `SU_TERMSERV_CLIENT_PASSWORD` to build against
    the MII SU-TermServ; without them the build falls back to the public HL7
    server and does not fail.
-4. **Release announcements (optional):** add `ZULIP_API_KEY` to announce your
+5. **Release announcements (optional):** add `ZULIP_API_KEY` to announce your
    module's CalVer releases to the MII Zulip.
-5. **Vendored IG template (while the template repos have not moved):** set the
+6. **Vendored IG template (while the template repos have not moved):** set the
    repository variable `IG_TEMPLATE_REPO_URL` to the clone URL of
    `ig-template-mii-kds`, so `sync-ig-template.yml` keeps your `ig-template/`
    mirror — the offline/reproducibility fallback behind the URL default in
@@ -189,7 +223,7 @@ The bootstrap printed it; the essentials:
    live in the target organisation, or delete the whole workflow once `ig.ini`
    uses the published template package
    ([switch-template-to-published.md](switch-template-to-published.md)).
-6. **Decide the optional (0..1) menu pages** (can wait, but not past the first
+7. **Decide the optional (0..1) menu pages** (can wait, but not past the first
    release): the scaffold ships seven pages the MII menu structure marks
    optional, each carrying a visible banner. Keep or remove each one per
    [optional-pages.md](../optional-pages.md); the convention check lists the
@@ -219,8 +253,10 @@ npx skills add forschungsgruppe-digital-health/agent-skills/tree/<release> --ski
 - `main` and `dev` both exist and are protected (Settings → Branches shows the
   rules).
 - The Release Please files (`release-please.yml`, `release-please-config.json`,
-  `.release-please-manifest.json`), `notify-zulip.yml`, `release-demo.yml` and
-  the template `CHANGELOG.md` are gone; this recipe, `scripts/first-run-bootstrap.sh` and
+  `.release-please-manifest.json`), `notify-zulip.yml`, `release-demo.yml`, `pr-title.yml`, the
+  hosted reusable workflows `ci_build.yml`, `ci_dotnet_validation.yml` and `ci_java_validation.yml`,
+  the hosted actions `.github/actions/zts-packages` and `.github/actions/su-termserv-proxy`, the architecture decision records `docs/adr/`
+  and the template `CHANGELOG.md` are gone; this recipe, `scripts/first-run-bootstrap.sh` and
   the preview, validation, monitoring, convention-check and module-release
   workflows are still there.
 - `node scripts/convention-check.mjs` runs green (placeholders count as
