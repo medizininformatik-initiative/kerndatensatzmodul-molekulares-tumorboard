@@ -79,7 +79,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-g
   "name" : "MII_PR_MTB_Genomic_Study",
   "title" : "MII PR MTB Genomic Study",
   "status" : "active",
-  "date" : "2026-12-29T20:55:41+00:00",
+  "date" : "2026-12-30T09:52:01+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

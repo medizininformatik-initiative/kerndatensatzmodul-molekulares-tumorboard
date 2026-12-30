@@ -2,8 +2,8 @@ MII_IG_MTB_DE : Validation Results
 =========================================
 
 err = 12, warn = 4353, info = 14998, broken links = 0
-IG Publisher Version: 3.0.11 Out of date - current version is 3.0.12
-Generated Tue Dec 29 21:10:00 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.mtb#2027.0.0-ballot.1 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb)
+IG Publisher Version: 3.0.11 Out of date - current version is null
+Generated Wed Dec 30 10:06:01 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.mtb#2027.0.0-ballot.1 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb)
  Build Errors : 12 / 79 / 0
  /home/runner/work/kerndatensatzmodul-molekulares-tumorboard/kerndatensatzmodul-molekulares-tumorboard/fsh-generated/resources/Bundle-mii-exa-mtb-kim-musterperson-bundle : 0 / 316 / 443
  /home/runner/work/kerndatensatzmodul-molekulares-tumorboard/kerndatensatzmodul-molekulares-tumorboard/fsh-generated/resources/CapabilityStatement-mii-cps-mtb-capabilitystatement : 0 / 45 / 148
@@ -347,7 +347,7 @@ Generated Tue Dec 29 21:10:00 UTC 2026. FHIR version 4.0.1 for de.medizininforma
 </table>
 
 == n/a ==
-WARNING: ImplementationGuide: The IG's repository has 23 scripts or programs in sub-folders: .claude/scripts/analyze_validation.py, .claude/skills/fix-ig-export-links/scripts/fix-links.sh, .claude/skills/fix-ig-export-links/scripts/generate-fix-script.py, .claude/skills/fix-ig-export-links/templates/script-template.sh, scripts/check-ref-uml.py, scripts/check-updates.mjs, scripts/convention-check.mjs, scripts/copy-localized-table-backgrounds.sh, scripts/first-run-bootstrap.sh, scripts/fix-cloud-redirects.mjs, .... The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository
+WARNING: ImplementationGuide: The IG's repository has 27 scripts or programs in sub-folders: .claude/scripts/analyze_validation.py, .claude/skills/fix-ig-export-links/scripts/fix-links.sh, .claude/skills/fix-ig-export-links/scripts/generate-fix-script.py, .claude/skills/fix-ig-export-links/templates/script-template.sh, scripts/build-local.sh, scripts/check-ref-uml.py, scripts/check-updates.mjs, scripts/convention-check.mjs, scripts/copy-localized-table-backgrounds.sh, scripts/first-run-bootstrap.sh, .... The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository
 ERROR: ImplementationGuide/mii-ig-mtb: This IG is for FHIR version 4.0.1, while the package 'hl7.fhir.uv.subscriptions-backport.r4#1.1.0' is for FHIR version 4.0.0
 WARNING: ImplementationGuide.id: The Implementation Guide Resource id should be de.medizininformatikinitiative.kerndatensatz.mtb
 ERROR: There are multiple resources with the same title [MII PR MTB Immunohistochemistry].  This is not allowed because it produces duplicate entries in the table of contents.
@@ -447,11 +447,11 @@ WARNING: Bundle/mii-exa-mtb-kim-musterperson-bundle: Bundle.entry[0].resource/*C
 WARNING: Bundle/mii-exa-mtb-kim-musterperson-bundle: Bundle.entry[0].resource/*ClinicalImpression/mii-exa-mtb-kim-musterperson-behandlungsepisode*/.investigation[2].item[0]: Found multiple matching profiles for Observation/mii-exa-onko-allgemeiner-leistungszustand-ecog among choices: http://hl7.org/fhir/StructureDefinition/Observation|4.0.1, https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-allgemeiner-leistungszustand-ecog|2027.0.0
 WARNING: Bundle/mii-exa-mtb-kim-musterperson-bundle: Bundle.entry[0].resource/*ClinicalImpression/mii-exa-mtb-kim-musterperson-behandlungsepisode*/.supportingInfo[0]: Found multiple matching profiles for CarePlan/mii-exa-mtb-kim-musterperson-therapieplan among choices: http://hl7.org/fhir/StructureDefinition/CarePlan|4.0.1, https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan|2027.0.0-ballot.1
 WARNING: Bundle/mii-exa-mtb-kim-musterperson-bundle: Bundle.entry[0].resource/*ClinicalImpression/mii-exa-mtb-kim-musterperson-behandlungsepisode*/.supportingInfo[31]: Found multiple matching profiles for Procedure/MTBChemo1Procedure among choices: https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure|2027.0.0, https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-vortherapie|2027.0.0-ballot.1
-INFORMATION: Bundle/mii-exa-mtb-kim-musterperson-bundle: Bundle.entry[0].resource/*ClinicalImpression/mii-exa-mtb-kim-musterperson-behandlungsepisode*/.supportingInfo[31]: Details for Procedure/MTBChemo1Procedure matching against profile https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie|2027.0.0
 INFORMATION: Bundle/mii-exa-mtb-kim-musterperson-bundle: Bundle.entry[0].resource/*ClinicalImpression/mii-exa-mtb-kim-musterperson-behandlungsepisode*/.supportingInfo[31]: Details for Procedure/MTBChemo1Procedure matching against profile https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-operation|2027.0.0
+INFORMATION: Bundle/mii-exa-mtb-kim-musterperson-bundle: Bundle.entry[0].resource/*ClinicalImpression/mii-exa-mtb-kim-musterperson-behandlungsepisode*/.supportingInfo[31]: Details for Procedure/MTBChemo1Procedure matching against profile https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie|2027.0.0
 WARNING: Bundle/mii-exa-mtb-kim-musterperson-bundle: Bundle.entry[0].resource/*ClinicalImpression/mii-exa-mtb-kim-musterperson-behandlungsepisode*/.supportingInfo[37]: Found multiple matching profiles for Procedure/MTBChemo2Procedure among choices: https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure|2027.0.0, https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-vortherapie|2027.0.0-ballot.1
-INFORMATION: Bundle/mii-exa-mtb-kim-musterperson-bundle: Bundle.entry[0].resource/*ClinicalImpression/mii-exa-mtb-kim-musterperson-behandlungsepisode*/.supportingInfo[37]: Details for Procedure/MTBChemo2Procedure matching against profile https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie|2027.0.0
 INFORMATION: Bundle/mii-exa-mtb-kim-musterperson-bundle: Bundle.entry[0].resource/*ClinicalImpression/mii-exa-mtb-kim-musterperson-behandlungsepisode*/.supportingInfo[37]: Details for Procedure/MTBChemo2Procedure matching against profile https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-operation|2027.0.0
+INFORMATION: Bundle/mii-exa-mtb-kim-musterperson-bundle: Bundle.entry[0].resource/*ClinicalImpression/mii-exa-mtb-kim-musterperson-behandlungsepisode*/.supportingInfo[37]: Details for Procedure/MTBChemo2Procedure matching against profile https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-strahlentherapie|2027.0.0
 WARNING: Bundle/mii-exa-mtb-kim-musterperson-bundle: Bundle.entry[1].resource/*Observation/mii-exa-mtb-kim-musterperson-aufklaerung*/: Best Practice Recommendation: In general, all observations should have a performer
 WARNING: Bundle/mii-exa-mtb-kim-musterperson-bundle: Bundle.entry[3].resource/*Observation/MTBObservationCA125-1*/: Best Practice Recommendation: In general, all observations should have a performer
 INFORMATION: Bundle/mii-exa-mtb-kim-musterperson-bundle: Bundle.entry[3].resource/*Observation/MTBObservationCA125-1*/.category[0]: None of the codings provided are in the value set 'Observation Category Codes' (http://hl7.org/fhir/ValueSet/observation-category|4.0.1), and a coding is recommended to come from this value set (codes = http://loinc.org#26436-6)
@@ -20444,9 +20444,9 @@ INFORMATION: ValueSet/mii-vs-mtb-follow-up-grund-nicht-umsetzung: ValueSet.compo
 WARNING: ValueSet/mii-vs-mtb-follow-up-grund-nicht-umsetzung: ValueSet: Resource has a language (de-DE), and the XHTML has a lang (en), but they differ
 WARNING: Resource: The resource ValueSet/mii-vs-mtb-follow-up-grund-nicht-umsetzung should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-mtb-follow-up-grund-nicht-umsetzung'): Error from http://127.0.0.1:8090/fhir: Error: [1e140aa2-b039-4634-98a2-b6757d3f4522]: A usable code system with URL https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund could not be resolved.
-Information: X-Request-Id: a0cc735d-2b0a-4881-b81d-53a1b2ea06e1
+Information: X-Request-Id: 38fa67d9-93ae-4541-a455-499bb77105c4
 WARNING: ValueSet.where(id = 'mii-vs-mtb-follow-up-grund-nicht-umsetzung'): Error from http://127.0.0.1:8090/fhir: Error: [1e140aa2-b039-4634-98a2-b6757d3f4522]: A usable code system with URL https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund could not be resolved.
-Information: X-Request-Id: ededb9bd-e358-4393-a6b9-5dac68e7c4a9
+Information: X-Request-Id: 117f6d3b-323e-458b-8b8a-b45e61dc17e8
 
 
 == fsh-generated/resources/ValueSet-mii-vs-mtb-follow-up-status.json ==
@@ -20563,9 +20563,9 @@ INFORMATION: ValueSet/mii-vs-mtb-mmr-proficiency: ValueSet.compose.include[0]: T
 WARNING: ValueSet/mii-vs-mtb-mmr-proficiency: ValueSet: Resource has a language (de-DE), and the XHTML has a lang (en), but they differ
 WARNING: Resource: The resource ValueSet/mii-vs-mtb-mmr-proficiency should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-mtb-mmr-proficiency'): Error from http://127.0.0.1:8090/fhir: Error: [afa91d99-23a9-4642-b324-5eb99b71fda3]: A usable code system with URL https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html could not be resolved.
-Information: X-Request-Id: aa09305a-ca9c-4e3d-bca8-fccbc8af83bb
+Information: X-Request-Id: 20a82678-d170-45b9-854f-a7c9e9bc09e1
 WARNING: ValueSet.where(id = 'mii-vs-mtb-mmr-proficiency'): Error from http://127.0.0.1:8090/fhir: Error: [afa91d99-23a9-4642-b324-5eb99b71fda3]: A usable code system with URL https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html could not be resolved.
-Information: X-Request-Id: f5746fb0-eff6-43cf-beb4-96dab9d2d341
+Information: X-Request-Id: c6923dad-f102-4b96-bac4-0e759eed69c1
 
 
 == fsh-generated/resources/ValueSet-mii-vs-mtb-molekulare-biomarker.json ==
@@ -20607,9 +20607,9 @@ WARNING: ValueSet/mii-vs-mtb-oncotree: ValueSet.compose.include[0].system: No de
 WARNING: ValueSet/mii-vs-mtb-oncotree: ValueSet: Resource has a language (de-DE), and the XHTML has a lang (en), but they differ
 WARNING: Resource: The resource ValueSet/mii-vs-mtb-oncotree should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-mtb-oncotree'): Error from http://127.0.0.1:8090/fhir: Error: [33501f23-81af-4b9a-8015-26dd2630d65e]: A usable code system with URL http://data.mskcc.org/ontologies/oncotree could not be resolved.
-Information: X-Request-Id: 52a420a8-90b4-4e67-9018-1b3c79a3300c
+Information: X-Request-Id: 9283ce05-25e3-4cd7-9bbd-ea14b41e6c34
 WARNING: ValueSet.where(id = 'mii-vs-mtb-oncotree'): Error from http://127.0.0.1:8090/fhir: Error: [33501f23-81af-4b9a-8015-26dd2630d65e]: A usable code system with URL http://data.mskcc.org/ontologies/oncotree could not be resolved.
-Information: X-Request-Id: 8bd21187-ba1b-4b3a-a801-6f3cfd528f27
+Information: X-Request-Id: 8a50442a-187c-45ef-a6df-e0899b9fc631
 
 
 == fsh-generated/resources/ValueSet-mii-vs-mtb-panel-archer-lung-v2.json ==
