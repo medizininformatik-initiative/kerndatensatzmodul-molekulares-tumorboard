@@ -1,18 +1,6 @@
-# MII PR MTB Molecular Pathology Report - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MTB Molecular Pathology Report**
+# MII PR MTB Molecular Pathology Report - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Ressourcenprofil: MII PR MTB Molecular Pathology Report 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-molecular-pathology-report | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_PR_MTB_Molecular_Pathology_Report |
-
- 
-Molekularpathologie-Befund: Bericht des Pathologie-Instituts (LOINC 60568-3), der die Einzelbefunde der Immunhistochemie und In Situ Hybridization einer Probe bündelt. 
 
 -------
 
@@ -24,8 +12,8 @@ Dieses Profil beschreibt den Molekular-Pathologie-Befund.
 
 **Usages:**
 
-* Refer to this Profile: [MII PR MTB Behandlungsepisode](StructureDefinition-mii-pr-mtb-behandlungsepisode.md)
-* Examples for this Profile: [DiagnosticReport/PatientKimMusterperson-MolecularPathologyReport-1](DiagnosticReport-PatientKimMusterperson-MolecularPathologyReport-1.md)
+* Refer to this Profil: [MII PR MTB Behandlungsepisode](StructureDefinition-mii-pr-mtb-behandlungsepisode.md)
+* Examples for this Profil: [DiagnosticReport/PatientKimMusterperson-MolecularPathologyReport-1](DiagnosticReport-PatientKimMusterperson-MolecularPathologyReport-1.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-molecular-pathology-report.json)
 
@@ -51,24 +39,6 @@ Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diag
 
 Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diagnosticreport.html) 
 
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 9 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR MTB Immunohistochemistry (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry)](StructureDefinition-mii-pr-mtb-immunohistochemistry.md)
-* [MII PR MTB In Situ Hybridization (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-insituhybridization)](StructureDefinition-mii-pr-mtb-insituhybridization.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of DiagnosticReport.result
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -87,24 +57,6 @@ Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diag
 
 Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diagnosticreport.html) 
 
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 9 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR MTB Immunohistochemistry (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry)](StructureDefinition-mii-pr-mtb-immunohistochemistry.md)
-* [MII PR MTB In Situ Hybridization (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-insituhybridization)](StructureDefinition-mii-pr-mtb-insituhybridization.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of DiagnosticReport.result
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-molecular-pathology-report.csv), [Excel](../StructureDefinition-mii-pr-mtb-molecular-pathology-report.xlsx), [Schematron](../StructureDefinition-mii-pr-mtb-molecular-pathology-report.sch) 
@@ -118,11 +70,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-m
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-mtb-molecular-pathology-report",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-molecular-pathology-report",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MTB_Molecular_Pathology_Report",
   "title" : "MII PR MTB Molecular Pathology Report",
   "status" : "active",
-  "date" : "2026-12-08T13:36:01+00:00",
+  "date" : "2026-12-30T14:31:31+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

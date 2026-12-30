@@ -1,18 +1,6 @@
-# MII PR MTB In Situ Hybridization - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MTB In Situ Hybridization**
+# MII PR MTB In Situ Hybridization - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Ressourcenprofil: MII PR MTB In Situ Hybridization 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-insituhybridization | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_PR_MTB_Biomarker_InSituHybridization |
-
- 
-In Situ Hybridization (ISH): generischer Befund zu Genamplifikation oder -rearrangement im Gewebe per FISH, CISH oder SISH, mit untersuchtem Gen, Methode und Ergebnis. Basisprofil für In Situ Hybridization HER2; Teil des Molekularpathologie-Befunds. 
 
 -------
 
@@ -74,8 +62,8 @@ Die zulässigen Methoden stehen in [MII_VS_MTB_ISH_Method](ValueSet-mii-vs-mtb-i
 
 **Usages:**
 
-* Derived from this Profile: [MII PR MTB In Situ Hybridization HER2](StructureDefinition-mii-pr-mtb-insituhybridization-her2.md)
-* Refer to this Profile: [MII PR MTB Molecular Pathology Report](StructureDefinition-mii-pr-mtb-molecular-pathology-report.md)
+* Derived from this Profil: [MII PR MTB In Situ Hybridization HER2](StructureDefinition-mii-pr-mtb-insituhybridization-her2.md)
+* Refer to this Profil: [MII PR MTB Molecular Pathology Report](StructureDefinition-mii-pr-mtb-molecular-pathology-report.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-insituhybridization.json)
 
@@ -105,24 +93,6 @@ Diese Struktur ist abgeleitet von [MII_PR_MTB_Molekularer_Biomarker](StructureDe
 
 Diese Struktur ist abgeleitet von [MII_PR_MTB_Molekularer_Biomarker](StructureDefinition-mii-pr-mtb-molekularer-biomarker.md) 
 
-** Summary **
-
-Mandatory: 3 elements
- Must-Support: 9 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Diagnose Primärtumor (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-diagnose-primaertumor.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding
-* The element 1 is sliced based on the value of Observation.value[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -144,24 +114,6 @@ Diese Struktur ist abgeleitet von [MII_PR_MTB_Molekularer_Biomarker](StructureDe
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_MTB_Molekularer_Biomarker](StructureDefinition-mii-pr-mtb-molekularer-biomarker.md) 
-
-** Summary **
-
-Mandatory: 3 elements
- Must-Support: 9 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Diagnose Primärtumor (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-diagnose-primaertumor.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding
-* The element 1 is sliced based on the value of Observation.value[x]
 
  
 
@@ -272,7 +224,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-i
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -281,11 +233,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-i
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-insituhybridization",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MTB_Biomarker_InSituHybridization",
   "title" : "MII PR MTB In Situ Hybridization",
   "status" : "active",
-  "date" : "2026-12-08T13:36:01+00:00",
+  "date" : "2026-12-30T14:31:31+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

@@ -1,18 +1,6 @@
-# MII PR MTB Diagnose Primärtumor - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MTB Diagnose Primärtumor**
+# MII PR MTB Diagnose Primärtumor - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Ressourcenprofil: MII PR MTB Diagnose Primärtumor 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnose-primaertumor | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_PR_MTB_Diagnose_Primaertumor |
-
- 
-Diagnose des Primärtumors zum Zeitpunkt der Anmeldung zum Molekularen Tumorboard. Basiert auf dem Profil MII PR Onkologie Diagnose Primärtumor des Onkologie-Moduls; die MTB-Befunde (Varianten, Biomarker, Implikationen) verweisen über focus darauf. 
 
 -------
 
@@ -38,9 +26,9 @@ Beispiel: Beschluss MTB-Fall für Kim Musterperson vom 28.03.2023 (siehe [Szenar
 
 **Usages:**
 
-* Refer to this Profile: [MII EX MTB Diagnose](StructureDefinition-mii-ex-mtb-diagnose.md), [MII PR MTB Behandlungsepisode](StructureDefinition-mii-pr-mtb-behandlungsepisode.md), [MII PR MTB Copy Number Variant](StructureDefinition-mii-pr-mtb-copy-number-variant.md), [MII PR MTB Diagnostische Implikation](StructureDefinition-mii-pr-mtb-diagnostische-implikation.md)... Show 8 more, [MII PR MTB DNA Fusion](StructureDefinition-mii-pr-mtb-dna-fusion.md), [MII PR MTB Einfache Variante](StructureDefinition-mii-pr-mtb-einfache-variante.md), [MII PR MTB Molekularer Biomarker](StructureDefinition-mii-pr-mtb-molekularer-biomarker.md), [MII PR MTB Response Befund](StructureDefinition-mii-pr-mtb-response-befund.md), [MII PR MTB RNA Fusion](StructureDefinition-mii-pr-mtb-rna-fusion.md), [MII PR MTB RNA Seq](StructureDefinition-mii-pr-mtb-rna-seq.md), [MII PR MTB Studieneinschluss Anfrage](StructureDefinition-mii-pr-mtb-studieneinschluss-anfrage.md) and [MII PR MTB Therapeutische Implikation](StructureDefinition-mii-pr-mtb-therapeutische-implikation.md)
-* Examples for this Profile: [Condition/mii-exa-mtb-kim-diagnose](Condition-mii-exa-mtb-kim-diagnose.md)
-* CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
+* Refer to this Profil: [MII EX MTB Diagnose](StructureDefinition-mii-ex-mtb-diagnose.md), [MII PR MTB Behandlungsepisode](StructureDefinition-mii-pr-mtb-behandlungsepisode.md), [MII PR MTB Copy Number Variant](StructureDefinition-mii-pr-mtb-copy-number-variant.md), [MII PR MTB Diagnostische Implikation](StructureDefinition-mii-pr-mtb-diagnostische-implikation.md)... Show 8 more, [MII PR MTB DNA Fusion](StructureDefinition-mii-pr-mtb-dna-fusion.md), [MII PR MTB Einfache Variante](StructureDefinition-mii-pr-mtb-einfache-variante.md), [MII PR MTB Molekularer Biomarker](StructureDefinition-mii-pr-mtb-molekularer-biomarker.md), [MII PR MTB Response Befund](StructureDefinition-mii-pr-mtb-response-befund.md), [MII PR MTB RNA Fusion](StructureDefinition-mii-pr-mtb-rna-fusion.md), [MII PR MTB RNA Seq](StructureDefinition-mii-pr-mtb-rna-seq.md), [MII PR MTB Studieneinschluss Anfrage](StructureDefinition-mii-pr-mtb-studieneinschluss-anfrage.md) and [MII PR MTB Therapeutische Implikation](StructureDefinition-mii-pr-mtb-therapeutische-implikation.md)
+* Examples for this Profil: [Condition/mii-exa-mtb-kim-diagnose](Condition-mii-exa-mtb-kim-diagnose.md)
+* CapabilityStatements using this Profil: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-diagnose-primaertumor.json)
 
@@ -58,32 +46,13 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Onko_Diagnose_Primaertumor](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-diagnose-primaertumor.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Onko_Diagnose_Primaertumor](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0/StructureDefinition-mii-pr-onko-diagnose-primaertumor.html) 
 
 #### Terminology Bindings
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Onko_Diagnose_Primaertumor](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-diagnose-primaertumor.html) 
-
-** Summary **
-
-Mandatory: 0 element(12 nested mandatory elements)
- Must-Support: 13 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR MTB WHO Grad Tumor ZNS (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-who-grad-tumor-zns)](StructureDefinition-mii-pr-mtb-who-grad-tumor-zns.md)
-* [MII PR MTB Oncotree Klassifikation (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-oncotree)](StructureDefinition-mii-pr-mtb-oncotree.md)
-* [MII PR MTB Tumorausbreitung (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorausbreitung)](StructureDefinition-mii-pr-mtb-tumorausbreitung.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Condition.stage
+Diese Struktur ist abgeleitet von [MII_PR_Onko_Diagnose_Primaertumor](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0/StructureDefinition-mii-pr-onko-diagnose-primaertumor.html) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -93,7 +62,7 @@ This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.h
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [MII_PR_Onko_Diagnose_Primaertumor](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-diagnose-primaertumor.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Onko_Diagnose_Primaertumor](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0/StructureDefinition-mii-pr-onko-diagnose-primaertumor.html) 
 
  **Snapshot-AnsichtView** 
 
@@ -101,26 +70,7 @@ Diese Struktur ist abgeleitet von [MII_PR_Onko_Diagnose_Primaertumor](https://me
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Onko_Diagnose_Primaertumor](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-diagnose-primaertumor.html) 
-
-** Summary **
-
-Mandatory: 0 element(12 nested mandatory elements)
- Must-Support: 13 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR MTB WHO Grad Tumor ZNS (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-who-grad-tumor-zns)](StructureDefinition-mii-pr-mtb-who-grad-tumor-zns.md)
-* [MII PR MTB Oncotree Klassifikation (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-oncotree)](StructureDefinition-mii-pr-mtb-oncotree.md)
-* [MII PR MTB Tumorausbreitung (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorausbreitung)](StructureDefinition-mii-pr-mtb-tumorausbreitung.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Condition.stage
+Diese Struktur ist abgeleitet von [MII_PR_Onko_Diagnose_Primaertumor](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0/StructureDefinition-mii-pr-onko-diagnose-primaertumor.html) 
 
  
 
@@ -231,7 +181,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-d
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-29"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -240,11 +190,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-d
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnose-primaertumor",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MTB_Diagnose_Primaertumor",
   "title" : "MII PR MTB Diagnose Primärtumor",
   "status" : "active",
-  "date" : "2026-12-08T13:36:01+00:00",
+  "date" : "2026-12-30T14:31:31+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

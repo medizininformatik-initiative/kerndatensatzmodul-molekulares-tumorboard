@@ -1,8 +1,4 @@
-# Therapieempfehlung Kombinationstherapie Dabrafenib/Trametinib - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Therapieempfehlung Kombinationstherapie Dabrafenib/Trametinib**
+# Therapieempfehlung Kombinationstherapie Dabrafenib/Trametinib - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel RequestGroup: Therapieempfehlung Kombinationstherapie Dabrafenib/Trametinib
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Therapieempfehlung Kombinationstherapie](StructureDefinition-mii-pr-mtb-therapieempfehlung-kombination.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Therapieempfehlung Kombinationstherapie](StructureDefinition-mii-pr-mtb-therapieempfehlung-kombination.md) version: 2027.0.0
 
 **MII EX MTB Empfehlung Priorität**: 1
 
@@ -41,7 +37,7 @@ Profile: [MII PR MTB Therapieempfehlung Kombinationstherapie](StructureDefinitio
   "resourceType" : "RequestGroup",
   "id" : "mii-exa-mtb-therapieempfehlung-kombinationstherapie",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-prioritaet",

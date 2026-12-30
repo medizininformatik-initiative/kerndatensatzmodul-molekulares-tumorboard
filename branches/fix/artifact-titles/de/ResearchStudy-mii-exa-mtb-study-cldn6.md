@@ -1,8 +1,4 @@
-# A Clinical Study of the Safety and Effectiveness of an Investigational Cell Therapy Given With and Without an Investigational RNA-based Vaccine in Patients With Organ Tumors - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **A Clinical Study of the Safety and Effectiveness of an Investigational Cell Therapy Given With and Without an Investigational RNA-based Vaccine in Patients With Organ Tumors**
+# A Clinical Study of the Safety and Effectiveness of an Investigational Cell Therapy Given With and Without an Investigational RNA-based Vaccine in Patients With Organ Tumors - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel ResearchStudy: A Clinical Study of the Safety and Effectiveness of an Investigational Cell Therapy Given With and Without an Investigational RNA-based Vaccine in Patients With Organ Tumors
 
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR MTB Studie](StructureDefinition-mii-pr-mtb-studie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Studie](StructureDefinition-mii-pr-mtb-studie.md) version: 2027.0.0
 
-**identifier**: [MII_NS_MTB_NCT](NamingSystem-mii-ns-mtb-nct.md)/04503278
+**identifier**: [ClinicalTrials.gov](http://terminology.hl7.org/7.2.0/NamingSystem-ClinicalTrials-Gov.html)/NCT04503278
 
 **status**: Active
 
@@ -26,15 +22,15 @@ Profile: [MII PR MTB Studie](StructureDefinition-mii-pr-mtb-studie.md) version: 
 
 **keyword**: Non-small cell lung cancer (NSCLC)
 
-**enrollment**: [Group: type = person; actual = false; quantity = 145](Group-mii-exa-mtb-study-cldn6-eligibility-criteria.md)
+**enrollment**: [mii-exa-mtb-study-cldn6-eligibility-criteria](Group-mii-exa-mtb-study-cldn6-eligibility-criteria.md)
 
 **period**: 2020-09-16 --> 2040-01
 
-**sponsor**: [Organization BioNTech Cell & Gene Therapies GmbH](Organization-mii-exa-mtb-study-sponsor-biontech.md)
+**sponsor**: [BioNTech Cell & Gene Therapies GmbH (Clinical Research Sponsor)](Organization-mii-exa-mtb-study-sponsor-biontech.md)
 
-**principalInvestigator**: [PractitionerRole Study coordinator](PractitionerRole-mii-exa-mtb-study-investigator-biontech.md)
+**principalInvestigator**: [(no practitioner): Study coordinator](PractitionerRole-mii-exa-mtb-study-investigator-biontech.md)
 
-**site**: [Location Karolinska Comprehensive Cancer Center Cancerstudieenheten Huddinge Karolinska Universitetssjukhuset](Location-mii-exa-mtb-study-cldn6-location-11.md)
+**site**: [Karolinska Comprehensive Cancer Center Cancerstudieenheten Huddinge Karolinska Universitetssjukhuset](Location-mii-exa-mtb-study-cldn6-location-11.md)
 
 > **arm****name**: Part 1 - CLDN6 CAR-T: Dose escalation in lymphodepleted patients until the MTD and/or RP2D
 
@@ -63,11 +59,11 @@ Profile: [MII PR MTB Studie](StructureDefinition-mii-pr-mtb-studie.md) version: 
   "resourceType" : "ResearchStudy",
   "id" : "mii-exa-mtb-study-cldn6",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie|2027.0.0"]
   },
   "identifier" : [{
-    "system" : "https://www.medizininformatik-initiative.de/fhir/modul-mtb/sid/nct",
-    "value" : "04503278"
+    "system" : "https://clinicaltrials.gov/nctid",
+    "value" : "NCT04503278"
   }],
   "status" : "active",
   "primaryPurposeType" : {

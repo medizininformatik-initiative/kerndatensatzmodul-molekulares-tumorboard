@@ -1,18 +1,6 @@
-# MII PR MTB Histologie-Evaluation Auftrag - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MTB Histologie-Evaluation Auftrag**
+# MII PR MTB Histologie-Evaluation Auftrag - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Ressourcenprofil: MII PR MTB Histologie-Evaluation Auftrag 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-histologie-evaluation-auftrag | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_PR_MTB_Histologie_Evaluation_Auftrag |
-
- 
-Auftrag zur (erneuten) Histologie-Evaluation 
 
 -------
 
@@ -42,9 +30,9 @@ Beispiel: Auftrag zur histologischen Evaluation für Kim Musterperson vom 28.03.
 
 **Usages:**
 
-* Refer to this Profile: [MII PR MTB Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md)
-* Examples for this Profile: [ServiceRequest/mii-exa-mtb-kim-histologie-evaluation-aszites](ServiceRequest-mii-exa-mtb-kim-histologie-evaluation-aszites.md)
-* CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
+* Refer to this Profil: [MII PR MTB Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md)
+* Examples for this Profil: [ServiceRequest/mii-exa-mtb-kim-histologie-evaluation-aszites](ServiceRequest-mii-exa-mtb-kim-histologie-evaluation-aszites.md)
+* CapabilityStatements using this Profil: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-histologie-evaluation-auftrag.json)
 
@@ -70,28 +58,6 @@ Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servic
 
 Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servicerequest.html) 
 
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 6 elements
- Fixed: 2 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Befund (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-befund)](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-befund.html)
-* [MII PR MTB Tumorzellgehalt (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorzellgehalt)](StructureDefinition-mii-pr-mtb-tumorzellgehalt.md)
-* [MII PR Onkologie Specimen (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-specimen)](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-specimen.html)
-* [MII PR Patho Specimen (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen)](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.patho@2027.0.0-ballot&canonical=https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen)
-* [MII PR Biobank Specimen Bioprobe Core (https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore)](file:///home/runner/work/kerndatensatzmodul-biobank/kerndatensatzmodul-biobank/output/StructureDefinition-mii-pr-biobank-specimen-core.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ServiceRequest.reasonReference
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -110,28 +76,6 @@ Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servic
 
 Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servicerequest.html) 
 
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 6 elements
- Fixed: 2 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Befund (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-befund)](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-befund.html)
-* [MII PR MTB Tumorzellgehalt (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorzellgehalt)](StructureDefinition-mii-pr-mtb-tumorzellgehalt.md)
-* [MII PR Onkologie Specimen (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-specimen)](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-specimen.html)
-* [MII PR Patho Specimen (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen)](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.patho@2027.0.0-ballot&canonical=https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen)
-* [MII PR Biobank Specimen Bioprobe Core (https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore)](file:///home/runner/work/kerndatensatzmodul-biobank/kerndatensatzmodul-biobank/output/StructureDefinition-mii-pr-biobank-specimen-core.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ServiceRequest.reasonReference
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-histologie-evaluation-auftrag.csv), [Excel](../StructureDefinition-mii-pr-mtb-histologie-evaluation-auftrag.xlsx), [Schematron](../StructureDefinition-mii-pr-mtb-histologie-evaluation-auftrag.sch) 
@@ -145,11 +89,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-h
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-mtb-histologie-evaluation-auftrag",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-histologie-evaluation-auftrag",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MTB_Histologie_Evaluation_Auftrag",
   "title" : "MII PR MTB Histologie-Evaluation Auftrag",
   "status" : "active",
-  "date" : "2026-12-08T13:36:01+00:00",
+  "date" : "2026-12-30T14:31:31+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -158,7 +102,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-h
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Auftrag zur (erneuten) Histologie-Evaluation",
+  "description" : "Request for a (renewed) histology evaluation.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Auftrag zur (erneuten) Histologie-Evaluation."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

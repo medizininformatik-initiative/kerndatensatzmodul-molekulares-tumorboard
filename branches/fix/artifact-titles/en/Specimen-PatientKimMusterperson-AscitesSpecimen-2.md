@@ -1,8 +1,4 @@
-# Kim Musterperson: ascites specimen (2023-02-01) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Kim Musterperson: ascites specimen (2023-02-01)**
+# Kim Musterperson: ascites specimen (2023-02-01) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Example Specimen: Kim Musterperson: ascites specimen (2023-02-01)
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Onkologie Specimen](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-specimen.html)
+Profile: [MII PR Onkologie Specimen](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0/StructureDefinition-mii-pr-onko-specimen.html)
 
 **accessionIdentifier**: Z230201/23
 

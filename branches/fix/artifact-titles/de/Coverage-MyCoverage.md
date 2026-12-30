@@ -1,8 +1,4 @@
-# Kim Musterperson: Versicherungsverhältnis - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Kim Musterperson: Versicherungsverhältnis**
+# Kim Musterperson: Versicherungsverhältnis - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel Coverage: Kim Musterperson: Versicherungsverhältnis
 
@@ -20,7 +16,7 @@
 
 **period**: 2023-01-01 --> 2025-12-31
 
-**payor**: [Organization Example Health Insurance Co.](Organization-MyInsurer.md)
+**payor**: [Example Health Insurance Co. (Insurance Company)](Organization-MyInsurer.md)
 
 
 

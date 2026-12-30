@@ -1,8 +1,4 @@
-# Guidance for Implementers - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Guidance for Implementers**
+# Guidance for Implementers - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Guidance for Implementers
 
@@ -16,9 +12,9 @@ The following overview shows the module's profiles, their content and their inhe
 
 ### Profile Relations and References
 
-The following overview shows the references between the resources. The image file can be viewed and downloaded [individually](MII-Kerndatensatz-Molekulares-Tumorboard-Beziehungen-und-Referenzen.svg) (provided as `.svg`).
+The following overview shows which profile references which other profile (the reference targets constrained in the profiles), coloured by origin module like the logical model diagram. The image file can be viewed and downloaded [individually](MII_MTB_References.svg) (provided as `.svg`).
 
-![](MII-Kerndatensatz-Molekulares-Tumorboard-Beziehungen-und-Referenzen.svg)
+![](MII_MTB_References.svg)
 
 ### QA and Validation
 
@@ -26,9 +22,9 @@ This section documents the FHIR validation status of the MII module Molecular Tu
 
 The module is continuously validated against the FHIR R4 standard and the defined profiles. The validation status is documented here transparently.
 
-#### Known issues of the template build (status 2026-09, updated after the 2027-ballot re-pin)
+#### Known issues of the template build (status 2026-12, release 2027.0.0)
 
-**Which numbers come from which terminology server matters here.** The CI build validates against the **MII terminology server (SU-TermServ)** through the organization's client certificate (the template's proxy mechanism) and currently reports **55 errors** (all dependencies on their final 2027.0.0-ballot versions). A build without that certificate — e.g. a local build — falls back to the public HL7 server (tx.fhir.org) and reports around **107 errors**: the difference is **one family — tx.fhir.org does not host the German terminology content this module validates against.** The table below describes that public-tx-only family; none of it appears on SU-TermServ.
+**Which numbers come from which terminology server matters here.** The CI build validates against the **MII terminology server (SU-TermServ)** through the organization's client certificate (the template's proxy mechanism) and currently reports **1 error** (all dependencies on their published 2027 versions): a notice that the transitive package `hl7.fhir.uv.subscriptions-backport.r4#1.1.0` declares FHIR 4.0.0 while this guide declares 4.0.1; it does not originate in this module. A build without that certificate — e.g. a local build — falls back to the public HL7 server (tx.fhir.org) and reports more errors (around **107** at the ballot build; not measured again for this release): the difference is **one family — tx.fhir.org does not host the German terminology content this module validates against.** The table below describes that public-tx-only family; none of it appears on SU-TermServ.
 
 | | | |
 | :--- | :--- | :--- |
@@ -174,14 +170,13 @@ The following SNOMED CT codes are correct, but newer than the version available 
 
 | | | |
 | :--- | :--- | :--- |
-| `de.medizininformatikinitiative.kerndatensatz.meta` | 2027.0.0-ballot | MII Core Dataset Meta |
-| `de.medizininformatikinitiative.kerndatensatz.base` | 2027.0.0-ballot | MII Core Dataset Base |
-| `de.medizininformatikinitiative.kerndatensatz.onkologie` | 2027.0.0-ballot.1 | MII Oncology module |
-| `de.medizininformatikinitiative.kerndatensatz.molgen` | 2027.0.0-ballot.1 | MII Molecular Genetics module |
-| `de.medizininformatikinitiative.kerndatensatz.patho` | 2027.0.0-ballot | MII Pathology module |
-| `de.medizininformatikinitiative.kerndatensatz.medikation` | 2027.0.0-ballot | MII Medication module |
-| `de.medizininformatikinitiative.kerndatensatz.biobank` | 2027.0.0-ballot | MII Biobank module |
-| `de.medizininformatikinitiative.kerndatensatz.studie` | 2027.0.0-ballot | MII Study module |
+| `de.medizininformatikinitiative.kerndatensatz.meta` | 2027.0.0 | MII Core Dataset Meta |
+| `de.medizininformatikinitiative.kerndatensatz.base` | 2027.0.0 | MII Core Dataset Base |
+| `de.medizininformatikinitiative.kerndatensatz.onkologie` | 2027.0.0 | MII Oncology module |
+| `de.medizininformatikinitiative.kerndatensatz.molgen` | 2027.0.2 | MII Molecular Genetics module |
+| `de.medizininformatikinitiative.kerndatensatz.patho` | 2027.0.0 | MII Pathology module |
+| `de.medizininformatikinitiative.kerndatensatz.medikation` | 2027.0.0 | MII Medication module |
+| `de.medizininformatikinitiative.kerndatensatz.studie` | 2027.0.0 | MII Study module |
 | `hl7.fhir.uv.genomics-reporting` | 3.0.0 | HL7 Genomics Reporting IG |
 
 The former dependency on `de.medizininformatikinitiative.kerndatensatz.consent` was removed: no artifact of this module consumes the Consent package — the module's informed-consent profile (`mii-pr-mtb-consent-given`) derives from plain `Observation`.

@@ -1,8 +1,4 @@
-# Example cost coverage request - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Example cost coverage request**
+# Example cost coverage request - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Example Claim: Example cost coverage request
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Antrag Kostenuebernahme](StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MTB Antrag Kostenuebernahme](StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.md) version: 2027.0.0
 
 **status**: Active
 
@@ -24,7 +20,7 @@ Profile: [MII PR MTB Antrag Kostenuebernahme](StructureDefinition-mii-pr-mtb-ant
 
 **created**: 2024-07-07
 
-**provider**: [Organization Example General Hospital](Organization-MyHospital.md)
+**provider**: [Example General Hospital (Healthcare Provider)](Organization-MyHospital.md)
 
 **priority**: Normal
 
@@ -42,7 +38,7 @@ Profile: [MII PR MTB Antrag Kostenuebernahme](StructureDefinition-mii-pr-mtb-ant
 | | | | |
 | :--- | :--- | :--- | :--- |
 | - | **Sequence** | **Provider** | **Responsible** |
-| * | 1 | [Organization Example General Hospital](Organization-MyHospital.md) | true |
+| * | 1 | [Example General Hospital (Healthcare Provider)](Organization-MyHospital.md) | true |
 
 ### Insurances
 
@@ -60,7 +56,7 @@ Profile: [MII PR MTB Antrag Kostenuebernahme](StructureDefinition-mii-pr-mtb-ant
   "resourceType" : "Claim",
   "id" : "MII-EXA-MTB-Antrag-Kostenuebernahme-Beispiel-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme|2027.0.0"]
   },
   "status" : "active",
   "type" : {

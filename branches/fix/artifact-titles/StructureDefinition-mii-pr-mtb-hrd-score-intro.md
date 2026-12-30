@@ -1,5 +1,4 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Molekularer-Biomarker/HRD-Score-Observation.page.md). TODO:REVIEW machine-translated from German. -->
----
+***
 
 ### Content
 
@@ -12,3 +11,5 @@ The sum of the individual observations then yields the HRD value.
 The interpretation of this value should be from the value set {low, intermediate, high}. Using the HRD score, one can estimate, through evidence of genomic damage, whether the tumor exhibits a homologous recombination deficiency (HRD), which in turn can indicate therapeutic efficacy of PARP inhibitors.
 
 ---
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/NGS-Bericht/Molekularer-Biomarker/HRD-Score-Observation.page.md). TODO:REVIEW machine-translated from German. -->

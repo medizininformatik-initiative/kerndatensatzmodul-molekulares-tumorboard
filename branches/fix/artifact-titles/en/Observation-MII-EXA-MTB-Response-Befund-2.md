@@ -1,8 +1,4 @@
-# Kim Musterperson: response assessment CT thorax/abdomen (2023-10-22) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Kim Musterperson: response assessment CT thorax/abdomen (2023-10-22)**
+# Kim Musterperson: response assessment CT thorax/abdomen (2023-10-22) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Example Observation: Kim Musterperson: response assessment CT thorax/abdomen (2023-10-22)
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Response Befund](StructureDefinition-mii-pr-mtb-response-befund.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MTB Response Befund](StructureDefinition-mii-pr-mtb-response-befund.md) version: 2027.0.0
 
 **partOf**: [Procedure Zytostatische Chemotherapie, Immuntherapie und antiretrovirale Therapie](Procedure-MII-EXA-MTB-Systemische-Therapie-1.md)
 
@@ -46,7 +42,7 @@ Profile: [MII PR MTB Response Befund](StructureDefinition-mii-pr-mtb-response-be
   "resourceType" : "Observation",
   "id" : "MII-EXA-MTB-Response-Befund-2",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund|2027.0.0"]
   },
   "partOf" : [{
     "reference" : "Procedure/MII-EXA-MTB-Systemische-Therapie-1"

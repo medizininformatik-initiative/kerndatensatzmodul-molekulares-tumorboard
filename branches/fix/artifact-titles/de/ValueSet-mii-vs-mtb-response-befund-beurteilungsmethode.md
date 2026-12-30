@@ -1,18 +1,6 @@
-# MII VS MTB Response Befund Beurteilungsmethode - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS MTB Response Befund Beurteilungsmethode**
+# MII VS MTB Response Befund Beurteilungsmethode - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## ValueSet: MII VS MTB Response Befund Beurteilungsmethode 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-response-befund-beurteilungsmethode | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_VS_MTB_Beurteilungsmethode |
-
- 
-ValueSet Beurteilungsmethode eines Response Befunds 
 
  **References** 
 
@@ -38,12 +26,12 @@ ValueSet Beurteilungsmethode eines Response Befunds
   "id" : "mii-vs-mtb-response-befund-beurteilungsmethode",
   "language" : "de-DE",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-response-befund-beurteilungsmethode",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_VS_MTB_Beurteilungsmethode",
   "title" : "MII VS MTB Response Befund Beurteilungsmethode",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-08T13:36:01+00:00",
+  "date" : "2026-12-30T14:31:31+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -52,7 +40,20 @@ ValueSet Beurteilungsmethode eines Response Befunds
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "ValueSet Beurteilungsmethode eines Response Befunds",
+  "description" : "ValueSet for the assessment method of a response finding.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "ValueSet für die Beurteilungsmethode eines Response-Befunds."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

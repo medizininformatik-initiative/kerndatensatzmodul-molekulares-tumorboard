@@ -1,18 +1,6 @@
-# MII CPS MTB CapabilityStatement - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CPS MTB CapabilityStatement**
+# MII CPS MTB CapabilityStatement - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## CapabilityStatement: MII CPS MTB CapabilityStatement 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-mtb/CapabilityStatement/metadata | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2025-05-09 | *Maschinenlesbarer Name*:MII_CPS_MTB_CapabilityStatement |
-
- 
-Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul MTB der Medizininformatik Initiative zu implementieren. 
 
  [Rohdatei der OpenAPI-/Swagger-Definition](../mii-cps-mtb-capabilitystatement.openapi.json) | [Download](../mii-cps-mtb-capabilitystatement.openapi.json) 
 
@@ -25,7 +13,7 @@ Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktione
   "resourceType" : "CapabilityStatement",
   "id" : "mii-cps-mtb-capabilitystatement",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mtb/CapabilityStatement/metadata",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_CPS_MTB_CapabilityStatement",
   "title" : "MII CPS MTB CapabilityStatement",
   "status" : "active",
@@ -39,7 +27,20 @@ Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktione
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul MTB der Medizininformatik Initiative zu implementieren.",
+  "description" : "This CapabilityStatement describes all mandatory interactions a conformant system must support in order to implement the Molecular Tumor Board module of the Medical Informatics Initiative.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen, die ein konformes System unterstützen muss, um das Modul Molekulares Tumorboard der Medizininformatik-Initiative zu implementieren."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

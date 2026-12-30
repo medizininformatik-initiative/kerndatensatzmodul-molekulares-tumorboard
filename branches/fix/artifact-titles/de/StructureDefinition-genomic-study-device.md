@@ -1,18 +1,6 @@
-# Genomic Study Device - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Genomic Study Device**
+# Genomic Study Device - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Ressourcenprofil: Genomic Study Device 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/genomic-study-device | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_PR_MTB_Genomic_Study_Device |
-
- 
-Profil für die Abbildung von Geräten, Labormaterialien und Pipelines, die in der Genomic Study Analysis verwendet werden. 
 
 -------
 
@@ -24,7 +12,7 @@ Dieses Profil beschreibt die Geräte, Labormaterialien und Software-Pipelines, d
 
 **Usages:**
 
-* Examples for this Profile: [Device/MII-EXA-MTB-Device-Sequencer-1](Device-MII-EXA-MTB-Device-Sequencer-1.md)
+* Examples for this Profil: [Device/MII-EXA-MTB-Device-Sequencer-1](Device-MII-EXA-MTB-Device-Sequencer-1.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-genomic-study-device.json)
 
@@ -50,10 +38,6 @@ Diese Struktur ist abgeleitet von [Device](http://hl7.org/fhir/R4/device.html)
 
 Diese Struktur ist abgeleitet von [Device](http://hl7.org/fhir/R4/device.html) 
 
-** Summary **
-
-Must-Support: 6 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -72,10 +56,6 @@ Diese Struktur ist abgeleitet von [Device](http://hl7.org/fhir/R4/device.html)
 
 Diese Struktur ist abgeleitet von [Device](http://hl7.org/fhir/R4/device.html) 
 
-** Summary **
-
-Must-Support: 6 elements
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-genomic-study-device.csv), [Excel](../StructureDefinition-genomic-study-device.xlsx), [Schematron](../StructureDefinition-genomic-study-device.sch) 
@@ -89,11 +69,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-genomic-stud
   "resourceType" : "StructureDefinition",
   "id" : "genomic-study-device",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/genomic-study-device",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MTB_Genomic_Study_Device",
   "title" : "Genomic Study Device",
   "status" : "active",
-  "date" : "2026-12-08T13:36:01+00:00",
+  "date" : "2026-12-30T14:31:31+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -102,7 +82,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-genomic-stud
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Profil für die Abbildung von Geräten, Labormaterialien und Pipelines, die in der Genomic Study Analysis verwendet werden.",
+  "description" : "Profile for devices, laboratory materials and pipelines used in the Genomic Study Analysis.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Profil für die Abbildung von Geräten, Labormaterialien und Pipelines, die in der Genomic Study Analysis verwendet werden."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

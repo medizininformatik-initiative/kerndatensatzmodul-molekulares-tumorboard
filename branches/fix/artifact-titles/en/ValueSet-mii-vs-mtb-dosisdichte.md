@@ -1,18 +1,6 @@
-# MII VS Dosisdichte - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Dosisdichte**
+# MII VS Dosisdichte - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## ValueSet: MII VS Dosisdichte 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-dosisdichte | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-12-08 | *Computable Name*:MII_VS_MTB_Dosisdichte |
-
- 
-ValueSet zur Dosisdichte 
 
  **References** 
 
@@ -38,12 +26,12 @@ ValueSet zur Dosisdichte
   "id" : "mii-vs-mtb-dosisdichte",
   "language" : "de-DE",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-dosisdichte",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_VS_MTB_Dosisdichte",
   "title" : "MII VS Dosisdichte",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-08T13:36:01+00:00",
+  "date" : "2026-12-30T14:31:31+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -52,7 +40,20 @@ ValueSet zur Dosisdichte
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "ValueSet zur Dosisdichte",
+  "description" : "ValueSet for the dose density.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "ValueSet zur Dosisdichte."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

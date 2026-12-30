@@ -1,8 +1,4 @@
-# Kim Musterperson: Patient - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Kim Musterperson: Patient**
+# Kim Musterperson: Patient - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel Patient: Kim Musterperson: Patient
 

@@ -1,18 +1,6 @@
-# MII PR MTB Copy Number Variant - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MTB Copy Number Variant**
+# MII PR MTB Copy Number Variant - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Resource Profile: MII PR MTB Copy Number Variant 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-12-08 | *Computable Name*:MII_PR_MTB_Copy_Number_Variant |
-
- 
-Copy Number Variant (CNV) 
 
 -------
 
@@ -38,7 +26,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -149,7 +137,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-copy-n
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -158,11 +146,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-copy-n
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MTB_Copy_Number_Variant",
   "title" : "MII PR MTB Copy Number Variant",
   "status" : "active",
-  "date" : "2026-12-08T13:36:01+00:00",
+  "date" : "2026-12-30T14:31:31+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -171,7 +159,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-copy-n
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Copy Number Variant (CNV)",
+  "description" : "Copy number variant (CNV) with a mandatory DNA change type (copy number variation, gain or loss).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Copy Number Variant (CNV) mit verpflichtendem DNA-Change-Type (Copy Number Variation, Gain oder Loss)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -293,6 +294,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-copy-n
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnose-primaertumor"]
       }],
       "mustSupport" : true
+    },
+    {
+      "id" : "Observation.component",
+      "path" : "Observation.component",
+      "min" : 1
     },
     {
       "id" : "Observation.component:gene-studied",
@@ -453,6 +459,45 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-copy-n
       "id" : "Observation.component:exact-start-end.value[x]",
       "path" : "Observation.component.value[x]",
       "mustSupport" : true
+    },
+    {
+      "id" : "Observation.component:coding-change-type",
+      "path" : "Observation.component",
+      "sliceName" : "coding-change-type",
+      "short" : "Type of the DNA change: copy number variation, gain or loss",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Typ der DNA-Veränderung: Kopienzahlvariation, Zugewinn oder Verlust"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Type of the DNA change: copy number variation, gain or loss"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "min" : 1
+    },
+    {
+      "id" : "Observation.component:coding-change-type.value[x]",
+      "path" : "Observation.component.value[x]",
+      "binding" : {
+        "strength" : "required",
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-copy-number-variant-typ"
+      }
     },
     {
       "id" : "Observation.component:copy-number",

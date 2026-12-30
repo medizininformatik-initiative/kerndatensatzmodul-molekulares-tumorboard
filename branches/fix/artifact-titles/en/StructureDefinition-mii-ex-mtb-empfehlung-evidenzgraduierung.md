@@ -1,17 +1,6 @@
-# MII EX MTB Empfehlung Evidenzgraduierung - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX MTB Empfehlung Evidenzgraduierung**
+# MII EX MTB Empfehlung Evidenzgraduierung - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Extension: MII EX MTB Empfehlung Evidenzgraduierung 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-evidenzgraduierung | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-12-08 | *Computable Name*:MII_EX_MTB_Empfehlung_Evidenzgraduierung |
-
-Evidenzgraduierung der (einzelnen) Empfehlung
 
 **Context of Use**
 
@@ -38,7 +27,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -53,11 +42,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-empfeh
   "resourceType" : "StructureDefinition",
   "id" : "mii-ex-mtb-empfehlung-evidenzgraduierung",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-evidenzgraduierung",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_EX_MTB_Empfehlung_Evidenzgraduierung",
   "title" : "MII EX MTB Empfehlung Evidenzgraduierung",
   "status" : "active",
-  "date" : "2026-12-08T13:36:01+00:00",
+  "date" : "2026-12-30T14:31:31+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -66,7 +55,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-empfeh
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Evidenzgraduierung der (einzelnen) Empfehlung",
+  "description" : "Evidence grading of the (individual) recommendation.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Evidenzgraduierung der (einzelnen) Empfehlung."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -97,7 +99,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-empfeh
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX MTB Empfehlung Evidenzgraduierung",
-      "definition" : "Evidenzgraduierung der (einzelnen) Empfehlung"
+      "definition" : "Evidence grading of the (individual) recommendation."
     },
     {
       "id" : "Extension.extension",

@@ -1,18 +1,6 @@
-# MII VS MTB Antrag Kostenuebernahme - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS MTB Antrag Kostenuebernahme**
+# MII VS MTB Antrag Kostenuebernahme - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## ValueSet: MII VS MTB Antrag Kostenuebernahme 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-antrag-kostenuebernahme | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-12-08 | *Computable Name*:MII_VS_MTB_Antrag_Kostenuebernahme_Type |
-
- 
-MII Logical Model Modul Molekulares Tumorboard 
 
  **References** 
 
@@ -39,12 +27,12 @@ MII Logical Model Modul Molekulares Tumorboard
   "id" : "mii-vs-mtb-antrag-kostenuebernahme",
   "language" : "de-DE",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-antrag-kostenuebernahme",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_VS_MTB_Antrag_Kostenuebernahme_Type",
   "title" : "MII VS MTB Antrag Kostenuebernahme",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-08T13:36:01+00:00",
+  "date" : "2026-12-30T14:31:31+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -53,7 +41,20 @@ MII Logical Model Modul Molekulares Tumorboard
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "MII Logical Model Modul Molekulares Tumorboard",
+  "description" : "ValueSet for the type of a cost coverage request (institutional, pharmacy, professional).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "ValueSet zur Art des Antrags auf Kostenübernahme (stationär, Apotheke, außerklinisch)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

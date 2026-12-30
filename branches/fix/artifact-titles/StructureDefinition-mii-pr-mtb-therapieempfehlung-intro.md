@@ -1,5 +1,4 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Therapieplan-MTB-Beschluss/Therapieempfehlung/Therapieempfehlung-MedicationRequest.page.md). TODO:REVIEW machine-translated from German. -->
----
+***
 
 ### Content
 
@@ -34,3 +33,5 @@ Via `MedicationRequest.reasonReference`, relevant findings as well as the diagno
 Example: Recommendation of a systemic therapy with mirvetuximab soravtansine for Kim Musterperson dated 2023-03-28 (see [Scenarios](guidance.html))
 
 ---
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Therapieplan-MTB-Beschluss/Therapieempfehlung/Therapieempfehlung-MedicationRequest.page.md). TODO:REVIEW machine-translated from German. -->

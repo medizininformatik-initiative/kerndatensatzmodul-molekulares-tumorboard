@@ -1,23 +1,6 @@
-# MII VS Mismatch Repair Proteins Expression - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Mismatch Repair Proteins Expression**
+# MII VS Mismatch Repair Proteins Expression - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## ValueSet: MII VS Mismatch Repair Proteins Expression 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-mmr-expression | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_VS_MTB_MMR_Expression |
-
- 
-
-| | | |
-| :--- | :--- | :--- |
-| ValueSet zum MMR-Protein-Expression auf Basis von Immunhistochemie, basierend auf der LOINC-AnswerList LL3993-4 Intact nuc express | Loss of nuc express | Undet |
-
- 
 
  **References** 
 
@@ -43,12 +26,12 @@
   "id" : "mii-vs-mtb-mmr-expression",
   "language" : "de-DE",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-mmr-expression",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_VS_MTB_MMR_Expression",
   "title" : "MII VS Mismatch Repair Proteins Expression",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-08T13:36:01+00:00",
+  "date" : "2026-12-30T14:31:31+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -57,7 +40,20 @@
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "ValueSet zum MMR-Protein-Expression auf Basis von Immunhistochemie, basierend auf der LOINC-AnswerList LL3993-4 Intact nuc express|Loss of nuc express|Undet",
+  "description" : "ValueSet for the expression of mismatch repair proteins by immunohistochemistry, based on the LOINC answer list LL3993-4 (intact nuclear expression, loss of nuclear expression, undetermined).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "ValueSet zur Expression der Mismatch-Repair-Proteine auf Basis von Immunhistochemie, basierend auf der LOINC-Answer-List LL3993-4 (erhaltene nukleäre Expression, Verlust der nukleären Expression, unbestimmt)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

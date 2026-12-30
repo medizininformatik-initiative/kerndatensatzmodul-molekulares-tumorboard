@@ -1,5 +1,4 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Probe/Tumorzellgehalt-Observation.page.md). TODO:REVIEW machine-translated from German. -->
----
+***
 
 ### Content
 
@@ -18,3 +17,5 @@ The tumor cell content can be linked from both an NGS report and a molecular pat
 Example: decision on the MTB case for Kim Musterperson dated 2023-03-28 (see [scenarios](guidance.html))
 
 [mii-cs-mtb-bestimmungsmethode-tumorzellgehalt](CodeSystem-mii-cs-mtb-bestimmungsmethode-tumorzellgehalt.html)
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Probe/Tumorzellgehalt-Observation.page.md). TODO:REVIEW machine-translated from German. -->

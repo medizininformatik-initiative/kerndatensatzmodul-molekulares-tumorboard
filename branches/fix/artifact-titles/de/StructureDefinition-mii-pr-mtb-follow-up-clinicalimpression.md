@@ -1,18 +1,6 @@
-# MII PR MTB Clinical Impresssion - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MTB Clinical Impresssion**
+# MII PR MTB Clinical Impresssion - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Ressourcenprofil: MII PR MTB Clinical Impresssion 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_PR_MTB_Follow_Up_ClinicalImpression |
-
- 
-Follow-Up als Prozess des Einholens von Informationen über durchgeführte Therapien & Kostenuebernahmen 
 
 -------
 
@@ -28,8 +16,8 @@ Die Follow-up ClinicalImpression verweisen alle unter ClinicalImpression.previou
 
 **Usages:**
 
-* Examples for this Profile: [ClinicalImpression/MII-EXA-MTB-Follow-Up-ClinicalImpression-1](ClinicalImpression-MII-EXA-MTB-Follow-Up-ClinicalImpression-1.md) and [ClinicalImpression/MII-EXA-MTB-Follow-Up-ClinicalImpression-Beispiel-1](ClinicalImpression-MII-EXA-MTB-Follow-Up-ClinicalImpression-Beispiel-1.md)
-* CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
+* Examples for this Profil: [ClinicalImpression/MII-EXA-MTB-Follow-Up-ClinicalImpression-1](ClinicalImpression-MII-EXA-MTB-Follow-Up-ClinicalImpression-1.md) and [ClinicalImpression/MII-EXA-MTB-Follow-Up-ClinicalImpression-Beispiel-1](ClinicalImpression-MII-EXA-MTB-Follow-Up-ClinicalImpression-Beispiel-1.md)
+* CapabilityStatements using this Profil: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.json)
 
@@ -57,23 +45,6 @@ Diese Struktur ist abgeleitet von [ClinicalImpression](http://hl7.org/fhir/R4/cl
 
 Diese Struktur ist abgeleitet von [ClinicalImpression](http://hl7.org/fhir/R4/clinicalimpression.html) 
 
-** Summary **
-
-Mandatory: 2 elements(2 nested mandatory elements)
- Must-Support: 13 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR MTB Behandlungsepisode (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode)](StructureDefinition-mii-pr-mtb-behandlungsepisode.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ClinicalImpression.supportingInfo
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -94,23 +65,6 @@ Diese Struktur ist abgeleitet von [ClinicalImpression](http://hl7.org/fhir/R4/cl
 
 Diese Struktur ist abgeleitet von [ClinicalImpression](http://hl7.org/fhir/R4/clinicalimpression.html) 
 
-** Summary **
-
-Mandatory: 2 elements(2 nested mandatory elements)
- Must-Support: 13 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR MTB Behandlungsepisode (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode)](StructureDefinition-mii-pr-mtb-behandlungsepisode.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ClinicalImpression.supportingInfo
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.csv), [Excel](../StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.xlsx), [Schematron](../StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.sch) 
@@ -124,11 +78,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-f
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-mtb-follow-up-clinicalimpression",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MTB_Follow_Up_ClinicalImpression",
   "title" : "MII PR MTB Clinical Impresssion",
   "status" : "active",
-  "date" : "2026-12-08T13:36:01+00:00",
+  "date" : "2026-12-30T14:31:31+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -137,7 +91,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-f
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Follow-Up als Prozess des Einholens von Informationen über durchgeführte Therapien & Kostenuebernahmen",
+  "description" : "Follow-up as the process of collecting information on therapies carried out and on cost coverage.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Follow-up als Prozess des Einholens von Informationen über durchgeführte Therapien und Kostenübernahmen."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

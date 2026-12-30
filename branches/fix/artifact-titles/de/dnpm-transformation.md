@@ -1,8 +1,4 @@
-# DNPM-Transformation - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Anleitung**](guidance.md)
-* **DNPM-Transformation**
+# DNPM-Transformation - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## DNPM-Transformation
 

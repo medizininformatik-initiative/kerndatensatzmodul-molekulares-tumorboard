@@ -1,18 +1,6 @@
-# MII PR MTB Studie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MTB Studie**
+# MII PR MTB Studie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Resource Profile: MII PR MTB Studie 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-12-08 | *Computable Name*:MII_PR_MTB_Studie |
-
- 
-Onkologische Studie 
 
 -------
 
@@ -46,7 +34,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -187,7 +175,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-studie
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-01-09"
+    "valueDate" : "2026-12-16"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -196,11 +184,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-studie
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MTB_Studie",
   "title" : "MII PR MTB Studie",
   "status" : "active",
-  "date" : "2026-12-08T13:36:01+00:00",
+  "date" : "2026-12-30T14:31:31+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -209,7 +197,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-studie
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Onkologische Studie",
+  "description" : "Oncological study with the registry identifiers (NCT, EudraCT, DRKS) used in a study recommendation of the tumor board.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Onkologische Studie mit den Register-Identifikatoren (NCT, EudraCT, DRKS), wie sie in einer Studienempfehlung des Tumorboards verwendet wird."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -282,7 +283,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-studie
       "id" : "ResearchStudy.identifier:NCT.system",
       "path" : "ResearchStudy.identifier.system",
       "min" : 1,
-      "patternUri" : "https://www.medizininformatik-initiative.de/fhir/modul-mtb/sid/nct"
+      "patternUri" : "https://clinicaltrials.gov/nctid"
     },
     {
       "id" : "ResearchStudy.identifier:NCT.value",

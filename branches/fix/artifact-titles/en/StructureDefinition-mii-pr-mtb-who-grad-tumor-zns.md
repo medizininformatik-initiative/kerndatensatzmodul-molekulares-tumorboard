@@ -1,18 +1,6 @@
-# MII PR MTB WHO Grad Tumor ZNS - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MTB WHO Grad Tumor ZNS**
+# MII PR MTB WHO Grad Tumor ZNS - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Resource Profile: MII PR MTB WHO Grad Tumor ZNS 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-who-grad-tumor-zns | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-12-08 | *Computable Name*:MII_PR_MTB_WHO_Grad_Tumor_ZNS |
-
- 
-Grad des Tumors nach WHO Klassifikation der Tumoren des zentralen Nervensystems (ZNS) 
 
 -------
 
@@ -40,7 +28,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -55,11 +43,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-who-gr
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-mtb-who-grad-tumor-zns",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-who-grad-tumor-zns",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MTB_WHO_Grad_Tumor_ZNS",
   "title" : "MII PR MTB WHO Grad Tumor ZNS",
   "status" : "active",
-  "date" : "2026-12-08T13:36:01+00:00",
+  "date" : "2026-12-30T14:31:31+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -68,7 +56,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-who-gr
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Grad des Tumors nach WHO Klassifikation der Tumoren des zentralen Nervensystems (ZNS)",
+  "description" : "Tumor grade according to the WHO classification of tumors of the central nervous system (CNS).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Grad des Tumors nach der WHO-Klassifikation der Tumoren des zentralen Nervensystems (ZNS)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

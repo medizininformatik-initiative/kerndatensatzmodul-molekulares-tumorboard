@@ -1,8 +1,4 @@
-# TCM NGS Panel - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **TCM NGS Panel**
+# TCM NGS Panel - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## DeviceDefinition: TCM NGS Panel
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Panel DeviceDefinition](StructureDefinition-mii-pr-mtb-panel-devicedefinition.md)
+Profil: [MII PR MTB Panel DeviceDefinition](StructureDefinition-mii-pr-mtb-panel-devicedefinition.md)
 
 > **MII EX MTB Panel Gene List**
 * geneList: [MII VS MTB Panel TCM NGS](ValueSet-mii-vs-mtb-panel-tcm-ngs.md)

@@ -1,18 +1,6 @@
-# MII PR MTB Molekularer Biomarker - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MTB Molekularer Biomarker**
+# MII PR MTB Molekularer Biomarker - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Ressourcenprofil: MII PR MTB Molekularer Biomarker 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-molekularer-biomarker | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-12-08 | *Maschinenlesbarer Name*:MII_PR_MTB_Molekularer_Biomarker |
-
- 
-Stellt einen gefundenden Biomarker dar. Das Profil ist auf Basis von https://build.fhir.org/ig/HL7/genomics-reporting/StructureDefinition-molecular-biomarker.html nachgebaut. 
 
 -------
 
@@ -24,8 +12,8 @@ Dieses abstrakte Profil beschreibt einen Molekularen Biomarker im NGS-Bericht. E
 
 **Usages:**
 
-* Derived from this Profile: [MII PR MTB Biomarker HER2 Status](StructureDefinition-mii-pr-mtb-biomarker-her2-status.md), [MII PR MTB BRCAness](StructureDefinition-mii-pr-mtb-brcaness.md), [MII PR MTB HRD Score](StructureDefinition-mii-pr-mtb-hrd-score.md), [MII PR MTB Immunohistochemistry Mismatch Repair Status](StructureDefinition-mii-pr-mtb-immunohistochemistry-mmr.md)... Show 5 more, [MII PR MTB Immunohistochemistry](StructureDefinition-mii-pr-mtb-immunohistochemistry.md), [MII PR MTB In Situ Hybridization](StructureDefinition-mii-pr-mtb-insituhybridization.md), [MII PR MTB Mikrosatelliteninstabilität](StructureDefinition-mii-pr-mtb-mikrosatelliteninstabilitaet.md), [MII PR MTB Mutationslast](StructureDefinition-mii-pr-mtb-mutationslast.md) and [MII PR MTB Ploidie](StructureDefinition-mii-pr-mtb-ploidie.md)
-* Refer to this Profile: [MII PR MTB NGS-Bericht](StructureDefinition-mii-pr-mtb-ngs-bericht.md)
+* Derived from this Profil: [MII PR MTB Biomarker HER2 Status](StructureDefinition-mii-pr-mtb-biomarker-her2-status.md), [MII PR MTB BRCAness](StructureDefinition-mii-pr-mtb-brcaness.md), [MII PR MTB HRD Score](StructureDefinition-mii-pr-mtb-hrd-score.md), [MII PR MTB Immunohistochemistry Mismatch Repair Status](StructureDefinition-mii-pr-mtb-immunohistochemistry-mmr.md)... Show 5 more, [MII PR MTB Immunohistochemistry](StructureDefinition-mii-pr-mtb-immunohistochemistry.md), [MII PR MTB In Situ Hybridization](StructureDefinition-mii-pr-mtb-insituhybridization.md), [MII PR MTB Mikrosatelliteninstabilität](StructureDefinition-mii-pr-mtb-mikrosatelliteninstabilitaet.md), [MII PR MTB Mutationslast](StructureDefinition-mii-pr-mtb-mutationslast.md) and [MII PR MTB Ploidie](StructureDefinition-mii-pr-mtb-ploidie.md)
+* Refer to this Profil: [MII PR MTB NGS-Bericht](StructureDefinition-mii-pr-mtb-ngs-bericht.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-molekularer-biomarker.json)
 
@@ -43,7 +31,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_MolGen_MolekularerBiomarker](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.0-ballot.1/StructureDefinition-mii-pr-molgen-molekularer-biomarker.html) 
+Diese Struktur ist abgeleitet von [MII_PR_MolGen_MolekularerBiomarker](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.2/StructureDefinition-mii-pr-molgen-molekularer-biomarker.html) 
 
 #### Terminology Bindings (Differential)
 
@@ -51,18 +39,7 @@ Diese Struktur ist abgeleitet von [MII_PR_MolGen_MolekularerBiomarker](https://m
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_MolGen_MolekularerBiomarker](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.0-ballot.1/StructureDefinition-mii-pr-molgen-molekularer-biomarker.html) 
-
-** Summary **
-
-Must-Support: 3 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Diagnose Primärtumor (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-diagnose-primaertumor.html)
-* [MII PR MTB Diagnose Primärtumor (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnose-primaertumor)](StructureDefinition-mii-pr-mtb-diagnose-primaertumor.md)
+Diese Struktur ist abgeleitet von [MII_PR_MolGen_MolekularerBiomarker](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.2/StructureDefinition-mii-pr-molgen-molekularer-biomarker.html) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -72,7 +49,7 @@ This structure refers to these other structures:
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [MII_PR_MolGen_MolekularerBiomarker](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.0-ballot.1/StructureDefinition-mii-pr-molgen-molekularer-biomarker.html) 
+Diese Struktur ist abgeleitet von [MII_PR_MolGen_MolekularerBiomarker](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.2/StructureDefinition-mii-pr-molgen-molekularer-biomarker.html) 
 
 #### Terminology Bindings (Differential)
 
@@ -82,18 +59,7 @@ Diese Struktur ist abgeleitet von [MII_PR_MolGen_MolekularerBiomarker](https://m
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_MolGen_MolekularerBiomarker](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.0-ballot.1/StructureDefinition-mii-pr-molgen-molekularer-biomarker.html) 
-
-** Summary **
-
-Must-Support: 3 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Diagnose Primärtumor (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-diagnose-primaertumor)](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-diagnose-primaertumor.html)
-* [MII PR MTB Diagnose Primärtumor (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnose-primaertumor)](StructureDefinition-mii-pr-mtb-diagnose-primaertumor.md)
+Diese Struktur ist abgeleitet von [MII_PR_MolGen_MolekularerBiomarker](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.2/StructureDefinition-mii-pr-molgen-molekularer-biomarker.html) 
 
  
 
@@ -204,7 +170,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-m
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -213,11 +179,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-m
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-molekularer-biomarker",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MTB_Molekularer_Biomarker",
   "title" : "MII PR MTB Molekularer Biomarker",
   "status" : "active",
-  "date" : "2026-12-08T13:36:01+00:00",
+  "date" : "2026-12-30T14:31:31+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -226,7 +192,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-m
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Stellt einen gefundenden Biomarker dar. Das Profil ist auf Basis von https://build.fhir.org/ig/HL7/genomics-reporting/StructureDefinition-molecular-biomarker.html nachgebaut.",
+  "description" : "Represents a detected biomarker. The profile is modelled on the Molecular Biomarker profile of HL7 Genomics Reporting (https://build.fhir.org/ig/HL7/genomics-reporting/StructureDefinition-molecular-biomarker.html).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Stellt einen gefundenen Biomarker dar. Das Profil ist dem Profil Molecular Biomarker aus HL7 Genomics Reporting nachgebildet (https://build.fhir.org/ig/HL7/genomics-reporting/StructureDefinition-molecular-biomarker.html)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

@@ -1,8 +1,4 @@
-# MTB-NGS-Bericht Kim Musterperson - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MTB-NGS-Bericht Kim Musterperson**
+# MTB-NGS-Bericht Kim Musterperson - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Example DiagnosticReport: MTB-NGS-Bericht Kim Musterperson
 
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR MTB NGS-Bericht](StructureDefinition-mii-pr-mtb-ngs-bericht.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MTB NGS-Bericht](StructureDefinition-mii-pr-mtb-ngs-bericht.md) version: 2027.0.0
 
-## Genetic analysis report (Genetics) 
+### Genetic analysis report (Genetics) 
 
 | | |
 | :--- | :--- |
@@ -42,7 +38,7 @@ Profile: [MII PR MTB NGS-Bericht](StructureDefinition-mii-pr-mtb-ngs-bericht.md)
   "resourceType" : "DiagnosticReport",
   "id" : "mii-exa-mtb-kim-musterperson-ngs-bericht",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ngs-bericht|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ngs-bericht|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

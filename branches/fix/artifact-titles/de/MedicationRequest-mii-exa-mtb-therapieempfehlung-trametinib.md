@@ -1,8 +1,4 @@
-# Therapieempfehlung Trametinib - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Therapieempfehlung Trametinib**
+# Therapieempfehlung Trametinib - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel MedicationRequest: Therapieempfehlung Trametinib
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Therapieempfehlung Systemische Therapie](StructureDefinition-mii-pr-mtb-therapieempfehlung.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Therapieempfehlung Systemische Therapie](StructureDefinition-mii-pr-mtb-therapieempfehlung.md) version: 2027.0.0
 
 **status**: Active
 
@@ -35,7 +31,7 @@ Profile: [MII PR MTB Therapieempfehlung Systemische Therapie](StructureDefinitio
   "resourceType" : "MedicationRequest",
   "id" : "mii-exa-mtb-therapieempfehlung-trametinib",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung|2027.0.0"]
   },
   "status" : "active",
   "intent" : "option",

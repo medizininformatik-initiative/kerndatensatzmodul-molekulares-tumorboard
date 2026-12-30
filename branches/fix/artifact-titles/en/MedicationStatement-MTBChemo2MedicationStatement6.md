@@ -1,8 +1,4 @@
-# Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 6 (2023-10-12) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 6 (2023-10-12)**
+# Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 6 (2023-10-12) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Example MedicationStatement: Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 6 (2023-10-12)
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Medikation MedicationStatement](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot/StructureDefinition-mii-pr-medikation-medication-statement.html)
+Profile: [MII PR Medikation MedicationStatement](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0/StructureDefinition-mii-pr-medikation-medication-statement.html)
 
 **basedOn**: [MedicationRequest: extension = 1,Predictive value of the biomarker or clinical effectiveness of the corresponding drug in a molecularly stratified cohort was demonstrated in a prospective study or a meta-analysis in the same tumor type.,http://doi.org#10.1200/JCO.2022.40.16_suppl.5512,http://www.ncbi.nlm.nih.gov/pubmed#38055253; status = completed; intent = proposal; medication[x] = MIRVETUXIMAB SORAVTANSINE; authoredOn = 2023-03-28](MedicationRequest-mii-exa-mtb-medication-request-mirvetuximab.md)
 

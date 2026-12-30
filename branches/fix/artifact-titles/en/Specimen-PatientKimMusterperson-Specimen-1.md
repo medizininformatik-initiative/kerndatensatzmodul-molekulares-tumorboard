@@ -1,8 +1,4 @@
-# Kim Musterperson: histology specimen Z 230201/23 (2023-01-02) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Kim Musterperson: histology specimen Z 230201/23 (2023-01-02)**
+# Kim Musterperson: histology specimen Z 230201/23 (2023-01-02) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Example Specimen: Kim Musterperson: histology specimen Z 230201/23 (2023-01-02)
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Patho Specimen](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.patho@2027.0.0-ballot&canonical=https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen)
+Profile: [MII PR Patho Specimen](https://medizininformatik-initiative.github.io/kerndatensatzmodul-PathologieBefund/2027.0.0/StructureDefinition-mii-pr-patho-specimen.html)
 
 **identifier**: Z 230201/23
 

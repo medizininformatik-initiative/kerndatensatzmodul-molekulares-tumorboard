@@ -1,8 +1,4 @@
-# Kim Musterperson: Carboplatin Zyklus 5 (26.04.2023) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Kim Musterperson: Carboplatin Zyklus 5 (26.04.2023)**
+# Kim Musterperson: Carboplatin Zyklus 5 (26.04.2023) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel MedicationStatement: Kim Musterperson: Carboplatin Zyklus 5 (26.04.2023)
 
@@ -12,12 +8,12 @@
 
 -------
 
-Profile: [MII PR Onkologie Systemische Therapie Medikation](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-systemische-therapie-medikation.html)
+Profil: [MII PR Onkologie Systemische Therapie Medikation](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0/StructureDefinition-mii-pr-onko-systemische-therapie-medikation.html)
 
 **partOf**: 
 
 * [Procedure Chemotherapy](Procedure-MTBChemo1Procedure.md)
-* [MedicationStatement: status = completed; medication[x] = ; effective[x] = 2023-04-26](MedicationStatement-MTBChemo1MedicationStatement5.md)
+* [MedicationStatement: status = completed; medication[x] = Z5 Carboplatin AUC5 d1, pegliposomales Doxorubicin 30 mg/m2, d1; effective[x] = 2023-04-26](MedicationStatement-MTBChemo1MedicationStatement5.md)
 
 **status**: Completed
 
@@ -65,6 +61,7 @@ Z5 Carboplatin AUC5 d1, pegliposomales Doxorubicin 30 mg/m2 d1
   "medicationCodeableConcept" : {
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+      "version" : "2023",
       "code" : "L01XA02"
     }]
   },

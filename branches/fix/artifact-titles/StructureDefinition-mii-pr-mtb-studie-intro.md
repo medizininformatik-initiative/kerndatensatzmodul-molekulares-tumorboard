@@ -1,5 +1,4 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Therapieplan-MTB-Beschluss/Studieneinschlussempfehlung/Studieneinschluss-Studie-ResearchStudy.page.md). TODO:REVIEW machine-translated from German. -->
----
+***
 
 ### Content
 
@@ -20,3 +19,5 @@ In future expansion stages, the local study population of a study can, for examp
 Example: Recommended study for Kim Musterperson dated 2023-03-28 (see [Scenarios](guidance.html))
 
 ---
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Therapieplan-MTB-Beschluss/Studieneinschlussempfehlung/Studieneinschluss-Studie-ResearchStudy.page.md). TODO:REVIEW machine-translated from German. -->

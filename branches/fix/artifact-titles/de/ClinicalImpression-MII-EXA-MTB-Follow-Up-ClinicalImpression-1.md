@@ -1,8 +1,4 @@
-# Kim Musterperson: Follow-up (22.10.2023) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Kim Musterperson: Follow-up (22.10.2023)**
+# Kim Musterperson: Follow-up (22.10.2023) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel ClinicalImpression: Kim Musterperson: Follow-up (22.10.2023)
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Clinical Impresssion](StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Clinical Impresssion](StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.md) version: 2027.0.0
 
 **status**: Completed
 
@@ -46,7 +42,7 @@ Profile: [MII PR MTB Clinical Impresssion](StructureDefinition-mii-pr-mtb-follow
   "resourceType" : "ClinicalImpression",
   "id" : "MII-EXA-MTB-Follow-Up-ClinicalImpression-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression|2027.0.0"]
   },
   "status" : "completed",
   "code" : {

@@ -1,8 +1,4 @@
-# Kim Musterperson: surgery hysterectomy (2021-09-30) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Kim Musterperson: surgery hysterectomy (2021-09-30)**
+# Kim Musterperson: surgery hysterectomy (2021-09-30) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Example Procedure: Kim Musterperson: surgery hysterectomy (2021-09-30)
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Prozedur Procedure](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/StructureDefinition-mii-pr-prozedur-procedure.html)
+Profile: [MII PR Prozedur Procedure](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-prozedur-procedure.html)
 
 **partOf**: [Procedure Computertomographie [CT], nativ](Procedure-PatientKimMusterperson-Procedure-4.md)
 

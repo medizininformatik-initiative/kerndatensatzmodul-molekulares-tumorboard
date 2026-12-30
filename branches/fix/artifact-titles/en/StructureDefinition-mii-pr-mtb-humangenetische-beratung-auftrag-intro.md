@@ -1,5 +1,4 @@
-<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Therapieplan-MTB-Beschluss/Weitere-Empfehlungen/Human-genetische-Beratung-Auftrag-ServiceRequest.page.md). TODO:REVIEW machine-translated from German. -->
----
+***
 
 ### Content
 
@@ -24,3 +23,5 @@ The status of an order for human genetic counseling refers to its implementation
 Example: Order for human genetic counseling for Kim Musterperson dated 2023-03-28 (see [Scenarios](guidance.html))
 
 ---
+
+<!-- Migrated from the Simplifier IG (source(s): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Therapieplan-MTB-Beschluss/Weitere-Empfehlungen/Human-genetische-Beratung-Auftrag-ServiceRequest.page.md). TODO:REVIEW machine-translated from German. -->

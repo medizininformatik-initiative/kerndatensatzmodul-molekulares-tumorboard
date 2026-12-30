@@ -1,8 +1,4 @@
-# Application Scenarios - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Application Scenarios**
+# Application Scenarios - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Application Scenarios
 
@@ -13,6 +9,12 @@ The [course of therapy](#course-of-therapy) corresponds to one possible therapy;
 ### Summary
 
 [Patient Kim Musterperson, born 1956-03-14, presented with a diagnosis of peritoneal cancer and was initially assessed surgically (atypical liver segment resection) and by imaging (CT). She then received accompanying maintenance therapy with niraparib.](https://simplifier.net/guide/mii-ig-modul-onkologie-2024-de/MIIIGModulOnkologie/AnwendungsflleInformationsmodell/BeschreibungvonSzenarienfrdieAnwendungderModule.page.md?version=current) Regular CT follow-ups and tumor-board discussions initially showed a stable course, until a local recurrence, increasing ascites and lymph-node metastases manifested. Because of the progression, platinum-based first-line chemotherapy (carboplatin plus pegylated liposomal doxorubicin) was given according to guideline recommendations. After histological confirmation of the malignant cells, a targeted therapy was discussed in the molecular tumor board — over two presentations. The first prioritized recommendation was the switch to mirvetuximab soravtansine, which was implemented after the health insurer's approval.
+
+### Course at a glance
+
+The case in five phases, each with the FHIR profiles used to record it (colours as in the [UML diagrams](uml-diagrams.md)).
+
+![](MII_MTB_Anwendungsszenario_en.svg)
 
 ### Long version
 

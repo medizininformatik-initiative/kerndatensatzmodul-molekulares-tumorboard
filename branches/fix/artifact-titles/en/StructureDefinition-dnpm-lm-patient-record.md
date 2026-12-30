@@ -1,18 +1,6 @@
-# DNPM Patient Record - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **DNPM Patient Record**
+# DNPM Patient Record - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Logical Model: DNPM Patient Record 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://dnpm-dip.net/fhir/StructureDefinition/dnpm-lm-patient-record | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-12-08 | *Computable Name*:DNPM_LM_PatientRecord |
-
- 
-Logical Model for the DNPM DIP MTB Patient Record JSON structure (all 19 top-level keys) 
 
 **Usages:**
 
@@ -22,7 +10,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -37,11 +25,11 @@ Other representations of profile: [CSV](../StructureDefinition-dnpm-lm-patient-r
   "resourceType" : "StructureDefinition",
   "id" : "dnpm-lm-patient-record",
   "url" : "https://dnpm-dip.net/fhir/StructureDefinition/dnpm-lm-patient-record",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "DNPM_LM_PatientRecord",
   "title" : "DNPM Patient Record",
   "status" : "active",
-  "date" : "2026-12-08T13:36:01+00:00",
+  "date" : "2026-12-30T14:31:31+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -51,6 +39,19 @@ Other representations of profile: [CSV](../StructureDefinition-dnpm-lm-patient-r
     }]
   }],
   "description" : "Logical Model for the DNPM DIP MTB Patient Record JSON structure (all 19 top-level keys)",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Logisches Modell für die JSON-Struktur des DNPM-DIP-MTB-Patientendatensatzes (alle 19 Schlüssel der obersten Ebene)"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

@@ -1,8 +1,4 @@
-# Kim Musterperson: IHC PAX8 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Kim Musterperson: IHC PAX8**
+# Kim Musterperson: IHC PAX8 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Example Observation: Kim Musterperson: IHC PAX8
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Immunohistochemistry](StructureDefinition-mii-pr-mtb-immunohistochemistry.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MTB Immunohistochemistry](StructureDefinition-mii-pr-mtb-immunohistochemistry.md) version: 2027.0.0
 
 **status**: Final
 
@@ -35,7 +31,7 @@ Profile: [MII PR MTB Immunohistochemistry](StructureDefinition-mii-pr-mtb-immuno
   "resourceType" : "Observation",
   "id" : "PatientKimMusterperson-MolecularPathologyObservation-2-Pax8",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

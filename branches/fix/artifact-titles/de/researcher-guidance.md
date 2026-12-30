@@ -1,8 +1,4 @@
-# Anleitung für Forschende - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Anleitung**](guidance.md)
-* **Anleitung für Forschende**
+# Anleitung für Forschende - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Anleitung für Forschende
 

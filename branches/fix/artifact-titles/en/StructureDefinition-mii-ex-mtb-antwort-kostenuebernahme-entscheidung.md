@@ -1,17 +1,6 @@
-# MII EX MTB Antwort Kostenuebernahme Entscheidung - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX MTB Antwort Kostenuebernahme Entscheidung**
+# MII EX MTB Antwort Kostenuebernahme Entscheidung - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Extension: MII EX MTB Antwort Kostenuebernahme Entscheidung 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-antwort-kostenuebernahme-entscheidung | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-12-08 | *Computable Name*:MII_EX_MTB_Antwort_Kostenuebernahme_Entscheidung |
-
-Entscheidung zum Antrag zur Kostenuebernahme
 
 **Context of Use**
 
@@ -34,7 +23,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -49,11 +38,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-antwor
   "resourceType" : "StructureDefinition",
   "id" : "mii-ex-mtb-antwort-kostenuebernahme-entscheidung",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-antwort-kostenuebernahme-entscheidung",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_EX_MTB_Antwort_Kostenuebernahme_Entscheidung",
   "title" : "MII EX MTB Antwort Kostenuebernahme Entscheidung",
   "status" : "active",
-  "date" : "2026-12-08T13:36:01+00:00",
+  "date" : "2026-12-30T14:31:31+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -62,7 +51,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-antwor
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Entscheidung zum Antrag zur Kostenuebernahme",
+  "description" : "Decision on the cost coverage request.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Entscheidung zum Antrag auf Kostenübernahme."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -85,7 +87,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-antwor
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX MTB Antwort Kostenuebernahme Entscheidung",
-      "definition" : "Entscheidung zum Antrag zur Kostenuebernahme"
+      "definition" : "Decision on the cost coverage request."
     },
     {
       "id" : "Extension.extension",

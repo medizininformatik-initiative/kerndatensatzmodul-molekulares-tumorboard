@@ -1,8 +1,4 @@
-# Kim Musterperson: CT 22.10.2022, regrediente Milchglasinfiltrate im linken Oberlappen, a. e. entzündlich - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Kim Musterperson: CT 22.10.2022, regrediente Milchglasinfiltrate im linken Oberlappen, a. e. entzündlich**
+# Kim Musterperson: CT 22.10.2022, regrediente Milchglasinfiltrate im linken Oberlappen, a. e. entzündlich - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel Observation: Kim Musterperson: CT 22.10.2022, regrediente Milchglasinfiltrate im linken Oberlappen, a. e. entzündlich
 

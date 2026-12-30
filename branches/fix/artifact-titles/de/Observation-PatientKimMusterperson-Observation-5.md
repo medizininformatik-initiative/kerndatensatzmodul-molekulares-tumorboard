@@ -1,8 +1,4 @@
-# Kim Musterperson: CT 15.07.2022, konstante Flüssigkeitskollektion nach Leberresektion, a. e. postoperativ - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Kim Musterperson: CT 15.07.2022, konstante Flüssigkeitskollektion nach Leberresektion, a. e. postoperativ**
+# Kim Musterperson: CT 15.07.2022, konstante Flüssigkeitskollektion nach Leberresektion, a. e. postoperativ - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel Observation: Kim Musterperson: CT 15.07.2022, konstante Flüssigkeitskollektion nach Leberresektion, a. e. postoperativ
 

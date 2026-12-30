@@ -1,8 +1,4 @@
-# NCT04503278 Age Group - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **NCT04503278 Age Group**
+# NCT04503278 Age Group - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Example Group: NCT04503278 Age Group
 
@@ -12,13 +8,11 @@
 
 -------
 
-**type**: Person
-
-**actual**: false
-
-> **characteristic****code**: Age Group (Adult)**value**: Adulthood (qualifier value)**exclude**: false
-
-> **characteristic****code**: Age Group (Older Adult)**value**: Old age (qualifier value)**exclude**: false
+* Metadata: Type
+  * ?: Person
+* Metadata: Actual
+  * ?: false
+* Metadata: Generated using version 0.5.8 of the sample-content-ig Liquid templates
 
 
 

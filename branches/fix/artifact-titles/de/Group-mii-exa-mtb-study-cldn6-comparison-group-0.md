@@ -1,8 +1,4 @@
-# NCT04503278 Comparison Group: Part 1 - CLDN6 CAR-T - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **NCT04503278 Comparison Group: Part 1 - CLDN6 CAR-T**
+# NCT04503278 Comparison Group: Part 1 - CLDN6 CAR-T - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel Group: NCT04503278 Comparison Group: Part 1 - CLDN6 CAR-T
 
@@ -12,16 +8,11 @@
 
 -------
 
-**type**: Person
-
-**actual**: false
-
-### Characteristics
-
-| | | | |
-| :--- | :--- | :--- | :--- |
-| - | **Code** | **Value[x]** | **Exclude** |
-| * | Exposed to | [Biological: CLDN6 CAR-T](EvidenceVariable-mii-exa-mtb-study-cldn6-evidence-variable-0.md) | false |
+* Metadata: Type
+  * ?: Person
+* Metadata: Actual
+  * ?: false
+* Metadata: Generated using version 0.5.8 of the sample-content-ig Liquid templates
 
 
 

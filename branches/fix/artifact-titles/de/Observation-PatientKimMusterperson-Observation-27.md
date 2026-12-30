@@ -1,8 +1,4 @@
-# Kim Musterperson: CT 22.10.2023, vormaliges Lokalrezidiv metrisch kaum noch fassbar - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Kim Musterperson: CT 22.10.2023, vormaliges Lokalrezidiv metrisch kaum noch fassbar**
+# Kim Musterperson: CT 22.10.2023, vormaliges Lokalrezidiv metrisch kaum noch fassbar - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel Observation: Kim Musterperson: CT 22.10.2023, vormaliges Lokalrezidiv metrisch kaum noch fassbar
 

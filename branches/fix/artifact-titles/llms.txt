@@ -1,30 +1,30 @@
-# de.medizininformatikinitiative.kerndatensatz.mtb#2027.0.0-ballot.1: MII IG Kerndatensatz-Modul Molekulares Tumorboard(en)
+# de.medizininformatikinitiative.kerndatensatz.mtb#2027.0.0: MII IG Kerndatensatz-Modul Molekulares Tumorboard(en)
 
 ## Pages
 
 * [Home](en/index.md)
-* [Examples](en/examples.md)
 * [Downloads](en/downloads.md)
-* [Guidance for Implementers](en/implementer-guidance.md)
-* [DNPM Transformation](en/dnpm-transformation.md)
-* [Panel Catalog](en/panel-katalog.md)
-* [UML Diagrams](en/uml-diagrams.md)
-* [Extensions](en/extensions.md)
-* [Guidance](en/guidance.md)
 * [Application Scenarios](en/anwendungsszenarien.md)
-* [Value Sets](en/value-sets.md)
-* [Capability Statements](en/capability-statements.md)
-* [Code Systems](en/code-systems.md)
-* [Security and Privacy](en/security-and-privacy.md)
-* [Translation Information](en/translationinfo.md)
-* [Metadata Overview](en/metadata.md)
-* [Profiles](en/profiles.md)
-* [Artifacts Summary](en/artifacts.md)
 * [Changelog](en/changes.md)
-* [](en/validate.md)
+* [DNPM Transformation](en/dnpm-transformation.md)
+* [Metadata Overview](en/metadata.md)
 * [Logical Models](en/logical-models.md)
+* [Panel Catalog](en/panel-katalog.md)
+* [Guidance for Implementers](en/implementer-guidance.md)
 * [Versioning](en/version-history.md)
+* [Extensions](en/extensions.md)
+* [Code Systems](en/code-systems.md)
+* [](en/validate.md)
 * [Guidance for Researchers](en/researcher-guidance.md)
+* [UML Diagrams](en/uml-diagrams.md)
+* [Profiles](en/profiles.md)
+* [Examples](en/examples.md)
+* [Guidance](en/guidance.md)
+* [Value Sets](en/value-sets.md)
+* [Security and Privacy](en/security-and-privacy.md)
+* [Capability Statements](en/capability-statements.md)
+* [Artifacts Summary](en/artifacts.md)
+* [Translation Information](en/translationinfo.md)
 
 ## Resources
 
@@ -59,7 +59,9 @@
 * [MII VS Antwort Kostenuebernahme Entscheidung](en/ValueSet-mii-vs-mtb-antwort-kostenuebernahme-entscheidung.md)
 * [MII VS Auftrag Begründung](en/ValueSet-mii-vs-mtb-auftrag-begruendung.md)
 * [MII VS Bestimmungsmethode Tumorzellgehalt](en/ValueSet-mii-vs-mtb-bestimmungsmethode-tumorzellgehalt.md)
+* [MII VS MTB Copy Number Variant Typ](en/ValueSet-mii-vs-mtb-copy-number-variant-typ.md)
 * [MII VS Dosisdichte](en/ValueSet-mii-vs-mtb-dosisdichte.md)
+* [MII VS MTB Einfache Variante Typ](en/ValueSet-mii-vs-mtb-einfache-variante-typ.md)
 * [MII VS Empfehlung Evidenzgrad Zusatzverweis](en/ValueSet-mii-vs-mtb-empfehlung-evidenzgrad-zusatzverweis.md)
 * [MII VS Empfehlung Evidenzgrad](en/ValueSet-mii-vs-mtb-empfehlung-evidenzgrad.md)
 * [MII VS Empfehlung Status Begründung](en/ValueSet-mii-vs-mtb-empfehlung-status-begruendung.md)
@@ -196,12 +198,6 @@
 ### ImplementationGuides
 
 * [MII IG Kerndatensatz-Modul Molekulares Tumorboard](en/ImplementationGuide-mii-ig-mtb.md)
-
-### NamingSystems
-
-* [MII_NS_MTB_NCT](en/NamingSystem-mii-ns-mtb-nct.md)
-* [MII_NS_Studie_DRKS](en/NamingSystem-mii-ns-studie-drks.md)
-* [MII_NS_Studie_EudraCT](en/NamingSystem-mii-ns-studie-eudract.md)
 
 ### Parameters
 

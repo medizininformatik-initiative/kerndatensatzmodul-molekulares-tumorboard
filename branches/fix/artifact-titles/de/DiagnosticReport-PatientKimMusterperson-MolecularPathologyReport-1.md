@@ -1,8 +1,4 @@
-# Kim Musterperson: Molekularpathologie-Befund - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Kim Musterperson: Molekularpathologie-Befund**
+# Kim Musterperson: Molekularpathologie-Befund - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel DiagnosticReport: Kim Musterperson: Molekularpathologie-Befund
 
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR MTB Molecular Pathology Report](StructureDefinition-mii-pr-mtb-molecular-pathology-report.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Molecular Pathology Report](StructureDefinition-mii-pr-mtb-molecular-pathology-report.md) version: 2027.0.0
 
-## Pathology synoptic report 
+### Pathology synoptic report 
 
 | | |
 | :--- | :--- |
@@ -23,7 +19,7 @@ Profile: [MII PR MTB Molecular Pathology Report](StructureDefinition-mii-pr-mtb-
 **Report Details**
 
 * **Code**: [HER2 Ag [Presence] in Tissue by Immune stain](Observation-PatientKimMusterperson-MolecularPathologyObservation-0a-Her2neu.md)
-  * **Value**: 2+
+  * **Wert**: 2+
   * **Flags**: Final
 
 
@@ -35,7 +31,7 @@ Profile: [MII PR MTB Molecular Pathology Report](StructureDefinition-mii-pr-mtb-
   "resourceType" : "DiagnosticReport",
   "id" : "PatientKimMusterperson-MolecularPathologyReport-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-molecular-pathology-report|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-molecular-pathology-report|2027.0.0"]
   },
   "status" : "final",
   "code" : {

@@ -1,8 +1,4 @@
-# Kim Musterperson: CT 22.10.2023, mediastinale Lymphknoten formal noch vermehrt - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Kim Musterperson: CT 22.10.2023, mediastinale Lymphknoten formal noch vermehrt**
+# Kim Musterperson: CT 22.10.2023, mediastinale Lymphknoten formal noch vermehrt - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel Observation: Kim Musterperson: CT 22.10.2023, mediastinale Lymphknoten formal noch vermehrt
 

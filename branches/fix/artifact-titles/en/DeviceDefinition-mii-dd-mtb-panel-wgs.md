@@ -1,8 +1,4 @@
-# Whole Genome Sequencing (generisch) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Whole Genome Sequencing (generisch)**
+# Whole Genome Sequencing (generisch) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## DeviceDefinition: Whole Genome Sequencing (generisch)
 

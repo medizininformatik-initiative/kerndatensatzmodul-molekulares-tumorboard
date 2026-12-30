@@ -1,8 +1,4 @@
-# Kim Musterperson: CT 2022-12-19, increasing irregular contrast enhancement of the peritoneum - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Kim Musterperson: CT 2022-12-19, increasing irregular contrast enhancement of the peritoneum**
+# Kim Musterperson: CT 2022-12-19, increasing irregular contrast enhancement of the peritoneum - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Example Observation: Kim Musterperson: CT 2022-12-19, increasing irregular contrast enhancement of the peritoneum
 

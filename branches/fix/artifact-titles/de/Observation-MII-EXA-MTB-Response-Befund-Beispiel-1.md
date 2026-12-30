@@ -1,8 +1,4 @@
-# Beispiel Response-Befund - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel Response-Befund**
+# Beispiel Response-Befund - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel Observation: Beispiel Response-Befund
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Response Befund](StructureDefinition-mii-pr-mtb-response-befund.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Response Befund](StructureDefinition-mii-pr-mtb-response-befund.md) version: 2027.0.0
 
 **partOf**: [Procedure Zytostatische Chemotherapie, Immuntherapie und antiretrovirale Therapie](Procedure-MII-EXA-MTB-Systemtherapie-Beispiel-1.md)
 
@@ -46,7 +42,7 @@ Profile: [MII PR MTB Response Befund](StructureDefinition-mii-pr-mtb-response-be
   "resourceType" : "Observation",
   "id" : "MII-EXA-MTB-Response-Befund-Beispiel-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund|2027.0.0"]
   },
   "partOf" : [{
     "reference" : "Procedure/MII-EXA-MTB-Systemtherapie-Beispiel-1"
