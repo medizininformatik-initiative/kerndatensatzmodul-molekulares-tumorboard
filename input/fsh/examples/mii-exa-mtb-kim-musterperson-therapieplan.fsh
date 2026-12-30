@@ -1,7 +1,7 @@
 Instance: mii-exa-mtb-kim-musterperson-therapieplan
 InstanceOf: MII_PR_MTB_Therapieplan
-Title: "MTB-Beschluss Kim Musterperson"
-Description: "Beschluss MTB-Fall Kim Musterperson vom 28.03.2023"
+Title: "MTB decision Kim Musterperson"
+Description: "Decision in the tumor board case of Kim Musterperson of 2023-03-28"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan)
 * status = #active

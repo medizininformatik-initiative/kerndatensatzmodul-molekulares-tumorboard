@@ -164,7 +164,24 @@
       ]
     }
   ],
-  "description": "Anfrage zum Studieneinschluss",
+  "description": "Request for enrolment in a study; derives from the corresponding profile of the Studie module.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Anfrage zum Studieneinschluss; leitet vom entsprechenden Profil des Moduls Studie ab."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

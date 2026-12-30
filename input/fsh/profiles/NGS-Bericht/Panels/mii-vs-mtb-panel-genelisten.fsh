@@ -8,7 +8,8 @@
 ValueSet: MII_VS_MTB_Panel_Ofa
 Id: mii-vs-mtb-panel-ofa
 Title: "MII VS MTB Panel OFA"
-Description: "Genliste des Panels: Oncomine Focus Assay (52 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId), Displays = aktuelle HGNC-Symbole."
+Description: "Gene list of the panel Oncomine Focus Assay (52 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols."
+* insert Translation(^description, de-DE, Genliste des Panels Oncomine Focus Assay (52 Gene\). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId\); die Displays sind die aktuellen HGNC-Symbole.)
 * insert VS_Header($mii-vs-mtb-panel-ofa)
 * $HGNC#HGNC:76 "ABL1"
 * $HGNC#HGNC:391 "AKT1"
@@ -66,7 +67,8 @@ Description: "Genliste des Panels: Oncomine Focus Assay (52 Gene). Kodiert mit s
 ValueSet: MII_VS_MTB_Panel_OfaPlus
 Id: mii-vs-mtb-panel-ofa-plus
 Title: "MII VS MTB Panel OFA plus"
-Description: "Genliste des Panels: Oncomine Focus Assay Plus (517 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId), Displays = aktuelle HGNC-Symbole."
+Description: "Gene list of the panel Oncomine Focus Assay Plus (517 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols."
+* insert Translation(^description, de-DE, Genliste des Panels Oncomine Focus Assay Plus (517 Gene\). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId\); die Displays sind die aktuellen HGNC-Symbole.)
 * insert VS_Header($mii-vs-mtb-panel-ofa-plus)
 * $HGNC#HGNC:24086 "A1CF"
 * $HGNC#HGNC:40 "ABCB1"
@@ -589,7 +591,8 @@ Description: "Genliste des Panels: Oncomine Focus Assay Plus (517 Gene). Kodiert
 ValueSet: MII_VS_MTB_Panel_Dhs3501z
 Id: mii-vs-mtb-panel-dhs-3501z
 Title: "MII VS MTB Panel DHS-3501Z"
-Description: "Genliste des Panels: Qiagen DHS-3501Z (275 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId), Displays = aktuelle HGNC-Symbole."
+Description: "Gene list of the panel Qiagen DHS-3501Z (275 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols."
+* insert Translation(^description, de-DE, Genliste des Panels Qiagen DHS-3501Z (275 Gene\). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId\); die Displays sind die aktuellen HGNC-Symbole.)
 * insert VS_Header($mii-vs-mtb-panel-dhs-3501z)
 * $HGNC#HGNC:76 "ABL1"
 * $HGNC#HGNC:583 "APC"
@@ -870,7 +873,8 @@ Description: "Genliste des Panels: Qiagen DHS-3501Z (275 Gene). Kodiert mit stab
 ValueSet: MII_VS_MTB_Panel_Cgp
 Id: mii-vs-mtb-panel-cgp
 Title: "MII VS MTB Panel CGP"
-Description: "Genliste des Panels: SureSelect Cancer CGP Assay (602 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId), Displays = aktuelle HGNC-Symbole."
+Description: "Gene list of the panel SureSelect Cancer CGP Assay (602 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols."
+* insert Translation(^description, de-DE, Genliste des Panels SureSelect Cancer CGP Assay (602 Gene\). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId\); die Displays sind die aktuellen HGNC-Symbole.)
 * insert VS_Header($mii-vs-mtb-panel-cgp)
 * $HGNC#HGNC:76 "ABL1"
 * $HGNC#HGNC:77 "ABL2"
@@ -1478,7 +1482,8 @@ Description: "Genliste des Panels: SureSelect Cancer CGP Assay (602 Gene). Kodie
 ValueSet: MII_VS_MTB_Panel_ArcherLungV2
 Id: mii-vs-mtb-panel-archer-lung-v2
 Title: "MII VS MTB Panel Archer"
-Description: "Genliste des Panels: FusionPlex Archer Lung V2 (17 Gene, Fusionsanalyse). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId), Displays = aktuelle HGNC-Symbole."
+Description: "Gene list of the panel FusionPlex Archer Lung V2 (17 genes, fusion analysis). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols."
+* insert Translation(^description, de-DE, Genliste des Panels FusionPlex Archer Lung V2 (17 Gene\, Fusionsanalyse\). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId\); die Displays sind die aktuellen HGNC-Symbole.)
 * insert VS_Header($mii-vs-mtb-panel-archer-lung-v2)
 * $HGNC#HGNC:427 "ALK"
 * $HGNC#HGNC:1097 "BRAF"
@@ -1501,7 +1506,8 @@ Description: "Genliste des Panels: FusionPlex Archer Lung V2 (17 Gene, Fusionsan
 ValueSet: MII_VS_MTB_Panel_TcmNgs
 Id: mii-vs-mtb-panel-tcm-ngs
 Title: "MII VS MTB Panel TCM NGS"
-Description: "Genliste des Panels: TCM NGS Panel (409 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId), Displays = aktuelle HGNC-Symbole."
+Description: "Gene list of the panel TCM NGS Panel (409 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols."
+* insert Translation(^description, de-DE, Genliste des Panels TCM NGS Panel (409 Gene\). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId\); die Displays sind die aktuellen HGNC-Symbole.)
 * insert VS_Header($mii-vs-mtb-panel-tcm-ngs)
 * $HGNC#HGNC:76 "ABL1"
 * $HGNC#HGNC:77 "ABL2"
@@ -1916,7 +1922,8 @@ Description: "Genliste des Panels: TCM NGS Panel (409 Gene). Kodiert mit stabile
 ValueSet: MII_VS_MTB_Panel_BasicNgs
 Id: mii-vs-mtb-panel-basic-ngs
 Title: "MII VS MTB Panel Basic-NGS"
-Description: "Genliste des Panels: Basic-NGS Panel (36 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId), Displays = aktuelle HGNC-Symbole."
+Description: "Gene list of the panel Basic-NGS Panel (36 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols."
+* insert Translation(^description, de-DE, Genliste des Panels Basic-NGS Panel (36 Gene\). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId\); die Displays sind die aktuellen HGNC-Symbole.)
 * insert VS_Header($mii-vs-mtb-panel-basic-ngs)
 * $HGNC#HGNC:391 "AKT1"
 * $HGNC#HGNC:583 "APC"
@@ -1958,7 +1965,8 @@ Description: "Genliste des Panels: Basic-NGS Panel (36 Gene). Kodiert mit stabil
 ValueSet: MII_VS_MTB_Panel_Tso500Snv
 Id: mii-vs-mtb-panel-tso-500-snv
 Title: "MII VS MTB Panel TSO 500 SNVs"
-Description: "Genliste des Panels: TruSight Oncology 500 — SNV-Genliste (523 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId), Displays = aktuelle HGNC-Symbole."
+Description: "Gene list of the panel TruSight Oncology 500, SNV gene list (523 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols."
+* insert Translation(^description, de-DE, Genliste des Panels TruSight Oncology 500\, SNV-Genliste (523 Gene\). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId\); die Displays sind die aktuellen HGNC-Symbole.)
 * insert VS_Header($mii-vs-mtb-panel-tso-500-snv)
 * $HGNC#HGNC:76 "ABL1"
 * $HGNC#HGNC:77 "ABL2"
@@ -2487,7 +2495,8 @@ Description: "Genliste des Panels: TruSight Oncology 500 — SNV-Genliste (523 G
 ValueSet: MII_VS_MTB_Panel_Tso500Fusion
 Id: mii-vs-mtb-panel-tso-500-fusion
 Title: "MII VS MTB Panel TSO 500 Fusions"
-Description: "Genliste des Panels: TruSight Oncology 500 — Fusions-Genliste (55 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId), Displays = aktuelle HGNC-Symbole."
+Description: "Gene list of the panel TruSight Oncology 500, fusion gene list (55 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols."
+* insert Translation(^description, de-DE, Genliste des Panels TruSight Oncology 500\, Fusions-Genliste (55 Gene\). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId\); die Displays sind die aktuellen HGNC-Symbole.)
 * insert VS_Header($mii-vs-mtb-panel-tso-500-fusion)
 * $HGNC#HGNC:76 "ABL1"
 * $HGNC#HGNC:393 "AKT3"

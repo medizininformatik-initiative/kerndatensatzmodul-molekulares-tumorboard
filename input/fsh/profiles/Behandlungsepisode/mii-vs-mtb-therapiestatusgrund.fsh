@@ -1,7 +1,8 @@
 ValueSet: MII_VS_MTB_Therapiestatusgrund
 Id: mii-vs-mtb-therapiestatusgrund
 Title: "MII VS Therapiestatusgrund"
-Description: "ValueSet zum Therapiestatusgrund"
+Description: "ValueSet for the status reason of a therapy."
+* insert Translation(^description, de-DE, ValueSet zum Therapiestatusgrund.)
 * insert VS_Header($mii-vs-mtb-therapiestatusgrund)
 
 * include codes from system MII_CS_MTB_Therapiestatusgrund

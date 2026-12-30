@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_MTB_Therapiestatusgrund
 Id: mii-cs-mtb-therapiestatusgrund
 Title: "MII CS Therapiestatusgrund"
-Description: "Codesystem zum Status Grund der Systemischen Therapie nach DNPM"
+Description: "Code system for the status reason of a systemic therapy according to DNPM."
+* insert Translation(^description, de-DE, Codesystem zum Statusgrund der systemischen Therapie nach DNPM.)
 * insert CS_Header($mii-cs-mtb-therapiestatusgrund)
 
 * #payment-refused	                            "Kostenübernahme abgelehnt"                     "Kostenübernahme abgelehnt"

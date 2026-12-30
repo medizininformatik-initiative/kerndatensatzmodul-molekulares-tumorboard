@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Consent_Given
 Parent: Observation
 Id: mii-pr-mtb-consent-given
 Title: "MII PR MTB Consent"
-Description: "Beschreibt, ob und wann der Consent zum Einschluss ins MTB gegeben wurde."
+Description: "Describes whether and when consent to inclusion in the molecular tumor board was given."
+* insert Translation(^description, de-DE, Beschreibt\, ob und wann der Consent zum Einschluss ins MTB gegeben wurde.)
 * insert PR_Header
 
 // Observation represents WHO classification

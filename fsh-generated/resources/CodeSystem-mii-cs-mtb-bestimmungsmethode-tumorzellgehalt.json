@@ -5,7 +5,24 @@
   "name": "MII_CS_MTB_BestimmungsmethodeTumorzellgehalt",
   "id": "mii-cs-mtb-bestimmungsmethode-tumorzellgehalt",
   "title": "MII CS Bestimmungsmethode Tumorzellgehalt",
-  "description": "Angewandte Methode zur Bestimmung des Tumorzellgehalts",
+  "description": "Method used to determine the tumor cell content.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Angewandte Methode zur Bestimmung des Tumorzellgehalts."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-bestimmungsmethode-tumorzellgehalt",
   "concept": [
     {

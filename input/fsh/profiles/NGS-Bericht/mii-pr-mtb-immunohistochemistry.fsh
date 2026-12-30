@@ -7,7 +7,8 @@ Profile: MII_PR_MTB_Immunohistochemistry
 Parent: MII_PR_MTB_Molekularer_Biomarker // Evtl von Observation von MolecularBiomarker erben
 Id: mii-pr-mtb-immunohistochemistry
 Title: "MII PR MTB Immunohistochemistry"
-Description: "Immunhistorchemistry report"
+Description: "Immunohistochemistry (IHC): generic finding on the detection of a protein in tissue (SNOMED CT 1234806008), with the protein/gene studied, result and specimen. Base profile for the specific IHC profiles HER2, PD-L1 and phosphorylation; part of the molecular pathology report."
+* insert Translation(^description, de-DE, Immunhistochemie (IHC\): generischer Befund zum Nachweis eines Proteins im Gewebe (SNOMED CT 1234806008\)\, mit untersuchtem Protein/Gen\, Ergebnis und Probe. Basisprofil für die spezifischen IHC-Profile HER2\, PD-L1 und Phosphorylierung; Teil des Molekularpathologie-Befunds.)
 * insert PR_Header
 * identifier MS
 

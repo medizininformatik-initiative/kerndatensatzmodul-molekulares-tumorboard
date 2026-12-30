@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Biopsie_Auftrag
 Parent: ServiceRequest
 Id: mii-pr-mtb-biopsie-auftrag
 Title: "MII PR MTB Biopsie Auftrag"
-Description: "Auftrag zur (erneuten) Biopsie"
+Description: "Request for a (renewed) biopsy."
+* insert Translation(^description, de-DE, Auftrag zur (erneuten\) Biopsie.)
 * insert PR_Header
 
 * status ^short = "draft | active | on-hold | revoked | completed | entered-in-error | unknown"

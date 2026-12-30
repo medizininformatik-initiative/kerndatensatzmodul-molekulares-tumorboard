@@ -17,7 +17,24 @@
       ]
     }
   ],
-  "description": "Sequenzierbezogenen Metriken der Genomic Study Analysis",
+  "description": "Sequencing-related metrics of the Genomic Study Analysis.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Sequenzierbezogene Metriken der Genomic Study Analysis."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "complex-type",
   "abstract": false,
@@ -36,7 +53,7 @@
         "id": "Extension",
         "path": "Extension",
         "short": "MII EX MTB Antrag GenomicsStudyAnalysis Metrics",
-        "definition": "Sequenzierbezogenen Metriken der Genomic Study Analysis"
+        "definition": "Sequencing-related metrics of the Genomic Study Analysis."
       },
       {
         "id": "Extension.extension:read-depth",

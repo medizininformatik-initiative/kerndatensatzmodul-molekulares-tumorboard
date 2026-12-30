@@ -2,7 +2,8 @@ Extension: MII_EX_MTB_Antwort_Kostenuebernahme_Entscheidung
 Id: mii-ex-mtb-antwort-kostenuebernahme-entscheidung
 Context: ClaimResponse
 Title: "MII EX MTB Antwort Kostenuebernahme Entscheidung"
-Description: "Entscheidung zum Antrag zur Kostenuebernahme"
+Description: "Decision on the cost coverage request."
+* insert Translation(^description, de-DE, Entscheidung zum Antrag auf Kostenübernahme.)
 * insert EX_Header($mii-ex-mtb-antwort-kostenuebernahme-entscheidung)
 
 * value[x] only CodeableConcept

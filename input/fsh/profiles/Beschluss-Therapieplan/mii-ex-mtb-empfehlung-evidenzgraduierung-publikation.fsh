@@ -2,7 +2,8 @@ Extension: MII_EX_MTB_Empfehlung_Publikation
 Id: mii-ex-mtb-empfehlung-publikation
 Context: MedicationRequest, RequestGroup, ServiceRequest
 Title: "MII EX MTB Empfehlung Publikation"
-Description: "Verweis auf Publikation der (einzelnen) Empfehlung"
+Description: "Reference to a publication supporting the (individual) recommendation."
+* insert Translation(^description, de-DE, Verweis auf eine Publikation zur (einzelnen\) Empfehlung.)
 * insert EX_Header($mii-ex-mtb-empfehlung-publikation)
 
 * value[x] 1..1 MS

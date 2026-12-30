@@ -4,7 +4,24 @@
   "name": "MII_VS_MTB_MMR_Proficiency",
   "id": "mii-vs-mtb-mmr-proficiency",
   "title": "MII VS Mismatch Repair Protein Proficiency",
-  "description": "ValueSet zum MMR-Protein-Proficiency auf Basis von Immunhistochemie",
+  "description": "ValueSet for mismatch repair proficiency by immunohistochemistry.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "ValueSet zur Mismatch-Repair-Profizienz auf Basis von Immunhistochemie."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-mmr-proficiency",
   "version": "2027.0.0",
   "publisher": "Medizininformatik Initiative",

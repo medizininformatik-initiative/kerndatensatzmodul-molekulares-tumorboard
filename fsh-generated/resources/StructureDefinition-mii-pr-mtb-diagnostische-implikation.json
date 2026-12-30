@@ -128,7 +128,24 @@
       ]
     }
   ],
-  "description": "Beschreibt den Zusammenhang zwischen einem oder mehreren Genotyp/Haplotyp/Varianten und Beweisen für oder gegen eine bestimmte Krankheit.",
+  "description": "Describes the association between one or more genotypes, haplotypes or variants and evidence for or against a particular disease.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Beschreibt den Zusammenhang zwischen einem oder mehreren Genotypen, Haplotypen oder Varianten und Belegen für oder gegen eine bestimmte Krankheit."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

@@ -3,7 +3,8 @@ Parent: ServiceRequest
 //Parent: MII_PR_Patho_Service_Request -> requester and encounter required, but probably unknown (only recommendation)
 Id: mii-pr-mtb-histologie-evaluation-auftrag
 Title: "MII PR MTB Histologie-Evaluation Auftrag"
-Description: "Auftrag zur (erneuten) Histologie-Evaluation"
+Description: "Request for a (renewed) histology evaluation."
+* insert Translation(^description, de-DE, Auftrag zur (erneuten\) Histologie-Evaluation.)
 * insert PR_Header
 
 * status ^short = "draft | active | on-hold | revoked | completed | entered-in-error | unknown"

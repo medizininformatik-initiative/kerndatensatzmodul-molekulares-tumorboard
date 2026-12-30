@@ -3,7 +3,8 @@ Profile: MII_PR_MTB_Molekularer_Biomarker
 Parent: MII_PR_MolGen_MolekularerBiomarker
 Id: mii-pr-mtb-molekularer-biomarker
 Title: "MII PR MTB Molekularer Biomarker"
-Description: "Stellt einen gefundenden Biomarker dar. Das Profil ist auf Basis von https://build.fhir.org/ig/HL7/genomics-reporting/StructureDefinition-molecular-biomarker.html nachgebaut."
+Description: "Represents a detected biomarker. The profile is modelled on the Molecular Biomarker profile of HL7 Genomics Reporting (https://build.fhir.org/ig/HL7/genomics-reporting/StructureDefinition-molecular-biomarker.html)."
+* insert Translation(^description, de-DE, Stellt einen gefundenen Biomarker dar. Das Profil ist dem Profil Molecular Biomarker aus HL7 Genomics Reporting nachgebildet (https://build.fhir.org/ig/HL7/genomics-reporting/StructureDefinition-molecular-biomarker.html\).)
 * insert PR_Header
 
 * focus MS 

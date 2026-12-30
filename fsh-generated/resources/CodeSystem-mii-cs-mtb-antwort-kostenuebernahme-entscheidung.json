@@ -5,7 +5,24 @@
   "name": "MII_CS_MTB_Antwort_Kostenuebernahme_Entscheidung",
   "id": "mii-cs-mtb-antwort-kostenuebernahme-entscheidung",
   "title": "MII CS Antwort Kostenuebernahme Entscheidung",
-  "description": "Codesystem zum Status der Antwort zur Kostenuebernahme nach DNPM",
+  "description": "Code system for the decision on a cost coverage request according to DNPM.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Codesystem zur Entscheidung über den Antrag auf Kostenübernahme nach DNPM."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-antwort-kostenuebernahme-entscheidung",
   "concept": [
     {

@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Antrag_Kostenuebernahme
 Parent: Claim
 Id: mii-pr-mtb-antrag-kostenuebernahme
 Title: "MII PR MTB Antrag Kostenuebernahme"
-Description: "Antrag Kostenübernahme"
+Description: "Cost coverage request to a payer."
+* insert Translation(^description, de-DE, Antrag auf Kostenübernahme an einen Kostenträger.)
 * insert PR_Header
 
 * status MS

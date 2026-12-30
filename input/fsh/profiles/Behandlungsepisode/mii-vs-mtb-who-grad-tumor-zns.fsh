@@ -1,7 +1,8 @@
 ValueSet: MII_VS_MTB_WHO_Grad_Tumor_ZNS
 Id: mii-vs-mtb-who-grad-tumor-zns
 Title: "MII VS WHO Grad Tumor ZNS"
-Description: "ValueSet zum Grad eines Tumors nach WHO-Klassifikation der Tumoren des zentralen Nervensystems"
+Description: "ValueSet for the tumor grade according to the WHO classification of tumors of the central nervous system."
+* insert Translation(^description, de-DE, ValueSet zum Grad eines Tumors nach der WHO-Klassifikation der Tumoren des zentralen Nervensystems.)
 * insert VS_Header($mii-vs-mtb-who-grad-tumor-zns)
 //* include codes from system $SCT where concept descendant-of #396921005
 

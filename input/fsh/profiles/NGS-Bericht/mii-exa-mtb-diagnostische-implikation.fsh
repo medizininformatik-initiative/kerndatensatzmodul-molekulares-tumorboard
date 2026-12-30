@@ -1,8 +1,8 @@
 Instance: MII-EXA-MTB-Diagnostische-Implikation-1
 InstanceOf: MII_PR_MTB_Diagnostische_Implikation
 Usage: #example
-Title: "Beispiel fuer BRAF Mutation MTB Diagnostische Implikation"
-Description: "Beispiel fuer diagnostische Implikation im Kontext des Molecular Tumor Boards basierend auf einer BRAF-Mutation."
+Title: "Example diagnostic implication of a BRAF mutation"
+Description: "Example of a diagnostic implication in the context of the molecular tumor board, based on a BRAF mutation."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnostische-implikation)
 * status = #final

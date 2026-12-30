@@ -1,8 +1,8 @@
 // MTB-NGS-Bericht Kim Musterperson
 Instance: mii-exa-mtb-kim-musterperson-ngs-bericht
 InstanceOf: MII_PR_MTB_NGS_Bericht
-Title: "MTB-NGS-Bericht Kim Musterperson"
-Description: "Ergebnisse des NGS-Bericht von Kim Musterperson"
+Title: "MTB NGS report Kim Musterperson"
+Description: "Results of the NGS report of Kim Musterperson"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ngs-bericht)
 * status = #final
@@ -17,8 +17,8 @@ Usage: #example
 
 Instance: mii-exa-mtb-kim-musterperson-genomic-study
 InstanceOf: MII_PR_MTB_Genomic_Study
-Title: "MTB-NGS-Bericht Kim Musterperson Genomic Study"
-Description: "Details zur Durchführung NGS-Bericht von Kim Musterperson"
+Title: "MTB NGS report Kim Musterperson: GenomicStudy"
+Description: "Details of how the NGS report of Kim Musterperson was performed"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study)
 * status = #completed
@@ -29,8 +29,8 @@ Usage: #example
 
 Instance: mii-exa-mtb-kim-musterperson-genomic-study-analysis-1
 InstanceOf: MII_PR_MTB_Genomic_Study_Analysis
-Title: "MTB-NGS-Bericht Kim Musterperson Analyse TSO500"
-Description: "Details zur Analyse NGS-Bericht von Kim Musterperson - TSO500"
+Title: "MTB NGS report Kim Musterperson: analysis TSO500"
+Description: "Details of the analysis of the NGS report of Kim Musterperson: TSO500"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis)
 * status = #completed
@@ -50,8 +50,8 @@ Usage: #example
 
 Instance: mii-exa-mtb-kim-musterperson-genomic-study-analysis-2
 InstanceOf: MII_PR_MTB_Genomic_Study_Analysis
-Title: "MTB-NGS-Bericht Kim Musterperson HLA Status"
-Description: "Diagnostische Prozeduren  NGS-Bericht von Kim Musterperson - HLA-Status - keine näheren Angaben in Beispiel"
+Title: "MTB NGS report Kim Musterperson: analysis HLA status"
+Description: "Diagnostic procedure of the NGS report of Kim Musterperson: HLA status; the example gives no further details"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis)
 * status = #completed
@@ -61,8 +61,8 @@ Usage: #example
 
 Instance: mii-exa-mtb-kim-musterperson-genomic-study-analysis-3
 InstanceOf: MII_PR_MTB_Genomic_Study_Analysis
-Title: "MTB-NGS-Bericht Kim Musterperson Analyse Immunhistochemie"
-Description: "Diagnostische Prozeduren - MolPatho-Bericht von Kim Musterperson - Immunhistochemie"
+Title: "MTB NGS report Kim Musterperson: analysis immunohistochemistry"
+Description: "Diagnostic procedure of the molecular pathology report of Kim Musterperson: immunohistochemistry"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis)
 * status = #completed
@@ -76,8 +76,8 @@ Usage: #example
 // Nachweis einer pathogenen TP53-Mutation ohne direkte therapeutische Relevanz.
 Instance: mii-exa-mtb-kim-musterperson-EinfacheVariante-TP53
 InstanceOf: MII_PR_MTB_Einfache_Variante
-Title: "TP53 Einfache Variante"
-Description: "Nachweis einer pathogenen TP53-Mutation"
+Title: "TP53 simple variant"
+Description: "Detection of a pathogenic TP53 mutation"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante)
 * status = #final
@@ -95,8 +95,8 @@ Usage: #example
 // Diagnostische Implikation der TP53 Mutation (Pathogenität)
 Instance: mii-exa-mtb-kim-musterperson-DiagnostischeImplikation-TP53
 InstanceOf: MII_PR_MTB_Diagnostische_Implikation
-Title: "TP53 Diagnostische Implikation"
-Description: "Diagnostische Bedeutung der festgestellten TP53 Mutation"
+Title: "TP53 diagnostic implication"
+Description: "Diagnostic significance of the detected TP53 mutation"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnostische-implikation)
 * status = #final
@@ -110,8 +110,8 @@ Usage: #example
 // Nachweis einer PIK3R1-Mutation.
 Instance: mii-exa-mtb-kim-musterperson-EinfacheVariante-PIK3R1
 InstanceOf: MII_PR_MTB_Einfache_Variante
-Title: "PIK3R1 Einfache Variante"
-Description: "Nachweis einer PIK3R1-Mutation"
+Title: "PIK3R1 simple variant"
+Description: "Detection of a PIK3R1 mutation"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante)
 * status = #final
@@ -133,8 +133,8 @@ Usage: #example
 // Therapeutische Implikation der PIK3R1 Mutation
 Instance: mii-exa-mtb-kim-musterperson-TherapeutischeImplikation-PIK3R1
 InstanceOf: MII_PR_MTB_Therapeutische_Implikation
-Title: "PIK3R1 Therapeutische Implikation"
-Description: "Therapeutische Bedeutung der festgestellten PIK3R1 Mutation"
+Title: "PIK3R1 therapeutic implication"
+Description: "Therapeutic significance of the detected PIK3R1 mutation"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapeutische-implikation)
 * status = #final
@@ -151,8 +151,8 @@ Usage: #example
 // Kopienzahlveränderung von CCNE1.
 Instance: mii-exa-mtb-kim-musterperson-CNVariante-CCNE1
 InstanceOf: MII_PR_MTB_Copy_Number_Variant
-Title: "CCNE1 Einfache Variante 2"
-Description: "Kopienzahlveränderung bei einer CCNE1-Mutation"
+Title: "CCNE1 copy number variant"
+Description: "Copy number change of CCNE1"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant)
 * status = #final

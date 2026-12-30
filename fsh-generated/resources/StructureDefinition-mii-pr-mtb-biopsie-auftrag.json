@@ -17,7 +17,24 @@
       ]
     }
   ],
-  "description": "Auftrag zur (erneuten) Biopsie",
+  "description": "Request for a (renewed) biopsy.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Auftrag zur (erneuten) Biopsie."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

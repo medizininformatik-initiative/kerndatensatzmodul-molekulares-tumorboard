@@ -1,8 +1,8 @@
 Instance: MII-EXA-MTB-Copy-Number-Variant-1
 InstanceOf: MII_PR_MTB_Copy_Number_Variant
 Usage: #example
-Title: "Beispiel fuer Copy Number Variant"
-Description: "Beispiel fuer eine Copy Number Variant (CNV)."
+Title: "Example copy number variant"
+Description: "Example of a copy number variant (CNV)."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant)
 * status = #final

@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Follow_Up_ClinicalImpression
 Parent: ClinicalImpression
 Id: mii-pr-mtb-follow-up-clinicalimpression
 Title: "MII PR MTB Clinical Impresssion"
-Description: "Follow-Up als Prozess des Einholens von Informationen über durchgeführte Therapien & Kostenuebernahmen"
+Description: "Follow-up as the process of collecting information on therapies carried out and on cost coverage."
+* insert Translation(^description, de-DE, Follow-up als Prozess des Einholens von Informationen über durchgeführte Therapien und Kostenübernahmen.)
 * insert PR_Header
 
 * status 1..1 MS // in-progress | completed | entered-in-error

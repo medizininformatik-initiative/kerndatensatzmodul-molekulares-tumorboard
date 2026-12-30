@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Tumorausbreitung
 Parent: Observation
 Id: mii-pr-mtb-tumorausbreitung
 Title: "MII PR MTB Tumorausbreitung"
-Description: "Angabe zur Tumorausbreitung"
+Description: "Extent of tumor spread."
+* insert Translation(^description, de-DE, Angabe zur Tumorausbreitung.)
 * insert PR_Header
 
 // Tumor stage at time of "Aware of diagnosis" or "Diagnosis deferred"

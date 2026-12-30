@@ -8,6 +8,8 @@ RuleSet: BundleResource(type,id)
 Instance: mii-exa-mtb-kim-musterperson-bundle
 InstanceOf: Bundle
 Usage: #example
+Title: "Kim Musterperson: transaction bundle of the MTB case"
+Description: "Transaction bundle containing all example resources of the Kim Musterperson MTB case."
 
 * type = #transaction
 * insert BundleResource(ClinicalImpression, mii-exa-mtb-kim-musterperson-behandlungsepisode)

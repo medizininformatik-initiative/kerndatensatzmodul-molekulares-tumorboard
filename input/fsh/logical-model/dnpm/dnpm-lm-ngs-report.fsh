@@ -9,6 +9,7 @@ Parent: Element
 Id: dnpm-lm-ngs-report
 Title: "DNPM NGS Report"
 Description: "Logical Model for a single entry in the DNPM DIP MTB Patient Record ngsReports array"
+* insert Translation(^description, de-DE, Logisches Modell für einen einzelnen Eintrag im Array ngsReports des DNPM-DIP-MTB-Patientendatensatzes)
 * ^url = "https://dnpm-dip.net/fhir/StructureDefinition/dnpm-lm-ngs-report"
 * ^status = #active
 

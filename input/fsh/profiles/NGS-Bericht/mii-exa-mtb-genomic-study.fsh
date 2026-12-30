@@ -1,7 +1,8 @@
 Instance: MII-EXA-MTB-GenomicStudy-1
 InstanceOf: MII_PR_MTB_Genomic_Study
 Usage: #example
-Title: "Beispiel fuer einen GenomicStudy"
+Title: "Example GenomicStudy"
+Description: "Minimal example of a GenomicStudy that bundles the analyses of an NGS examination."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study)
 * extension[genomic-study-analysis][+].valueReference = Reference(MII-EXA-MTB-GenomicStudyAnalysis-1)
@@ -12,7 +13,8 @@ Title: "Beispiel fuer einen GenomicStudy"
 Instance: MII-EXA-MTB-GenomicStudyAnalysis-1
 InstanceOf: MII_PR_MTB_Genomic_Study_Analysis
 Usage: #example
-Title: "Beispiel fuer einen GenomicStudyAnalysis"
+Title: "Example GenomicStudyAnalysis"
+Description: "Minimal example of a single analysis within a GenomicStudy."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis)
 * status = #completed
@@ -30,7 +32,8 @@ Title: "Beispiel fuer einen GenomicStudyAnalysis"
 Instance: MII-EXA-MTB-Device-Sequencer-1
 InstanceOf: MII_PR_MTB_Genomic_Study_Device
 Usage: #example
-Title: "Beispiel fuer einen Sequencer"
+Title: "Example sequencer"
+Description: "Example of a sequencing device referenced by a GenomicStudyAnalysis."
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-device)
 * manufacturer = "Illumina"
 * deviceName.name = "Illumina NovaSeq X Plus"
@@ -39,7 +42,8 @@ Title: "Beispiel fuer einen Sequencer"
 Instance: MII-EXA-MTB-Device-SequencingKit-1
 InstanceOf: Device
 Usage: #example
-Title: "Beispiel für ein SequencingKit"
+Title: "Example sequencing kit"
+Description: "Example of a sequencing kit referenced by a GenomicStudyAnalysis."
 * manufacturer = "Illumina"
 * deviceName.name = "NovaSeq X Reagent Kit (300 cycles)"
 * deviceName.type = #user-friendly-name
@@ -47,7 +51,8 @@ Title: "Beispiel für ein SequencingKit"
 Instance: MII-EXA-MTB-Device-LibraryPreparation-Kit-1
 InstanceOf: Device
 Usage: #example
-Title: "Beispiel für ein Library Preparation Kit"
+Title: "Example library preparation kit"
+Description: "Example of a library preparation kit referenced by a GenomicStudyAnalysis."
 * manufacturer = "Illumina"
 * deviceName.name = " Illumina TruSeq DNA PCR-Free"
 * deviceName.type = #user-friendly-name

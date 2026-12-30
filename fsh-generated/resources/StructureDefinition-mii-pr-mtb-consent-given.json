@@ -17,7 +17,24 @@
       ]
     }
   ],
-  "description": "Beschreibt, ob und wann der Consent zum Einschluss ins MTB gegeben wurde.",
+  "description": "Describes whether and when consent to inclusion in the molecular tumor board was given.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Beschreibt, ob und wann der Consent zum Einschluss ins MTB gegeben wurde."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

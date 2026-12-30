@@ -4,7 +4,24 @@
   "name": "MII_VS_MTB_Panel_Cgp",
   "id": "mii-vs-mtb-panel-cgp",
   "title": "MII VS MTB Panel CGP",
-  "description": "Genliste des Panels: SureSelect Cancer CGP Assay (602 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId), Displays = aktuelle HGNC-Symbole.",
+  "description": "Gene list of the panel SureSelect Cancer CGP Assay (602 genes). Coded with stable HGNC IDs (system genenames.org/geneId); the displays are the current HGNC symbols.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Genliste des Panels SureSelect Cancer CGP Assay (602 Gene). Kodiert mit stabilen HGNC-IDs (System genenames.org/geneId); die Displays sind die aktuellen HGNC-Symbole."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-panel-cgp",
   "version": "2027.0.0",
   "publisher": "Medizininformatik Initiative",

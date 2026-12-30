@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_MTB_Empfehlung_EvidenzgradZusatzverweis
 Id: mii-cs-mtb-empfehlung-evidenzgrad-zusatzverweis
 Title: "MII CS Empfehlung Evidenzgrad Zusatzverweis"
-Description: "Zusatzverweis zum Evidenzgrad einer Empfehlung"
+Description: "Addendum to the level of evidence of a recommendation."
+* insert Translation(^description, de-DE, Zusatzverweis zum Evidenzgrad einer Empfehlung.)
 * insert CS_Header($mii-cs-mtb-empfehlung-evidenzgrad-zusatzverweis)
 //* insert CS_Citation(doi:10.1002/ijc.32358)
 

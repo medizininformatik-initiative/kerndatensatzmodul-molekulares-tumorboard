@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_NGS_Bericht
 Parent: DiagnosticReport
 Id: mii-pr-mtb-ngs-bericht
 Title: "MII PR MTB NGS-Bericht"
-Description: "NGS-Bericht zu einer Probe"
+Description: "NGS report on a specimen."
+* insert Translation(^description, de-DE, NGS-Bericht zu einer Probe.)
 * insert PR_Header
 
 * issued MS
@@ -164,7 +165,8 @@ Extension: MII_EX_MTB_NGS_Bericht_Genomic_Study
 Id: mii-ex-mtb-ngs-bericht-genomic-study
 Context: DiagnosticReport
 Title: "MII EX MTB NGS Bericht Metadaten"
-Description: "Metadaten des NGS-Berichts"
+Description: "Metadata of the NGS report."
+* insert Translation(^description, de-DE, Metadaten des NGS-Berichts.)
 * insert EX_Header($mii-ex-mtb-ngs-bericht-genomic-study)
 
 * value[x] only Reference

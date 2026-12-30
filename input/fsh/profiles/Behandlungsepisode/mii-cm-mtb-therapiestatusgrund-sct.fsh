@@ -7,7 +7,8 @@ Usage: #definition
 * status = #active
 * experimental = false
 * date = 2025-05-01
-* description = "Mapping der Codes zur Begründung des Therapiestatus nach SNOMED CT"
+* description = "Mapping of the therapy status reason codes to SNOMED CT."
+* insert Translation(description, de-DE, Mapping der Codes zur Begründung des Therapiestatus nach SNOMED CT.)
 * purpose = "Technische Mappings zur Transformation der Therapiestatusgründe nach SNOMED CT"
 
 * sourceUri = $mii-vs-mtb-therapiestatusgrund

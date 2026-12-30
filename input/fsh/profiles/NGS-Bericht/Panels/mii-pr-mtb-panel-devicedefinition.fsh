@@ -7,7 +7,8 @@
 CodeSystem: MII_CS_MTB_Panel_Capability
 Id: mii-cs-mtb-panel-capability
 Title: "MII CS MTB Panel Capability"
-Description: "Analytische Faehigkeiten eines Sequenzier-Panels (aus dem Panel-Metadatenkatalog abgeleitet). TODO:REVIEW"
+Description: "Analytical capabilities of a sequencing panel, derived from the panel metadata catalog."
+* insert Translation(^description, de-DE, Analytische Fähigkeiten eines Sequenzier-Panels\, abgeleitet aus dem Panel-Metadatenkatalog.)
 * insert CS_Header($mii-cs-mtb-panel-capability)
 * #snv-detection "SNV-Detektion" "Detektion einfacher Varianten (SNVs/kleine Indels)"
 * #fusion-detection "Fusions-Detektion" "Detektion von Genfusionen"
@@ -19,7 +20,8 @@ Description: "Analytische Faehigkeiten eines Sequenzier-Panels (aus dem Panel-Me
 ValueSet: MII_VS_MTB_Panel_Capability
 Id: mii-vs-mtb-panel-capability
 Title: "MII VS MTB Panel Capability"
-Description: "Analytische Faehigkeiten eines Sequenzier-Panels."
+Description: "Analytical capabilities of a sequencing panel."
+* insert Translation(^description, de-DE, Analytische Fähigkeiten eines Sequenzier-Panels.)
 * insert VS_Header($mii-vs-mtb-panel-capability)
 * include codes from system MII_CS_MTB_Panel_Capability
 
@@ -27,7 +29,8 @@ Extension: MII_EX_MTB_Panel_Gene_List
 Id: mii-ex-mtb-panel-gene-list
 Context: DeviceDefinition
 Title: "MII EX MTB Panel Gene List"
-Description: "Genliste eines Sequenzier-Panels als Kanonische Referenz auf ein ValueSet mit HGNC-Genen, optional nach analytischem Scope (SNV/Fusion) unterschieden."
+Description: "Gene list of a sequencing panel as a canonical reference to a ValueSet of HGNC genes, optionally distinguished by analytical scope (SNV/fusion)."
+* insert Translation(^description, de-DE, Genliste eines Sequenzier-Panels als kanonische Referenz auf ein ValueSet mit HGNC-Genen\, optional nach analytischem Scope (SNV/Fusion\) unterschieden.)
 * insert EX_Header($mii-ex-mtb-panel-gene-list)
 * extension contains geneList 1..1 MS and scope 0..1 MS
 * extension[geneList].value[x] only canonical
@@ -40,7 +43,8 @@ Profile: MII_PR_MTB_Panel_DeviceDefinition
 Parent: DeviceDefinition
 Id: mii-pr-mtb-panel-devicedefinition
 Title: "MII PR MTB Panel DeviceDefinition"
-Description: "Katalog-Template eines Sequenzier-Panel-Produkts (Genpanel): Hersteller, Produktname/Version, analytische Faehigkeiten und Genliste(n). Konkrete Geraete/Kits einer Einrichtung verweisen via Device.definition auf ihr Template."
+Description: "Catalog template of a sequencing panel product (gene panel): manufacturer, product name and version, analytical capabilities and gene list(s). The concrete devices or kits of a site refer to their template via Device.definition."
+* insert Translation(^description, de-DE, Katalog-Template eines Sequenzier-Panel-Produkts (Genpanel\): Hersteller\, Produktname und Version\, analytische Fähigkeiten und Genliste(n\). Konkrete Geräte oder Kits einer Einrichtung verweisen über Device.definition auf ihr Template.)
 * insert PR_Header
 * type 1..1 MS
 * type = $mii-cs-mtb-genomicanalysis-devicefunction#gene-panel

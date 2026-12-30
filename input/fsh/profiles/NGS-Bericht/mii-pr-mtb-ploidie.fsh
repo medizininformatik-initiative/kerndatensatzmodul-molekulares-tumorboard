@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Ploidie
 Parent: MII_PR_MTB_Molekularer_Biomarker
 Id: mii-pr-mtb-ploidie
 Title: "MII PR MTB Ploidie"
-Description: "Beschreibt die Gesamtploidie des Tumors. Die Ploidie ist ein Indikator für die Tumorproliferation und die Tumoraggressivität."
+Description: "Describes the overall ploidy of the tumor. Ploidy is an indicator of tumor proliferation and tumor aggressiveness."
+* insert Translation(^description, de-DE, Beschreibt die Gesamtploidie des Tumors. Die Ploidie ist ein Indikator für die Tumorproliferation und die Tumoraggressivität.)
 * insert PR_Header
 
 * focus MS 

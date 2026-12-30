@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Einfache_Variante
 Parent: MII_PR_MolGen_Variante
 Id: mii-pr-mtb-einfache-variante
 Title: "MII PR MTB Einfache Variante"
-Description: "Beschreibt eine gefundene genetische Variante."
+Description: "Describes a detected simple genetic variant with a mandatory DNA change type (for example SNV, insertion or deletion)."
+* insert Translation(^description, de-DE, Beschreibt eine gefundene einfache genetische Variante mit verpflichtendem DNA-Change-Type (zum Beispiel SNV\, Insertion oder Deletion\).)
 * insert PR_Header
 
 * identifier MS

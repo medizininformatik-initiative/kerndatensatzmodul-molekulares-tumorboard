@@ -128,7 +128,24 @@
       ]
     }
   ],
-  "description": "RNA-Fusion",
+  "description": "Gene fusion detected at the RNA level.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Auf RNA-Ebene nachgewiesene Genfusion."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

@@ -17,7 +17,24 @@
       ]
     }
   ],
-  "description": "Grad des Tumors nach MSKCC Oncotree Klassifikation",
+  "description": "Classification of the tumor according to MSKCC OncoTree.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Klassifikation des Tumors nach MSKCC OncoTree."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

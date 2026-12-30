@@ -17,7 +17,24 @@
       ]
     }
   ],
-  "description": "Onkologische Diagnose",
+  "description": "Oncological diagnosis a study refers to.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Onkologische Diagnose, auf die sich eine Studie bezieht."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "complex-type",
   "abstract": false,
@@ -36,7 +53,7 @@
         "id": "Extension",
         "path": "Extension",
         "short": "MII EX MTB Diagnose",
-        "definition": "Onkologische Diagnose"
+        "definition": "Oncological diagnosis a study refers to."
       },
       {
         "id": "Extension.extension",

@@ -17,7 +17,24 @@
       ]
     }
   ],
-  "description": "Bestimmter Tumorzellgehalt",
+  "description": "Tumor cell content determined for a specimen.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Für eine Probe bestimmter Tumorzellgehalt."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

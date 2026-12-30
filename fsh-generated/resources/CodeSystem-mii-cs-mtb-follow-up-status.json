@@ -5,7 +5,24 @@
   "name": "MII_CS_MTB_Follow_Up_Status",
   "id": "mii-cs-mtb-follow-up-status",
   "title": "MII CS Follow-Up Status",
-  "description": "Codesystem zum Follow-Up Status",
+  "description": "Code system for the follow-up status.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Codesystem zum Follow-up-Status."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-follow-up-status",
   "concept": [
     {

@@ -1,7 +1,8 @@
 Instance: MII-EXA-MTB-Antrag-Kostenuebernahme-Beispiel-1
 InstanceOf: MII_PR_MTB_Antrag_Kostenuebernahme
 Usage: #example
-Title: "Beispiel fuer einen Antrag auf Kostenuebernahme"
+Title: "Example cost coverage request"
+Description: "Minimal example of a request to the health insurer for coverage of an MTB therapy."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme)
 * type = #institutional

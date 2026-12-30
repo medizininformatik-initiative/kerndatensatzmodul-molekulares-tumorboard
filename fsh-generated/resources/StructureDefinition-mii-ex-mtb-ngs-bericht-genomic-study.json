@@ -17,7 +17,24 @@
       ]
     }
   ],
-  "description": "Metadaten des NGS-Berichts",
+  "description": "Metadata of the NGS report.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Metadaten des NGS-Berichts."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "complex-type",
   "abstract": false,
@@ -36,7 +53,7 @@
         "id": "Extension",
         "path": "Extension",
         "short": "MII EX MTB NGS Bericht Metadaten",
-        "definition": "Metadaten des NGS-Berichts"
+        "definition": "Metadata of the NGS report."
       },
       {
         "id": "Extension.extension",

@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Immunohistochemistry_MMR
 Parent: MII_PR_MTB_Molekularer_Biomarker // Evtl von Observation von MolecularBiomarker erben
 Id: mii-pr-mtb-immunohistochemistry-mmr
 Title: "MII PR MTB Immunohistochemistry Mismatch Repair Status"
-Description: "Immunhistorchemistry report"
+Description: "Immunohistochemistry mismatch repair (MMR): expression of the MMR proteins MLH1, MSH2, MSH6 and PMS2 (optionally MSH3, MLH3) as components and the resulting MMR status (proficient/deficient)."
+* insert Translation(^description, de-DE, Immunhistochemie Mismatch-Reparatur (MMR\): Expression der MMR-Proteine MLH1\, MSH2\, MSH6 und PMS2 (optional MSH3\, MLH3\) als Komponenten und daraus der MMR-Status (profizient/defizient\).)
 * insert PR_Header
 
 * identifier MS

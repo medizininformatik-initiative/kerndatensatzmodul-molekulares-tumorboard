@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_MTB_GenomicStudyAnalysis_DeviceFunction
 Id: mii-cs-mtb-genomicanalysis-devicefunction
 Title: "MII CS GenomicAnalysis DeviceType"
-Description: "Codesystem, welches verschiedene Molekulare Biomarker enthäldie verschiedenen Arten von Geräten und Produkten enthält, die im Rahmen einer NGS-Analyse genutzt werden"
+Description: "Code system with the kinds of devices and products used in an NGS analysis."
+* insert Translation(^description, de-DE, Codesystem mit den Arten von Geräten und Produkten\, die im Rahmen einer NGS-Analyse genutzt werden.)
 * insert CS_Header($mii-cs-mtb-genomicanalysis-devicefunction)
 * #sequencing-device                                "Sequenziergerät"
 * #sequencing-kit                                   "Sequenzier-Kit"

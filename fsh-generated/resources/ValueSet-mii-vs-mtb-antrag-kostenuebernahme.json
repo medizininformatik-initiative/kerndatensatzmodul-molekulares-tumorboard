@@ -4,7 +4,24 @@
   "name": "MII_VS_MTB_Antrag_Kostenuebernahme_Type",
   "id": "mii-vs-mtb-antrag-kostenuebernahme",
   "title": "MII VS MTB Antrag Kostenuebernahme",
-  "description": "MII Logical Model Modul Molekulares Tumorboard",
+  "description": "ValueSet for the type of a cost coverage request (institutional, pharmacy, professional).",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "ValueSet zur Art des Antrags auf Kostenübernahme (stationär, Apotheke, außerklinisch)."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-antrag-kostenuebernahme",
   "version": "2027.0.0",
   "publisher": "Medizininformatik Initiative",

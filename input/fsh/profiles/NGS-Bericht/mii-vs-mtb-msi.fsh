@@ -2,7 +2,8 @@
 ValueSet: MII_VS_MTB_Microsatellite_Instability
 Id: mii-vs-mtb-msi
 Title: "MII VS Mikrosatelliteninstabilität"
-Description: "ValueSet zum MSI-Status auf Basis von Immunhistochemie, basierend auf der LOINC-AnswerList LL1057-0 Stable|Unstable|Indeterminate"
+Description: "ValueSet for the MSI status by immunohistochemistry, based on the LOINC answer list LL1057-0 (stable, unstable, indeterminate)."
+* insert Translation(^description, de-DE, ValueSet zum MSI-Status auf Basis von Immunhistochemie\, basierend auf der LOINC-Answer-List LL1057-0 (stabil\, instabil\, unbestimmt\).)
 * insert VS_Header($mii-vs-mtb-msi)
 // aus LL1057-0:
 * $LNC#LA14122-8 "Stable"

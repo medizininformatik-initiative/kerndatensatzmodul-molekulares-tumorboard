@@ -5,7 +5,7 @@
 Instance: mii-exa-mtb-medication-request-mirvetuximab
 InstanceOf: MII_PR_MTB_Therapieempfehlung
 Title: "Mirvetuximab soravtansine"
-Description: "Therapieempfehlung: Mirvetuximab soravtansine, Priorität: 1, Evidenzgrad: m1A"
+Description: "Therapy recommendation: Mirvetuximab soravtansine, priority: 1, level of evidence: m1A"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung)
 * status = #completed
@@ -36,7 +36,7 @@ Usage: #example
 Instance: mii-exa-mtb-medication-request-trastuzumab-deruxtecan
 InstanceOf: MII_PR_MTB_Therapieempfehlung
 Title: "Trastuzumab deruxtecan"
-Description: "Therapieempfehlung: Trastuzumab deruxtecan, Priorität: 3, Evidenzgrad: m1B"
+Description: "Therapy recommendation: Trastuzumab deruxtecan, priority: 3, level of evidence: m1B"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung)
 * status = #draft
@@ -56,7 +56,7 @@ Usage: #example
 Instance: mii-exa-mtb-medication-request-adavosertib
 InstanceOf: MII_PR_MTB_Therapieempfehlung
 Title: "Adavosertib"
-Description: "Therapieempfehlung: Adavosertib"
+Description: "Therapy recommendation: Adavosertib"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung)
 * status = #draft
@@ -69,7 +69,7 @@ Usage: #example
 Instance: mii-exa-mtb-medication-request-carboplatin
 InstanceOf: MII_PR_MTB_Therapieempfehlung
 Title: "Carboplatin"
-Description: "Therapieempfehlung: Carboplatin"
+Description: "Therapy recommendation: Carboplatin"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung)
 * status = #draft
@@ -83,7 +83,7 @@ Usage: #example
 Instance: mii-exa-mtb-request-group-adavosertib-carboplatin
 InstanceOf: MII_PR_MTB_Therapieempfehlung_Kombination
 Title: "Adavosertib +/- Carboplatin"
-Description: "Therapieempfehlung Kombinationstherapie: Adavosertib +/- Carboplatin"
+Description: "Therapy recommendation, combination therapy: Adavosertib +/- Carboplatin"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination)
 * status = #draft
@@ -105,7 +105,7 @@ Usage: #example
 Instance: mii-exa-mtb-medication-request-lunresertib
 InstanceOf: MII_PR_MTB_Therapieempfehlung
 Title: "Lunresertib"
-Description: "Therapieempfehlung: Lunresertib"
+Description: "Therapy recommendation: Lunresertib"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung)
 * status = #draft
@@ -118,7 +118,7 @@ Usage: #example
 Instance: mii-exa-mtb-medication-request-camonsertib
 InstanceOf: MII_PR_MTB_Therapieempfehlung
 Title: "Camonsertib"
-Description: "Therapieempfehlung: Camonsertib"
+Description: "Therapy recommendation: Camonsertib"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung)
 * status = #draft
@@ -131,7 +131,7 @@ Usage: #example
 Instance: mii-exa-mtb-request-group-lunresertib-camonsertib
 InstanceOf: MII_PR_MTB_Therapieempfehlung_Kombination
 Title: "Lunresertib + Camonsertib"
-Description: "Therapieempfehlung Kombinationstherapie: Lunresertib + Camonsertib, Priorität: 5, Evidenzgrad: m1B"
+Description: "Therapy recommendation, combination therapy: Lunresertib + Camonsertib, priority: 5, level of evidence: m1B"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination)
 * status = #draft
@@ -150,7 +150,7 @@ Usage: #example
 Instance: mii-exa-mtb-medication-request-cobimetinib
 InstanceOf: MII_PR_MTB_Therapieempfehlung
 Title: "Cobimetinib"
-Description: "Therapieempfehlung: Cobimetinib, Priorität: 6, Evidenzgrad: m3"
+Description: "Therapy recommendation: Cobimetinib, priority: 6, level of evidence: m3"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung)
 * status = #draft

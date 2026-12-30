@@ -4,7 +4,24 @@
   "name": "MII_VS_MTB_Empfehlung_Evidenzgrad",
   "id": "mii-vs-mtb-empfehlung-evidenzgrad",
   "title": "MII VS Empfehlung Evidenzgrad",
-  "description": "ValueSet für den Evidenzgrad einer Empfehlung",
+  "description": "ValueSet for the level of evidence of a recommendation.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "ValueSet für den Evidenzgrad einer Empfehlung."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-empfehlung-evidenzgrad",
   "version": "2027.0.0",
   "publisher": "Medizininformatik Initiative",

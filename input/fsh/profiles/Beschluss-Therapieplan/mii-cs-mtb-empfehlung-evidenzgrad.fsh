@@ -1,7 +1,8 @@
 CodeSystem: MII_CS_MTB_Empfehlung_Evidenzgrad
 Id: mii-cs-mtb-empfehlung-evidenzgrad
 Title: "MII CS Empfehlung Evidenzgrad"
-Description: "Evidenzgrad einer Empfehlung"
+Description: "Level of evidence of a recommendation."
+* insert Translation(^description, de-DE, Evidenzgrad einer Empfehlung.)
 * insert CS_Header($mii-cs-mtb-empfehlung-evidenzgrad)
 //* insert CS_Citation(doi:10.1002/ijc.32358)
 

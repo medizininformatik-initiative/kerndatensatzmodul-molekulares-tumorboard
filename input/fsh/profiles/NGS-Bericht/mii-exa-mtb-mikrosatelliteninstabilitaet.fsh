@@ -1,8 +1,8 @@
 Instance: MII-EXA-MTB-Mikrosatelliteninstabilitaet-1
 InstanceOf: MII_PR_MTB_Mikrosatelliteninstabilitaet
 Usage: #example
-Title: "Beispiel Mikrosatelliteninstabilität"
-Description: "Beispiel fuer Mikrosatelliteninstabilität in Tumorzellen aufgrund von MMR-Störung."
+Title: "Example microsatellite instability"
+Description: "Example of microsatellite instability in tumor cells caused by a mismatch repair defect."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mikrosatelliteninstabilitaet)
 * status = #final

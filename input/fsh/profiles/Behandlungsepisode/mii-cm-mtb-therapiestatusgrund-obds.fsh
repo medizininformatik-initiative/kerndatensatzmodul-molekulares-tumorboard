@@ -7,7 +7,8 @@ Usage: #definition
 * status = #active
 * experimental = false
 * date = 2025-05-01
-* description = "Mapping der Codes zur Begründung des Therapiestatus nach oBDS"
+* description = "Mapping of the therapy status reason codes to oBDS."
+* insert Translation(description, de-DE, Mapping der Codes zur Begründung des Therapiestatus nach oBDS.)
 * purpose = "Technische Mappings zur Transformation der Therapiestatusgründe nach oBDS"
 
 * sourceUri = $mii-vs-mtb-therapiestatusgrund

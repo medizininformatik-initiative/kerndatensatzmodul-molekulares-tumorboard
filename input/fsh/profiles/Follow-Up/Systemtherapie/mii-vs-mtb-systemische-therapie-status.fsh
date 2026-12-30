@@ -1,7 +1,8 @@
 ValueSet: MII_VS_MTB_Systemische_Therapie_Status
 Id: mii-vs-mtb-systemische-therapie-status
 Title: "MII VS MTB Systemtherapie Status"
-Description: "Einschränkung der Status für Systemtherapie"
+Description: "Restriction of the status values for a systemic therapy."
+* insert Translation(^description, de-DE, Einschränkung der Status für die systemische Therapie.)
 * insert VS_Header($mii-vs-mtb-systemische-therapie-status)
 
 // Begrenzung des default 'Required' VS für Procedure.status

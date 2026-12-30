@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Copy_Number_Variant
 Parent: MII_PR_MolGen_Variante
 Id: mii-pr-mtb-copy-number-variant
 Title: "MII PR MTB Copy Number Variant"
-Description: "Copy Number Variant (CNV)"
+Description: "Copy number variant (CNV) with a mandatory DNA change type (copy number variation, gain or loss)."
+* insert Translation(^description, de-DE, Copy Number Variant (CNV\) mit verpflichtendem DNA-Change-Type (Copy Number Variation\, Gain oder Loss\).)
 * insert PR_Header
 
 * identifier MS

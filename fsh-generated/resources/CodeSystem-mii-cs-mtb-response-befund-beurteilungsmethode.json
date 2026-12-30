@@ -5,7 +5,24 @@
   "name": "MII_CS_MTB_Response_Befund_Beurteilungsmethode",
   "id": "mii-cs-mtb-response-befund-beurteilungsmethode",
   "title": "MII CS Response Befund Beurteilungsmethode",
-  "description": "Codesystem für die Beurteilungsmethode eines Response Befunds",
+  "description": "Code system for the assessment method of a response finding.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Codesystem für die Beurteilungsmethode eines Response-Befunds."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-response-befund-beurteilungsmethode",
   "concept": [
     {

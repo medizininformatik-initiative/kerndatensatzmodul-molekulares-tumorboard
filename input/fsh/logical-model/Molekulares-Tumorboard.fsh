@@ -2,7 +2,8 @@ Logical: MII_LM_MTB
 Parent: Element
 Id: mii-lm-mtb
 Title: "MII LM Molekulares Tumorboard"
-Description: "MII Logical Model Modul Molekulares Tumorboard"
+Description: "Logical model of the MII module Molecular Tumor Board."
+* insert Translation(^description, de-DE, Logisches Modell des MII-Moduls Molekulares Tumorboard.)
 * insert LM_Header($mii-lm-mtb)
 * insert Behandlungsepisode
 * insert FollowUp

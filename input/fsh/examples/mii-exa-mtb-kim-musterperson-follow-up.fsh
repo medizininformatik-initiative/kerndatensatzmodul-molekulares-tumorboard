@@ -1,7 +1,8 @@
 Instance: MII-EXA-MTB-Follow-Up-ClinicalImpression-1
 InstanceOf: MII_PR_MTB_Follow_Up_ClinicalImpression
 Usage: #example
-Title: "Follow-Up Prozess zur Überprüfung der durchgeführten Therapien & Kostenübernahmen"
+Title: "Kim Musterperson: follow-up (2023-10-22)"
+Description: "Follow-up of the MTB case: review of the therapies carried out and of the cost coverage decisions."
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression)
 * status = #completed
 * code.coding = $SCT#390906007 "Follow-up encounter (procedure)"
@@ -17,7 +18,8 @@ Title: "Follow-Up Prozess zur Überprüfung der durchgeführten Therapien & Kost
 Instance: MII-EXA-MTB-Systemische-Therapie-1
 InstanceOf: MII_PR_MTB_Systemische_Therapie
 Usage: #example
-Title: "24.06.2023 - 12.10.2023 Mirvetuximab soravtansine"
+Title: "Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)"
+Description: "Systemic therapy carried out after the MTB decision: Mirvetuximab soravtansine, six cycles from 2023-06-24 to 2023-10-12, regularly completed."
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie)
 * status = #completed
 * statusReason = #regular-completion
@@ -34,7 +36,8 @@ Title: "24.06.2023 - 12.10.2023 Mirvetuximab soravtansine"
 Instance: MII-EXA-MTB-Systemische-Therapie-Medication-1
 InstanceOf: MII_PR_MTB_Systemische_Therapie_Medication_Statement
 Usage: #example
-Title: "24.06.2023 Z1 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22"
+Title: "Kim Musterperson: Mirvetuximab soravtansine cycle 1 (2023-06-24)"
+Description: "Administration in cycle 1 of the MTB therapy: Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie-medication-statement)
 * basedOn = Reference(MedicationRequest/mii-exa-mtb-medication-request-mirvetuximab)
 * partOf = Reference(MII-EXA-MTB-Systemische-Therapie-1)
@@ -56,7 +59,8 @@ Title: "24.06.2023 Z1 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22"
 Instance: MII-EXA-MTB-Systemische-Therapie-Medication-2
 InstanceOf: MII_PR_MTB_Systemische_Therapie_Medication_Statement
 Usage: #example
-Title: "16.07.2023 Z2 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22"
+Title: "Kim Musterperson: Mirvetuximab soravtansine cycle 2 (2023-07-16)"
+Description: "Administration in cycle 2 of the MTB therapy: Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie-medication-statement)
 * basedOn = Reference(MedicationRequest/mii-exa-mtb-medication-request-mirvetuximab)
 * partOf[systemischeTherapie] = Reference(MII-EXA-MTB-Systemische-Therapie-1)
@@ -79,7 +83,8 @@ Title: "16.07.2023 Z2 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22"
 Instance: MII-EXA-MTB-Systemische-Therapie-Medication-3
 InstanceOf: MII_PR_MTB_Systemische_Therapie_Medication_Statement
 Usage: #example
-Title: "07.08.2023 Z3 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22"
+Title: "Kim Musterperson: Mirvetuximab soravtansine cycle 3 (2023-08-07)"
+Description: "Administration in cycle 3 of the MTB therapy: Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie-medication-statement)
 * basedOn = Reference(MedicationRequest/mii-exa-mtb-medication-request-mirvetuximab)
 * partOf = Reference(MII-EXA-MTB-Systemische-Therapie-1)
@@ -101,7 +106,8 @@ Title: "07.08.2023 Z3 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22"
 Instance: MII-EXA-MTB-Response-Befund-1
 InstanceOf: MII_PR_MTB_Response_Befund
 Usage: #example
-Title: "20.08.2023 CT T/A"
+Title: "Kim Musterperson: response assessment CT thorax/abdomen (2023-08-20)"
+Description: "Response assessment of the MTB therapy based on the CT of thorax and abdomen on 2023-08-20. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund)
 * status = #final
 * code = $SCT#396432002 "Status of regression of tumor (observable entity)"
@@ -118,7 +124,8 @@ Title: "20.08.2023 CT T/A"
 Instance: MII-EXA-MTB-Systemische-Therapie-Medication-4
 InstanceOf: MII_PR_MTB_Systemische_Therapie_Medication_Statement
 Usage: #example
-Title: "29.08.2023 Z4 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22"
+Title: "Kim Musterperson: Mirvetuximab soravtansine cycle 4 (2023-08-29)"
+Description: "Administration in cycle 4 of the MTB therapy: Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie-medication-statement)
 * basedOn = Reference(MedicationRequest/mii-exa-mtb-medication-request-mirvetuximab)
 * partOf = Reference(MII-EXA-MTB-Systemische-Therapie-1)
@@ -140,7 +147,8 @@ Title: "29.08.2023 Z4 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22"
 Instance: MII-EXA-MTB-Systemische-Therapie-Medication-5
 InstanceOf: MII_PR_MTB_Systemische_Therapie_Medication_Statement
 Usage: #example
-Title: "20.09.2023 Z5 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22"
+Title: "Kim Musterperson: Mirvetuximab soravtansine cycle 5 (2023-09-20)"
+Description: "Administration in cycle 5 of the MTB therapy: Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie-medication-statement)
 * basedOn = Reference(MedicationRequest/mii-exa-mtb-medication-request-mirvetuximab)
 * partOf = Reference(MII-EXA-MTB-Systemische-Therapie-1)
@@ -162,7 +170,8 @@ Title: "20.09.2023 Z5 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22"
 Instance: MII-EXA-MTB-Systemische-Therapie-Medication-6
 InstanceOf: MII_PR_MTB_Systemische_Therapie_Medication_Statement
 Usage: #example
-Title: "12.10.2023 Z6 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22"
+Title: "Kim Musterperson: Mirvetuximab soravtansine cycle 6 (2023-10-12)"
+Description: "Administration in cycle 6 of the MTB therapy: Mirvetuximab soravtansine 6 mg/kg body weight, repeated on day 22. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie-medication-statement)
 * basedOn = Reference(MedicationRequest/mii-exa-mtb-medication-request-mirvetuximab)
 * partOf = Reference(MII-EXA-MTB-Systemische-Therapie-1)
@@ -184,7 +193,8 @@ Title: "12.10.2023 Z6 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22"
 Instance: MII-EXA-MTB-Response-Befund-2
 InstanceOf: MII_PR_MTB_Response_Befund
 Usage: #example
-Title: "22.10.2023 CT T/A"
+Title: "Kim Musterperson: response assessment CT thorax/abdomen (2023-10-22)"
+Description: "Response assessment of the MTB therapy based on the CT of thorax and abdomen on 2023-10-22. Part of: Kim Musterperson: MTB therapy Mirvetuximab soravtansine (2023-06-24 to 2023-10-12)."
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund)
 * status = #final
 * code = $SCT#396432002 "Status of regression of tumor (observable entity)"
@@ -202,7 +212,8 @@ Title: "22.10.2023 CT T/A"
 Instance: MII-EXA-MTB-Antrag-Kostenuebernahme-1
 InstanceOf: MII_PR_MTB_Antrag_Kostenuebernahme
 Usage: #example
-Title: "10.03.2023 Krankenkassenantrag gestellt Mirvetuximab soravtansine"
+Title: "Kim Musterperson: cost coverage request Mirvetuximab soravtansine (2023-03-10)"
+Description: "Request to the health insurer for coverage of Mirvetuximab soravtansine, submitted on 2023-03-10."
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme)
 * type = #institutional
 * use = #claim
@@ -222,7 +233,8 @@ Title: "10.03.2023 Krankenkassenantrag gestellt Mirvetuximab soravtansine"
 Instance: MII-EXA-MTB-Antwort-Kostenuebernahme-1
 InstanceOf: MII_PR_MTB_Antwort_Kostenuebernahme
 Usage: #example
-Title: "01.05.2023 Krankenkassenantrag Mirvetuximab soravtansine genehmigt"
+Title: "Kim Musterperson: cost coverage approved Mirvetuximab soravtansine (2023-05-01)"
+Description: "Response of the health insurer: cost coverage for Mirvetuximab soravtansine approved on 2023-05-01. Part of: Kim Musterperson: cost coverage request Mirvetuximab soravtansine (2023-03-10)."
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antwort-kostenuebernahme)
 * type = #institutional
 * use = #claim

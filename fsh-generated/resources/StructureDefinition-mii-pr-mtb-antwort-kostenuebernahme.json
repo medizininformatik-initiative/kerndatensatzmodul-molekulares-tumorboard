@@ -17,7 +17,24 @@
       ]
     }
   ],
-  "description": "Antwort auf Antrag Kostenübernahme",
+  "description": "Response to a cost coverage request.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Antwort auf einen Antrag auf Kostenübernahme."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

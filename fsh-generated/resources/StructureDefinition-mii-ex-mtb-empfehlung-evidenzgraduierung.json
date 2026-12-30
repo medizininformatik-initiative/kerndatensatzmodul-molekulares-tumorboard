@@ -17,7 +17,24 @@
       ]
     }
   ],
-  "description": "Evidenzgraduierung der (einzelnen) Empfehlung",
+  "description": "Evidence grading of the (individual) recommendation.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Evidenzgraduierung der (einzelnen) Empfehlung."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "complex-type",
   "abstract": false,
@@ -44,7 +61,7 @@
         "id": "Extension",
         "path": "Extension",
         "short": "MII EX MTB Empfehlung Evidenzgraduierung",
-        "definition": "Evidenzgraduierung der (einzelnen) Empfehlung"
+        "definition": "Evidence grading of the (individual) recommendation."
       },
       {
         "id": "Extension.extension",

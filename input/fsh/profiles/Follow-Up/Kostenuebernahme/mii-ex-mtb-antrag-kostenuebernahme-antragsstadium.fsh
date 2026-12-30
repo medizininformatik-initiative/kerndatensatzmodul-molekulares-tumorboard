@@ -2,7 +2,8 @@ Extension: MII_EX_MTB_Antrag_Kostenuebernahme_Antragsstadium
 Id: mii-ex-mtb-antrag-kostenuebernahme-antragsstadium
 Context: Claim
 Title: "MII EX MTB Antrag Kostenuebernahme Antragsstadium"
-Description: "Stadium des Antrags zur Kostenuebernahme"
+Description: "Stage of the cost coverage request."
+* insert Translation(^description, de-DE, Stadium des Antrags auf Kostenübernahme.)
 * insert EX_Header($mii-ex-mtb-antrag-kostenuebernahme-antragsstadium)
 
 * value[x] only CodeableConcept

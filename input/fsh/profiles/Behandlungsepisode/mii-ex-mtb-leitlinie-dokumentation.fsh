@@ -2,7 +2,8 @@ Extension: MII_EX_MTB_Leitlinie_Dokumentation
 Id: mii-ex-mtb-leitlinie-dokumentation
 Context: Element
 Title: "MII EX MTB Leitlinie Dokumentation"
-Description: "Dokumentation zur Leitlinien-konformen Umsetzung der Prozedur"
+Description: "Documentation of the guideline-conformant conduct of the procedure."
+* insert Translation(^description, de-DE, Dokumentation zur leitlinienkonformen Umsetzung der Prozedur.)
 * insert EX_Header($mii-ex-mtb-leitlinie-dokumentation)
 * extension contains Therapielinie 0..1 MS
 * extension contains Zulassungsstatus 0..1 MS

@@ -128,7 +128,24 @@
       ]
     }
   ],
-  "description": "RNA Seq",
+  "description": "Result of an RNA sequencing analysis (gene expression); carries no DNA change type.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Ergebnis einer RNA-Sequenzierung (Genexpression); trägt keinen DNA-Change-Type."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

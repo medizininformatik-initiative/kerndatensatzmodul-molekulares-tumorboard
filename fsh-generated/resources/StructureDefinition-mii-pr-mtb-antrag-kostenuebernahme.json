@@ -17,7 +17,24 @@
       ]
     }
   ],
-  "description": "Antrag Kostenübernahme",
+  "description": "Cost coverage request to a payer.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Antrag auf Kostenübernahme an einen Kostenträger."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

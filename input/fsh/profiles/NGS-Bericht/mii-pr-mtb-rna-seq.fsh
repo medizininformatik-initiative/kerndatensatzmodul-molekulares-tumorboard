@@ -7,7 +7,8 @@ Profile: MII_PR_MTB_RNA_Seq
 Parent: MII_PR_MolGen_Variante
 Id: mii-pr-mtb-rna-seq
 Title: "MII PR MTB RNA Seq"
-Description: "RNA Seq"
+Description: "Result of an RNA sequencing analysis (gene expression); carries no DNA change type."
+* insert Translation(^description, de-DE, Ergebnis einer RNA-Sequenzierung (Genexpression\); trägt keinen DNA-Change-Type.)
 * insert PR_Header
 
 * focus MS 

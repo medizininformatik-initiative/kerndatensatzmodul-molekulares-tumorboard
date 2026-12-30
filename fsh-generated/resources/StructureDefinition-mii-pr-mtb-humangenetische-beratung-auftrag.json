@@ -17,7 +17,24 @@
       ]
     }
   ],
-  "description": "Auftrag zur (erneuten) Human-genetischen Beratung",
+  "description": "Request for (renewed) human genetic counselling.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Auftrag zur (erneuten) humangenetischen Beratung."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

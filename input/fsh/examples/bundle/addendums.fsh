@@ -2,6 +2,8 @@
 Instance: MyHospital
 InstanceOf: Organization
 Usage: #example
+Title: "Example hospital"
+Description: "Healthcare provider submitting the cost coverage request. Part of: Kim Musterperson: cost coverage request Mirvetuximab soravtansine (2023-03-10)."
 * name = "Example General Hospital"
 * type[0].coding[0].system = "http://terminology.hl7.org/CodeSystem/organization-type"
 * type[0].coding[0].code = #prov
@@ -15,6 +17,8 @@ Usage: #example
 Instance: MyCoverage
 InstanceOf: Coverage
 Usage: #example
+Title: "Kim Musterperson: insurance coverage"
+Description: "Health insurance coverage referenced by the cost coverage request. Part of: Kim Musterperson: cost coverage request Mirvetuximab soravtansine (2023-03-10)."
 * status = #active
 * type.coding[0].system = "http://terminology.hl7.org/CodeSystem/v3-ActCode"
 * type.coding[0].code = #EHCPOL
@@ -27,6 +31,8 @@ Usage: #example
 Instance: MyInsurer
 InstanceOf: Organization
 Usage: #example
+Title: "Example health insurer"
+Description: "Health insurance company deciding on the cost coverage request. Part of: Kim Musterperson: cost coverage request Mirvetuximab soravtansine (2023-03-10)."
 * name = "Example Health Insurance Co."
 * type[0].coding[0].system = "http://terminology.hl7.org/CodeSystem/organization-type"
 * type[0].coding[0].code = #ins

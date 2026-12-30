@@ -5,7 +5,24 @@
   "name": "MII_CS_MTB_MSI_Method_Type",
   "id": "mii-cs-mtb-msi-method-type",
   "title": "MII CS MSI Method Type",
-  "description": "Codesystem, welches die verwendete MSI-Bestimmungsmethode gemäß dnpm-Kodierung auflistet.",
+  "description": "Code system listing the method used to determine microsatellite instability according to the DNPM coding.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Codesystem, das die verwendete MSI-Bestimmungsmethode gemäß DNPM-Kodierung auflistet."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-msi-method-type",
   "concept": [
     {

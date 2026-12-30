@@ -9,6 +9,7 @@ ValueSet: MII_VS_MTB_Einfache_Variante_Typ
 Id: mii-vs-mtb-einfache-variante-typ
 Title: "MII VS MTB Einfache Variante Typ"
 Description: "DNA change types of a simple variant (Sequence Ontology): single and multiple nucleotide variants and small insertions, deletions and duplications."
+* insert Translation(^description, de-DE, DNA-Change-Types einer einfachen Variante (Sequence Ontology\): Einzel- und Mehrfach-Nukleotidvarianten sowie kleine Insertionen\, Deletionen und Duplikationen.)
 * insert VS_Header($mii-vs-mtb-einfache-variante-typ)
 * $SO#SO:0001483 "SNV"
 * $SO#SO:0002007 "MNV"
@@ -21,6 +22,7 @@ ValueSet: MII_VS_MTB_Copy_Number_Variant_Typ
 Id: mii-vs-mtb-copy-number-variant-typ
 Title: "MII VS MTB Copy Number Variant Typ"
 Description: "DNA change types of a copy number variant (Sequence Ontology): copy number variation and its two directions."
+* insert Translation(^description, de-DE, DNA-Change-Types eines Copy Number Variant (Sequence Ontology\): Copy Number Variation und ihre beiden Richtungen.)
 * insert VS_Header($mii-vs-mtb-copy-number-variant-typ)
 * $SO#SO:0001019 "copy_number_variation"
 * $SO#SO:0001742 "copy_number_gain"

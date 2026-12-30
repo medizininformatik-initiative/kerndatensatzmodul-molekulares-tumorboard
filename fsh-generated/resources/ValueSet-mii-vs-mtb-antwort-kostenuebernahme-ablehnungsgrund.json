@@ -4,7 +4,24 @@
   "name": "MII_VS_MTB_Antwort_Kostenuebernahme_Ablehnungsgrund",
   "id": "mii-vs-mtb-antwort-kostenuebernahme-ablehnungsgrund",
   "title": "MII VS Kostenuebernahme Ablehnungsgrund",
-  "description": "ValueSet zum Grund der Ablehnung des Antrags zur Kostenuebernahme",
+  "description": "ValueSet for the reason a cost coverage request was rejected.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "ValueSet zum Grund der Ablehnung des Antrags auf Kostenübernahme."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-antwort-kostenuebernahme-ablehnungsgrund",
   "version": "2027.0.0",
   "publisher": "Medizininformatik Initiative",

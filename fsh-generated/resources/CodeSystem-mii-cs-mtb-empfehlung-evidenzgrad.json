@@ -5,7 +5,24 @@
   "name": "MII_CS_MTB_Empfehlung_Evidenzgrad",
   "id": "mii-cs-mtb-empfehlung-evidenzgrad",
   "title": "MII CS Empfehlung Evidenzgrad",
-  "description": "Evidenzgrad einer Empfehlung",
+  "description": "Level of evidence of a recommendation.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Evidenzgrad einer Empfehlung."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-empfehlung-evidenzgrad",
   "concept": [
     {

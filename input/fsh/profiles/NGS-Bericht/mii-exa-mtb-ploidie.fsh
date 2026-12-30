@@ -1,8 +1,8 @@
 Instance: MII-EXA-MTB-Ploidie-1
 InstanceOf: MII_PR_MTB_Ploidie
 Usage: #example
-Title: "Ploidie Beispiel"
-Description: "Beispiel für die Gesamtploidie des Tumors."
+Title: "Example ploidy"
+Description: "Example of the overall ploidy of the tumor."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ploidie)
 * status = #registered

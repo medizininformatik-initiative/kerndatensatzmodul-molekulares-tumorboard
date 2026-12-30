@@ -17,7 +17,24 @@
       ]
     }
   ],
-  "description": "Entscheidung zum Antrag zur Kostenuebernahme",
+  "description": "Decision on the cost coverage request.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Entscheidung zum Antrag auf Kostenübernahme."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "complex-type",
   "abstract": false,
@@ -36,7 +53,7 @@
         "id": "Extension",
         "path": "Extension",
         "short": "MII EX MTB Antwort Kostenuebernahme Entscheidung",
-        "definition": "Entscheidung zum Antrag zur Kostenuebernahme"
+        "definition": "Decision on the cost coverage request."
       },
       {
         "id": "Extension.extension",

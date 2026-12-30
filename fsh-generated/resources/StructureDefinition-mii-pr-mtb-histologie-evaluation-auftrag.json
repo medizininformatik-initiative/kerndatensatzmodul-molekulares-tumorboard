@@ -17,7 +17,24 @@
       ]
     }
   ],
-  "description": "Auftrag zur (erneuten) Histologie-Evaluation",
+  "description": "Request for a (renewed) histology evaluation.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Auftrag zur (erneuten) Histologie-Evaluation."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

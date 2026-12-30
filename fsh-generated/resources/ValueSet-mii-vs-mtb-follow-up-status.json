@@ -4,7 +4,24 @@
   "name": "MII_VS_MTB_Follow_Up_Status",
   "id": "mii-vs-mtb-follow-up-status",
   "title": "MII VS Follow-Up Status",
-  "description": "ValueSet zum Follow-Up Status",
+  "description": "ValueSet for the follow-up status.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "ValueSet zum Follow-up-Status."
+          }
+        ]
+      }
+    ]
+  },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-follow-up-status",
   "version": "2027.0.0",
   "publisher": "Medizininformatik Initiative",

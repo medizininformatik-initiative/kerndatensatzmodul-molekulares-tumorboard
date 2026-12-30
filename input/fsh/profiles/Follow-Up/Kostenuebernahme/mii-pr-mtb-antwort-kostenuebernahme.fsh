@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Antwort_Kostenuebernahme
 Parent: ClaimResponse
 Id: mii-pr-mtb-antwort-kostenuebernahme
 Title: "MII PR MTB Anwort Kostenuebernahme"
-Description: "Antwort auf Antrag Kostenübernahme"
+Description: "Response to a cost coverage request."
+* insert Translation(^description, de-DE, Antwort auf einen Antrag auf Kostenübernahme.)
 * insert PR_Header
 
 * status MS

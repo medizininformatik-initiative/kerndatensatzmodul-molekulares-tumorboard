@@ -2,7 +2,8 @@ Profile: MII_PR_MTB_Studieneinschluss_Anfrage
 Parent: MII_PR_Studie_Studieneinschluss_Anfrage
 Id: mii-pr-mtb-studieneinschluss-anfrage
 Title: "MII PR MTB Studieneinschluss Anfrage"
-Description: "Anfrage zum Studieneinschluss"
+Description: "Request for enrolment in a study; derives from the corresponding profile of the Studie module."
+* insert Translation(^description, de-DE, Anfrage zum Studieneinschluss; leitet vom entsprechenden Profil des Moduls Studie ab.)
 * insert PR_Header
 
 * status MS

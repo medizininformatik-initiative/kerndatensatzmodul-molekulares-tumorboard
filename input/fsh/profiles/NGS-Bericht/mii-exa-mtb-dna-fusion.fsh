@@ -1,8 +1,8 @@
 Instance: MII-EXA-MTB-DNA-Fusion-1
 InstanceOf: MII_PR_MTB_DNA_Fusion
 Usage: #example
-Title: "Beispiel DNA-Fusion"
-Description: "Beispiel fuer eine DNA-Fusion in Tumorzellen."
+Title: "Example DNA fusion"
+Description: "Example of a DNA fusion in tumor cells."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-dna-fusion)
 * status = #final

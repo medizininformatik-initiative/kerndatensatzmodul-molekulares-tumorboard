@@ -6,6 +6,23 @@
   "title": "DNPM MTB Care Plan",
   "status": "active",
   "description": "Logical Model for a single entry in the DNPM DIP MTB Patient Record carePlans array",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Logisches Modell für einen einzelnen Eintrag im Array carePlans des DNPM-DIP-MTB-Patientendatensatzes"
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "logical",
   "abstract": false,

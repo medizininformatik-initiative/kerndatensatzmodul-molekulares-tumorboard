@@ -17,7 +17,24 @@
       ]
     }
   ],
-  "description": "MII Logical Model Modul Molekulares Tumorboard",
+  "description": "Logical model of the MII module Molecular Tumor Board.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Logisches Modell des MII-Moduls Molekulares Tumorboard."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "mapping": [
     {
@@ -37,7 +54,7 @@
         "id": "mii-lm-mtb",
         "path": "mii-lm-mtb",
         "short": "MII LM Molekulares Tumorboard",
-        "definition": "MII Logical Model Modul Molekulares Tumorboard"
+        "definition": "Logical model of the MII module Molecular Tumor Board."
       },
       {
         "id": "mii-lm-mtb.Behandlungsepisode",

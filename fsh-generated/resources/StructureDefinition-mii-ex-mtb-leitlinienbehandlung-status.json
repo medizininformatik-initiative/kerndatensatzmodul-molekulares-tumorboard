@@ -17,7 +17,24 @@
       ]
     }
   ],
-  "description": "Status der Behandlung nach Leitlinie",
+  "description": "Status of the treatment according to the clinical guideline.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Status der Behandlung nach Leitlinie."
+          }
+        ]
+      }
+    ]
+  },
   "fhirVersion": "4.0.1",
   "kind": "complex-type",
   "abstract": false,
@@ -36,7 +53,7 @@
         "id": "Extension",
         "path": "Extension",
         "short": "MII EX MTB Leitlinienbehandlung Status",
-        "definition": "Status der Behandlung nach Leitlinie"
+        "definition": "Status of the treatment according to the clinical guideline."
       },
       {
         "id": "Extension.extension",
