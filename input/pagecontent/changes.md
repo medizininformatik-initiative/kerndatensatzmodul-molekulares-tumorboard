@@ -96,6 +96,7 @@ Result of the 2027 ballot. This version contains breaking changes against `2027.
 - The study-investigator example names the profile `MII_PR_Studie_Rolle_Beteiligte_Person` (renamed in Studie 2027.0.0, canonical unchanged).
 - Logical-model UML brought in line with the logical model and the profiles (panel catalog, colours by module of origin).
 - **Descriptions in English with a German translation.** Every profile, extension, logical model, value set, code system and concept map carries an English `description` and the German text as a `translation` extension; examples and panel templates have English titles and descriptions, with the German version in the German artifact list. The descriptions of the immunohistochemistry, in situ hybridization, MSI and HER2 profiles say what is measured and name the related profiles; profiles derived from the oncology module name their parent profile.
+- **CapabilityStatement brought in line with the profiles.** It lists all 50 profiles of the module (before: 22), adds the resource types `Device` and `DeviceDefinition`, and corrects three profile URLs that did not resolve (the medication statement of the systemic therapy, the tumor conference of the oncology module). Servers that claim conformance must support the added profiles.
 
 **Removed**
 - NamingSystem `mii-ns-mtb-nct` (see the NCT identifier above) and the copies of `mii-ns-studie-drks` and `mii-ns-studie-eudract`; the Studie module 2027.0.0 defines the latter two under the same id and URI.

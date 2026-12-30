@@ -104,6 +104,7 @@ Ergebnis der Ballotierung 2027. Diese Version enthält Breaking Changes gegenüb
 - Das Beispiel der Studienbeteiligten nennt das Profil `MII_PR_Studie_Rolle_Beteiligte_Person` (in Studie 2027.0.0 umbenannt, Canonical unverändert).
 - Logical-Model-UML an Logical Model und Profile angeglichen (Panel-Katalog, Farben nach Herkunftsmodul).
 - **Beschreibungen auf Englisch mit deutscher Übersetzung.** Jedes Profil, jede Extension, jedes Logical Model, ValueSet, CodeSystem und jede ConceptMap trägt eine englische `description` und den deutschen Text als `translation`-Extension; Beispiele und Panel-Templates haben englische Titel und Beschreibungen, die deutsche Fassung steht in der deutschen Artefaktliste. Die Beschreibungen der Profile zu Immunhistochemie, In-situ-Hybridisierung, MSI und HER2 sagen, was gemessen wird, und nennen die verwandten Profile; Profile, die von einem Profil des Moduls Onkologie ableiten, nennen ihr Elternprofil.
+- **CapabilityStatement an die Profile angeglichen.** Es führt alle 50 Profile des Moduls auf (vorher 22), ergänzt die Ressourcentypen `Device` und `DeviceDefinition` und korrigiert drei Profil-URLs, die nicht auflösbar waren (MedicationStatement der systemischen Therapie, Tumorkonferenz des Moduls Onkologie). Server, die Konformität erklären, müssen die ergänzten Profile unterstützen.
 
 **Entfernt**
 - NamingSystem `mii-ns-mtb-nct` (siehe NCT-Identifier oben) sowie die Kopien von `mii-ns-studie-drks` und `mii-ns-studie-eudract`; das Modul Studie 2027.0.0 definiert die beiden letzteren unter derselben ID und URI.
