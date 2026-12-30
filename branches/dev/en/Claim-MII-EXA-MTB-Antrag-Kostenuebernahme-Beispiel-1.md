@@ -1,4 +1,4 @@
-# Beispiel fuer einen Antrag auf Kostenuebernahme - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Beispiel fuer einen Antrag auf Kostenuebernahme - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Example Claim: Beispiel fuer einen Antrag auf Kostenuebernahme
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Antrag Kostenuebernahme](StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MTB Antrag Kostenuebernahme](StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.md) version: 2027.0.0
 
 **status**: Active
 
@@ -56,7 +56,7 @@ Profile: [MII PR MTB Antrag Kostenuebernahme](StructureDefinition-mii-pr-mtb-ant
   "resourceType" : "Claim",
   "id" : "MII-EXA-MTB-Antrag-Kostenuebernahme-Beispiel-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme|2027.0.0"]
   },
   "status" : "active",
   "type" : {

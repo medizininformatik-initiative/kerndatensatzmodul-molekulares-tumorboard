@@ -1,4 +1,4 @@
-# MII EX MTB Leitlinie Dokumentation - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# MII EX MTB Leitlinie Dokumentation - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Extension: MII EX MTB Leitlinie Dokumentation 
 
@@ -73,11 +73,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-l
   "resourceType" : "StructureDefinition",
   "id" : "mii-ex-mtb-leitlinie-dokumentation",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-leitlinie-dokumentation",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_EX_MTB_Leitlinie_Dokumentation",
   "title" : "MII EX MTB Leitlinie Dokumentation",
   "status" : "active",
-  "date" : "2026-12-30T09:52:01+00:00",
+  "date" : "2026-12-30T13:45:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

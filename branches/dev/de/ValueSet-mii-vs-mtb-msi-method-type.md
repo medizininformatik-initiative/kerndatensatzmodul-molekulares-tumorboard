@@ -1,4 +1,4 @@
-# MII VS MSI Method Type - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# MII VS MSI Method Type - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## ValueSet: MII VS MSI Method Type 
 
@@ -26,12 +26,12 @@
   "id" : "mii-vs-mtb-msi-method-type",
   "language" : "de-DE",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-msi-method-type",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_VS_MTB_MSI_Method_Type",
   "title" : "MII VS MSI Method Type",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-30T09:52:01+00:00",
+  "date" : "2026-12-30T13:45:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

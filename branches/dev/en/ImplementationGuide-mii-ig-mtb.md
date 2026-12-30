@@ -1,4 +1,4 @@
-# MII ImplementationGuide Resource - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# MII ImplementationGuide Resource - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## MII ImplementationGuide Resource
 
@@ -167,7 +167,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
   "language" : "en",
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-03-30"
+    "valueDate" : "2026-12-30"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
@@ -194,7 +194,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     },
     {
       "url" : "version",
-      "valueString" : "2027.0.0-ballot.1"
+      "valueString" : "2027.0.0"
     },
     {
       "url" : "uri",
@@ -205,7 +205,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
-      "start" : "2026"
+      "start" : "2027"
     }
   },
   {
@@ -305,12 +305,12 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ImplementationGuide/mii-ig-mtb",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_IG_MTB_DE",
   "title" : "MII IG Kerndatensatz-Modul Molekulares Tumorboard",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15",
+  "date" : "2026-12-30",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -437,7 +437,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "url" : "value",
-        "valueString" : "ballot"
+        "valueString" : "release"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -1225,21 +1225,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1.html"
-      }],
-      "reference" : {
-        "reference" : "MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1"
-      },
-      "name" : "24.06.2023 Z1 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "MedicationStatement"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-4.html"
       }],
       "reference" : {
@@ -1613,6 +1598,37 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "MedicationStatement"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "MedicationStatement-MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1.html"
+      }],
+      "reference" : {
+        "reference" : "MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1"
+      },
+      "name" : "Beispiel Systemische Therapie Medikation: 24.06.2023 Z1 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-mtb-who-grad-tumor-zns-1.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-mtb-who-grad-tumor-zns-1"
+      },
+      "name" : "Beispiel WHO Grad Tumor ZNS",
+      "description" : "Beispiel für WHO Grad Tumor",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-who-grad-tumor-zns"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Specimen"
       },
       {
@@ -1833,22 +1849,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       "name" : "CCNE1",
       "description" : "Studie: CCNE1 ampl. OvCA",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ServiceRequest"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ServiceRequest-mii-exa-mtb-study-request-ccne1.html"
-      }],
-      "reference" : {
-        "reference" : "ServiceRequest/mii-exa-mtb-study-request-ccne1"
-      },
-      "name" : "CCNE1",
-      "description" : "Studieneinschlussempfehlung: CCNE1 ampl. OvCA",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage"
     },
     {
       "extension" : [{
@@ -3073,24 +3073,8 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       "reference" : {
         "reference" : "StructureDefinition/mii-pr-mtb-immunohistochemistry-her2"
       },
-      "name" : "MII PR MTB Immunohistochemistry",
+      "name" : "MII PR MTB Immunohistochemistry HER2",
       "description" : "Immunhistrchemistry report",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-pr-mtb-immunohistochemistry-pdl1.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-pr-mtb-immunohistochemistry-pdl1"
-      },
-      "name" : "MII PR MTB Immunohistochemistry",
-      "description" : "Immunhistorchemistry report",
       "exampleBoolean" : false
     },
     {
@@ -3122,6 +3106,22 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "StructureDefinition/mii-pr-mtb-immunohistochemistry-mmr"
       },
       "name" : "MII PR MTB Immunohistochemistry Mismatch Repair Status",
+      "description" : "Immunhistorchemistry report",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-mii-pr-mtb-immunohistochemistry-pdl1.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-pr-mtb-immunohistochemistry-pdl1"
+      },
+      "name" : "MII PR MTB Immunohistochemistry PD-L1",
       "description" : "Immunhistorchemistry report",
       "exampleBoolean" : false
     },
@@ -3540,22 +3540,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       "name" : "MII PR MTB WHO Grad Tumor ZNS",
       "description" : "Grad des Tumors nach WHO Klassifikation der Tumoren des zentralen Nervensystems (ZNS)",
       "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-mtb-who-grad-tumor-zns-1.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-mtb-who-grad-tumor-zns-1"
-      },
-      "name" : "MII PR MTB WHO Grad Tumor ZNS",
-      "description" : "Beispiel für WHO Grad Tumor",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-who-grad-tumor-zns"
     },
     {
       "extension" : [{
@@ -4156,13 +4140,13 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-mii-vs-mtb-response-befund-beurteilungsmethode.html"
+        "valueUri" : "ValueSet-mii-vs-mtb-response-befund-beurteilung.html"
       }],
       "reference" : {
-        "reference" : "ValueSet/mii-vs-mtb-response-befund-beurteilungsmethode"
+        "reference" : "ValueSet/mii-vs-mtb-response-befund-beurteilung"
       },
       "name" : "MII VS Response Befund Beurteilung",
-      "description" : "ValueSet Beurteilungsmethode eines Response Befunds",
+      "description" : "ValueSet Response Befund Beurteilung",
       "exampleBoolean" : false
     },
     {
@@ -4172,13 +4156,13 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-mii-vs-mtb-response-befund-beurteilung.html"
+        "valueUri" : "ValueSet-mii-vs-mtb-response-befund-beurteilungsmethode.html"
       }],
       "reference" : {
-        "reference" : "ValueSet/mii-vs-mtb-response-befund-beurteilung"
+        "reference" : "ValueSet/mii-vs-mtb-response-befund-beurteilungsmethode"
       },
-      "name" : "MII VS Response Befund Beurteilung",
-      "description" : "ValueSet Response Befund Beurteilung",
+      "name" : "MII VS Response Befund Beurteilungsmethode",
+      "description" : "ValueSet Beurteilungsmethode eines Response Befunds",
       "exampleBoolean" : false
     },
     {
@@ -4441,14 +4425,14 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Procedure-mii-exa-mtb-kim-musterperson-genomic-study.html"
+        "valueUri" : "Procedure-mii-exa-mtb-kim-musterperson-genomic-study-analysis-3.html"
       }],
       "reference" : {
-        "reference" : "Procedure/mii-exa-mtb-kim-musterperson-genomic-study"
+        "reference" : "Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-3"
       },
-      "name" : "MTB-NGS-Bericht Kim Musterperson",
-      "description" : "Details zur Durchführung NGS-Bericht von Kim Musterperson",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study"
+      "name" : "MTB-NGS-Bericht Kim Musterperson Analyse Immunhistochemie",
+      "description" : "Diagnostische Prozeduren - MolPatho-Bericht von Kim Musterperson - Immunhistochemie",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis"
     },
     {
       "extension" : [{
@@ -4462,7 +4446,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       "reference" : {
         "reference" : "Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-1"
       },
-      "name" : "MTB-NGS-Bericht Kim Musterperson",
+      "name" : "MTB-NGS-Bericht Kim Musterperson Analyse TSO500",
       "description" : "Details zur Analyse NGS-Bericht von Kim Musterperson - TSO500",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis"
     },
@@ -4473,14 +4457,14 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Procedure-mii-exa-mtb-kim-musterperson-genomic-study-analysis-3.html"
+        "valueUri" : "Procedure-mii-exa-mtb-kim-musterperson-genomic-study.html"
       }],
       "reference" : {
-        "reference" : "Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-3"
+        "reference" : "Procedure/mii-exa-mtb-kim-musterperson-genomic-study"
       },
-      "name" : "MTB-NGS-Bericht Kim Musterperson",
-      "description" : "Diagnostische Prozeduren - MolPatho-Bericht von Kim Musterperson - Immunhistochemie",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis"
+      "name" : "MTB-NGS-Bericht Kim Musterperson Genomic Study",
+      "description" : "Details zur Durchführung NGS-Bericht von Kim Musterperson",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study"
     },
     {
       "extension" : [{
@@ -6277,6 +6261,38 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ServiceRequest"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ServiceRequest-mii-exa-mtb-study-request-ccne1.html"
+      }],
+      "reference" : {
+        "reference" : "ServiceRequest/mii-exa-mtb-study-request-ccne1"
+      },
+      "name" : "Studieneinschluss-Anfrage CCNE1",
+      "description" : "Studieneinschlussempfehlung: CCNE1 ampl. OvCA",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ServiceRequest"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ServiceRequest-mii-exa-mtb-study-request-tedova.html"
+      }],
+      "reference" : {
+        "reference" : "ServiceRequest/mii-exa-mtb-study-request-tedova"
+      },
+      "name" : "Studieneinschluss-Anfrage TEDOVA",
+      "description" : "Studieeinschlussempfehlung: TEDOVA - OSE2101 (Neo-Epitop-Vakzin)+/- Pembrolizumab vs. BSC in Platin-sensitiven rez. Ov-CA",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "DeviceDefinition"
       },
       {
@@ -6329,22 +6345,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       "name" : "TEDOVA",
       "description" : "Studie: TEDOVA - OSE2101 (Neo-Epitop-Vakzin)+/- Pembrolizumab vs. BSC in Platin-sensitiven rez. Ov-CA",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ServiceRequest"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ServiceRequest-mii-exa-mtb-study-request-tedova.html"
-      }],
-      "reference" : {
-        "reference" : "ServiceRequest/mii-exa-mtb-study-request-tedova"
-      },
-      "name" : "TEDOVA",
-      "description" : "Studieeinschlussempfehlung: TEDOVA - OSE2101 (Neo-Epitop-Vakzin)+/- Pembrolizumab vs. BSC in Platin-sensitiven rez. Ov-CA",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage"
     },
     {
       "extension" : [{

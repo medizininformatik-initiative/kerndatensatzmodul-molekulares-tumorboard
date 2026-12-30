@@ -1,4 +1,4 @@
-# DNPM MTB Care Plan - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# DNPM MTB Care Plan - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Logical Model: DNPM MTB Care Plan 
 
@@ -25,11 +25,11 @@ Other representations of profile: [CSV](../StructureDefinition-dnpm-lm-care-plan
   "resourceType" : "StructureDefinition",
   "id" : "dnpm-lm-care-plan",
   "url" : "https://dnpm-dip.net/fhir/StructureDefinition/dnpm-lm-care-plan",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "DNPM_LM_CarePlan",
   "title" : "DNPM MTB Care Plan",
   "status" : "active",
-  "date" : "2026-12-30T09:52:01+00:00",
+  "date" : "2026-12-30T13:45:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

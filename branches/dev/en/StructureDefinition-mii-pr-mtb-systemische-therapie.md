@@ -1,4 +1,4 @@
-# MII PR MTB Systemische Therapie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# MII PR MTB Systemische Therapie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Resource Profile: MII PR MTB Systemische Therapie 
 
@@ -143,11 +143,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-system
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MTB_Systemische_Therapie",
   "title" : "MII PR MTB Systemische Therapie",
   "status" : "active",
-  "date" : "2026-12-30T09:52:01+00:00",
+  "date" : "2026-12-30T13:45:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

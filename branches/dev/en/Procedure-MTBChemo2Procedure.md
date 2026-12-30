@@ -1,4 +1,4 @@
-# MTBChemo2Procedure - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# MTBChemo2Procedure - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Example Procedure: MTBChemo2Procedure
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Systemische Vortherapie](StructureDefinition-mii-pr-mtb-systemische-vortherapie.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MTB Systemische Vortherapie](StructureDefinition-mii-pr-mtb-systemische-vortherapie.md) version: 2027.0.0
 
 **MII EX Onkologie Systemische Therapie Intention**: kurativ
 
@@ -35,7 +35,7 @@ Profile: [MII PR MTB Systemische Vortherapie](StructureDefinition-mii-pr-mtb-sys
   "resourceType" : "Procedure",
   "id" : "MTBChemo2Procedure",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-vortherapie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-vortherapie|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-systemische-therapie-intention",

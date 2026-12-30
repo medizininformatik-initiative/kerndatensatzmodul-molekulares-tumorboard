@@ -1,4 +1,4 @@
-# Sicherheit und Datenschutz - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Sicherheit und Datenschutz - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Sicherheit und Datenschutz
 

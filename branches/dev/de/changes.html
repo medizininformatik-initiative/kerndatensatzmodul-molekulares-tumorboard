@@ -7,7 +7,7 @@
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Änderungshistorie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1</title>
+    <title>Änderungshistorie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Kerndatensatz-Modul Molekulares Tumorboard</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.1 - ballot
+            <span style="display:inline-block;">2027.0.0 - release
 
 
 
@@ -293,7 +293,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG Kerndatensatz-Modul Molekulares Tumorboard - Local Development build (v2027.0.0-ballot.1) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG Kerndatensatz-Modul Molekulares Tumorboard - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Änderungshistorie</h2>
   
 
@@ -359,7 +359,7 @@ werden sollen.</li>
 einen Pull-Request zurück, wird darauf verlinkt.</p>
 
 <div class="ig-highlight ig-highlight-red">
-<h5>Breaking Changes MÜSSEN berichtet und erläutert werden</h5>
+<h4>Breaking Changes MÜSSEN berichtet und erläutert werden</h4>
 <p>Ein Versionsabschnitt mit einer Breaking Change ist erst vollständig, wenn
 er ausdrücklich und in diesem Changelog beantwortet:</p>
 <ul>
@@ -407,18 +407,40 @@ werden können.</p>
 
 <!-- Migriert aus dem Simplifier-IG (ReleaseNotes). TODO:REVIEW -->
 
-<h4 id="unveröffentlicht">Unveröffentlicht</h4>
+<h4 id="version-202700-2026-12-30">Version 2027.0.0 (2026-12-30)</h4>
+
+<p>Ergebnis der Ballotierung 2027. Diese Version enthält Breaking Changes gegenüber <code class="language-plaintext highlighter-rouge">2027.0.0-ballot.1</code>; jeder ist unten erläutert.</p>
 
 <p><strong>Hinzugefügt</strong></p>
 <ul>
-  <li>HRD-Score: Die Interpretation erlaubt neben hoch/niedrig jetzt auch <em>intermediär</em> (<code class="language-plaintext highlighter-rouge">I</code>), über das neue ValueSet <code class="language-plaintext highlighter-rouge">mii-vs-mtb-hrd-interpretation</code>.</li>
-  <li>HRD-Score: Die Bindung der Interpretation ist jetzt <em>extensible</em>.</li>
+  <li>HRD-Score: Die Interpretation erlaubt neben hoch/niedrig jetzt auch <em>intermediär</em> (<code class="language-plaintext highlighter-rouge">I</code>), über das neue ValueSet <code class="language-plaintext highlighter-rouge">mii-vs-mtb-hrd-interpretation</code>; die Bindung ist <em>extensible</em>.</li>
+  <li>ValueSets <code class="language-plaintext highlighter-rouge">MII_VS_MTB_Einfache_Variante_Typ</code> (SNV, MNV, Insertion, Deletion, Insertion und Deletion, Duplikation) und <code class="language-plaintext highlighter-rouge">MII_VS_MTB_Copy_Number_Variant_Typ</code> (Copy Number Variation, Gain, Loss); beide sind Teilmengen der Sequence-Ontology-Bindung der Genomics-Reporting-Komponente und haben keinen Code gemeinsam.</li>
+  <li>Referenz-Diagramm der Profile auf den Seiten <em>UML-Diagramme</em> und <em>Anleitung für Implementierende</em>: welches Profil auf welches verweist, gruppiert nach Befunden, Behandlungsepisode, MTB-Beschluss und Follow-up.</li>
+  <li>Zeitleiste des Anwendungsszenarios <em>Kim Musterperson</em>.</li>
 </ul>
 
 <p><strong>Geändert</strong></p>
 <ul>
+  <li><strong>BREAKING: Variantenprofile tragen einen DNA-Change-Type.</strong> <code class="language-plaintext highlighter-rouge">component[coding-change-type]</code> (LOINC 48019-4) ist jetzt 1..1 in <code class="language-plaintext highlighter-rouge">MII_PR_MTB_Einfache_Variante</code> (required-Bindung an <code class="language-plaintext highlighter-rouge">MII_VS_MTB_Einfache_Variante_Typ</code>) und in <code class="language-plaintext highlighter-rouge">MII_PR_MTB_Copy_Number_Variant</code> (required-Bindung an <code class="language-plaintext highlighter-rouge">MII_VS_MTB_Copy_Number_Variant_Typ</code>) und in <code class="language-plaintext highlighter-rouge">MII_PR_MTB_RNA_Seq</code> ausgeschlossen (0..0). Bisher ergänzten alle drei Profile die MolGen-Variante nur um optionale Elemente, sodass eine Ressource mehreren von ihnen entsprach und die Ergebnis-Slices des NGS-Berichts nicht zu unterscheiden waren. <em>Bestehende Daten:</em> Einfache Varianten und Copy Number Variants ohne diese Komponente validieren nicht mehr; RNA-Seq-Observations mit dieser Komponente validieren nicht mehr. <em>Migration:</em> Change-Type aus der Notation der Variante ergänzen (zum Beispiel <code class="language-plaintext highlighter-rouge">SO:0001483</code> SNV, <code class="language-plaintext highlighter-rouge">SO:0001742</code> Copy Number Gain); die Komponente aus RNA-Seq-Observations entfernen.</li>
+  <li><strong>BREAKING: <code class="language-plaintext highlighter-rouge">MII_PR_MTB_NGS_Bericht.result[Tumorzellgehalt]</code></strong> verweist jetzt auf <code class="language-plaintext highlighter-rouge">MII_PR_MTB_Tumorzellgehalt</code>; der Slice hatte kein Zielprofil und traf auf jede Referenz zu. <em>Bestehende Daten:</em> Berichte, deren Tumorzellgehalt-Observation diesem Profil entspricht, sind nicht betroffen.</li>
+  <li><strong>BREAKING: ClinicalTrials.gov-Identifier einer Studie.</strong> <code class="language-plaintext highlighter-rouge">MII_PR_MTB_Studie.identifier:NCT.system</code> ändert sich von <code class="language-plaintext highlighter-rouge">https://www.medizininformatik-initiative.de/fhir/modul-mtb/sid/nct</code> auf <code class="language-plaintext highlighter-rouge">https://clinicaltrials.gov/nctid</code> (HL7 Terminology), wie es das Modul Studie 2027.0.0 vorgibt. Das alte System war als Identifier des <em>Nationalen Centrums für Tumorerkrankungen</em> beschrieben, der Slice trägt aber ClinicalTrials.gov-Nummern. <em>Bestehende Daten:</em> Identifier mit dem alten System bleiben valide (das Slicing ist offen), treffen aber nicht mehr auf den Slice <code class="language-plaintext highlighter-rouge">NCT</code> zu. <em>Migration:</em> System ersetzen und die vollständige Nummer mit Präfix angeben (<code class="language-plaintext highlighter-rouge">NCT04503278</code>).</li>
+  <li><strong>BREAKING: <code class="language-plaintext highlighter-rouge">MII_PR_MTB_Studieneinschluss_Anfrage</code> leitet von <code class="language-plaintext highlighter-rouge">MII_PR_Studie_Studieneinschluss_Anfrage</code></strong> des Moduls Studie ab statt von <code class="language-plaintext highlighter-rouge">ServiceRequest</code> (Canonical unverändert). <code class="language-plaintext highlighter-rouge">subject</code> ist auf <code class="language-plaintext highlighter-rouge">Reference(Patient)</code> eingeschränkt; <code class="language-plaintext highlighter-rouge">intent</code>, <code class="language-plaintext highlighter-rouge">category</code> und <code class="language-plaintext highlighter-rouge">code</code> sind geerbte Patterns mit denselben Codes wie bisher, zusätzliche Codings sind damit erlaubt; <code class="language-plaintext highlighter-rouge">supportingInfo:Proband</code> (0..1, <code class="language-plaintext highlighter-rouge">ResearchSubject</code>) wird geerbt. <em>Bestehende Daten:</em> Anfragen, deren <code class="language-plaintext highlighter-rouge">subject</code> ein Patient ist, validieren weiterhin; Anfragen mit einem anderen Subject-Typ nicht.</li>
+  <li><strong>Alle MII-Abhängigkeiten auf ihren veröffentlichten 2027er Versionen:</strong> meta, base, medikation, onkologie, patho und studie <code class="language-plaintext highlighter-rouge">2027.0.0</code>, molgen <code class="language-plaintext highlighter-rouge">2027.0.2</code>.</li>
+  <li><strong>Abhängigkeiten auf die Pins des Meta-Moduls angehoben:</strong> <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code> 2.0.0 → 3.0.0-ballot, <code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code> 7.3.0 → 7.5.0, <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code> 5.3.0 → 5.4.1.</li>
   <li><strong>SNOMED-CT-Pin auf die German Edition 2026-11-15 umgestellt</strong> (<code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code>, basiert auf International 2026-10-01; vorher: International 2025-07-01) im Expansions-Manifest und im <code class="language-plaintext highlighter-rouge">$sct</code>-Alias, gemäß der MII Terminology Version Policy für v2027.</li>
-  <li><strong>Abhängigkeiten auf die Pins des Meta-Moduls angehoben</strong>: <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code> 2.0.0 → 3.0.0-ballot, <code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code> 7.3.0 → 7.5.0, <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code> 5.3.0 → 5.4.1.</li>
+  <li>Das Beispiel der Studienbeteiligten nennt das Profil <code class="language-plaintext highlighter-rouge">MII_PR_Studie_Rolle_Beteiligte_Person</code> (in Studie 2027.0.0 umbenannt, Canonical unverändert).</li>
+  <li>Logical-Model-UML an Logical Model und Profile angeglichen (Panel-Katalog, Farben nach Herkunftsmodul).</li>
+</ul>
+
+<p><strong>Entfernt</strong></p>
+<ul>
+  <li>NamingSystem <code class="language-plaintext highlighter-rouge">mii-ns-mtb-nct</code> (siehe NCT-Identifier oben) sowie die Kopien von <code class="language-plaintext highlighter-rouge">mii-ns-studie-drks</code> und <code class="language-plaintext highlighter-rouge">mii-ns-studie-eudract</code>; das Modul Studie 2027.0.0 definiert die beiden letzteren unter derselben ID und URI.</li>
+  <li>Abhängigkeit <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.biobank</code>: Das einzige daraus referenzierte Artefakt, <code class="language-plaintext highlighter-rouge">MII_PR_Biobank_Specimen_Bioprobe_Core</code>, wird mit dem Basismodul 2027.0.0 ausgeliefert.</li>
+</ul>
+
+<p><strong>Behoben</strong></p>
+<ul>
+  <li>Einleitungstexte der Artefaktseiten: Reste der früheren Simplifier-Seiten, Suchparameter-Listen und Tippfehler bereinigt; Einleitungshinweise beginnen nicht mehr mit einem HTML-Kommentar.</li>
 </ul>
 
 <h4 id="version-202700-ballot1-2026-09-15--ballot">Version 2027.0.0-ballot.1 (2026-09-15) — Ballot</h4>
@@ -607,9 +629,9 @@ werden können.</p>
 
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.mtb#2027.0.0-ballot.1 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.mtb#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-30 09:52:00 +0000">
+  <span title="2026-12-30 13:45:00 +0000">
     2026-12-30
   </span>
 

@@ -1,4 +1,4 @@
-# PatientKimMusterperson-Procedure-4d - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# PatientKimMusterperson-Procedure-4d - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Example Procedure: PatientKimMusterperson-Procedure-4d
 

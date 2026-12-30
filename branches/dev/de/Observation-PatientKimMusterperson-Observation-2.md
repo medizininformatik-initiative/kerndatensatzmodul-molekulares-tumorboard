@@ -1,4 +1,4 @@
-# PatientKimMusterperson-Observation-2 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# PatientKimMusterperson-Observation-2 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel Observation: PatientKimMusterperson-Observation-2
 

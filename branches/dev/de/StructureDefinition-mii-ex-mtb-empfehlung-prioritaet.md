@@ -1,4 +1,4 @@
-# MII EX MTB Empfehlung Priorität - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# MII EX MTB Empfehlung Priorität - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Extension: MII EX MTB Empfehlung Priorität 
 
@@ -57,11 +57,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-e
   "resourceType" : "StructureDefinition",
   "id" : "mii-ex-mtb-empfehlung-prioritaet",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-prioritaet",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_EX_MTB_Empfehlung_Prioritaet",
   "title" : "MII EX MTB Empfehlung Priorität",
   "status" : "active",
-  "date" : "2026-12-30T09:52:01+00:00",
+  "date" : "2026-12-30T13:45:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

@@ -1,4 +1,4 @@
-# Home - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Home - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Home
 
@@ -22,19 +22,19 @@ A detailed rationale for the modelling and the intention of each profile can be 
 
 | | |
 | :--- | :--- |
-| Date | 2026-03-30 |
-| Version | 2026.0.1 (CalVer`YYYY.n.n`) |
+| Date | 2026-12-30 |
+| Version | 2027.0.0 (CalVer`YYYY.n.n`) |
 | Status | active |
 | Realm | DE |
 
 ### Target audience
 
-##### Implementers
+#### Implementers
 
 Data Integration Centers (DIC), software developers and system architects building FHIR-based solutions.
  → see [Profiles](profiles.md) and [Logical Models](logical-models.md).
 
-##### Researchers
+#### Researchers
 
 Scientists using KDS data for medical research.
  → see [Guidance for Researchers](researcher-guidance.md).

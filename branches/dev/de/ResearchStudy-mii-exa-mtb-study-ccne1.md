@@ -1,4 +1,4 @@
-# CCNE1 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# CCNE1 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel ResearchStudy: CCNE1
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR MTB Studie](StructureDefinition-mii-pr-mtb-studie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Studie](StructureDefinition-mii-pr-mtb-studie.md) version: 2027.0.0
 
 **status**: Active
 
@@ -21,7 +21,7 @@ Profil: [MII PR MTB Studie](StructureDefinition-mii-pr-mtb-studie.md) version: 2
   "resourceType" : "ResearchStudy",
   "id" : "mii-exa-mtb-study-ccne1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie|2027.0.0"]
   },
   "status" : "active"
 }

@@ -1,4 +1,4 @@
-# Startseite - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Startseite - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Startseite
 
@@ -26,8 +26,8 @@ Das Modul Molekulares Tumorboard ist explizit
 
 | | |
 | :--- | :--- |
-| Datum | 2026-03-30 |
-| Version | 2026.0.1 (CalVer`JJJJ.n.n`) |
+| Datum | 2026-12-30 |
+| Version | 2027.0.0 (CalVer`JJJJ.n.n`) |
 | Status | active |
 | Realm | DE |
 
@@ -35,12 +35,12 @@ Das Modul Molekulares Tumorboard ist explizit
 
 Dieser Implementierungsleitfaden richtet sich an:
 
-##### Implementierende
+#### Implementierende
 
 Datenintegrationszentren (DIZ), Software-Entwickelnde und System-Architekt:innen, die FHIR-basierte Lösungen umsetzen.
  → siehe [Profile](profiles.md) und [Logische Modelle](logical-models.md).
 
-##### Forschende
+#### Forschende
 
 Wissenschaftler:innen, die KDS-Daten für die medizinische Forschung nutzen.
  → siehe [Anleitung für Forschende](researcher-guidance.md).

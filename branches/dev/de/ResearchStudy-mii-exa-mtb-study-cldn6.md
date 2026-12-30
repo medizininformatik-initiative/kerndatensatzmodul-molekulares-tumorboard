@@ -1,4 +1,4 @@
-# A Clinical Study of the Safety and Effectiveness of an Investigational Cell Therapy Given With and Without an Investigational RNA-based Vaccine in Patients With Organ Tumors - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# A Clinical Study of the Safety and Effectiveness of an Investigational Cell Therapy Given With and Without an Investigational RNA-based Vaccine in Patients With Organ Tumors - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel ResearchStudy: A Clinical Study of the Safety and Effectiveness of an Investigational Cell Therapy Given With and Without an Investigational RNA-based Vaccine in Patients With Organ Tumors
 
@@ -8,9 +8,9 @@
 
 -------
 
-Profil: [MII PR MTB Studie](StructureDefinition-mii-pr-mtb-studie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Studie](StructureDefinition-mii-pr-mtb-studie.md) version: 2027.0.0
 
-**identifier**: [ClinicalTrials.gov](http://terminology.hl7.org/7.5.0/NamingSystem-ClinicalTrials-Gov.html)/NCT04503278
+**identifier**: [ClinicalTrials.gov](http://terminology.hl7.org/7.2.0/NamingSystem-ClinicalTrials-Gov.html)/NCT04503278
 
 **status**: Active
 
@@ -59,7 +59,7 @@ Profil: [MII PR MTB Studie](StructureDefinition-mii-pr-mtb-studie.md) version: 2
   "resourceType" : "ResearchStudy",
   "id" : "mii-exa-mtb-study-cldn6",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie|2027.0.0"]
   },
   "identifier" : [{
     "system" : "https://clinicaltrials.gov/nctid",

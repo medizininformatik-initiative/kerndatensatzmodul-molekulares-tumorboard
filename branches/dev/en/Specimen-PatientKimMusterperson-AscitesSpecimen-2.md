@@ -1,4 +1,4 @@
-# PatientKimMusterperson-AscitesSpecimen-2 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# PatientKimMusterperson-AscitesSpecimen-2 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Example Specimen: PatientKimMusterperson-AscitesSpecimen-2
 

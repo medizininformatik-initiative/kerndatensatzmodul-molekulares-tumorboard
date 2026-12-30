@@ -1,4 +1,4 @@
-# PatientKimMusterperson-MolecularPathologyObservation-2-Pax8 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# PatientKimMusterperson-MolecularPathologyObservation-2-Pax8 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel Observation: PatientKimMusterperson-MolecularPathologyObservation-2-Pax8
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR MTB Immunohistochemistry](StructureDefinition-mii-pr-mtb-immunohistochemistry.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Immunohistochemistry](StructureDefinition-mii-pr-mtb-immunohistochemistry.md) version: 2027.0.0
 
 **status**: Final
 
@@ -31,7 +31,7 @@ Profil: [MII PR MTB Immunohistochemistry](StructureDefinition-mii-pr-mtb-immunoh
   "resourceType" : "Observation",
   "id" : "PatientKimMusterperson-MolecularPathologyObservation-2-Pax8",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

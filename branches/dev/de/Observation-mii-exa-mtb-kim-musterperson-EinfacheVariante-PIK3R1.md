@@ -1,4 +1,4 @@
-# PIK3R1 Einfache Variante - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# PIK3R1 Einfache Variante - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel Observation: PIK3R1 Einfache Variante
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR MTB Einfache Variante](StructureDefinition-mii-pr-mtb-einfache-variante.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Einfache Variante](StructureDefinition-mii-pr-mtb-einfache-variante.md) version: 2027.0.0
 
 **status**: Final
 
@@ -35,7 +35,7 @@ Profil: [MII PR MTB Einfache Variante](StructureDefinition-mii-pr-mtb-einfache-v
   "resourceType" : "Observation",
   "id" : "mii-exa-mtb-kim-musterperson-EinfacheVariante-PIK3R1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

@@ -1,4 +1,4 @@
-# MII EX MTB NGS Bericht Metadaten - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# MII EX MTB NGS Bericht Metadaten - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Extension: MII EX MTB NGS Bericht Metadaten 
 
@@ -50,11 +50,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-n
   "resourceType" : "StructureDefinition",
   "id" : "mii-ex-mtb-ngs-bericht-genomic-study",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-ngs-bericht-genomic-study",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_EX_MTB_NGS_Bericht_Genomic_Study",
   "title" : "MII EX MTB NGS Bericht Metadaten",
   "status" : "active",
-  "date" : "2026-12-30T09:52:01+00:00",
+  "date" : "2026-12-30T13:45:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

@@ -1,6 +1,6 @@
-# MTB-NGS-Bericht Kim Musterperson - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# MTB-NGS-Bericht Kim Musterperson Genomic Study - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Procedure: MTB-NGS-Bericht Kim Musterperson
+## Beispiel Procedure: MTB-NGS-Bericht Kim Musterperson Genomic Study
 
 -------
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR MTB Genomic Study](StructureDefinition-mii-pr-mtb-genomic-study.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Genomic Study](StructureDefinition-mii-pr-mtb-genomic-study.md) version: 2027.0.0
 
 **Genomic Study Analysis Extension**: [Procedure: extension = Next-Generation (NGS)/Massively parallel sequencing (MPS),SNV,SNV,GRCh38; status = completed; category = Laboratory](Procedure-mii-exa-mtb-kim-musterperson-genomic-study-analysis-1.md)
 
@@ -31,7 +31,7 @@ Profil: [MII PR MTB Genomic Study](StructureDefinition-mii-pr-mtb-genomic-study.
   "resourceType" : "Procedure",
   "id" : "mii-exa-mtb-kim-musterperson-genomic-study",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-ext",

@@ -1,4 +1,4 @@
-# Empfehlung Biopsie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Empfehlung Biopsie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel ServiceRequest: Empfehlung Biopsie
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR MTB Biopsie Auftrag](StructureDefinition-mii-pr-mtb-biopsie-auftrag.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Biopsie Auftrag](StructureDefinition-mii-pr-mtb-biopsie-auftrag.md) version: 2027.0.0
 
 **status**: Completed
 
@@ -31,7 +31,7 @@ Profil: [MII PR MTB Biopsie Auftrag](StructureDefinition-mii-pr-mtb-biopsie-auft
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-mtb-kim-rebiopsie-aszites",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biopsie-auftrag|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biopsie-auftrag|2027.0.0"]
   },
   "status" : "completed",
   "intent" : "proposal",

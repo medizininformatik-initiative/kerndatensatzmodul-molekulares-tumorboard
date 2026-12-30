@@ -1,4 +1,4 @@
-# MTB-Beschluss Kim Musterperson - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# MTB-Beschluss Kim Musterperson - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Example CarePlan: MTB-Beschluss Kim Musterperson
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MTB Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md) version: 2027.0.0
 
 **status**: Active
 
@@ -53,7 +53,7 @@ Profile: [MII PR MTB Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.m
   "resourceType" : "CarePlan",
   "id" : "mii-exa-mtb-kim-musterperson-therapieplan",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan|2027.0.0"]
   },
   "status" : "active",
   "intent" : "plan",

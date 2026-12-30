@@ -1,4 +1,4 @@
-# BRAF Variante - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# BRAF Variante - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Example Observation: BRAF Variante
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Einfache Variante](StructureDefinition-mii-pr-mtb-einfache-variante.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MTB Einfache Variante](StructureDefinition-mii-pr-mtb-einfache-variante.md) version: 2027.0.0
 
 **status**: Final
 
@@ -53,7 +53,7 @@ Profile: [MII PR MTB Einfache Variante](StructureDefinition-mii-pr-mtb-einfache-
   "resourceType" : "Observation",
   "id" : "MII-EXA-MTB-Einfache-Variante",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

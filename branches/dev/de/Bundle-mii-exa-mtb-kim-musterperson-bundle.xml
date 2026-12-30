@@ -10,7 +10,7 @@
       <ClinicalImpression>
         <id value="mii-exa-mtb-kim-musterperson-behandlungsepisode"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -226,7 +226,7 @@
       <Observation>
         <id value="mii-exa-mtb-kim-musterperson-aufklaerung"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-consent-given|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-consent-given|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -567,7 +567,7 @@
       <DiagnosticReport>
         <id value="PatientKimMusterperson-MolecularPathologyReport-1"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-molecular-pathology-report|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-molecular-pathology-report|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -635,7 +635,7 @@
       <Observation>
         <id value="PatientKimMusterperson-MolecularPathologyObservation-0a-Her2neu"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -714,7 +714,7 @@
       <Observation>
         <id value="PatientKimMusterperson-MolecularPathologyInterpret-0a-Her2neu"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -788,7 +788,7 @@
       <Observation>
         <id value="PatientKimMusterperson-MolecularPathologyObservation-0b-Folat-Ra"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -865,7 +865,7 @@
       <Observation>
         <id value="PatientKimMusterperson-MolecularPathologyObservation-0c-Trop2"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -943,7 +943,7 @@
       <Observation>
         <id value="PatientKimMusterperson-MolecularPathologyObservation-1-CA125"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -1022,7 +1022,7 @@
       <Observation>
         <id value="PatientKimMusterperson-MolecularPathologyObservation-2-Pax8"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -1080,7 +1080,7 @@
       <Observation>
         <id value="PatientKimMusterperson-MolecularPathologyObservation-3-WT1"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -1162,7 +1162,7 @@
       <Observation>
         <id value="PatientKimMusterperson-MolecularPathologyObservation-4-ER"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -1218,7 +1218,7 @@
       <Observation>
         <id value="PatientKimMusterperson-MolecularPathologyObservation-5-PR"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -1274,7 +1274,7 @@
       <Observation>
         <id value="PatientKimMusterperson-MolecularPathologyObservation-6-p53"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -1332,7 +1332,7 @@
       <Observation>
         <id value="PatientKimMusterperson-MolecularPathologyObservation-7-p53"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -3001,7 +3001,7 @@
       <ClinicalImpression>
         <id value="MII-EXA-MTB-Follow-Up-ClinicalImpression-1"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -3052,7 +3052,7 @@
       <Procedure>
         <id value="MII-EXA-MTB-Systemische-Therapie-1"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -3115,7 +3115,7 @@
         <id value="MII-EXA-MTB-Systemische-Therapie-Medication-1"/>
         <meta>
           <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"/>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie-medication-statement|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie-medication-statement|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -3178,7 +3178,7 @@
         <id value="MII-EXA-MTB-Systemische-Therapie-Medication-2"/>
         <meta>
           <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"/>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie-medication-statement|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie-medication-statement|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -3246,7 +3246,7 @@
         <id value="MII-EXA-MTB-Systemische-Therapie-Medication-3"/>
         <meta>
           <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"/>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie-medication-statement|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie-medication-statement|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -3314,7 +3314,7 @@
         <id value="MII-EXA-MTB-Systemische-Therapie-Medication-4"/>
         <meta>
           <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"/>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie-medication-statement|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie-medication-statement|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -3377,7 +3377,7 @@
         <id value="MII-EXA-MTB-Systemische-Therapie-Medication-5"/>
         <meta>
           <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"/>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie-medication-statement|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie-medication-statement|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -3445,7 +3445,7 @@
         <id value="MII-EXA-MTB-Systemische-Therapie-Medication-6"/>
         <meta>
           <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"/>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie-medication-statement|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie-medication-statement|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -3507,7 +3507,7 @@
       <Observation>
         <id value="MII-EXA-MTB-Response-Befund-1"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -3574,7 +3574,7 @@
       <Observation>
         <id value="MII-EXA-MTB-Response-Befund-2"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -3641,7 +3641,7 @@
       <Claim>
         <id value="MII-EXA-MTB-Antrag-Kostenuebernahme-1"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -3707,7 +3707,7 @@
       <ClaimResponse>
         <id value="MII-EXA-MTB-Antwort-Kostenuebernahme-1"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antwort-kostenuebernahme|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antwort-kostenuebernahme|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -3795,7 +3795,7 @@
       <Procedure>
         <id value="MTBChemo1Procedure"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-vortherapie|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-vortherapie|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -4669,7 +4669,7 @@
       <Procedure>
         <id value="MTBChemo2Procedure"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-vortherapie|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-vortherapie|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -5084,7 +5084,7 @@
       <DiagnosticReport>
         <id value="mii-exa-mtb-kim-musterperson-ngs-bericht"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ngs-bericht|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ngs-bericht|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -5134,7 +5134,7 @@
       <Procedure>
         <id value="mii-exa-mtb-kim-musterperson-genomic-study"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -5178,7 +5178,7 @@
       <Procedure>
         <id value="mii-exa-mtb-kim-musterperson-genomic-study-analysis-1"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -5234,7 +5234,7 @@
       <Procedure>
         <id value="mii-exa-mtb-kim-musterperson-genomic-study-analysis-2"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -5263,7 +5263,7 @@
       <Procedure>
         <id value="mii-exa-mtb-kim-musterperson-genomic-study-analysis-3"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -5301,7 +5301,7 @@
       <Observation>
         <id value="mii-exa-mtb-kim-musterperson-EinfacheVariante-TP53"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -5398,7 +5398,7 @@
       <Observation>
         <id value="mii-exa-mtb-kim-musterperson-DiagnostischeImplikation-TP53"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnostische-implikation|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnostische-implikation|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -5459,7 +5459,7 @@
       <Observation>
         <id value="mii-exa-mtb-kim-musterperson-EinfacheVariante-PIK3R1"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -5556,7 +5556,7 @@
       <Observation>
         <id value="mii-exa-mtb-kim-musterperson-TherapeutischeImplikation-PIK3R1"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapeutische-implikation|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapeutische-implikation|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -5635,7 +5635,7 @@
       <Observation>
         <id value="mii-exa-mtb-kim-musterperson-CNVariante-CCNE1"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -5746,7 +5746,7 @@
       <ServiceRequest>
         <id value="mii-exa-mtb-study-request-cldn6"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -5796,7 +5796,7 @@
       <ResearchStudy>
         <id value="mii-exa-mtb-study-cldn6"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -7101,7 +7101,7 @@
       <ResearchStudy>
         <id value="mii-exa-mtb-study-tedova"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -7125,7 +7125,7 @@
       <ServiceRequest>
         <id value="mii-exa-mtb-study-request-tedova"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -7169,7 +7169,7 @@
       <ResearchStudy>
         <id value="mii-exa-mtb-study-ccne1"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -7189,7 +7189,7 @@
       <ServiceRequest>
         <id value="mii-exa-mtb-study-request-ccne1"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -7233,7 +7233,7 @@
       <MedicationRequest>
         <id value="mii-exa-mtb-medication-request-mirvetuximab"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -7306,7 +7306,7 @@
       <MedicationRequest>
         <id value="mii-exa-mtb-medication-request-trastuzumab-deruxtecan"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -7371,7 +7371,7 @@
       <MedicationRequest>
         <id value="mii-exa-mtb-medication-request-adavosertib"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -7406,7 +7406,7 @@
       <MedicationRequest>
         <id value="mii-exa-mtb-medication-request-carboplatin"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -7442,7 +7442,7 @@
       <RequestGroup>
         <id value="mii-exa-mtb-request-group-adavosertib-carboplatin"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -7496,7 +7496,7 @@
       <MedicationRequest>
         <id value="mii-exa-mtb-medication-request-lunresertib"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -7531,7 +7531,7 @@
       <MedicationRequest>
         <id value="mii-exa-mtb-medication-request-camonsertib"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -7566,7 +7566,7 @@
       <RequestGroup>
         <id value="mii-exa-mtb-request-group-lunresertib-camonsertib"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -7620,7 +7620,7 @@
       <MedicationRequest>
         <id value="mii-exa-mtb-medication-request-cobimetinib"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -7672,7 +7672,7 @@
       <CarePlan>
         <id value="mii-exa-mtb-kim-musterperson-therapieplan"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -7764,7 +7764,7 @@
       <Observation>
         <id value="mii-exa-mtb-kim-tumorzellgehalt-aszites"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorzellgehalt|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorzellgehalt|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -7802,7 +7802,7 @@
       <ServiceRequest>
         <id value="mii-exa-mtb-kim-humangenetische-beratung-aszites"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-humangenetische-beratung-auftrag|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-humangenetische-beratung-auftrag|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -7842,7 +7842,7 @@
       <ServiceRequest>
         <id value="mii-exa-mtb-kim-histologie-evaluation-aszites"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-histologie-evaluation-auftrag|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-histologie-evaluation-auftrag|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -7879,7 +7879,7 @@
       <ServiceRequest>
         <id value="mii-exa-mtb-kim-rebiopsie-aszites"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biopsie-auftrag|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biopsie-auftrag|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -7916,7 +7916,7 @@
       <Condition>
         <id value="mii-exa-mtb-kim-diagnose"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnose-primaertumor|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnose-primaertumor|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -8005,7 +8005,7 @@
       <Observation>
         <id value="mii-exa-mtb-kim-tumorausbreitung"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorausbreitung|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorausbreitung|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -8049,7 +8049,7 @@
       <Observation>
         <id value="mii-exa-mtb-kim-oncotree"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-oncotree|2027.0.0-ballot.1"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-oncotree|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>

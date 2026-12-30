@@ -1,4 +1,4 @@
-# Tumorzellgehalt Aszites - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Tumorzellgehalt Aszites - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel Observation: Tumorzellgehalt Aszites
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR MTB Tumorzellgehalt](StructureDefinition-mii-pr-mtb-tumorzellgehalt.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Tumorzellgehalt](StructureDefinition-mii-pr-mtb-tumorzellgehalt.md) version: 2027.0.0
 
 **status**: Final
 
@@ -27,7 +27,7 @@ Profil: [MII PR MTB Tumorzellgehalt](StructureDefinition-mii-pr-mtb-tumorzellgeh
   "resourceType" : "Observation",
   "id" : "mii-exa-mtb-kim-tumorzellgehalt-aszites",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorzellgehalt|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorzellgehalt|2027.0.0"]
   },
   "status" : "final",
   "code" : {

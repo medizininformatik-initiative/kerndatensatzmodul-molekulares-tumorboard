@@ -1,4 +1,4 @@
-# mii-exa-mtb-patient - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# mii-exa-mtb-patient - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel Patient: mii-exa-mtb-patient
 

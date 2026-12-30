@@ -1,4 +1,4 @@
-# MII CPS MTB CapabilityStatement - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# MII CPS MTB CapabilityStatement - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## CapabilityStatement: MII CPS MTB CapabilityStatement 
 
@@ -13,7 +13,7 @@
   "resourceType" : "CapabilityStatement",
   "id" : "mii-cps-mtb-capabilitystatement",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mtb/CapabilityStatement/metadata",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_CPS_MTB_CapabilityStatement",
   "title" : "MII CPS MTB CapabilityStatement",
   "status" : "active",

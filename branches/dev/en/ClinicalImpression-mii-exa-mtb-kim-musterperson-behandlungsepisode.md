@@ -1,4 +1,4 @@
-# MTB-Behandlungsepisode Kim Musterperson - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# MTB-Behandlungsepisode Kim Musterperson - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Example ClinicalImpression: MTB-Behandlungsepisode Kim Musterperson
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Behandlungsepisode](StructureDefinition-mii-pr-mtb-behandlungsepisode.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MTB Behandlungsepisode](StructureDefinition-mii-pr-mtb-behandlungsepisode.md) version: 2027.0.0
 
 **status**: Completed
 
@@ -84,7 +84,7 @@ Profile: [MII PR MTB Behandlungsepisode](StructureDefinition-mii-pr-mtb-behandlu
   "resourceType" : "ClinicalImpression",
   "id" : "mii-exa-mtb-kim-musterperson-behandlungsepisode",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode|2027.0.0"]
   },
   "status" : "completed",
   "subject" : {

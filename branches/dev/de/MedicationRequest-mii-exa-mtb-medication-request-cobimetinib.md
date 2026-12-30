@@ -1,4 +1,4 @@
-# Cobimetinib - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Cobimetinib - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel MedicationRequest: Cobimetinib
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR MTB Therapieempfehlung Systemische Therapie](StructureDefinition-mii-pr-mtb-therapieempfehlung.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Therapieempfehlung Systemische Therapie](StructureDefinition-mii-pr-mtb-therapieempfehlung.md) version: 2027.0.0
 
 **MII EX MTB Empfehlung Priorität**: 6
 
@@ -37,7 +37,7 @@ Profil: [MII PR MTB Therapieempfehlung Systemische Therapie](StructureDefinition
   "resourceType" : "MedicationRequest",
   "id" : "mii-exa-mtb-medication-request-cobimetinib",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-prioritaet",

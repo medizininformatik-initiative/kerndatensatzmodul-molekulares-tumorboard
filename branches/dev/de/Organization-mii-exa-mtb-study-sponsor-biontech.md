@@ -1,4 +1,4 @@
-# BioNTech Cell & Gene Therapies GmbH - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# BioNTech Cell & Gene Therapies GmbH - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel Organization: BioNTech Cell & Gene Therapies GmbH
 

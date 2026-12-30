@@ -1,4 +1,4 @@
-# DNPM Patient Record - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# DNPM Patient Record - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Logisches Modell: DNPM Patient Record 
 
@@ -46,11 +46,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-dnpm-lm-pati
   "resourceType" : "StructureDefinition",
   "id" : "dnpm-lm-patient-record",
   "url" : "https://dnpm-dip.net/fhir/StructureDefinition/dnpm-lm-patient-record",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "DNPM_LM_PatientRecord",
   "title" : "DNPM Patient Record",
   "status" : "active",
-  "date" : "2026-12-30T09:52:01+00:00",
+  "date" : "2026-12-30T13:45:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

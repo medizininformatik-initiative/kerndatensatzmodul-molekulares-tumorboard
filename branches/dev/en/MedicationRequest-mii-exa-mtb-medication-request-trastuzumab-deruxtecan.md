@@ -1,4 +1,4 @@
-# Trastuzumab deruxtecan - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Trastuzumab deruxtecan - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Example MedicationRequest: Trastuzumab deruxtecan
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Therapieempfehlung Systemische Therapie](StructureDefinition-mii-pr-mtb-therapieempfehlung.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MTB Therapieempfehlung Systemische Therapie](StructureDefinition-mii-pr-mtb-therapieempfehlung.md) version: 2027.0.0
 
 **MII EX MTB Empfehlung Priorität**: 3
 
@@ -41,7 +41,7 @@ Profile: [MII PR MTB Therapieempfehlung Systemische Therapie](StructureDefinitio
   "resourceType" : "MedicationRequest",
   "id" : "mii-exa-mtb-medication-request-trastuzumab-deruxtecan",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-prioritaet",

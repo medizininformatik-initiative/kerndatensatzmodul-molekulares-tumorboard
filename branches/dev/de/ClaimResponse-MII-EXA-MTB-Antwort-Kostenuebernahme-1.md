@@ -1,4 +1,4 @@
-# 01.05.2023 Krankenkassenantrag Mirvetuximab soravtansine genehmigt - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# 01.05.2023 Krankenkassenantrag Mirvetuximab soravtansine genehmigt - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel ClaimResponse: 01.05.2023 Krankenkassenantrag Mirvetuximab soravtansine genehmigt
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR MTB Anwort Kostenuebernahme](StructureDefinition-mii-pr-mtb-antwort-kostenuebernahme.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Anwort Kostenuebernahme](StructureDefinition-mii-pr-mtb-antwort-kostenuebernahme.md) version: 2027.0.0
 
 **status**: Active
 
@@ -35,7 +35,7 @@ Profil: [MII PR MTB Anwort Kostenuebernahme](StructureDefinition-mii-pr-mtb-antw
   "resourceType" : "ClaimResponse",
   "id" : "MII-EXA-MTB-Antwort-Kostenuebernahme-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antwort-kostenuebernahme|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antwort-kostenuebernahme|2027.0.0"]
   },
   "status" : "active",
   "type" : {

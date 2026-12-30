@@ -1,4 +1,4 @@
-# Bestätigte Primärdiagnose - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Bestätigte Primärdiagnose - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel Condition: Bestätigte Primärdiagnose
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR MTB Diagnose Primärtumor](StructureDefinition-mii-pr-mtb-diagnose-primaertumor.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Diagnose Primärtumor](StructureDefinition-mii-pr-mtb-diagnose-primaertumor.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2021-06-10
 
@@ -39,7 +39,7 @@ Profil: [MII PR MTB Diagnose Primärtumor](StructureDefinition-mii-pr-mtb-diagno
   "resourceType" : "Condition",
   "id" : "mii-exa-mtb-kim-diagnose",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnose-primaertumor|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnose-primaertumor|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",

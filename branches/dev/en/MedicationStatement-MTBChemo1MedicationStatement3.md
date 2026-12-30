@@ -1,4 +1,4 @@
-# MTBChemo1MedicationStatement3 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# MTBChemo1MedicationStatement3 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Example MedicationStatement: MTBChemo1MedicationStatement3
 

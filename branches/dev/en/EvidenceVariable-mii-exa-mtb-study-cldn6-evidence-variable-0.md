@@ -1,4 +1,4 @@
-# NCT04503278 CLDN6 CAR-T - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# NCT04503278 CLDN6 CAR-T - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## EvidenceVariable: NCT04503278 CLDN6 CAR-T 
 
@@ -8,13 +8,13 @@
 
 -------
 
-**url**: [EvidenceVariable: extension = ; url = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/EvidenceVariable/mii-exa-mtb-study-cldn6-evidence-variable-0; version = 2027.0.0-ballot.1; status = active; date = 2026-12-30 09:52:01+0000; publisher = Medizininformatik-Initiative; contact = Medizininformatik-Initiative (https://www.medizininformatik-initiative.de)](EvidenceVariable-mii-exa-mtb-study-cldn6-evidence-variable-0.md)
+**url**: [EvidenceVariable: extension = ; url = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/EvidenceVariable/mii-exa-mtb-study-cldn6-evidence-variable-0; version = 2027.0.0; status = active; date = 2026-12-30 13:45:15+0000; publisher = Medizininformatik-Initiative; contact = Medizininformatik-Initiative (https://www.medizininformatik-initiative.de)](EvidenceVariable-mii-exa-mtb-study-cldn6-evidence-variable-0.md)
 
-**version**: 2027.0.0-ballot.1
+**version**: 2027.0.0
 
 **status**: Active
 
-**date**: 2026-12-30 09:52:01+0000
+**date**: 2026-12-30 13:45:15+0000
 
 **publisher**: Medizininformatik-Initiative
 
@@ -43,9 +43,9 @@
   "resourceType" : "EvidenceVariable",
   "id" : "mii-exa-mtb-study-cldn6-evidence-variable-0",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/EvidenceVariable/mii-exa-mtb-study-cldn6-evidence-variable-0",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "status" : "active",
-  "date" : "2026-12-30T09:52:01+00:00",
+  "date" : "2026-12-30T13:45:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
