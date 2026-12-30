@@ -7,7 +7,7 @@ Instance: mii-dd-mtb-panel-ofa
 InstanceOf: MII_PR_MTB_Panel_DeviceDefinition
 Usage: #definition
 Title: "Oncomine Focus Assay"
-Description: "Panel-Template: Oncomine Focus Assay. DNA + RNA, 52 Gene; SNVs + Fusionen."
+Description: "Panel template: Oncomine Focus Assay. DNA + RNA, 52 genes; SNVs + fusions."
 * type = $mii-cs-mtb-genomicanalysis-devicefunction#gene-panel
 * manufacturerString = "Thermo Fisher Scientific"
 * deviceName.name = "Oncomine Focus Assay"
@@ -25,7 +25,7 @@ Instance: mii-dd-mtb-panel-ofa-plus
 InstanceOf: MII_PR_MTB_Panel_DeviceDefinition
 Usage: #definition
 Title: "Oncomine Focus Assay Plus"
-Description: "Panel-Template: Oncomine Focus Assay Plus. 517 Gene; SNVs + Fusionen."
+Description: "Panel template: Oncomine Focus Assay Plus. 517 genes; SNVs + fusions."
 * type = $mii-cs-mtb-genomicanalysis-devicefunction#gene-panel
 * manufacturerString = "Thermo Fisher Scientific"
 * deviceName.name = "Oncomine Focus Assay Plus"
@@ -43,7 +43,7 @@ Instance: mii-dd-mtb-panel-dhs-3501z
 InstanceOf: MII_PR_MTB_Panel_DeviceDefinition
 Usage: #definition
 Title: "Qiagen DHS-3501Z"
-Description: "Panel-Template: Qiagen DHS-3501Z. 275 Gene; nur SNVs (keine Fusionsanalyse)."
+Description: "Panel template: Qiagen DHS-3501Z. 275 genes; SNVs only (no fusion analysis)."
 * type = $mii-cs-mtb-genomicanalysis-devicefunction#gene-panel
 * manufacturerString = "Qiagen"
 * deviceName.name = "Qiagen DHS-3501Z"
@@ -59,7 +59,7 @@ Instance: mii-dd-mtb-panel-mh600plus
 InstanceOf: MII_PR_MTB_Panel_DeviceDefinition
 Usage: #definition
 Title: "MH IVD 600+"
-Description: "Panel-Template: MH IVD 600+. Laut Katalog 617 Gene; nur SNVs. TODO:REVIEW Quelle nennt 617 Gene, verweist aber auf die CGP-Genliste (602) — pruefen."
+Description: "Panel template: MH IVD 600+. 617 genes according to the catalog; SNVs only. TODO:REVIEW the source states 617 genes but refers to the CGP gene list (602); to be checked."
 * type = $mii-cs-mtb-genomicanalysis-devicefunction#gene-panel
 * manufacturerString = "Agilent Technologies"
 * deviceName.name = "MH IVD 600+"
@@ -73,7 +73,7 @@ Instance: mii-dd-mtb-panel-cgp
 InstanceOf: MII_PR_MTB_Panel_DeviceDefinition
 Usage: #definition
 Title: "SureSelect Cancer CGP Assay"
-Description: "Panel-Template: SureSelect Cancer CGP Assay. 602 Gene; nur SNVs."
+Description: "Panel template: SureSelect Cancer CGP Assay. 602 genes; SNVs only."
 * type = $mii-cs-mtb-genomicanalysis-devicefunction#gene-panel
 * manufacturerString = "Agilent Technologies"
 * deviceName.name = "SureSelect Cancer CGP Assay"
@@ -88,7 +88,7 @@ Instance: mii-dd-mtb-panel-master
 InstanceOf: MII_PR_MTB_Panel_DeviceDefinition
 Usage: #definition
 Title: "DKTK/MASTER Whole-Genome/-Exome Sequencing"
-Description: "Panel-Template: DKTK/MASTER Whole-Genome/-Exome Sequencing. Analyse im DKTK/MASTER-Programm; genomweit, keine endliche Panelliste (all_assessed). TODO:REVIEW Hersteller/Betreiber ergaenzen (Konsortium, kein Produkt)."
+Description: "Panel template: DKTK/MASTER Whole-Genome/-Exome Sequencing. Analysis in the DKTK/MASTER programme; genome-wide, no finite panel list (all_assessed). TODO:REVIEW add manufacturer/operator (a consortium, not a product)."
 * type = $mii-cs-mtb-genomicanalysis-devicefunction#gene-panel
 * deviceName.name = "DKTK/MASTER Whole-Genome/-Exome Sequencing"
 * deviceName.type = #user-friendly-name
@@ -106,8 +106,8 @@ Description: "Panel-Template: DKTK/MASTER Whole-Genome/-Exome Sequencing. Analys
 Instance: mii-dd-mtb-panel-wgs
 InstanceOf: MII_PR_MTB_Panel_DeviceDefinition
 Usage: #definition
-Title: "Whole Genome Sequencing (generisch)"
-Description: "Panel-Template: Whole Genome Sequencing (generisch). Genomweite Sequenzierung; keine endliche Panelliste (all_assessed). TODO:REVIEW generisches Verfahren, kein Produkt — behalten oder streichen."
+Title: "Whole Genome Sequencing (generic)"
+Description: "Panel template: Whole Genome Sequencing (generic). Genome-wide sequencing; no finite panel list (all_assessed). TODO:REVIEW generic method, not a product; keep or remove."
 * type = $mii-cs-mtb-genomicanalysis-devicefunction#gene-panel
 * deviceName.name = "Whole Genome Sequencing (generisch)"
 * deviceName.type = #user-friendly-name
@@ -121,7 +121,7 @@ Instance: mii-dd-mtb-panel-archer-lung-v2
 InstanceOf: MII_PR_MTB_Panel_DeviceDefinition
 Usage: #definition
 Title: "FusionPlex Archer Lung V2"
-Description: "Panel-Template: FusionPlex Archer Lung V2. Fusionsanalyse, 17 Gene."
+Description: "Panel template: FusionPlex Archer Lung V2. Fusion analysis, 17 genes."
 * type = $mii-cs-mtb-genomicanalysis-devicefunction#gene-panel
 * manufacturerString = "Integrated DNA Technologies (ArcherDX)"
 * deviceName.name = "FusionPlex Archer Lung V2"
@@ -137,7 +137,7 @@ Instance: mii-dd-mtb-panel-tcm-ngs
 InstanceOf: MII_PR_MTB_Panel_DeviceDefinition
 Usage: #definition
 Title: "TCM NGS Panel"
-Description: "Panel-Template: TCM NGS Panel. 409 Gene; SNVs + Fusionen. TODO:REVIEW Betreiber/Hersteller des Hauspanels ergaenzen."
+Description: "Panel template: TCM NGS Panel. 409 genes; SNVs + fusions. TODO:REVIEW add the operator/manufacturer of the in-house panel."
 * type = $mii-cs-mtb-genomicanalysis-devicefunction#gene-panel
 * deviceName.name = "TCM NGS Panel"
 * deviceName.type = #user-friendly-name
@@ -154,7 +154,7 @@ Instance: mii-dd-mtb-panel-basic-ngs
 InstanceOf: MII_PR_MTB_Panel_DeviceDefinition
 Usage: #definition
 Title: "Basic-NGS Panel"
-Description: "Panel-Template: Basic-NGS Panel. 36 Gene; nur SNVs. TODO:REVIEW Betreiber/Hersteller des Hauspanels ergaenzen."
+Description: "Panel template: Basic-NGS Panel. 36 genes; SNVs only. TODO:REVIEW add the operator/manufacturer of the in-house panel."
 * type = $mii-cs-mtb-genomicanalysis-devicefunction#gene-panel
 * deviceName.name = "Basic-NGS Panel"
 * deviceName.type = #user-friendly-name
@@ -168,7 +168,7 @@ Instance: mii-dd-mtb-panel-tso-500
 InstanceOf: MII_PR_MTB_Panel_DeviceDefinition
 Usage: #definition
 Title: "TruSight Oncology 500"
-Description: "Panel-Template: TruSight Oncology 500. 523 SNV-Gene, 55 Fusions-Gene; misst u. a. auch TMB/MSI. TODO:REVIEW Version (vermutlich v2) und vollstaendige Faehigkeiten bestaetigen."
+Description: "Panel template: TruSight Oncology 500. 523 SNV genes, 55 fusion genes; also measures TMB/MSI among others. TODO:REVIEW confirm the version (presumably v2) and the complete capabilities."
 * type = $mii-cs-mtb-genomicanalysis-devicefunction#gene-panel
 * manufacturerString = "Illumina"
 * deviceName.name = "TruSight Oncology 500"

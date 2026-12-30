@@ -1,8 +1,8 @@
 Instance: MII-EXA-MTB-HRD-Score-1
 InstanceOf: MII_PR_MTB_HRD_Score
 Usage: #example
-Title: "Beispiel HRD-Score"
-Description: "Beispiel fuer einen HRD-Score, der den Grad der homologen Rekombinationsdefizienz beschreibt."
+Title: "Example HRD score"
+Description: "Example of an HRD score, which describes the degree of homologous recombination deficiency."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score)
 * status = #final
@@ -23,8 +23,8 @@ Description: "Beispiel fuer einen HRD-Score, der den Grad der homologen Rekombin
 Instance: MII-EXA-MTB-HRD-Score-2
 InstanceOf: MII_PR_MTB_HRD_Score
 Usage: #example
-Title: "Beispiel HRD-Score (intermediär)"
-Description: "Beispiel fuer einen HRD-Score mit intermediärer Interpretation."
+Title: "Example HRD score (intermediate)"
+Description: "Example of an HRD score with an intermediate interpretation."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score)
 * status = #final

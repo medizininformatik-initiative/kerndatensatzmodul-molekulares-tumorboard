@@ -1,8 +1,8 @@
 Instance: MII-EXA-MTB-RNA-Fusion-1
 InstanceOf: MII_PR_MTB_RNA_Fusion
 Usage: #example
-Title: "Beispiel RNA-Fusion"
-Description: "Beispiel fuer eine RNA-Fusion (EML4-ALK) in Tumorzellen."
+Title: "Example RNA fusion"
+Description: "Example of an RNA fusion (EML4-ALK) in tumor cells."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-rna-fusion)
 * status = #final

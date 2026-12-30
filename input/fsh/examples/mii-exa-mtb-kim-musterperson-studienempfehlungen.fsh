@@ -6,8 +6,8 @@
 // NOTE: Siehe https://clinicaltrials.gov/study/NCT04503278
 Instance: mii-exa-mtb-study-request-cldn6
 InstanceOf: MII_PR_MTB_Studieneinschluss_Anfrage
-Title: "Phase 1/2 CLDN6 CAR-T-Zell-Studie"
-Description: "Studieneinschlussempfehlung: Phase 1/2 CLDN6 CAR-T-Zell-Studie, Priorität: 2.1"
+Title: "Phase 1/2 CLDN6 CAR-T cell study"
+Description: "Study enrolment recommendation: phase 1/2 CLDN6 CAR-T cell study, priority: 2.1"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage)
 * status = #draft
@@ -314,8 +314,8 @@ Usage: #example
 // mind. 4 Zyklen Platin im Rezidiv und HLA-A2).
 Instance: mii-exa-mtb-study-tedova
 InstanceOf: MII_PR_MTB_Studie
-Title: "Studie TEDOVA"
-Description: "Studie: TEDOVA - OSE2101 (Neo-Epitop-Vakzin)+/- Pembrolizumab vs. BSC in Platin-sensitiven rez. Ov-CA"
+Title: "Study TEDOVA"
+Description: "Study: TEDOVA - OSE2101 (neo-epitope vaccine) +/- pembrolizumab vs. best supportive care in platinum-sensitive recurrent ovarian cancer"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie)
 * status = #active
@@ -324,8 +324,8 @@ Usage: #example
 
 Instance: mii-exa-mtb-study-request-tedova
 InstanceOf: MII_PR_MTB_Studieneinschluss_Anfrage
-Title: "Studieneinschluss-Anfrage TEDOVA"
-Description: "Studieeinschlussempfehlung: TEDOVA - OSE2101 (Neo-Epitop-Vakzin)+/- Pembrolizumab vs. BSC in Platin-sensitiven rez. Ov-CA"
+Title: "Study enrolment request TEDOVA"
+Description: "Study enrolment recommendation: TEDOVA - OSE2101 (neo-epitope vaccine) +/- pembrolizumab vs. best supportive care in platinum-sensitive recurrent ovarian cancer"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage)
 * status = #draft
@@ -337,16 +337,16 @@ Usage: #example
 // Zudem Beachtung einer geplanten Studie bei CCNE1 ampl. OvCA (UKF, PI Prof. Duque, ID ausstehend).
 Instance: mii-exa-mtb-study-ccne1
 InstanceOf: MII_PR_MTB_Studie
-Title: "Studie CCNE1"
-Description: "Studie: CCNE1 ampl. OvCA"
+Title: "Study CCNE1"
+Description: "Study: CCNE1-amplified ovarian cancer"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie)
 * status = #active
 
 Instance: mii-exa-mtb-study-request-ccne1
 InstanceOf: MII_PR_MTB_Studieneinschluss_Anfrage
-Title: "Studieneinschluss-Anfrage CCNE1"
-Description: "Studieneinschlussempfehlung: CCNE1 ampl. OvCA"
+Title: "Study enrolment request CCNE1"
+Description: "Study enrolment recommendation: CCNE1-amplified ovarian cancer"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage)
 * status = #draft

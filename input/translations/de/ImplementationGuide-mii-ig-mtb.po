@@ -1646,3 +1646,695 @@ msgstr "ValueSet zum Grad eines Tumors nach der WHO-Klassifikation der Tumoren d
 #: ImplementationGuide.definition.resource.description
 msgid "ValueSet for the approval status."
 msgstr "ValueSet zum Zulassungsstatus."
+
+#: ImplementationGuide.definition.resource.name
+msgid "A Clinical Study of the Safety and Effectiveness of an Investigational Cell Therapy Given With and Without an Investigational RNA-based Vaccine in Patients With Organ Tumors"
+msgstr "Klinische Studie zur Sicherheit und Wirksamkeit einer experimentellen Zelltherapie mit und ohne experimentellen RNA-basierten Impfstoff bei Patienten mit Organtumoren"
+
+#: ImplementationGuide.definition.resource.description
+msgid "This is a Phase I, FIH, open-label, multicenter, dose escalation trial with expansion cohorts to evaluate safety and preliminary efficacy of claudin 6 (CLDN6) chimeric antigen receptor T cells (CAR-T) with or without CLDN6 ribonucleic acid lipoplexes (RNA-LPX) in patients with CLDN6-positive relapsed or refractory advanced solid tumors."
+msgstr "Offene, multizentrische Phase-I-Dosiseskalationsstudie (First in Human) mit Expansionskohorten zur Bewertung der Sicherheit und vorläufigen Wirksamkeit von Claudin-6-(CLDN6-)CAR-T-Zellen mit oder ohne CLDN6-RNA-Lipoplexe (RNA-LPX) bei Patienten mit CLDN6-positiven rezidivierten oder refraktären fortgeschrittenen soliden Tumoren."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Adavosertib"
+msgstr "Adavosertib"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Therapy recommendation: Adavosertib"
+msgstr "Therapieempfehlung: Adavosertib"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Adavosertib +/- Carboplatin"
+msgstr "Adavosertib +/- Carboplatin"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Therapy recommendation, combination therapy: Adavosertib +/- Carboplatin"
+msgstr "Therapieempfehlung Kombinationstherapie: Adavosertib +/- Carboplatin"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example DNA fusion"
+msgstr "Beispiel DNA-Fusion"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Example of a DNA fusion in tumor cells."
+msgstr "Beispiel für eine DNA-Fusion in Tumorzellen."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example diagnostic implication of a BRAF mutation"
+msgstr "Beispiel Diagnostische Implikation einer BRAF-Mutation"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Example of a diagnostic implication in the context of the molecular tumor board, based on a BRAF mutation."
+msgstr "Beispiel für eine diagnostische Implikation im Kontext des Molekularen Tumorboards, basierend auf einer BRAF-Mutation."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example BRCAness analysis"
+msgstr "Beispiel BRCAness-Analyse"
+
+#: ImplementationGuide.definition.resource.description
+msgid "This example describes a BRCAness analysis, which represents the behaviour of a tumor with regard to BRCA-like properties."
+msgstr "Dieses Beispiel beschreibt eine BRCAness-Analyse, die das Verhalten eines Tumors in Bezug auf BRCA-ähnliche Eigenschaften darstellt."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example copy number variant"
+msgstr "Beispiel Copy Number Variant"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Example of a copy number variant (CNV)."
+msgstr "Beispiel für eine Copy Number Variant (CNV)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example HRD score"
+msgstr "Beispiel HRD-Score"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Example of an HRD score, which describes the degree of homologous recombination deficiency."
+msgstr "Beispiel für einen HRD-Score, der den Grad der homologen Rekombinationsdefizienz beschreibt."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example HRD score (intermediate)"
+msgstr "Beispiel HRD-Score (intermediär)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Example of an HRD score with an intermediate interpretation."
+msgstr "Beispiel für einen HRD-Score mit intermediärer Interpretation."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example microsatellite instability"
+msgstr "Beispiel Mikrosatelliteninstabilität"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Example of microsatellite instability in tumor cells caused by a mismatch repair defect."
+msgstr "Beispiel für Mikrosatelliteninstabilität in Tumorzellen aufgrund einer MMR-Störung."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example tumor mutational burden in a tumor specimen"
+msgstr "Beispiel Mutationslast in einer Tumorprobe"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Example of the mutational burden in a tumor specimen in the context of the molecular tumor board."
+msgstr "Beispiel für die Mutationslast in einer Tumorprobe mit Bezug zum Molekularen Tumorboard."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example RNA fusion"
+msgstr "Beispiel RNA-Fusion"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Example of an RNA fusion (EML4-ALK) in tumor cells."
+msgstr "Beispiel für eine RNA-Fusion (EML4-ALK) in Tumorzellen."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example WHO grade of a CNS tumor"
+msgstr "Beispiel WHO-Grad Tumor ZNS"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Example of a WHO tumor grade."
+msgstr "Beispiel für einen WHO-Grad eines Tumors."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example specimen (tumor tissue)"
+msgstr "Beispiel-Probe (Tumorgewebe)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Generic tumor tissue specimen as reference target of the profile examples."
+msgstr "Generische Tumorgewebe-Probe als Referenzziel der Profil-Beispiele."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Confirmed primary diagnosis"
+msgstr "Bestätigte Primärdiagnose"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Confirmed primary diagnosis C48.2 of Kim Musterperson"
+msgstr "Bestätigte Primärdiagnose C48.2 für Kim Musterperson"
+
+#: ImplementationGuide.definition.resource.name
+msgid "BioNTech Cell & Gene Therapies GmbH"
+msgstr "BioNTech Cell & Gene Therapies GmbH"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Sponsor: BioNTech Cell & Gene Therapies GmbH"
+msgstr "Sponsor: BioNTech Cell & Gene Therapies GmbH"
+
+#: ImplementationGuide.definition.resource.name
+msgid "BioNTech Responsible Person"
+msgstr "BioNTech Responsible Person"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Investigator: BioNTech Responsible Person, BioNTech SE"
+msgstr "Prüfer: BioNTech Responsible Person, BioNTech SE"
+
+#: ImplementationGuide.definition.resource.name
+msgid "BRAF variant"
+msgstr "BRAF-Variante"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Example of a simple genetic variant in the BRAF gene found by NGS."
+msgstr "Beispiel für eine einfache genetische Variante im BRAF-Gen anhand von NGS."
+
+#: ImplementationGuide.definition.resource.name
+msgid "CA 125 tumor marker observation 1"
+msgstr "CA 125 Tumormarker-Messung 1"
+
+#: ImplementationGuide.definition.resource.description
+msgid "2022-04-22 CA 125 42.3 IU/ml"
+msgstr "22.04.2022 CA 125 42,3 IU/ml"
+
+#: ImplementationGuide.definition.resource.name
+msgid "CA 125 tumor marker observation 2"
+msgstr "CA 125 Tumormarker-Messung 2"
+
+#: ImplementationGuide.definition.resource.description
+msgid "2022-07-18 CA 125 45.8 IU/ml"
+msgstr "18.07.2022 CA 125 45,8 IU/ml"
+
+#: ImplementationGuide.definition.resource.name
+msgid "CA 125 tumor marker observation 3"
+msgstr "CA 125 Tumormarker-Messung 3"
+
+#: ImplementationGuide.definition.resource.description
+msgid "2022-10-24 CA 125 49.7 IU/ml"
+msgstr "24.10.2022 CA 125 49,7 IU/ml"
+
+#: ImplementationGuide.definition.resource.name
+msgid "CA 125 tumor marker observation 4"
+msgstr "CA 125 Tumormarker-Messung 4"
+
+#: ImplementationGuide.definition.resource.description
+msgid "2022-12-27 CA 125 67.2 IU/ml"
+msgstr "27.12.2022 CA 125 67,2 IU/ml"
+
+#: ImplementationGuide.definition.resource.name
+msgid "CA 125 tumor marker observation 5"
+msgstr "CA 125 Tumormarker-Messung 5"
+
+#: ImplementationGuide.definition.resource.description
+msgid "2023-03-24 CA 125 43.7 IU/ml"
+msgstr "24.03.2023 CA 125 43,7 IU/ml"
+
+#: ImplementationGuide.definition.resource.name
+msgid "CA 125 tumor marker observation 6"
+msgstr "CA 125 Tumormarker-Messung 6"
+
+#: ImplementationGuide.definition.resource.description
+msgid "2023-06-20 CA 125 78.2 IU/ml"
+msgstr "20.06.2023 CA 125 78,2 IU/ml"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Camonsertib"
+msgstr "Camonsertib"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Therapy recommendation: Camonsertib"
+msgstr "Therapieempfehlung: Camonsertib"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Carboplatin"
+msgstr "Carboplatin"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Therapy recommendation: Carboplatin"
+msgstr "Therapieempfehlung: Carboplatin"
+
+#: ImplementationGuide.definition.resource.name
+msgid "CCNE1 copy number variant"
+msgstr "CCNE1 Copy Number Variant"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Copy number change of CCNE1"
+msgstr "Kopienzahlveränderung bei CCNE1"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Cobimetinib"
+msgstr "Cobimetinib"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Therapy recommendation: Cobimetinib, priority: 6, level of evidence: m3"
+msgstr "Therapieempfehlung: Cobimetinib, Priorität: 6, Evidenzgrad: m3"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Consent to tumor board discussion, Kim Musterperson"
+msgstr "Einwilligung zur MTB-Besprechung Kim Musterperson"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Consent of Kim Musterperson to the discussion in the molecular tumor board, given on 2023-01-02"
+msgstr "Einwilligung von Kim Musterperson zur Besprechung im Molekularen Tumorboard vom 02.01.2023"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Recommendation: biopsy"
+msgstr "Empfehlung Biopsie"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Recommendation of a renewed biopsy because of progressive ascites"
+msgstr "Empfehlung einer erneuten Biopsie wegen progredientem Aszites"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Recommendation: histology evaluation"
+msgstr "Empfehlung Histologie-Evaluation"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Recommendation of a renewed histological evaluation because of progressive ascites"
+msgstr "Empfehlung einer erneuten histologischen Evaluation wegen progredientem Aszites"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Recommendation: human genetic counselling"
+msgstr "Empfehlung humangenetische Beratung"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Recommendation of renewed human genetic counselling because of progressive ascites"
+msgstr "Empfehlung einer erneuten humangenetischen Beratung wegen progredientem Aszites"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example In Situ Hybridization HER2/ERBB2"
+msgstr "Beispiel In-situ-Hybridisierung HER2/ERBB2"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Example of HER2 in situ hybridization with ratio measurement for patient Kim Musterperson"
+msgstr "Beispiel einer HER2-In-situ-Hybridisierung mit Ratio-Messung für Patient Kim Musterperson"
+
+#: ImplementationGuide.definition.resource.name
+msgid "High-Grade Neuroendocrine Carcinoma of the Ovary"
+msgstr "High-Grade Neuroendocrine Carcinoma of the Ovary"
+
+#: ImplementationGuide.definition.resource.description
+msgid "High-Grade Neuroendocrine Carcinoma of the Ovary (HGONEC) in Kim Musterperson"
+msgstr "High-Grade Neuroendocrine Carcinoma of the Ovary (HGONEC) bei Kim Musterperson"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Local tumor spread"
+msgstr "Lokale Tumorausbreitung"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Local tumor spread in Kim Musterperson"
+msgstr "Lokale Tumorausbreitung bei Kim Musterperson"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Lunresertib"
+msgstr "Lunresertib"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Therapy recommendation: Lunresertib"
+msgstr "Therapieempfehlung: Lunresertib"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Lunresertib + Camonsertib"
+msgstr "Lunresertib + Camonsertib"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Therapy recommendation, combination therapy: Lunresertib + Camonsertib, priority: 5, level of evidence: m1B"
+msgstr "Therapieempfehlung Kombinationstherapie: Lunresertib + Camonsertib, Priorität: 5, Evidenzgrad: m1B"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example MTB treatment episode"
+msgstr "Beispiel MTB-Behandlungsepisode"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Example of the current state of health and the treatment so far"
+msgstr "Beispiel für den aktuellen Gesundheitszustand und die bisherigen Behandlungsmaßnahmen"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Mirvetuximab soravtansine"
+msgstr "Mirvetuximab soravtansine"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Therapy recommendation: Mirvetuximab soravtansine, priority: 1, level of evidence: m1A"
+msgstr "Therapieempfehlung: Mirvetuximab soravtansine, Priorität: 1, Evidenzgrad: m1A"
+
+#: ImplementationGuide.definition.resource.name
+msgid "MTB treatment episode Kim Musterperson"
+msgstr "MTB-Behandlungsepisode Kim Musterperson"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Molecular tumor board treatment episode of Kim Musterperson from 2022-03-01"
+msgstr "Behandlungsepisode des Molekularen Tumorboards von Kim Musterperson ab 01.03.2022"
+
+#: ImplementationGuide.definition.resource.name
+msgid "MTB decision Kim Musterperson"
+msgstr "MTB-Beschluss Kim Musterperson"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Decision in the tumor board case of Kim Musterperson of 2023-03-28"
+msgstr "Beschluss im MTB-Fall Kim Musterperson vom 28.03.2023"
+
+#: ImplementationGuide.definition.resource.name
+msgid "MTB NGS report Kim Musterperson"
+msgstr "MTB-NGS-Bericht Kim Musterperson"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Results of the NGS report of Kim Musterperson"
+msgstr "Ergebnisse des NGS-Berichts von Kim Musterperson"
+
+#: ImplementationGuide.definition.resource.name
+msgid "MTB NGS report Kim Musterperson: analysis HLA status"
+msgstr "MTB-NGS-Bericht Kim Musterperson: Analyse HLA-Status"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Diagnostic procedure of the NGS report of Kim Musterperson: HLA status; the example gives no further details"
+msgstr "Diagnostische Prozedur zum NGS-Bericht von Kim Musterperson: HLA-Status; keine näheren Angaben im Beispiel"
+
+#: ImplementationGuide.definition.resource.name
+msgid "MTB NGS report Kim Musterperson: analysis immunohistochemistry"
+msgstr "MTB-NGS-Bericht Kim Musterperson: Analyse Immunhistochemie"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Diagnostic procedure of the molecular pathology report of Kim Musterperson: immunohistochemistry"
+msgstr "Diagnostische Prozedur zum Molekularpathologie-Bericht von Kim Musterperson: Immunhistochemie"
+
+#: ImplementationGuide.definition.resource.name
+msgid "MTB NGS report Kim Musterperson: analysis TSO500"
+msgstr "MTB-NGS-Bericht Kim Musterperson: Analyse TSO500"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Details of the analysis of the NGS report of Kim Musterperson: TSO500"
+msgstr "Details zur Analyse des NGS-Berichts von Kim Musterperson: TSO500"
+
+#: ImplementationGuide.definition.resource.name
+msgid "MTB NGS report Kim Musterperson: GenomicStudy"
+msgstr "MTB-NGS-Bericht Kim Musterperson: GenomicStudy"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Details of how the NGS report of Kim Musterperson was performed"
+msgstr "Details zur Durchführung des NGS-Berichts von Kim Musterperson"
+
+#: ImplementationGuide.definition.resource.name
+msgid "NCT04503278 Age Group"
+msgstr "NCT04503278 Altersgruppe"
+
+#: ImplementationGuide.definition.resource.description
+msgid "NCT04503278 Eligibility Criteria Age Group"
+msgstr "NCT04503278 Einschlusskriterien Altersgruppe"
+
+#: ImplementationGuide.definition.resource.name
+msgid "NCT04503278 CLDN6 CAR-T"
+msgstr "NCT04503278 CLDN6 CAR-T"
+
+#: ImplementationGuide.definition.resource.description
+msgid "NCT04503278 CLDN6 CAR-T: Administered as an intravenous (i.v.) infusion"
+msgstr "NCT04503278 CLDN6 CAR-T: Verabreichung als intravenöse (i.v.) Infusion"
+
+#: ImplementationGuide.definition.resource.name
+msgid "NCT04503278 CLDN6 uRNA-LPX/CLDN6 modRNA-LPX"
+msgstr "NCT04503278 CLDN6 uRNA-LPX/CLDN6 modRNA-LPX"
+
+#: ImplementationGuide.definition.resource.description
+msgid "NCT04503278 CLDN6 uRNA-LPX/CLDN6 modRNA-LPX: Administered as an i.v. injection at protocol-specified intervals"
+msgstr "NCT04503278 CLDN6 uRNA-LPX/CLDN6 modRNA-LPX: Verabreichung als i.v. Injektion in den im Protokoll festgelegten Abständen"
+
+#: ImplementationGuide.definition.resource.name
+msgid "NCT04503278 Comparison Group: Part 1 - CLDN6 CAR-T"
+msgstr "NCT04503278 Vergleichsgruppe: Teil 1 - CLDN6 CAR-T"
+
+#: ImplementationGuide.definition.resource.description
+msgid "NCT04503278 CLDN6 CAR-T: Dose escalation in lymphodepleted patients until the MTD and/or RP2D"
+msgstr "NCT04503278 CLDN6 CAR-T: Dosiseskalation bei lymphodepletierten Patienten bis zur MTD und/oder RP2D"
+
+#: ImplementationGuide.definition.resource.name
+msgid "NCT04503278 Comparison Group: Part 2 Vaccine-modulated - CLDN6 uRNA-LPX/CLDN6 modRNA-LPX"
+msgstr "NCT04503278 Vergleichsgruppe: Teil 2 impfstoffmoduliert - CLDN6 uRNA-LPX/CLDN6 modRNA-LPX"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Dose escalation until the MTD and/or RP2D"
+msgstr "Dosiseskalation bis zur MTD und/oder RP2D"
+
+#: ImplementationGuide.definition.resource.name
+msgid "NCT04503278 Eligibility Criteria"
+msgstr "NCT04503278 Einschlusskriterien"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Phase 1/2 CLDN6 CAR-T cell study"
+msgstr "Phase 1/2 CLDN6 CAR-T-Zell-Studie"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Study enrolment recommendation: phase 1/2 CLDN6 CAR-T cell study, priority: 2.1"
+msgstr "Studieneinschlussempfehlung: Phase 1/2 CLDN6 CAR-T-Zell-Studie, Priorität: 2.1"
+
+#: ImplementationGuide.definition.resource.name
+msgid "PIK3R1 simple variant"
+msgstr "PIK3R1 Einfache Variante"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Detection of a PIK3R1 mutation"
+msgstr "Nachweis einer PIK3R1-Mutation"
+
+#: ImplementationGuide.definition.resource.name
+msgid "PIK3R1 therapeutic implication"
+msgstr "PIK3R1 Therapeutische Implikation"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Therapeutic significance of the detected PIK3R1 mutation"
+msgstr "Therapeutische Bedeutung der festgestellten PIK3R1-Mutation"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Example ploidy"
+msgstr "Beispiel Ploidie"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Example of the overall ploidy of the tumor."
+msgstr "Beispiel für die Gesamtploidie des Tumors."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Study CCNE1"
+msgstr "Studie CCNE1"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Study: CCNE1-amplified ovarian cancer"
+msgstr "Studie: CCNE1 ampl. OvCA"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Study TEDOVA"
+msgstr "Studie TEDOVA"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Study: TEDOVA - OSE2101 (neo-epitope vaccine) +/- pembrolizumab vs. best supportive care in platinum-sensitive recurrent ovarian cancer"
+msgstr "Studie: TEDOVA - OSE2101 (Neo-Epitop-Vakzin) +/- Pembrolizumab vs. BSC bei platinsensitivem rezidiviertem Ovarialkarzinom"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Study enrolment request CCNE1"
+msgstr "Studieneinschluss-Anfrage CCNE1"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Study enrolment recommendation: CCNE1-amplified ovarian cancer"
+msgstr "Studieneinschlussempfehlung: CCNE1 ampl. OvCA"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Study enrolment request TEDOVA"
+msgstr "Studieneinschluss-Anfrage TEDOVA"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Study enrolment recommendation: TEDOVA - OSE2101 (neo-epitope vaccine) +/- pembrolizumab vs. best supportive care in platinum-sensitive recurrent ovarian cancer"
+msgstr "Studieneinschlussempfehlung: TEDOVA - OSE2101 (Neo-Epitop-Vakzin) +/- Pembrolizumab vs. BSC bei platinsensitivem rezidiviertem Ovarialkarzinom"
+
+#: ImplementationGuide.definition.resource.name
+msgid "TP53 diagnostic implication"
+msgstr "TP53 Diagnostische Implikation"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Diagnostic significance of the detected TP53 mutation"
+msgstr "Diagnostische Bedeutung der festgestellten TP53-Mutation"
+
+#: ImplementationGuide.definition.resource.name
+msgid "TP53 simple variant"
+msgstr "TP53 Einfache Variante"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Detection of a pathogenic TP53 mutation"
+msgstr "Nachweis einer pathogenen TP53-Mutation"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Trastuzumab deruxtecan"
+msgstr "Trastuzumab deruxtecan"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Therapy recommendation: Trastuzumab deruxtecan, priority: 3, level of evidence: m1B"
+msgstr "Therapieempfehlung: Trastuzumab deruxtecan, Priorität: 3, Evidenzgrad: m1B"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Tumor cell content, ascites"
+msgstr "Tumorzellgehalt Aszites"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Tumor cell content of the progressive ascites (20 ml/700 ml malignant tumor cells)"
+msgstr "Tumorzellgehalt des progredienten Aszites (20 ml/700 ml maligne Tumorzellen)"
+
+#: ImplementationGuide.definition.resource.name
+msgid "Basic-NGS Panel"
+msgstr "Basic-NGS Panel"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Panel template: Basic-NGS Panel. 36 genes; SNVs only. TODO:REVIEW add the operator/manufacturer of the in-house panel."
+msgstr "Panel-Template: Basic-NGS Panel. 36 Gene; nur SNVs. TODO:REVIEW Betreiber/Hersteller des Hauspanels ergänzen."
+
+#: ImplementationGuide.definition.resource.name
+msgid "DKTK/MASTER Whole-Genome/-Exome Sequencing"
+msgstr "DKTK/MASTER Whole-Genome/-Exome Sequencing"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Panel template: DKTK/MASTER Whole-Genome/-Exome Sequencing. Analysis in the DKTK/MASTER programme; genome-wide, no finite panel list (all_assessed). TODO:REVIEW add manufacturer/operator (a consortium, not a product)."
+msgstr "Panel-Template: DKTK/MASTER Whole-Genome/-Exome Sequencing. Analyse im DKTK/MASTER-Programm; genomweit, keine endliche Panelliste (all_assessed). TODO:REVIEW Hersteller/Betreiber ergänzen (Konsortium, kein Produkt)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "FusionPlex Archer Lung V2"
+msgstr "FusionPlex Archer Lung V2"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Panel template: FusionPlex Archer Lung V2. Fusion analysis, 17 genes."
+msgstr "Panel-Template: FusionPlex Archer Lung V2. Fusionsanalyse, 17 Gene."
+
+#: ImplementationGuide.definition.resource.name
+msgid "MH IVD 600+"
+msgstr "MH IVD 600+"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Panel template: MH IVD 600+. 617 genes according to the catalog; SNVs only. TODO:REVIEW the source states 617 genes but refers to the CGP gene list (602); to be checked."
+msgstr "Panel-Template: MH IVD 600+. Laut Katalog 617 Gene; nur SNVs. TODO:REVIEW Quelle nennt 617 Gene, verweist aber auf die CGP-Genliste (602); zu prüfen."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Oncomine Focus Assay"
+msgstr "Oncomine Focus Assay"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Panel template: Oncomine Focus Assay. DNA + RNA, 52 genes; SNVs + fusions."
+msgstr "Panel-Template: Oncomine Focus Assay. DNA + RNA, 52 Gene; SNVs + Fusionen."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Oncomine Focus Assay Plus"
+msgstr "Oncomine Focus Assay Plus"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Panel template: Oncomine Focus Assay Plus. 517 genes; SNVs + fusions."
+msgstr "Panel-Template: Oncomine Focus Assay Plus. 517 Gene; SNVs + Fusionen."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Qiagen DHS-3501Z"
+msgstr "Qiagen DHS-3501Z"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Panel template: Qiagen DHS-3501Z. 275 genes; SNVs only (no fusion analysis)."
+msgstr "Panel-Template: Qiagen DHS-3501Z. 275 Gene; nur SNVs (keine Fusionsanalyse)."
+
+#: ImplementationGuide.definition.resource.name
+msgid "SureSelect Cancer CGP Assay"
+msgstr "SureSelect Cancer CGP Assay"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Panel template: SureSelect Cancer CGP Assay. 602 genes; SNVs only."
+msgstr "Panel-Template: SureSelect Cancer CGP Assay. 602 Gene; nur SNVs."
+
+#: ImplementationGuide.definition.resource.name
+msgid "TCM NGS Panel"
+msgstr "TCM NGS Panel"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Panel template: TCM NGS Panel. 409 genes; SNVs + fusions. TODO:REVIEW add the operator/manufacturer of the in-house panel."
+msgstr "Panel-Template: TCM NGS Panel. 409 Gene; SNVs + Fusionen. TODO:REVIEW Betreiber/Hersteller des Hauspanels ergänzen."
+
+#: ImplementationGuide.definition.resource.name
+msgid "TruSight Oncology 500"
+msgstr "TruSight Oncology 500"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Panel template: TruSight Oncology 500. 523 SNV genes, 55 fusion genes; also measures TMB/MSI among others. TODO:REVIEW confirm the version (presumably v2) and the complete capabilities."
+msgstr "Panel-Template: TruSight Oncology 500. 523 SNV-Gene, 55 Fusions-Gene; misst u. a. auch TMB/MSI. TODO:REVIEW Version (vermutlich v2) und vollständige Fähigkeiten bestätigen."
+
+#: ImplementationGuide.definition.resource.name
+msgid "Whole Genome Sequencing (generic)"
+msgstr "Whole Genome Sequencing (generisch)"
+
+#: ImplementationGuide.definition.resource.description
+msgid "Panel template: Whole Genome Sequencing (generic). Genome-wide sequencing; no finite panel list (all_assessed). TODO:REVIEW generic method, not a product; keep or remove."
+msgstr "Panel-Template: Whole Genome Sequencing (generisch). Genomweite Sequenzierung; keine endliche Panelliste (all_assessed). TODO:REVIEW generisches Verfahren, kein Produkt; behalten oder streichen."
+
+#: ImplementationGuide.definition.resource.name
+msgid "NCT04503278 L0"
+msgstr "NCT04503278 S0"
+
+#: ImplementationGuide.definition.resource.description
+msgid "NCT04503278 Location 0"
+msgstr "NCT04503278 Standort 0"
+
+#: ImplementationGuide.definition.resource.name
+msgid "NCT04503278 L1"
+msgstr "NCT04503278 S1"
+
+#: ImplementationGuide.definition.resource.description
+msgid "NCT04503278 Location 1"
+msgstr "NCT04503278 Standort 1"
+
+#: ImplementationGuide.definition.resource.name
+msgid "NCT04503278 L2"
+msgstr "NCT04503278 S2"
+
+#: ImplementationGuide.definition.resource.description
+msgid "NCT04503278 Location 2"
+msgstr "NCT04503278 Standort 2"
+
+#: ImplementationGuide.definition.resource.name
+msgid "NCT04503278 L3"
+msgstr "NCT04503278 S3"
+
+#: ImplementationGuide.definition.resource.description
+msgid "NCT04503278 Location 3"
+msgstr "NCT04503278 Standort 3"
+
+#: ImplementationGuide.definition.resource.name
+msgid "NCT04503278 L4"
+msgstr "NCT04503278 S4"
+
+#: ImplementationGuide.definition.resource.description
+msgid "NCT04503278 Location 4"
+msgstr "NCT04503278 Standort 4"
+
+#: ImplementationGuide.definition.resource.name
+msgid "NCT04503278 L5"
+msgstr "NCT04503278 S5"
+
+#: ImplementationGuide.definition.resource.description
+msgid "NCT04503278 Location 5"
+msgstr "NCT04503278 Standort 5"
+
+#: ImplementationGuide.definition.resource.name
+msgid "NCT04503278 L6"
+msgstr "NCT04503278 S6"
+
+#: ImplementationGuide.definition.resource.description
+msgid "NCT04503278 Location 6"
+msgstr "NCT04503278 Standort 6"
+
+#: ImplementationGuide.definition.resource.name
+msgid "NCT04503278 L7"
+msgstr "NCT04503278 S7"
+
+#: ImplementationGuide.definition.resource.description
+msgid "NCT04503278 Location 7"
+msgstr "NCT04503278 Standort 7"
+
+#: ImplementationGuide.definition.resource.name
+msgid "NCT04503278 L8"
+msgstr "NCT04503278 S8"
+
+#: ImplementationGuide.definition.resource.description
+msgid "NCT04503278 Location 8"
+msgstr "NCT04503278 Standort 8"
+
+#: ImplementationGuide.definition.resource.name
+msgid "NCT04503278 L9"
+msgstr "NCT04503278 S9"
+
+#: ImplementationGuide.definition.resource.description
+msgid "NCT04503278 Location 9"
+msgstr "NCT04503278 Standort 9"
+
+#: ImplementationGuide.definition.resource.name
+msgid "NCT04503278 L10"
+msgstr "NCT04503278 S10"
+
+#: ImplementationGuide.definition.resource.description
+msgid "NCT04503278 Location 10"
+msgstr "NCT04503278 Standort 10"
+
+#: ImplementationGuide.definition.resource.name
+msgid "NCT04503278 L11"
+msgstr "NCT04503278 S11"
+
+#: ImplementationGuide.definition.resource.description
+msgid "NCT04503278 Location 11"
+msgstr "NCT04503278 Standort 11"

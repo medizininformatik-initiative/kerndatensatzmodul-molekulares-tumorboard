@@ -1,8 +1,8 @@
 Instance: MII-EXA-MTB-Einfache-Variante
 InstanceOf: MII_PR_MTB_Einfache_Variante
 Usage: #example
-Title: "BRAF Variante"
-Description: "Beispiel fuer einfache genetische Variante im BRAF Gen an Hand von NGS."
+Title: "BRAF variant"
+Description: "Example of a simple genetic variant in the BRAF gene found by NGS."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante)
 * status = #final

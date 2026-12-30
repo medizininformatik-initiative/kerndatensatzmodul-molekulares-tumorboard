@@ -1,8 +1,8 @@
 Instance: MII-EXA-MTB-Mutationslast-1
 InstanceOf: MII_PR_MTB_Mutationslast
 Usage: #example
-Title: "Beispiel Mutationslast in Tumorprobe (MTB)"
-Description: "Beispiel fuer die Mutationslast in einer Tumorprobe mit Bezug zu molekularem Tumorboard."
+Title: "Example tumor mutational burden in a tumor specimen"
+Description: "Example of the mutational burden in a tumor specimen in the context of the molecular tumor board."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mutationslast)
 * status = #final

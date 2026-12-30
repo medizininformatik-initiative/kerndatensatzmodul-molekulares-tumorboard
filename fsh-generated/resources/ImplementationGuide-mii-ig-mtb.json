@@ -298,7 +298,7 @@
           "reference": "MedicationRequest/mii-exa-mtb-medication-request-adavosertib"
         },
         "name": "Adavosertib",
-        "description": "Therapieempfehlung: Adavosertib",
+        "description": "Therapy recommendation: Adavosertib",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung"
       },
       {
@@ -306,7 +306,7 @@
           "reference": "RequestGroup/mii-exa-mtb-request-group-adavosertib-carboplatin"
         },
         "name": "Adavosertib +/- Carboplatin",
-        "description": "Therapieempfehlung Kombinationstherapie: Adavosertib +/- Carboplatin",
+        "description": "Therapy recommendation, combination therapy: Adavosertib +/- Carboplatin",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination"
       },
       {
@@ -314,104 +314,8 @@
           "reference": "DeviceDefinition/mii-dd-mtb-panel-basic-ngs"
         },
         "name": "Basic-NGS Panel",
-        "description": "Panel-Template: Basic-NGS Panel. 36 Gene; nur SNVs. TODO:REVIEW Betreiber/Hersteller des Hauspanels ergaenzen.",
+        "description": "Panel template: Basic-NGS Panel. 36 genes; SNVs only. TODO:REVIEW add the operator/manufacturer of the in-house panel.",
         "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "Observation/MII-EXA-MTB-DNA-Fusion-1"
-        },
-        "name": "Beispiel DNA-Fusion",
-        "description": "Beispiel fuer eine DNA-Fusion in Tumorzellen.",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-dna-fusion"
-      },
-      {
-        "reference": {
-          "reference": "Observation/MII-EXA-MTB-Diagnostische-Implikation-1"
-        },
-        "name": "Beispiel fuer BRAF Mutation MTB Diagnostische Implikation",
-        "description": "Beispiel fuer diagnostische Implikation im Kontext des Molecular Tumor Boards basierend auf einer BRAF-Mutation.",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnostische-implikation"
-      },
-      {
-        "reference": {
-          "reference": "Observation/MII-EXA-MTB-BRCAness-1"
-        },
-        "name": "Beispiel fuer BRCAness-Analyse",
-        "description": "Dieses Beispiel beschreibt eine BRCAness-Analyse, die das Verhalten eines Tumors in Bezug auf BRCA-ähnliche Eigenschaften darstellt.",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-brcaness"
-      },
-      {
-        "reference": {
-          "reference": "Observation/MII-EXA-MTB-Copy-Number-Variant-1"
-        },
-        "name": "Beispiel fuer Copy Number Variant",
-        "description": "Beispiel fuer eine Copy Number Variant (CNV).",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant"
-      },
-      {
-        "reference": {
-          "reference": "Observation/MII-EXA-MTB-HRD-Score-1"
-        },
-        "name": "Beispiel HRD-Score",
-        "description": "Beispiel fuer einen HRD-Score, der den Grad der homologen Rekombinationsdefizienz beschreibt.",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score"
-      },
-      {
-        "reference": {
-          "reference": "Observation/MII-EXA-MTB-HRD-Score-2"
-        },
-        "name": "Beispiel HRD-Score (intermediär)",
-        "description": "Beispiel fuer einen HRD-Score mit intermediärer Interpretation.",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score"
-      },
-      {
-        "reference": {
-          "reference": "Observation/MII-EXA-MTB-Mikrosatelliteninstabilitaet-1"
-        },
-        "name": "Beispiel Mikrosatelliteninstabilität",
-        "description": "Beispiel fuer Mikrosatelliteninstabilität in Tumorzellen aufgrund von MMR-Störung.",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mikrosatelliteninstabilitaet"
-      },
-      {
-        "reference": {
-          "reference": "Observation/MII-EXA-MTB-Mutationslast-1"
-        },
-        "name": "Beispiel Mutationslast in Tumorprobe (MTB)",
-        "description": "Beispiel fuer die Mutationslast in einer Tumorprobe mit Bezug zu molekularem Tumorboard.",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mutationslast"
-      },
-      {
-        "reference": {
-          "reference": "Observation/MII-EXA-MTB-RNA-Fusion-1"
-        },
-        "name": "Beispiel RNA-Fusion",
-        "description": "Beispiel fuer eine RNA-Fusion (EML4-ALK) in Tumorzellen.",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-rna-fusion"
-      },
-      {
-        "reference": {
-          "reference": "Observation/mii-exa-mtb-who-grad-tumor-zns-1"
-        },
-        "name": "Beispiel WHO-Grad Tumor ZNS",
-        "description": "Beispiel für WHO Grad Tumor",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-who-grad-tumor-zns"
-      },
-      {
-        "reference": {
-          "reference": "Specimen/mii-exa-mtb-specimen"
-        },
-        "name": "Beispiel-Probe (Tumorgewebe)",
-        "description": "Generische Tumorgewebe-Probe als Referenzziel der Profil-Beispiele.",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Condition/mii-exa-mtb-kim-diagnose"
-        },
-        "name": "Bestätigte Primärdiagnose",
-        "description": "Bestätigte Primärdiagnose C48.2 für Kim Musterperson",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnose-primaertumor"
       },
       {
         "reference": {
@@ -433,56 +337,56 @@
         "reference": {
           "reference": "Observation/MII-EXA-MTB-Einfache-Variante"
         },
-        "name": "BRAF Variante",
-        "description": "Beispiel fuer einfache genetische Variante im BRAF Gen an Hand von NGS.",
+        "name": "BRAF variant",
+        "description": "Example of a simple genetic variant in the BRAF gene found by NGS.",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante"
       },
       {
         "reference": {
           "reference": "Observation/MTBObservationCA125-1"
         },
-        "name": "CA 125 Tumor Marker Observation 1",
-        "description": "22.04.2022 CA 125 42,3 IU/ml",
+        "name": "CA 125 tumor marker observation 1",
+        "description": "2022-04-22 CA 125 42.3 IU/ml",
         "exampleBoolean": true
       },
       {
         "reference": {
           "reference": "Observation/MTBObservationCA125-2"
         },
-        "name": "CA 125 Tumor Marker Observation 2",
-        "description": "18.07.2022 CA 125 45,8 IU/ml",
+        "name": "CA 125 tumor marker observation 2",
+        "description": "2022-07-18 CA 125 45.8 IU/ml",
         "exampleBoolean": true
       },
       {
         "reference": {
           "reference": "Observation/MTBObservationCA125-3"
         },
-        "name": "CA 125 Tumor Marker Observation 3",
-        "description": "24.10.2022 CA 125 49,7 IU/ml",
+        "name": "CA 125 tumor marker observation 3",
+        "description": "2022-10-24 CA 125 49.7 IU/ml",
         "exampleBoolean": true
       },
       {
         "reference": {
           "reference": "Observation/MTBObservationCA125-4"
         },
-        "name": "CA 125 Tumor Marker Observation 4",
-        "description": "27.12.2022 CA 125 67,2 IU/ml",
+        "name": "CA 125 tumor marker observation 4",
+        "description": "2022-12-27 CA 125 67.2 IU/ml",
         "exampleBoolean": true
       },
       {
         "reference": {
           "reference": "Observation/MTBObservationCA125-5"
         },
-        "name": "CA 125 Tumor Marker Observation 5",
-        "description": "24.03.2023 CA 125 43,7 IU/ml",
+        "name": "CA 125 tumor marker observation 5",
+        "description": "2023-03-24 CA 125 43.7 IU/ml",
         "exampleBoolean": true
       },
       {
         "reference": {
           "reference": "Observation/MTBObservationCA125-6"
         },
-        "name": "CA 125 Tumor Marker Observation 6",
-        "description": "20.06.2023 CA 125 78,2 IU/ml",
+        "name": "CA 125 tumor marker observation 6",
+        "description": "2023-06-20 CA 125 78.2 IU/ml",
         "exampleBoolean": true
       },
       {
@@ -490,7 +394,7 @@
           "reference": "MedicationRequest/mii-exa-mtb-medication-request-camonsertib"
         },
         "name": "Camonsertib",
-        "description": "Therapieempfehlung: Camonsertib",
+        "description": "Therapy recommendation: Camonsertib",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung"
       },
       {
@@ -498,15 +402,15 @@
           "reference": "MedicationRequest/mii-exa-mtb-medication-request-carboplatin"
         },
         "name": "Carboplatin",
-        "description": "Therapieempfehlung: Carboplatin",
+        "description": "Therapy recommendation: Carboplatin",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung"
       },
       {
         "reference": {
           "reference": "Observation/mii-exa-mtb-kim-musterperson-CNVariante-CCNE1"
         },
-        "name": "CCNE1 Einfache Variante 2",
-        "description": "Kopienzahlveränderung bei einer CCNE1-Mutation",
+        "name": "CCNE1 copy number variant",
+        "description": "Copy number change of CCNE1",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant"
       },
       {
@@ -514,15 +418,31 @@
           "reference": "MedicationRequest/mii-exa-mtb-medication-request-cobimetinib"
         },
         "name": "Cobimetinib",
-        "description": "Therapieempfehlung: Cobimetinib, Priorität: 6, Evidenzgrad: m3",
+        "description": "Therapy recommendation: Cobimetinib, priority: 6, level of evidence: m3",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung"
+      },
+      {
+        "reference": {
+          "reference": "Condition/mii-exa-mtb-kim-diagnose"
+        },
+        "name": "Confirmed primary diagnosis",
+        "description": "Confirmed primary diagnosis C48.2 of Kim Musterperson",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnose-primaertumor"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-mtb-kim-musterperson-aufklaerung"
+        },
+        "name": "Consent to tumor board discussion, Kim Musterperson",
+        "description": "Consent of Kim Musterperson to the discussion in the molecular tumor board, given on 2023-01-02",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-consent-given"
       },
       {
         "reference": {
           "reference": "DeviceDefinition/mii-dd-mtb-panel-master"
         },
         "name": "DKTK/MASTER Whole-Genome/-Exome Sequencing",
-        "description": "Panel-Template: DKTK/MASTER Whole-Genome/-Exome Sequencing. Analyse im DKTK/MASTER-Programm; genomweit, keine endliche Panelliste (all_assessed). TODO:REVIEW Hersteller/Betreiber ergaenzen (Konsortium, kein Produkt).",
+        "description": "Panel template: DKTK/MASTER Whole-Genome/-Exome Sequencing. Analysis in the DKTK/MASTER programme; genome-wide, no finite panel list (all_assessed). TODO:REVIEW add manufacturer/operator (a consortium, not a product).",
         "exampleBoolean": false
       },
       {
@@ -551,35 +471,19 @@
       },
       {
         "reference": {
-          "reference": "Observation/mii-exa-mtb-kim-musterperson-aufklaerung"
+          "reference": "Observation/MII-EXA-MTB-BRCAness-1"
         },
-        "name": "Einwilligung zur MTB-Besprechung Kim Musterperson",
-        "description": "Einwilligung von Kim Musterperson zur Besprechung im Molekularen Tumorboard vom 02.01.2023",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-consent-given"
+        "name": "Example BRCAness analysis",
+        "description": "This example describes a BRCAness analysis, which represents the behaviour of a tumor with regard to BRCA-like properties.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-brcaness"
       },
       {
         "reference": {
-          "reference": "ServiceRequest/mii-exa-mtb-kim-rebiopsie-aszites"
+          "reference": "Observation/MII-EXA-MTB-Copy-Number-Variant-1"
         },
-        "name": "Empfehlung Biopsie",
-        "description": "Empfehlung erneute Biopsie wegen progrediente Aszites",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biopsie-auftrag"
-      },
-      {
-        "reference": {
-          "reference": "ServiceRequest/mii-exa-mtb-kim-histologie-evaluation-aszites"
-        },
-        "name": "Empfehlung Histologie-Evaluation",
-        "description": "Empfehlung erneute histologische Evaluation wegen progrediente Aszites",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-histologie-evaluation-auftrag"
-      },
-      {
-        "reference": {
-          "reference": "ServiceRequest/mii-exa-mtb-kim-humangenetische-beratung-aszites"
-        },
-        "name": "Empfehlung Human-genetische Beratung",
-        "description": "Empfehlung erneute Human-genetische Beratung wegen progrediente Aszites",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-humangenetische-beratung-auftrag"
+        "name": "Example copy number variant",
+        "description": "Example of a copy number variant (CNV).",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant"
       },
       {
         "reference": {
@@ -596,6 +500,22 @@
         "name": "Example cost coverage response",
         "description": "Minimal example of the health insurer's response to a cost coverage request.",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antwort-kostenuebernahme"
+      },
+      {
+        "reference": {
+          "reference": "Observation/MII-EXA-MTB-Diagnostische-Implikation-1"
+        },
+        "name": "Example diagnostic implication of a BRAF mutation",
+        "description": "Example of a diagnostic implication in the context of the molecular tumor board, based on a BRAF mutation.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnostische-implikation"
+      },
+      {
+        "reference": {
+          "reference": "Observation/MII-EXA-MTB-DNA-Fusion-1"
+        },
+        "name": "Example DNA fusion",
+        "description": "Example of a DNA fusion in tumor cells.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-dna-fusion"
       },
       {
         "reference": {
@@ -639,6 +559,22 @@
       },
       {
         "reference": {
+          "reference": "Observation/MII-EXA-MTB-HRD-Score-1"
+        },
+        "name": "Example HRD score",
+        "description": "Example of an HRD score, which describes the degree of homologous recombination deficiency.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score"
+      },
+      {
+        "reference": {
+          "reference": "Observation/MII-EXA-MTB-HRD-Score-2"
+        },
+        "name": "Example HRD score (intermediate)",
+        "description": "Example of an HRD score with an intermediate interpretation.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score"
+      },
+      {
+        "reference": {
           "reference": "Observation/PatientKimMusterperson-MolecularPathologyObs-FISH-0a-Her2neu-"
         },
         "name": "Example In Situ Hybridization HER2/ERBB2",
@@ -652,6 +588,14 @@
         "name": "Example library preparation kit",
         "description": "Example of a library preparation kit referenced by a GenomicStudyAnalysis.",
         "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/MII-EXA-MTB-Mikrosatelliteninstabilitaet-1"
+        },
+        "name": "Example microsatellite instability",
+        "description": "Example of microsatellite instability in tumor cells caused by a mismatch repair defect.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mikrosatelliteninstabilitaet"
       },
       {
         "reference": {
@@ -671,6 +615,14 @@
       },
       {
         "reference": {
+          "reference": "ClinicalImpression/mii-exa-mtb-behandlungsepisode-1"
+        },
+        "name": "Example MTB treatment episode",
+        "description": "Example of the current state of health and the treatment so far",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode"
+      },
+      {
+        "reference": {
           "reference": "Patient/mii-exa-mtb-patient"
         },
         "name": "Example patient (Dabrafenib/Trametinib scenario)",
@@ -679,11 +631,27 @@
       },
       {
         "reference": {
+          "reference": "Observation/MII-EXA-MTB-Ploidie-1"
+        },
+        "name": "Example ploidy",
+        "description": "Example of the overall ploidy of the tumor.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ploidie"
+      },
+      {
+        "reference": {
           "reference": "Observation/MII-EXA-MTB-Response-Befund-Beispiel-1"
         },
         "name": "Example response assessment",
         "description": "Minimal example of a response assessment of an MTB therapy.",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund"
+      },
+      {
+        "reference": {
+          "reference": "Observation/MII-EXA-MTB-RNA-Fusion-1"
+        },
+        "name": "Example RNA fusion",
+        "description": "Example of an RNA fusion (EML4-ALK) in tumor cells.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-rna-fusion"
       },
       {
         "reference": {
@@ -703,10 +671,34 @@
       },
       {
         "reference": {
+          "reference": "Specimen/mii-exa-mtb-specimen"
+        },
+        "name": "Example specimen (tumor tissue)",
+        "description": "Generic tumor tissue specimen as reference target of the profile examples.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/MII-EXA-MTB-Mutationslast-1"
+        },
+        "name": "Example tumor mutational burden in a tumor specimen",
+        "description": "Example of the mutational burden in a tumor specimen in the context of the molecular tumor board.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mutationslast"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-mtb-who-grad-tumor-zns-1"
+        },
+        "name": "Example WHO grade of a CNS tumor",
+        "description": "Example of a WHO tumor grade.",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-who-grad-tumor-zns"
+      },
+      {
+        "reference": {
           "reference": "DeviceDefinition/mii-dd-mtb-panel-archer-lung-v2"
         },
         "name": "FusionPlex Archer Lung V2",
-        "description": "Panel-Template: FusionPlex Archer Lung V2. Fusionsanalyse, 17 Gene.",
+        "description": "Panel template: FusionPlex Archer Lung V2. Fusion analysis, 17 genes.",
         "exampleBoolean": false
       },
       {
@@ -722,7 +714,7 @@
           "reference": "Observation/mii-exa-mtb-kim-oncotree"
         },
         "name": "High-Grade Neuroendocrine Carcinoma of the Ovary",
-        "description": "High-Grade Neuroendocrine Carcinoma of the Ovary (HGONEC) bei Kim Musterperson",
+        "description": "High-Grade Neuroendocrine Carcinoma of the Ovary (HGONEC) in Kim Musterperson",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-oncotree"
       },
       {
@@ -1529,8 +1521,8 @@
         "reference": {
           "reference": "Observation/mii-exa-mtb-kim-tumorausbreitung"
         },
-        "name": "Lokale Tumorausbreitung",
-        "description": "Lokale Tumorausbreitung bei Kim Musterperson",
+        "name": "Local tumor spread",
+        "description": "Local tumor spread in Kim Musterperson",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorausbreitung"
       },
       {
@@ -1538,7 +1530,7 @@
           "reference": "MedicationRequest/mii-exa-mtb-medication-request-lunresertib"
         },
         "name": "Lunresertib",
-        "description": "Therapieempfehlung: Lunresertib",
+        "description": "Therapy recommendation: Lunresertib",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung"
       },
       {
@@ -1546,7 +1538,7 @@
           "reference": "RequestGroup/mii-exa-mtb-request-group-lunresertib-camonsertib"
         },
         "name": "Lunresertib + Camonsertib",
-        "description": "Therapieempfehlung Kombinationstherapie: Lunresertib + Camonsertib, Priorität: 5, Evidenzgrad: m1B",
+        "description": "Therapy recommendation, combination therapy: Lunresertib + Camonsertib, priority: 5, level of evidence: m1B",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination"
       },
       {
@@ -1554,7 +1546,7 @@
           "reference": "DeviceDefinition/mii-dd-mtb-panel-mh600plus"
         },
         "name": "MH IVD 600+",
-        "description": "Panel-Template: MH IVD 600+. Laut Katalog 617 Gene; nur SNVs. TODO:REVIEW Quelle nennt 617 Gene, verweist aber auf die CGP-Genliste (602) — pruefen.",
+        "description": "Panel template: MH IVD 600+. 617 genes according to the catalog; SNVs only. TODO:REVIEW the source states 617 genes but refers to the CGP gene list (602); to be checked.",
         "exampleBoolean": false
       },
       {
@@ -1868,14 +1860,6 @@
         "name": "MII PR MTB Behandlungsepisode",
         "description": "Treatment episode for the molecular tumour board: current disease status and previous treatment. Refers to profiles of the oncology module (ECOG performance status; surgery and radiotherapy as prior therapies) and to MTB profiles: Diagnose Primärtumor and Systemische Vortherapie (both based on the oncology module), molecular pathology report, NGS report and therapy plan.",
         "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "ClinicalImpression/mii-exa-mtb-behandlungsepisode-1"
-        },
-        "name": "MII PR MTB Behandlungsepisode Beispiel",
-        "description": "Beispiel für aktuellen Gesundheitszustand und bisherige Behandlungsmaßnahmen",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode"
       },
       {
         "reference": {
@@ -2601,64 +2585,64 @@
           "reference": "MedicationRequest/mii-exa-mtb-medication-request-mirvetuximab"
         },
         "name": "Mirvetuximab soravtansine",
-        "description": "Therapieempfehlung: Mirvetuximab soravtansine, Priorität: 1, Evidenzgrad: m1A",
+        "description": "Therapy recommendation: Mirvetuximab soravtansine, priority: 1, level of evidence: m1A",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung"
-      },
-      {
-        "reference": {
-          "reference": "ClinicalImpression/mii-exa-mtb-kim-musterperson-behandlungsepisode"
-        },
-        "name": "MTB-Behandlungsepisode Kim Musterperson",
-        "description": "Molekulares Tumorboard-Behandlungsepisode von Kim Musterperson ab 01.03.2022",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode"
       },
       {
         "reference": {
           "reference": "CarePlan/mii-exa-mtb-kim-musterperson-therapieplan"
         },
-        "name": "MTB-Beschluss Kim Musterperson",
-        "description": "Beschluss MTB-Fall Kim Musterperson vom 28.03.2023",
+        "name": "MTB decision Kim Musterperson",
+        "description": "Decision in the tumor board case of Kim Musterperson of 2023-03-28",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan"
       },
       {
         "reference": {
           "reference": "DiagnosticReport/mii-exa-mtb-kim-musterperson-ngs-bericht"
         },
-        "name": "MTB-NGS-Bericht Kim Musterperson",
-        "description": "Ergebnisse des NGS-Bericht von Kim Musterperson",
+        "name": "MTB NGS report Kim Musterperson",
+        "description": "Results of the NGS report of Kim Musterperson",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ngs-bericht"
       },
       {
         "reference": {
           "reference": "Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-2"
         },
-        "name": "MTB-NGS-Bericht Kim Musterperson HLA Status",
-        "description": "Diagnostische Prozeduren  NGS-Bericht von Kim Musterperson - HLA-Status - keine näheren Angaben in Beispiel",
+        "name": "MTB NGS report Kim Musterperson: analysis HLA status",
+        "description": "Diagnostic procedure of the NGS report of Kim Musterperson: HLA status; the example gives no further details",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis"
       },
       {
         "reference": {
           "reference": "Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-3"
         },
-        "name": "MTB-NGS-Bericht Kim Musterperson: Analyse Immunhistochemie",
-        "description": "Diagnostische Prozeduren - MolPatho-Bericht von Kim Musterperson - Immunhistochemie",
+        "name": "MTB NGS report Kim Musterperson: analysis immunohistochemistry",
+        "description": "Diagnostic procedure of the molecular pathology report of Kim Musterperson: immunohistochemistry",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis"
       },
       {
         "reference": {
           "reference": "Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-1"
         },
-        "name": "MTB-NGS-Bericht Kim Musterperson: Analyse TSO500",
-        "description": "Details zur Analyse NGS-Bericht von Kim Musterperson - TSO500",
+        "name": "MTB NGS report Kim Musterperson: analysis TSO500",
+        "description": "Details of the analysis of the NGS report of Kim Musterperson: TSO500",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis"
       },
       {
         "reference": {
           "reference": "Procedure/mii-exa-mtb-kim-musterperson-genomic-study"
         },
-        "name": "MTB-NGS-Bericht Kim Musterperson: GenomicStudy",
-        "description": "Details zur Durchführung NGS-Bericht von Kim Musterperson",
+        "name": "MTB NGS report Kim Musterperson: GenomicStudy",
+        "description": "Details of how the NGS report of Kim Musterperson was performed",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study"
+      },
+      {
+        "reference": {
+          "reference": "ClinicalImpression/mii-exa-mtb-kim-musterperson-behandlungsepisode"
+        },
+        "name": "MTB treatment episode Kim Musterperson",
+        "description": "Molecular tumor board treatment episode of Kim Musterperson from 2022-03-01",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode"
       },
       {
         "reference": {
@@ -2809,7 +2793,7 @@
           "reference": "DeviceDefinition/mii-dd-mtb-panel-ofa"
         },
         "name": "Oncomine Focus Assay",
-        "description": "Panel-Template: Oncomine Focus Assay. DNA + RNA, 52 Gene; SNVs + Fusionen.",
+        "description": "Panel template: Oncomine Focus Assay. DNA + RNA, 52 genes; SNVs + fusions.",
         "exampleBoolean": false
       },
       {
@@ -2817,87 +2801,103 @@
           "reference": "DeviceDefinition/mii-dd-mtb-panel-ofa-plus"
         },
         "name": "Oncomine Focus Assay Plus",
-        "description": "Panel-Template: Oncomine Focus Assay Plus. 517 Gene; SNVs + Fusionen.",
+        "description": "Panel template: Oncomine Focus Assay Plus. 517 genes; SNVs + fusions.",
         "exampleBoolean": false
       },
       {
         "reference": {
           "reference": "ServiceRequest/mii-exa-mtb-study-request-cldn6"
         },
-        "name": "Phase 1/2 CLDN6 CAR-T-Zell-Studie",
-        "description": "Studieneinschlussempfehlung: Phase 1/2 CLDN6 CAR-T-Zell-Studie, Priorität: 2.1",
+        "name": "Phase 1/2 CLDN6 CAR-T cell study",
+        "description": "Study enrolment recommendation: phase 1/2 CLDN6 CAR-T cell study, priority: 2.1",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage"
       },
       {
         "reference": {
           "reference": "Observation/mii-exa-mtb-kim-musterperson-EinfacheVariante-PIK3R1"
         },
-        "name": "PIK3R1 Einfache Variante",
-        "description": "Nachweis einer PIK3R1-Mutation",
+        "name": "PIK3R1 simple variant",
+        "description": "Detection of a PIK3R1 mutation",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante"
       },
       {
         "reference": {
           "reference": "Observation/mii-exa-mtb-kim-musterperson-TherapeutischeImplikation-PIK3R1"
         },
-        "name": "PIK3R1 Therapeutische Implikation",
-        "description": "Therapeutische Bedeutung der festgestellten PIK3R1 Mutation",
+        "name": "PIK3R1 therapeutic implication",
+        "description": "Therapeutic significance of the detected PIK3R1 mutation",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapeutische-implikation"
-      },
-      {
-        "reference": {
-          "reference": "Observation/MII-EXA-MTB-Ploidie-1"
-        },
-        "name": "Ploidie Beispiel",
-        "description": "Beispiel für die Gesamtploidie des Tumors.",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ploidie"
       },
       {
         "reference": {
           "reference": "DeviceDefinition/mii-dd-mtb-panel-dhs-3501z"
         },
         "name": "Qiagen DHS-3501Z",
-        "description": "Panel-Template: Qiagen DHS-3501Z. 275 Gene; nur SNVs (keine Fusionsanalyse).",
+        "description": "Panel template: Qiagen DHS-3501Z. 275 genes; SNVs only (no fusion analysis).",
         "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ServiceRequest/mii-exa-mtb-kim-rebiopsie-aszites"
+        },
+        "name": "Recommendation: biopsy",
+        "description": "Recommendation of a renewed biopsy because of progressive ascites",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biopsie-auftrag"
+      },
+      {
+        "reference": {
+          "reference": "ServiceRequest/mii-exa-mtb-kim-histologie-evaluation-aszites"
+        },
+        "name": "Recommendation: histology evaluation",
+        "description": "Recommendation of a renewed histological evaluation because of progressive ascites",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-histologie-evaluation-auftrag"
+      },
+      {
+        "reference": {
+          "reference": "ServiceRequest/mii-exa-mtb-kim-humangenetische-beratung-aszites"
+        },
+        "name": "Recommendation: human genetic counselling",
+        "description": "Recommendation of renewed human genetic counselling because of progressive ascites",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-humangenetische-beratung-auftrag"
       },
       {
         "reference": {
           "reference": "ResearchStudy/mii-exa-mtb-study-ccne1"
         },
-        "name": "Studie CCNE1",
-        "description": "Studie: CCNE1 ampl. OvCA",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie"
-      },
-      {
-        "reference": {
-          "reference": "ResearchStudy/mii-exa-mtb-study-tedova"
-        },
-        "name": "Studie TEDOVA",
-        "description": "Studie: TEDOVA - OSE2101 (Neo-Epitop-Vakzin)+/- Pembrolizumab vs. BSC in Platin-sensitiven rez. Ov-CA",
+        "name": "Study CCNE1",
+        "description": "Study: CCNE1-amplified ovarian cancer",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie"
       },
       {
         "reference": {
           "reference": "ServiceRequest/mii-exa-mtb-study-request-ccne1"
         },
-        "name": "Studieneinschluss-Anfrage CCNE1",
-        "description": "Studieneinschlussempfehlung: CCNE1 ampl. OvCA",
+        "name": "Study enrolment request CCNE1",
+        "description": "Study enrolment recommendation: CCNE1-amplified ovarian cancer",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage"
       },
       {
         "reference": {
           "reference": "ServiceRequest/mii-exa-mtb-study-request-tedova"
         },
-        "name": "Studieneinschluss-Anfrage TEDOVA",
-        "description": "Studieeinschlussempfehlung: TEDOVA - OSE2101 (Neo-Epitop-Vakzin)+/- Pembrolizumab vs. BSC in Platin-sensitiven rez. Ov-CA",
+        "name": "Study enrolment request TEDOVA",
+        "description": "Study enrolment recommendation: TEDOVA - OSE2101 (neo-epitope vaccine) +/- pembrolizumab vs. best supportive care in platinum-sensitive recurrent ovarian cancer",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage"
+      },
+      {
+        "reference": {
+          "reference": "ResearchStudy/mii-exa-mtb-study-tedova"
+        },
+        "name": "Study TEDOVA",
+        "description": "Study: TEDOVA - OSE2101 (neo-epitope vaccine) +/- pembrolizumab vs. best supportive care in platinum-sensitive recurrent ovarian cancer",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie"
       },
       {
         "reference": {
           "reference": "DeviceDefinition/mii-dd-mtb-panel-cgp"
         },
         "name": "SureSelect Cancer CGP Assay",
-        "description": "Panel-Template: SureSelect Cancer CGP Assay. 602 Gene; nur SNVs.",
+        "description": "Panel template: SureSelect Cancer CGP Assay. 602 genes; SNVs only.",
         "exampleBoolean": false
       },
       {
@@ -2905,7 +2905,7 @@
           "reference": "DeviceDefinition/mii-dd-mtb-panel-tcm-ngs"
         },
         "name": "TCM NGS Panel",
-        "description": "Panel-Template: TCM NGS Panel. 409 Gene; SNVs + Fusionen. TODO:REVIEW Betreiber/Hersteller des Hauspanels ergaenzen.",
+        "description": "Panel template: TCM NGS Panel. 409 genes; SNVs + fusions. TODO:REVIEW add the operator/manufacturer of the in-house panel.",
         "exampleBoolean": false
       },
       {
@@ -2944,16 +2944,16 @@
         "reference": {
           "reference": "Observation/mii-exa-mtb-kim-musterperson-DiagnostischeImplikation-TP53"
         },
-        "name": "TP53 Diagnostische Implikation",
-        "description": "Diagnostische Bedeutung der festgestellten TP53 Mutation",
+        "name": "TP53 diagnostic implication",
+        "description": "Diagnostic significance of the detected TP53 mutation",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnostische-implikation"
       },
       {
         "reference": {
           "reference": "Observation/mii-exa-mtb-kim-musterperson-EinfacheVariante-TP53"
         },
-        "name": "TP53 Einfache Variante",
-        "description": "Nachweis einer pathogenen TP53-Mutation",
+        "name": "TP53 simple variant",
+        "description": "Detection of a pathogenic TP53 mutation",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante"
       },
       {
@@ -2961,7 +2961,7 @@
           "reference": "MedicationRequest/mii-exa-mtb-medication-request-trastuzumab-deruxtecan"
         },
         "name": "Trastuzumab deruxtecan",
-        "description": "Therapieempfehlung: Trastuzumab deruxtecan, Priorität: 3, Evidenzgrad: m1B",
+        "description": "Therapy recommendation: Trastuzumab deruxtecan, priority: 3, level of evidence: m1B",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung"
       },
       {
@@ -2969,23 +2969,23 @@
           "reference": "DeviceDefinition/mii-dd-mtb-panel-tso-500"
         },
         "name": "TruSight Oncology 500",
-        "description": "Panel-Template: TruSight Oncology 500. 523 SNV-Gene, 55 Fusions-Gene; misst u. a. auch TMB/MSI. TODO:REVIEW Version (vermutlich v2) und vollstaendige Faehigkeiten bestaetigen.",
+        "description": "Panel template: TruSight Oncology 500. 523 SNV genes, 55 fusion genes; also measures TMB/MSI among others. TODO:REVIEW confirm the version (presumably v2) and the complete capabilities.",
         "exampleBoolean": false
       },
       {
         "reference": {
           "reference": "Observation/mii-exa-mtb-kim-tumorzellgehalt-aszites"
         },
-        "name": "Tumorzellgehalt Aszites",
-        "description": "Tumorzellgehalt progrediente Aszites (20ml/700ml maligne Tumorzellen)",
+        "name": "Tumor cell content, ascites",
+        "description": "Tumor cell content of the progressive ascites (20 ml/700 ml malignant tumor cells)",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorzellgehalt"
       },
       {
         "reference": {
           "reference": "DeviceDefinition/mii-dd-mtb-panel-wgs"
         },
-        "name": "Whole Genome Sequencing (generisch)",
-        "description": "Panel-Template: Whole Genome Sequencing (generisch). Genomweite Sequenzierung; keine endliche Panelliste (all_assessed). TODO:REVIEW generisches Verfahren, kein Produkt — behalten oder streichen.",
+        "name": "Whole Genome Sequencing (generic)",
+        "description": "Panel template: Whole Genome Sequencing (generic). Genome-wide sequencing; no finite panel list (all_assessed). TODO:REVIEW generic method, not a product; keep or remove.",
         "exampleBoolean": false
       }
     ],

@@ -1,8 +1,8 @@
 Instance: MII-EXA-MTB-BRCAness-1
 InstanceOf: MII_PR_MTB_BRCAness
 Usage: #example
-Title: "Beispiel fuer BRCAness-Analyse"
-Description: "Dieses Beispiel beschreibt eine BRCAness-Analyse, die das Verhalten eines Tumors in Bezug auf BRCA-ähnliche Eigenschaften darstellt."
+Title: "Example BRCAness analysis"
+Description: "This example describes a BRCAness analysis, which represents the behaviour of a tumor with regard to BRCA-like properties."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-brcaness)
 * status = #final

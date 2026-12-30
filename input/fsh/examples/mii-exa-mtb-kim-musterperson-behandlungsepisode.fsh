@@ -1,8 +1,8 @@
 // MTB-Behandlungsepisode Kim Musterperson
 Instance: mii-exa-mtb-kim-musterperson-behandlungsepisode
 InstanceOf: MII_PR_MTB_Behandlungsepisode
-Title: "MTB-Behandlungsepisode Kim Musterperson"
-Description: "Molekulares Tumorboard-Behandlungsepisode von Kim Musterperson ab 01.03.2022"
+Title: "MTB treatment episode Kim Musterperson"
+Description: "Molecular tumor board treatment episode of Kim Musterperson from 2022-03-01"
 Usage: #example
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode)
@@ -107,8 +107,8 @@ Usage: #example
 // Aufklärung Molekulares Tumorboard
 Instance: mii-exa-mtb-kim-musterperson-aufklaerung
 InstanceOf: MII_PR_MTB_Consent_Given
-Title: "Einwilligung zur MTB-Besprechung Kim Musterperson"
-Description: "Einwilligung von Kim Musterperson zur Besprechung im Molekularen Tumorboard vom 02.01.2023"
+Title: "Consent to tumor board discussion, Kim Musterperson"
+Description: "Consent of Kim Musterperson to the discussion in the molecular tumor board, given on 2023-01-02"
 Usage: #example
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-consent-given)
 * subject = Reference(Patient/PatientKimMusterperson)

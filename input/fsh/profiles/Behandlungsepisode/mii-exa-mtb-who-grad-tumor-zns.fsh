@@ -1,8 +1,8 @@
 Instance: mii-exa-mtb-who-grad-tumor-zns-1
 InstanceOf: MII_PR_MTB_WHO_Grad_Tumor_ZNS
 Usage: #example
-Title: "Beispiel WHO-Grad Tumor ZNS"
-Description: "Beispiel für WHO Grad Tumor"
+Title: "Example WHO grade of a CNS tumor"
+Description: "Example of a WHO tumor grade."
 
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-who-grad-tumor-zns)
 * status = #final

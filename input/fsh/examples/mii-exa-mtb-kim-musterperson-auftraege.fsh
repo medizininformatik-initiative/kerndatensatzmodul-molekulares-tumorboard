@@ -1,8 +1,8 @@
 Instance: mii-exa-mtb-kim-tumorzellgehalt-aszites
 InstanceOf: MII_PR_MTB_Tumorzellgehalt
 Usage: #example
-Title: "Tumorzellgehalt Aszites"
-Description: "Tumorzellgehalt progrediente Aszites (20ml/700ml maligne Tumorzellen)"
+Title: "Tumor cell content, ascites"
+Description: "Tumor cell content of the progressive ascites (20 ml/700 ml malignant tumor cells)"
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorzellgehalt)
 * status = #final
 * valueQuantity = 0.028 '%'
@@ -12,8 +12,8 @@ Description: "Tumorzellgehalt progrediente Aszites (20ml/700ml maligne Tumorzell
 Instance: mii-exa-mtb-kim-humangenetische-beratung-aszites
 InstanceOf: MII_PR_MTB_Humangenetische_Beratung_Auftrag
 Usage: #example
-Title: "Empfehlung Human-genetische Beratung"
-Description: "Empfehlung erneute Human-genetische Beratung wegen progrediente Aszites"
+Title: "Recommendation: human genetic counselling"
+Description: "Recommendation of renewed human genetic counselling because of progressive ascites"
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-humangenetische-beratung-auftrag)
 * status = #completed
 * intent = #proposal
@@ -25,8 +25,8 @@ Description: "Empfehlung erneute Human-genetische Beratung wegen progrediente As
 Instance: mii-exa-mtb-kim-histologie-evaluation-aszites
 InstanceOf: MII_PR_MTB_Histologie_Evaluation_Auftrag
 Usage: #example
-Title: "Empfehlung Histologie-Evaluation"
-Description: "Empfehlung erneute histologische Evaluation wegen progrediente Aszites"
+Title: "Recommendation: histology evaluation"
+Description: "Recommendation of a renewed histological evaluation because of progressive ascites"
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-histologie-evaluation-auftrag)
 * status = #draft
 * intent = #proposal
@@ -38,8 +38,8 @@ Description: "Empfehlung erneute histologische Evaluation wegen progrediente Asz
 Instance: mii-exa-mtb-kim-rebiopsie-aszites
 InstanceOf: MII_PR_MTB_Biopsie_Auftrag
 Usage: #example
-Title: "Empfehlung Biopsie"
-Description: "Empfehlung erneute Biopsie wegen progrediente Aszites"
+Title: "Recommendation: biopsy"
+Description: "Recommendation of a renewed biopsy because of progressive ascites"
 * insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biopsie-auftrag)
 * status = #completed
 * intent = #proposal
