@@ -95,12 +95,14 @@ Result of the 2027 ballot. This version contains breaking changes against `2027.
 - **SNOMED CT pin moved to the German Edition 2026-11-15** (`http://snomed.info/sct/11000274103/version/20261115`, based on International 2026-10-01; before: International 2025-07-01) in the expansion manifest and the `$sct` alias, following the MII Terminology Version Policy for v2027.
 - The study-investigator example names the profile `MII_PR_Studie_Rolle_Beteiligte_Person` (renamed in Studie 2027.0.0, canonical unchanged).
 - Logical-model UML brought in line with the logical model and the profiles (panel catalog, colours by module of origin).
+- **Descriptions in English with a German translation.** Every profile, extension, logical model, value set, code system and concept map carries an English `description` and the German text as a `translation` extension; examples and panel templates have English titles and descriptions, with the German version in the German artifact list. The descriptions of the immunohistochemistry, in situ hybridization, MSI and HER2 profiles say what is measured and name the related profiles; profiles derived from the oncology module name their parent profile.
 
 **Removed**
 - NamingSystem `mii-ns-mtb-nct` (see the NCT identifier above) and the copies of `mii-ns-studie-drks` and `mii-ns-studie-eudract`; the Studie module 2027.0.0 defines the latter two under the same id and URI.
 - `de.medizininformatikinitiative.kerndatensatz.biobank` dependency: the only artifact this module referenced from it, `MII_PR_Biobank_Specimen_Bioprobe_Core`, ships with the base module 2027.0.0.
 
 **Fixed**
+- Titles that were used by more than one resource are unique now, for example the HER2 and PD-L1 immunohistochemistry profiles and the value set `mii-vs-mtb-response-befund-beurteilungsmethode`. Only titles changed; ids, names and canonicals are the same.
 - Intro texts of the artifact pages: remnants of the former Simplifier pages, search-parameter lists and typos cleaned up; intro notes no longer start with an HTML comment.
 
 
