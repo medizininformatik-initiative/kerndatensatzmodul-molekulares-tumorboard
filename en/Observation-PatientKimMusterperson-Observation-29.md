@@ -1,10 +1,6 @@
-# PatientKimMusterperson-Observation-29 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Kim Musterperson: CT 2023-10-22, mediastinal lymph nodes formally still increased - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **PatientKimMusterperson-Observation-29**
-
-## Example Observation: PatientKimMusterperson-Observation-29
+## Example Observation: Kim Musterperson: CT 2023-10-22, mediastinal lymph nodes formally still increased
 
 -------
 

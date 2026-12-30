@@ -1,18 +1,6 @@
-# MII VS Kostenuebernahme Ablehnungsgrund - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Kostenuebernahme Ablehnungsgrund**
+# MII VS Kostenuebernahme Ablehnungsgrund - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## ValueSet: MII VS Kostenuebernahme Ablehnungsgrund 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-antwort-kostenuebernahme-ablehnungsgrund | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_VS_MTB_Antwort_Kostenuebernahme_Ablehnungsgrund |
-
- 
-ValueSet zum Grund der Ablehnung des Antrags zur Kostenuebernahme 
 
  **References** 
 
@@ -38,12 +26,12 @@ ValueSet zum Grund der Ablehnung des Antrags zur Kostenuebernahme
   "id" : "mii-vs-mtb-antwort-kostenuebernahme-ablehnungsgrund",
   "language" : "de-DE",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-antwort-kostenuebernahme-ablehnungsgrund",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_VS_MTB_Antwort_Kostenuebernahme_Ablehnungsgrund",
   "title" : "MII VS Kostenuebernahme Ablehnungsgrund",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -52,7 +40,20 @@ ValueSet zum Grund der Ablehnung des Antrags zur Kostenuebernahme
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "ValueSet zum Grund der Ablehnung des Antrags zur Kostenuebernahme",
+  "description" : "ValueSet for the reason a cost coverage request was rejected.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "ValueSet zum Grund der Ablehnung des Antrags auf Kostenübernahme."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

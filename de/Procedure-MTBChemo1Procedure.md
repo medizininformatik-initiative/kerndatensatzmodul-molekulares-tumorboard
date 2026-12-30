@@ -1,10 +1,6 @@
-# MTBChemo1Procedure - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Kim Musterperson: Vortherapie Carboplatin/pegliposomales Doxorubicin (04.01.2023 bis 24.05.2023) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MTBChemo1Procedure**
-
-## Beispiel Procedure: MTBChemo1Procedure
+## Beispiel Procedure: Kim Musterperson: Vortherapie Carboplatin/pegliposomales Doxorubicin (04.01.2023 bis 24.05.2023)
 
 -------
 
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR MTB Systemische Vortherapie](StructureDefinition-mii-pr-mtb-systemische-vortherapie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Systemische Vortherapie](StructureDefinition-mii-pr-mtb-systemische-vortherapie.md) version: 2027.0.0
 
-**MII EX Onko Systemische Therapie Intention**: kurativ
+**MII EX Onkologie Systemische Therapie Intention**: kurativ
 
 **status**: Completed
 
@@ -37,7 +33,7 @@ Profile: [MII PR MTB Systemische Vortherapie](StructureDefinition-mii-pr-mtb-sys
   "resourceType" : "Procedure",
   "id" : "MTBChemo1Procedure",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-vortherapie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-vortherapie|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-systemische-therapie-intention",

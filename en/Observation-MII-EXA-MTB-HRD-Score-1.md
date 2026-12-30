@@ -1,10 +1,6 @@
-# Beispiel HRD-Score - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Example HRD score - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Beispiel HRD-Score**
-
-## Example Observation: Beispiel HRD-Score
+## Example Observation: Example HRD score
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB HRD Score](StructureDefinition-mii-pr-mtb-hrd-score.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MTB HRD Score](StructureDefinition-mii-pr-mtb-hrd-score.md) version: 2027.0.0
 
 **status**: Final
 
@@ -43,7 +39,7 @@ Profile: [MII PR MTB HRD Score](StructureDefinition-mii-pr-mtb-hrd-score.md) ver
   "resourceType" : "Observation",
   "id" : "MII-EXA-MTB-HRD-Score-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

@@ -1,18 +1,6 @@
-# MII PR MTB Studie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MTB Studie**
+# MII PR MTB Studie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Ressourcenprofil: MII PR MTB Studie 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_PR_MTB_Studie |
-
- 
-Onkologische Studie 
 
 -------
 
@@ -30,34 +18,6 @@ Die Verwendung des Studienprofils ist **optional** - dieses Modul endet formal m
 
 In zukünftigen Ausbaustufen kann die lokale Studienpopulation einer Studie über bspw. über `Group` zusammenaggregiert und die tatsächliche Studienteilnahme als Auswertungsparameter genutzt werden. Weiterhin kann in Zukunft definiert werden, inwieweit eine Studienteilnahme im Follow-up getrennt erfasst werden kann.
 
-### Inhalt
-
-Mapping Datensatz zu FHIR
-
-TODO: FHIR LM Mappings korrigieren
-
-**Suchparameter**
-
-Folgende Suchparameter sind für diese Modul relevant, auch in Kombination:
-
-1. Der Suchparameter "_id" MUSS unterstützt werden:Beispiele:`GET [base]/ResearchStudy?_id=12345`Anwendungshinweise: Weitere Informationen zur Suche nach "_id" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. Der Suchparameter "_profile" MUSS unterstützt werden:Beispiele:`GET [base]/ResearchStudy?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie`Anwendungshinweise: Weitere Informationen zur Suche nach "_id" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. Der Suchparameter "identifier" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?identifier=DRKS00031294`Anwendungshinweise: Weitere Informationen zur Suche nach "identifier" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Token Search"](http://hl7.org/fhir/R4/search.html#token).
-1. Der Suchparameter "title" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?title=Frontale transkranielle Gleichstromstimulation (tDCS) als potentielle Behandlungsmethode von Long-COVID bedingter Fatigue`Anwendungshinweise: Weitere Informationen zur Suche nach "title" finden sich in der [FHIR-Basisspezifikation - Abschnitt "String Search"](http://hl7.org/fhir/R4/search.html#string).
-1. Der Suchparameter "status" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?status=active`Anwendungshinweise: Weitere Informationen zur Suche nach "status" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Token Search"](http://hl7.org/fhir/R4/search.html#token).
-1. Der Suchparameter "partOf" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?partOf=ResearchStudy/researchstudy-test`Anwendungshinweise: Weitere Informationen zur Suche nach "partOf" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Reference Search"](http://hl7.org/fhir/R4/search.html#reference).
-1. Der Suchparameter "category" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?category=interventional`Anwendungshinweise: Weitere Informationen zur Suche nach "category" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Token Search"](http://hl7.org/fhir/R4/search.html#token).
-1. Der Suchparameter "armName" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?armName=frontale anodale tDCS (verum condition)`Anwendungshinweise: Weitere Informationen zur Suche nach "arm.name" finden sich in der [FHIR-Basisspezifikation - Abschnitt "String Search"](http://hl7.org/fhir/R4/search.html#string).
-1. Der Suchparameter "category" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?category=Long-COVID bedingter Fatigue`Anwendungshinweise: Weitere Informationen zur Suche nach "extension:Studienfokus" finden sich in der [FHIR-Basisspezifikation - Abschnitt "String Search"](http://hl7.org/fhir/R4/search.html#string).
-1. Der Suchparameter "keyword" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?keyword=COVID`Anwendungshinweise: Weitere Informationen zur Suche nach "extension:Schlagwort" finden sich in der [FHIR-Basisspezifikation - Abschnitt "String Search"](http://hl7.org/fhir/R4/search.html#string).
-1. Der Suchparameter "label" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?label=Frontale transkranielle Gleichstromstimulation (tDCS) als potentielle Behandlungsmethode von Long-COVID bedingter Fatigue`Anwendungshinweise: Weitere Informationen zur Suche nach "extension:Label" finden sich in der [FHIR-Basisspezifikation - Abschnitt "String Search"](http://hl7.org/fhir/R4/search.html#string).
-1. Der Suchparameter "studienregister" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?studienregister=Library/example`Anwendungshinweise: Weitere Informationen zur Suche nach "extension:Studienregister" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Reference Search"](http://hl7.org/fhir/R4/search.html#reference).
-1. Der Suchparameter "rekrutierungsstand-datum" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?rekrutierungsstand-datum=2023-02-17`Anwendungshinweise: Weitere Informationen zur Suche nach "extension:Rekrutierung.extension:rekrutierungsstand-datum" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Date Search"](http://hl7.org/fhir/R4/search.html#date).
-1. Der Suchparameter "rekrutierungsstand-genauigkeit" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?rekrutierungsstand-genauigkeit=good`Anwendungshinweise: Weitere Informationen zur Suche nach "extension:Rekrutierung.extension:rekrutierungsstand-genauigkeit" finden sich in der [FHIR-Basisspezifikation - Abschnitt "String Search"].(http://hl7.org/fhir/R4/search.html#string).
-1. Der Suchparameter "rekrutierungsstand-rekrutierungsstand" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?rekrutierungsstand=35`Anwendungshinweise: Weitere Informationen zur Suche nach "extension:Rekrutierung.extension:rekrutierungsstand" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Number Search"](http://hl7.org/fhir/R4/search.html#number).
-1. Der Suchparameter "rekrutierungsstand-rekrutierungsziel" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?rekrutierungsziel=40`Anwendungshinweise: Weitere Informationen zur Suche nach "extension:Rekrutierung.extension:rekrutierungsziel" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Number Search"](http://hl7.org/fhir/R4/search.html#number).
-1. Der Suchparameter "rekrutierungsstand-rekrutierungsstart" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?rekrutierungsstart=2023-01-12`Anwendungshinweise: Weitere Informationen zur Suche nach "extension:Rekrutierung.extension:rekrutierungsstart" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Date Search"](http://hl7.org/fhir/R4/search.html#date).
-
 **Beispiele**
 
 Beispiel: Empfohlene Studie für Kim Musterperson vom 28.03.2023 (siehe [Szenarien](guidance.md))
@@ -66,9 +26,9 @@ Beispiel: Empfohlene Studie für Kim Musterperson vom 28.03.2023 (siehe [Szenari
 
 **Usages:**
 
-* Refer to this Profile: [MII PR MTB Studieneinschluss Anfrage](StructureDefinition-mii-pr-mtb-studieneinschluss-anfrage.md)
-* Examples for this Profile: [ResearchStudy/mii-exa-mtb-study-ccne1](ResearchStudy-mii-exa-mtb-study-ccne1.md), [ResearchStudy/mii-exa-mtb-study-cldn6](ResearchStudy-mii-exa-mtb-study-cldn6.md) and [ResearchStudy/mii-exa-mtb-study-tedova](ResearchStudy-mii-exa-mtb-study-tedova.md)
-* CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
+* Refer to this Profil: [MII PR MTB Studieneinschluss Anfrage](StructureDefinition-mii-pr-mtb-studieneinschluss-anfrage.md)
+* Examples for this Profil: [ResearchStudy/mii-exa-mtb-study-ccne1](ResearchStudy-mii-exa-mtb-study-ccne1.md), [ResearchStudy/mii-exa-mtb-study-cldn6](ResearchStudy-mii-exa-mtb-study-cldn6.md) and [ResearchStudy/mii-exa-mtb-study-tedova](ResearchStudy-mii-exa-mtb-study-tedova.md)
+* CapabilityStatements using this Profil: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-studie.json)
 
@@ -86,24 +46,13 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Studie_Studie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0-ballot/StructureDefinition-mii-pr-studie-studie.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Studie_Studie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/StructureDefinition-mii-pr-studie-studie.html) 
 
 #### Terminology Bindings
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Studie_Studie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0-ballot/StructureDefinition-mii-pr-studie-studie.html) 
-
-** Summary **
-
-Mandatory: 0 element(6 nested mandatory elements)
- Must-Support: 2 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ResearchStudy.identifier
+Diese Struktur ist abgeleitet von [MII_PR_Studie_Studie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/StructureDefinition-mii-pr-studie-studie.html) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -113,7 +62,7 @@ This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.h
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [MII_PR_Studie_Studie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0-ballot/StructureDefinition-mii-pr-studie-studie.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Studie_Studie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/StructureDefinition-mii-pr-studie-studie.html) 
 
  **Snapshot-AnsichtView** 
 
@@ -121,18 +70,7 @@ Diese Struktur ist abgeleitet von [MII_PR_Studie_Studie](https://medizininformat
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Studie_Studie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0-ballot/StructureDefinition-mii-pr-studie-studie.html) 
-
-** Summary **
-
-Mandatory: 0 element(6 nested mandatory elements)
- Must-Support: 2 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ResearchStudy.identifier
+Diese Struktur ist abgeleitet von [MII_PR_Studie_Studie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/StructureDefinition-mii-pr-studie-studie.html) 
 
  
 
@@ -273,7 +211,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-s
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-01-09"
+    "valueDate" : "2026-12-16"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -282,11 +220,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-s
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MTB_Studie",
   "title" : "MII PR MTB Studie",
   "status" : "active",
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -295,7 +233,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-s
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Onkologische Studie",
+  "description" : "Oncological study with the registry identifiers (NCT, EudraCT, DRKS) used in a study recommendation of the tumor board.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Onkologische Studie mit den Register-Identifikatoren (NCT, EudraCT, DRKS), wie sie in einer Studienempfehlung des Tumorboards verwendet wird."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -368,7 +319,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-s
       "id" : "ResearchStudy.identifier:NCT.system",
       "path" : "ResearchStudy.identifier.system",
       "min" : 1,
-      "patternUri" : "https://www.medizininformatik-initiative.de/fhir/modul-mtb/sid/nct"
+      "patternUri" : "https://clinicaltrials.gov/nctid"
     },
     {
       "id" : "ResearchStudy.identifier:NCT.value",

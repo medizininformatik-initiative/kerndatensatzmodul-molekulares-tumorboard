@@ -1,10 +1,6 @@
-# PatientKimMusterperson-Observation-16 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Kim Musterperson: CT 2022-12-19, progressive ascites (approx. 700 ml) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **PatientKimMusterperson-Observation-16**
-
-## Example Observation: PatientKimMusterperson-Observation-16
+## Example Observation: Kim Musterperson: CT 2022-12-19, progressive ascites (approx. 700 ml)
 
 -------
 

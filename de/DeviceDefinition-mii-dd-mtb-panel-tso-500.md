@@ -1,8 +1,4 @@
-# TruSight Oncology 500 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **TruSight Oncology 500**
+# TruSight Oncology 500 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## DeviceDefinition: TruSight Oncology 500
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Panel DeviceDefinition](StructureDefinition-mii-pr-mtb-panel-devicedefinition.md)
+Profil: [MII PR MTB Panel DeviceDefinition](StructureDefinition-mii-pr-mtb-panel-devicedefinition.md)
 
 > **MII EX MTB Panel Gene List**
 * geneList: [MII VS MTB Panel TSO 500 SNVs](ValueSet-mii-vs-mtb-panel-tso-500-snv.md)

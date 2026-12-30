@@ -1,18 +1,6 @@
-# MII PR MTB Mikrosatelliteninstabilität - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MTB Mikrosatelliteninstabilität**
+# MII PR MTB Mikrosatelliteninstabilität - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Resource Profile: MII PR MTB Mikrosatelliteninstabilität 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mikrosatelliteninstabilitaet | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_PR_MTB_Mikrosatelliteninstabilitaet |
-
- 
-Beschreibt die Neigung zu Mutationen aufgrund einer gestörten Fehlpaarungsreparatur (DNA mismatch repair, MMR). 
 
 -------
 
@@ -22,40 +10,19 @@ This profile describes microsatellite instability (MSI). It allows the raw measu
 
 Two different interpretation scales exist: on the one hand `MSI-H | MSI-L | Stable`, on the other hand `Stable | Unstable | Indeterminate`. The present profile permits both kinds of interpretation.
 
-### Content
-
-Mapping dataset to FHIR
-
-**Search parameters**
-
-The following search parameters are relevant for the Oncology module, including in combination:
-
-1. The search parameter "_id" MUST be supported:Examples:`GET [base]/Observation?_id=1234`Usage notes: Further information on searching by "_id" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. The search parameter "_profile" MUST be supported:Examples:`GET [base]/Observation?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mikrosatelliteninstabilitaet`Usage notes: Further information on searching by "_profile" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. The search parameter "status" MUST be supported:Examples:`GET [base]/Observation?status=final`Usage notes: Further information on searching by "status" can be found in the [FHIR base specification - section "token"](https://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "category" MUST be supported:Examples:`GET [base]/Observation?category=http://terminology.hl7.org/CodeSystem/observation-category|laboratory`Usage notes: Further information on searching by "category" can be found in the [FHIR base specification - section "token"](https://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "code" MUST be supported:Examples:`GET [base]/Observation?code=http://loinc.org|69548-6`Usage notes: Further information on searching by "code" can be found in the [FHIR base specification - section "token"](https://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "subject" MUST be supported:Examples:`GET [base]/Observation?subject=Patient/example-mii-mtb-patient`Usage notes: Further information on searching by "subject" can be found in the [FHIR base specification - section "reference"](https://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "focus" MUST be supported:Examples:`GET [base]/Observation?focus=Condition/example-mii-mtb-diagnose`Usage notes: Further information on searching by "focus" can be found in the [FHIR base specification - section "reference"](https://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "encounter" MUST be supported:Examples:`GET [base]/Observation?encounter=Encounter/12345`Usage notes: Further information on searching by "encounter" can be found in the [FHIR base specification - section "reference"](https://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "interpretation" MUST be supported:Examples:`GET [base]/Observation?interpretation=http://loinc.org|LA14122-8`Usage notes: Further information on searching by "interpretation" can be found in the [FHIR base specification - section "token"](https://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "method" MUST be supported:Examples:`GET [base]/Observation?method=http://loinc.org|LA26398-0`Usage notes: Further information on searching by "method" can be found in the [FHIR base specification - section "token"](https://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "specimen" MUST be supported:Examples:`GET [base]/Observation?specimen=Encounter/12345`Usage notes: Further information on searching by "specimen" can be found in the [FHIR base specification - section "reference"](https://hl7.org/fhir/R4/search.html#reference).
-
-**Examples**
-
 -------
 
 **Usages:**
 
 * Refer to this Profile: [MII PR MTB NGS-Bericht](StructureDefinition-mii-pr-mtb-ngs-bericht.md)
 * Examples for this Profile: [Observation/MII-EXA-MTB-Mikrosatelliteninstabilitaet-1](Observation-MII-EXA-MTB-Mikrosatelliteninstabilitaet-1.md)
+* CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-mikrosatelliteninstabilitaet.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -166,7 +133,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-mikros
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -175,11 +142,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-mikros
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mikrosatelliteninstabilitaet",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MTB_Mikrosatelliteninstabilitaet",
   "title" : "MII PR MTB Mikrosatelliteninstabilität",
   "status" : "active",
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -188,7 +155,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-mikros
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Beschreibt die Neigung zu Mutationen aufgrund einer gestörten Fehlpaarungsreparatur (DNA mismatch repair, MMR).",
+  "description" : "Microsatellite instability (MSI) in the MTB context, with the method used (immunohistochemistry, PCR or sequencing/bioinformatics) and an interpretation. MSI is a state of genetic hypermutability caused by impaired DNA mismatch repair (MMR). The molecular genetics module has its own MSI profile (MII PR MolGen Mikrosatelliteninstabilität) for the result of the bioinformatic analysis; the MMR proteins detected by immunohistochemistry are recorded in Immunohistochemistry Mismatch Repair Status.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Mikrosatelliteninstabilität (MSI) im MTB-Kontext, mit der verwendeten Methode (Immunhistochemie, PCR oder Sequenzierung/Bioinformatik) und einer Interpretation. MSI ist ein Zustand genetischer Hypermutabilität infolge einer gestörten DNA-Mismatch-Reparatur (MMR). Das Molekulargenetik-Modul hat ein eigenes MSI-Profil (MII PR MolGen Mikrosatelliteninstabilität) für das Ergebnis der bioinformatischen Auswertung; die immunhistochemisch nachgewiesenen MMR-Proteine stehen in Immunohistochemistry Mismatch Repair Status."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

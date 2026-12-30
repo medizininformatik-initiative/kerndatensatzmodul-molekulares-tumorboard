@@ -1,10 +1,6 @@
-# PatientKimMusterperson-MolecularPathologyObservation-5-PR - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Kim Musterperson: IHC Progesteronrezeptor - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PatientKimMusterperson-MolecularPathologyObservation-5-PR**
-
-## Beispiel Observation: PatientKimMusterperson-MolecularPathologyObservation-5-PR
+## Beispiel Observation: Kim Musterperson: IHC Progesteronrezeptor
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Immunohistochemistry](StructureDefinition-mii-pr-mtb-immunohistochemistry.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Immunohistochemistry](StructureDefinition-mii-pr-mtb-immunohistochemistry.md) version: 2027.0.0
 
 **status**: Final
 
@@ -35,7 +31,7 @@ Profile: [MII PR MTB Immunohistochemistry](StructureDefinition-mii-pr-mtb-immuno
   "resourceType" : "Observation",
   "id" : "PatientKimMusterperson-MolecularPathologyObservation-5-PR",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

@@ -1,18 +1,6 @@
-# MII CM MTB Therapiestatusgrund SNOMED CT Mapping - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CM MTB Therapiestatusgrund SNOMED CT Mapping**
+# MII CM MTB Therapiestatusgrund SNOMED CT Mapping - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## ConceptMap: MII CM MTB Therapiestatusgrund SNOMED CT Mapping 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ConceptMap/mii-cm-mtb-therapiestatusgrund-sct | *Version*:2027.0.0-ballot.1 |
-| Active as of 2025-05-01 | *Computable Name*:MII CM MTB Therapiestatusgrund SNOMED CT Mapping |
-
- 
-Mapping der Codes zur Begründung des Therapiestatus nach SNOMED CT 
 
 
 
@@ -23,7 +11,7 @@ Mapping der Codes zur Begründung des Therapiestatus nach SNOMED CT
   "resourceType" : "ConceptMap",
   "id" : "mii-cm-mtb-therapiestatusgrund-sct",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ConceptMap/mii-cm-mtb-therapiestatusgrund-sct",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII CM MTB Therapiestatusgrund SNOMED CT Mapping",
   "title" : "MII CM MTB Therapiestatusgrund SNOMED CT Mapping",
   "status" : "active",
@@ -37,7 +25,20 @@ Mapping der Codes zur Begründung des Therapiestatus nach SNOMED CT
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Mapping der Codes zur Begründung des Therapiestatus nach SNOMED CT",
+  "description" : "Mapping of the therapy status reason codes to SNOMED CT.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Mapping der Codes zur Begründung des Therapiestatus nach SNOMED CT."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

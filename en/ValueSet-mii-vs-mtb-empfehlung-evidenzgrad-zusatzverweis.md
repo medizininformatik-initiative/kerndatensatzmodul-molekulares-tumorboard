@@ -1,18 +1,6 @@
-# MII VS Empfehlung Evidenzgrad Zusatzverweis - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Empfehlung Evidenzgrad Zusatzverweis**
+# MII VS Empfehlung Evidenzgrad Zusatzverweis - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## ValueSet: MII VS Empfehlung Evidenzgrad Zusatzverweis 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-empfehlung-evidenzgrad-zusatzverweis | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_VS_MTB_Empfehlung_EvidenzgradZusatzverweis |
-
- 
-ValueSet für den Zusatzverweis zum Evidenzgrad einer Empfehlung 
 
  **References** 
 
@@ -38,12 +26,12 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "id" : "mii-vs-mtb-empfehlung-evidenzgrad-zusatzverweis",
   "language" : "de-DE",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-empfehlung-evidenzgrad-zusatzverweis",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_VS_MTB_Empfehlung_EvidenzgradZusatzverweis",
   "title" : "MII VS Empfehlung Evidenzgrad Zusatzverweis",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -52,7 +40,20 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "ValueSet für den Zusatzverweis zum Evidenzgrad einer Empfehlung",
+  "description" : "ValueSet for the addendum to the level of evidence of a recommendation.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "ValueSet für den Zusatzverweis zum Evidenzgrad einer Empfehlung."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

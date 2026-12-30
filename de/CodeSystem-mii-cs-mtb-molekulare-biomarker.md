@@ -1,18 +1,6 @@
-# MII CS Molekulare Biomarker - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CS Molekulare Biomarker**
+# MII CS Molekulare Biomarker - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## CodeSystem: MII CS Molekulare Biomarker 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-molekulare-biomarker | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_CS_MTB_Molekulare_Biomarker |
-
- 
-Codesystem, welches verschiedene Molekulare Biomarker enthält, die nicht in anderen offenen semantischen Standards wie LOINC oder SNOMED-CT abgebildet sind 
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 
@@ -32,12 +20,12 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "id" : "mii-cs-mtb-molekulare-biomarker",
   "language" : "de-DE",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-molekulare-biomarker",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_CS_MTB_Molekulare_Biomarker",
   "title" : "MII CS Molekulare Biomarker",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -46,7 +34,20 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Codesystem, welches verschiedene Molekulare Biomarker enthält, die nicht in anderen offenen semantischen Standards wie LOINC oder SNOMED-CT abgebildet sind",
+  "description" : "Code system with molecular biomarkers that are not covered by other open semantic standards such as LOINC or SNOMED CT.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Codesystem mit molekularen Biomarkern, die nicht in anderen offenen semantischen Standards wie LOINC oder SNOMED CT abgebildet sind."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

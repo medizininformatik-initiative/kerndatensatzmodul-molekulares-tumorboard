@@ -1,10 +1,6 @@
-# MII PR MTB Behandlungsepisode Beispiel - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Example MTB treatment episode - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MTB Behandlungsepisode Beispiel**
-
-## Example ClinicalImpression: MII PR MTB Behandlungsepisode Beispiel
+## Example ClinicalImpression: Example MTB treatment episode
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Behandlungsepisode](StructureDefinition-mii-pr-mtb-behandlungsepisode.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MTB Behandlungsepisode](StructureDefinition-mii-pr-mtb-behandlungsepisode.md) version: 2027.0.0
 
 **MII EX MTB Leitlinienbehandlung Status**: [MII CS Leitlinienbehandlung Status: exhausted](CodeSystem-mii-cs-mtb-leitlinienbehandlung-status.md#mii-cs-mtb-leitlinienbehandlung-status-exhausted) (Leitlinien ausgeschöpft)
 
@@ -49,7 +45,7 @@ Profile: [MII PR MTB Behandlungsepisode](StructureDefinition-mii-pr-mtb-behandlu
   "resourceType" : "ClinicalImpression",
   "id" : "mii-exa-mtb-behandlungsepisode-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-leitlinienbehandlung-status",

@@ -1,10 +1,6 @@
-# NCT04503278 CLDN6 uRNA-LPX/CLDN6 modRNA-LPX - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# NCT04503278 CLDN6 uRNA-LPX/CLDN6 modRNA-LPX - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **NCT04503278 CLDN6 uRNA-LPX/CLDN6 modRNA-LPX**
-
-## Example EvidenceVariable: NCT04503278 CLDN6 uRNA-LPX/CLDN6 modRNA-LPX
+## EvidenceVariable: NCT04503278 CLDN6 uRNA-LPX/CLDN6 modRNA-LPX 
 
 -------
 
@@ -12,7 +8,17 @@
 
 -------
 
+**url**: [EvidenceVariable: extension = ; url = https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/EvidenceVariable/mii-exa-mtb-study-cldn6-evidence-variable-1; version = 2027.0.0; status = active; date = 2026-12-30 18:46:13+0000; publisher = Medizininformatik-Initiative; contact = Medizininformatik-Initiative (https://www.medizininformatik-initiative.de)](EvidenceVariable-mii-exa-mtb-study-cldn6-evidence-variable-1.md)
+
+**version**: 2027.0.0
+
 **status**: Active
+
+**date**: 2026-12-30 18:46:13+0000
+
+**publisher**: Medizininformatik-Initiative
+
+**contact**: Medizininformatik-Initiative: [https://www.medizininformatik-initiative.de](https://www.medizininformatik-initiative.de)
 
 ### UseContexts
 
@@ -26,7 +32,7 @@
 | | |
 | :--- | :--- |
 | - | **Definition[x]** |
-| * | [Group: type = person; actual = false; quantity = 145](Group-mii-exa-mtb-study-cldn6-eligibility-criteria.md) |
+| * | [mii-exa-mtb-study-cldn6-eligibility-criteria](Group-mii-exa-mtb-study-cldn6-eligibility-criteria.md) |
 
 
 
@@ -36,7 +42,18 @@
 {
   "resourceType" : "EvidenceVariable",
   "id" : "mii-exa-mtb-study-cldn6-evidence-variable-1",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/EvidenceVariable/mii-exa-mtb-study-cldn6-evidence-variable-1",
+  "version" : "2027.0.0",
   "status" : "active",
+  "date" : "2026-12-30T18:46:13+00:00",
+  "publisher" : "Medizininformatik-Initiative",
+  "contact" : [{
+    "name" : "Medizininformatik-Initiative",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.medizininformatik-initiative.de"
+    }]
+  }],
   "useContext" : [{
     "code" : {
       "system" : "http://snomed.info/sct",

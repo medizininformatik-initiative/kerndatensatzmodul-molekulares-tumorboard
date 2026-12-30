@@ -1,18 +1,6 @@
-# MII CS Kostenuebernahme Ablehnungsgrund - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CS Kostenuebernahme Ablehnungsgrund**
+# MII CS Kostenuebernahme Ablehnungsgrund - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## CodeSystem: MII CS Kostenuebernahme Ablehnungsgrund 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-antwort-kostenuebernahme-ablehnungsgrund | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_CS_MTB_Antwort_Kostenuebernahme_Ablehnungsgrund |
-
- 
-Codesystem zum Grund der Ablehnung der Kostenuebernahme nach DNPM 
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 
@@ -32,12 +20,12 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "id" : "mii-cs-mtb-antwort-kostenuebernahme-ablehnungsgrund",
   "language" : "de-DE",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-antwort-kostenuebernahme-ablehnungsgrund",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_CS_MTB_Antwort_Kostenuebernahme_Ablehnungsgrund",
   "title" : "MII CS Kostenuebernahme Ablehnungsgrund",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -46,7 +34,20 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Codesystem zum Grund der Ablehnung der Kostenuebernahme nach DNPM",
+  "description" : "Code system for the reason a cost coverage request was rejected according to DNPM.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Codesystem zum Grund der Ablehnung der Kostenübernahme nach DNPM."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

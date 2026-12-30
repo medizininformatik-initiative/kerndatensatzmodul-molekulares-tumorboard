@@ -1,46 +1,16 @@
-# MII PR MTB Clinical Impresssion - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MTB Clinical Impresssion**
+# MII PR MTB Clinical Impresssion - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Resource Profile: MII PR MTB Clinical Impresssion 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_PR_MTB_Follow_Up_ClinicalImpression |
-
- 
-Follow-Up als Prozess des Einholens von Informationen über durchgeführte Therapien & Kostenuebernahmen 
 
 -------
 
 ### Content
 
-This profile describes information about the administrative process "Follow-Up" and the information collected in the course of it. As part of this Follow-Up process, the therapies carried out (MII_PR_MTB_Systemische_Therapie) are documented, including the subsequent therapy response and, where applicable, their cost coverage (MII_PR_MTB_Antrag_Kostenuebernahme & MII_PR_MTB_Antwort_Kostenuebernahme). In addition, the status of the Therapieplan (therapy plan) `ClinicalImpression.investigation` and a justification in case of non-implementation `ClinicalImpression.statusReason` are contained here.
+This profile describes information about the administrative process "Follow-Up" and the information collected in the course of it. As part of this Follow-Up process, the therapies carried out (MII_PR_MTB_Systemische_Therapie) are documented, including the subsequent therapy response and, where applicable, their cost coverage (MII_PR_MTB_Antrag_Kostenuebernahme & MII_PR_MTB_Antwort_Kostenuebernahme). In addition, the status of the therapy plan `ClinicalImpression.investigation` and a justification in case of non-implementation `ClinicalImpression.statusReason` are contained here.
 
 ### Links to other resources
 
-The Follow-Up ClinicalImpressions all reference the Behandlungsepisode (treatment episode) under ClinicalImpression.previous
-
-### Content
-
-Mapping dataset to FHIR
-
-**Search parameters**
-
-The following search parameters are relevant for the MTB module, also in combination:
-
-1. The search parameter "_id" MUST be supported:Examples:`GET [base]/ClinicalImpression?_id=12345`Usage notes: Further information on searching for "_id" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. The search parameter "_profile" MUST be supported:Examples:`GET [base]/ClinicalImpression?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression`Usage notes: Further information on searching for "_profile" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. The search parameter "status" MUST be supported:Examples:`GET [base]/ClinicalImpression?status=completed`Usage notes: Further information on searching for "ClinicalImpression.status" can be found in the [FHIR base specification - section "token"](http://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "statusReason" MUST be supported:Examples:`GET [base]/ClinicalImpression?statusReson=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund|payment-refused`Usage notes: Further information on searching for "ClinicalImpression.statusReason" can be found in the [FHIR base specification - section "token"](http://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "subject" MUST be supported:Examples:`GET [base]/ClinicalImpression?subject=Patient/example`Usage notes: Further information on searching for "ClinicalImpression.subject" can be found in the [FHIR base specification - section "reference"](http://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "investigation" MUST be supported:Examples:`GET [base]/ClinicalImpression?investigation=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-follow-up-status|ongoing`Usage notes: Further information on searching for "ClinicalImpression.investigation" can be found in the [FHIR base specification - section "token"](http://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "supporting-info" MUST be supported:Examples:`GET [base]/ClinicalImpression?supporting-info=MII_PR_MTB_Systemische_Therapie/example`Usage notes: Further information on searching for "ClinicalImpression.supportingInfo" can be found in the [FHIR base specification - section "reference"](http://hl7.org/fhir/R4/search.html#reference).
-
-**Examples**
+The Follow-Up ClinicalImpressions all reference the treatment episode under ClinicalImpression.previous
 
 -------
 
@@ -53,7 +23,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -68,11 +38,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-follow
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-mtb-follow-up-clinicalimpression",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MTB_Follow_Up_ClinicalImpression",
   "title" : "MII PR MTB Clinical Impresssion",
   "status" : "active",
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -81,7 +51,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-follow
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Follow-Up als Prozess des Einholens von Informationen über durchgeführte Therapien & Kostenuebernahmen",
+  "description" : "Follow-up as the process of collecting information on therapies carried out and on cost coverage.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Follow-up als Prozess des Einholens von Informationen über durchgeführte Therapien und Kostenübernahmen."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

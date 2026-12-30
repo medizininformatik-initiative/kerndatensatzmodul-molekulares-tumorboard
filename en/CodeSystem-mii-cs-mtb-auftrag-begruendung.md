@@ -1,18 +1,6 @@
-# MII CS Human-genetische Beratung Auftrag Begründung - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CS Human-genetische Beratung Auftrag Begründung**
+# MII CS Human-genetische Beratung Auftrag Begründung - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## CodeSystem: MII CS Human-genetische Beratung Auftrag Begründung 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-auftrag-begruendung | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_CS_MTB_AuftragBegruendung |
-
- 
-Begründung zum Auftrag zur (erneuten) Human-genetischen Beratung 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -32,12 +20,12 @@ This Code system is referenced in the definition of the following value sets:
   "id" : "mii-cs-mtb-auftrag-begruendung",
   "language" : "de-DE",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-auftrag-begruendung",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_CS_MTB_AuftragBegruendung",
   "title" : "MII CS Human-genetische Beratung Auftrag Begründung",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -46,7 +34,20 @@ This Code system is referenced in the definition of the following value sets:
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Begründung zum Auftrag zur (erneuten) Human-genetischen Beratung",
+  "description" : "Rationale for a request for (renewed) human genetic counselling.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Begründung zum Auftrag zur (erneuten) humangenetischen Beratung."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

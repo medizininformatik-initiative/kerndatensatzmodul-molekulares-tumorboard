@@ -1,18 +1,6 @@
-# DNPM MTB Care Plan - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **DNPM MTB Care Plan**
+# DNPM MTB Care Plan - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Logisches Modell: DNPM MTB Care Plan 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://dnpm-dip.net/fhir/StructureDefinition/dnpm-lm-care-plan | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:DNPM_LM_CarePlan |
-
- 
-Logical Model for a single entry in the DNPM DIP MTB Patient Record carePlans array 
 
 **Usages:**
 
@@ -24,27 +12,16 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
  [Beschreibung von Profilen, Differentials, Snapshots und deren Repräsentationen](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
-*  [Schlüsselelemente-Tabelle](#tabs-key) 
 *  [Differential-Tabelle](#tabs-diff) 
 *  [Snapshot-Tabelle](#tabs-snap) 
 *  [Statistiken/Referenzen](#tabs-summ) 
 *  [Alle](#tabs-all) 
 
-#### Constraints
-
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
 
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
-
-** Summary **
-
-Mandatory: 1 element(41 nested mandatory elements)
-
- **Schlüsselelemente-Ansicht** 
-
-#### Constraints
 
  **Differential-Ansicht** 
 
@@ -55,10 +32,6 @@ Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.htm
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
-
-** Summary **
-
-Mandatory: 1 element(41 nested mandatory elements)
 
  
 
@@ -73,11 +46,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-dnpm-lm-care
   "resourceType" : "StructureDefinition",
   "id" : "dnpm-lm-care-plan",
   "url" : "https://dnpm-dip.net/fhir/StructureDefinition/dnpm-lm-care-plan",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "DNPM_LM_CarePlan",
   "title" : "DNPM MTB Care Plan",
   "status" : "active",
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -87,6 +60,19 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-dnpm-lm-care
     }]
   }],
   "description" : "Logical Model for a single entry in the DNPM DIP MTB Patient Record carePlans array",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Logisches Modell für einen einzelnen Eintrag im Array carePlans des DNPM-DIP-MTB-Patientendatensatzes"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

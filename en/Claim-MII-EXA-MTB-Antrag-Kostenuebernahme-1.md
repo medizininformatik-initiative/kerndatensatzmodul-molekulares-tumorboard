@@ -1,10 +1,6 @@
-# 10.03.2023 Krankenkassenantrag gestellt Mirvetuximab soravtansine - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Kim Musterperson: cost coverage request Mirvetuximab soravtansine (2023-03-10) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **10.03.2023 Krankenkassenantrag gestellt Mirvetuximab soravtansine**
-
-## Example Claim: 10.03.2023 Krankenkassenantrag gestellt Mirvetuximab soravtansine
+## Example Claim: Kim Musterperson: cost coverage request Mirvetuximab soravtansine (2023-03-10)
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Antrag Kostenuebernahme](StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MTB Antrag Kostenuebernahme](StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.md) version: 2027.0.0
 
 **status**: Active
 
@@ -24,7 +20,7 @@ Profile: [MII PR MTB Antrag Kostenuebernahme](StructureDefinition-mii-pr-mtb-ant
 
 **created**: 2023-03-10
 
-**provider**: [Organization Example General Hospital](Organization-MyHospital.md)
+**provider**: [Example General Hospital (Healthcare Provider)](Organization-MyHospital.md)
 
 **priority**: Normal
 
@@ -42,7 +38,7 @@ Profile: [MII PR MTB Antrag Kostenuebernahme](StructureDefinition-mii-pr-mtb-ant
 | | | | |
 | :--- | :--- | :--- | :--- |
 | - | **Sequence** | **Provider** | **Responsible** |
-| * | 1 | [Organization Example Health Insurance Co.](Organization-MyInsurer.md) | true |
+| * | 1 | [Example Health Insurance Co. (Insurance Company)](Organization-MyInsurer.md) | true |
 
 ### Insurances
 
@@ -60,7 +56,7 @@ Profile: [MII PR MTB Antrag Kostenuebernahme](StructureDefinition-mii-pr-mtb-ant
   "resourceType" : "Claim",
   "id" : "MII-EXA-MTB-Antrag-Kostenuebernahme-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme|2027.0.0"]
   },
   "status" : "active",
   "type" : {

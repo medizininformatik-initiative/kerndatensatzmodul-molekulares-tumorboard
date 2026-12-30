@@ -1,10 +1,6 @@
-# MyCoverage - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Kim Musterperson: insurance coverage - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MyCoverage**
-
-## Example Coverage: MyCoverage
+## Example Coverage: Kim Musterperson: insurance coverage
 
 -------
 
@@ -20,7 +16,7 @@
 
 **period**: 2023-01-01 --> 2025-12-31
 
-**payor**: [Organization Example Health Insurance Co.](Organization-MyInsurer.md)
+**payor**: [Example Health Insurance Co. (Insurance Company)](Organization-MyInsurer.md)
 
 
 

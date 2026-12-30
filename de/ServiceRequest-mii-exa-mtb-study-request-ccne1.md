@@ -1,10 +1,6 @@
-# CCNE1 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Studieneinschluss-Anfrage CCNE1 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **CCNE1**
-
-## Beispiel ServiceRequest: CCNE1
+## Beispiel ServiceRequest: Studieneinschluss-Anfrage CCNE1
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Studieneinschluss Anfrage](StructureDefinition-mii-pr-mtb-studieneinschluss-anfrage.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Studieneinschluss Anfrage](StructureDefinition-mii-pr-mtb-studieneinschluss-anfrage.md) version: 2027.0.0
 
 **MII EX MTB Empfehlung Priorität**: 2.3
 
@@ -20,9 +16,9 @@ Profile: [MII PR MTB Studieneinschluss Anfrage](StructureDefinition-mii-pr-mtb-s
 
 **intent**: Proposal
 
-**category**: Clinical trial (procedure)
+**category**: Clinical trial
 
-**code**: Referral to clinical trial (procedure)
+**code**: Referral to clinical trial
 
 **subject**: [Kim Musterperson (no stated gender), DoB: 1956-03-14](Patient-PatientKimMusterperson.md)
 
@@ -37,7 +33,7 @@ Profile: [MII PR MTB Studieneinschluss Anfrage](StructureDefinition-mii-pr-mtb-s
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-mtb-study-request-ccne1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-prioritaet",
@@ -49,14 +45,14 @@ Profile: [MII PR MTB Studieneinschluss Anfrage](StructureDefinition-mii-pr-mtb-s
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "110465008",
-      "display" : "Clinical trial (procedure)"
+      "display" : "Clinical trial"
     }]
   }],
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "702475000",
-      "display" : "Referral to clinical trial (procedure)"
+      "display" : "Referral to clinical trial"
     }]
   },
   "subject" : {

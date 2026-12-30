@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Group xmlns="http://hl7.org/fhir">
+  <id value="mii-exa-mtb-study-cldn6-comparison-group-1"/>
+  <language value="de"/>
+  <text>
+    <status value="extensions"/><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/>
+  <table class="narrative-table">
+    <tbody>
+<tr>
+
+
+<th colspan="2" scope="row" class="row-header"><a name="metadata"> </a>Metadata</th>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Type</th>
+
+
+
+<td class="content-container">Person</td>
+
+
+</tr>
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Actual</th>
+
+
+
+<td class="content-container">false</td>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+  <th colspan="2" scope="row" class="row-header">Generated using version 0.5.8 of the sample-content-ig Liquid templates</th>
+</tr>
+
+    </tbody>
+  </table>
+</div>
+  </text>
+  <type value="person"/>
+  <actual value="false"/>
+  <characteristic>
+    <code>
+      <text value="Exposed to"/>
+    </code>
+    <valueReference>
+      <reference value="EvidenceVariable/mii-exa-mtb-study-cldn6-evidence-variable-1"/>
+      <display value="Biological: CLDN6 uRNA-LPX/CLDN6 modRNA-LPX"/>
+    </valueReference>
+    <exclude value="false"/>
+  </characteristic>
+</Group>

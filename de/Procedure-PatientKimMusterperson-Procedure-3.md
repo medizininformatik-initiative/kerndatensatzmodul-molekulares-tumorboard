@@ -1,10 +1,6 @@
-# PatientKimMusterperson-Procedure-3 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Kim Musterperson: CT Thorax/Abdomen (22.10.2022) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PatientKimMusterperson-Procedure-3**
-
-## Beispiel Procedure: PatientKimMusterperson-Procedure-3
+## Beispiel Procedure: Kim Musterperson: CT Thorax/Abdomen (22.10.2022)
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Prozedur Procedure](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/StructureDefinition-mii-pr-prozedur-procedure.html)
+Profil: [MII PR Prozedur Procedure](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-prozedur-procedure.html)
 
 **status**: Completed
 

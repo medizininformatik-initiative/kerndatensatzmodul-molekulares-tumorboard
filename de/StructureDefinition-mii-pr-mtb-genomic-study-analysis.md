@@ -1,26 +1,14 @@
-# MII PR MTB Genomic Study Analysis - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MTB Genomic Study Analysis**
+# MII PR MTB Genomic Study Analysis - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Ressourcenprofil: MII PR MTB Genomic Study Analysis 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_PR_MTB_Genomic_Study_Analysis |
-
- 
-Die Genomic Study Analysis beschreibt die Methodik einer bestimmten molekulargenetischen Untersuchung. 
 
 -------
 
 ### Inhalt
 
-Dieses Profil beschreibt die Genomics Study Analysis.
+Dieses Profil beschreibt eine GenomicStudyAnalysis, also eine einzelne Analyse innerhalb einer [GenomicStudy](StructureDefinition-mii-pr-mtb-genomic-study.md).
 
-Dieses Profil beschreibt die Genomics Study. Da sich der Aufbau, Umfang und Inhalt von genomischen Analysereport von anderen Diagnostischen Reports (Labor, Bildgebung, Pathologie, Mikrobiologie…) deutlich unterscheidet, wurde in FHIR R5 eine GenomicStudyRessource eingeführt, die alle relevanten Datenelemente beinhaltet.
+Da sich der Aufbau, Umfang und Inhalt von genomischen Analysereport von anderen Diagnostischen Reports (Labor, Bildgebung, Pathologie, Mikrobiologie…) deutlich unterscheidet, wurde in FHIR R5 eine GenomicStudyRessource eingeführt, die alle relevanten Datenelemente beinhaltet.
 
 * https://hl7.org/fhir/R5/genomicstudy.html
 * https://build.fhir.org/ig/HL7/genomics-reporting/StructureDefinition-genomic-study.html
@@ -29,31 +17,15 @@ Da viele nationale und internationale Organisationen weiter auf FHIR R4 setzen, 
 
 ### Verknüpfungen zu anderen Ressourcen
 
-Die GenomicStudyAnalysis ist über die GenomicStudy mit dem NGS-Befundbericht verknüpft. Die GenomicStudyAnalysis selbst beinhaltet Referenzen auf andere Geräte und Materialien, die in FHIR als Device-Ressource abgebildet werden. Hierfür wurde in der vorliegenden
-
-### Inhalt
-
-**Suchparameter**
-
-Folgende Suchparameter sind für das Modul Onkologie relevant, auch in Kombination:
-
-1. Der Suchparameter "_id" MUSS unterstützt werden:Beispiele:`GET [base]/Observation?_id=12345`Anwendungshinweise: Weitere Informationen zur Suche nach "_id" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. Der Suchparameter "_profile" MUSS unterstützt werden:Beispiele:`GET [base]/Procedure?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/genomic-study-analysis`Anwendungshinweise: Weitere Informationen zur Suche nach "_profile" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. Der Suchparameter "focus" MUSS unterstützt werden:Beispiele:`GET [base]/Procedure?focus=Condition/example-mii-mtb-diagnose`Anwendungshinweise: Weitere Informationen zur Suche nach "focus" finden sich in der [FHIR-Basisspezifikation - Abschnitt "reference"](https://hl7.org/fhir/R4/search.html#reference).
-1. Der Suchparameter "specimen" MUSS unterstützt werden:Beispiele:`GET [base]/Procedure?specimen=Specimen/example-mii-mtb-specimen`Anwendungshinweise: Weitere Informationen zur Suche nach "specimen" finden sich in der [FHIR-Basisspezifikation - Abschnitt "reference"](https://hl7.org/fhir/R4/search.html#reference).
-1. Der Suchparameter "device" MUSS unterstützt werden:Beispiele:`GET [base]/Procedure?device=Device/example-mii-molgen-device-sequencer`Anwendungshinweise: Weitere Informationen zur Suche nach "device" finden sich in der [FHIR-Basisspezifikation - Abschnitt "reference"](https://hl7.org/fhir/R4/search.html#reference).
-1. Der Suchparameter "category" MUSS unterstützt werden:Beispiele:`GET [base]/Procedure?category=http://terminology.hl7.org/CodeSystem/observation-category|laboratory`Anwendungshinweise: Weitere Informationen zur Suche nach "category" finden sich in der [FHIR-Basisspezifikation - Abschnitt "token"](https://hl7.org/fhir/R4/search.html#token).
-
-**Beispiele**
-
-### GenomicStudy
+Die GenomicStudyAnalysis ist über die GenomicStudy mit dem NGS-Befundbericht verknüpft. Die GenomicStudyAnalysis selbst beinhaltet Referenzen auf andere Geräte und Materialien, die in FHIR als Device-Ressource abgebildet werden, profiliert in [Genomic Study Device](StructureDefinition-genomic-study-device.md).
 
 -------
 
 **Usages:**
 
-* Refer to this Profile: [MII PR MTB Genomic Study](StructureDefinition-mii-pr-mtb-genomic-study.md)
-* Examples for this Profile: [Procedure/MII-EXA-MTB-GenomicStudyAnalysis-1](Procedure-MII-EXA-MTB-GenomicStudyAnalysis-1.md), [Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-1](Procedure-mii-exa-mtb-kim-musterperson-genomic-study-analysis-1.md), [Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-2](Procedure-mii-exa-mtb-kim-musterperson-genomic-study-analysis-2.md) and [Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-3](Procedure-mii-exa-mtb-kim-musterperson-genomic-study-analysis-3.md)
+* Refer to this Profil: [MII PR MTB Genomic Study](StructureDefinition-mii-pr-mtb-genomic-study.md)
+* Examples for this Profil: [Procedure/MII-EXA-MTB-GenomicStudyAnalysis-1](Procedure-MII-EXA-MTB-GenomicStudyAnalysis-1.md), [Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-1](Procedure-mii-exa-mtb-kim-musterperson-genomic-study-analysis-1.md), [Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-2](Procedure-mii-exa-mtb-kim-musterperson-genomic-study-analysis-2.md) and [Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-3](Procedure-mii-exa-mtb-kim-musterperson-genomic-study-analysis-3.md)
+* CapabilityStatements using this Profil: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-genomic-study-analysis.json)
 
@@ -71,7 +43,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_MolGen_GenomicStudyAnalysis](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.0-ballot.1/StructureDefinition-mii-pr-molgen-genomic-study-analysis.html) 
+Diese Struktur ist abgeleitet von [MII_PR_MolGen_GenomicStudyAnalysis](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.2/StructureDefinition-mii-pr-molgen-genomic-study-analysis.html) 
 
 #### Terminology Bindings (Differential)
 
@@ -79,17 +51,7 @@ Diese Struktur ist abgeleitet von [MII_PR_MolGen_GenomicStudyAnalysis](https://m
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_MolGen_GenomicStudyAnalysis](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.0-ballot.1/StructureDefinition-mii-pr-molgen-genomic-study-analysis.html) 
-
-** Summary **
-
-Must-Support: 8 elements
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-genomic-study-analysis-qc](StructureDefinition-mii-ex-mtb-genomic-study-analysis-qc.md)
+Diese Struktur ist abgeleitet von [MII_PR_MolGen_GenomicStudyAnalysis](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.2/StructureDefinition-mii-pr-molgen-genomic-study-analysis.html) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -99,7 +61,7 @@ This structure refers to these extensions:
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [MII_PR_MolGen_GenomicStudyAnalysis](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.0-ballot.1/StructureDefinition-mii-pr-molgen-genomic-study-analysis.html) 
+Diese Struktur ist abgeleitet von [MII_PR_MolGen_GenomicStudyAnalysis](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.2/StructureDefinition-mii-pr-molgen-genomic-study-analysis.html) 
 
 #### Terminology Bindings (Differential)
 
@@ -109,17 +71,7 @@ Diese Struktur ist abgeleitet von [MII_PR_MolGen_GenomicStudyAnalysis](https://m
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_MolGen_GenomicStudyAnalysis](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.0-ballot.1/StructureDefinition-mii-pr-molgen-genomic-study-analysis.html) 
-
-** Summary **
-
-Must-Support: 8 elements
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-genomic-study-analysis-qc](StructureDefinition-mii-ex-mtb-genomic-study-analysis-qc.md)
+Diese Struktur ist abgeleitet von [MII_PR_MolGen_GenomicStudyAnalysis](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.2/StructureDefinition-mii-pr-molgen-genomic-study-analysis.html) 
 
  
 
@@ -230,7 +182,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-g
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -239,11 +191,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-g
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MTB_Genomic_Study_Analysis",
   "title" : "MII PR MTB Genomic Study Analysis",
   "status" : "active",
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -252,7 +204,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-g
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Die Genomic Study Analysis beschreibt die Methodik einer bestimmten molekulargenetischen Untersuchung.",
+  "description" : "The Genomic Study Analysis describes the methodology of one particular molecular genetic examination.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Die Genomic Study Analysis beschreibt die Methodik einer bestimmten molekulargenetischen Untersuchung."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

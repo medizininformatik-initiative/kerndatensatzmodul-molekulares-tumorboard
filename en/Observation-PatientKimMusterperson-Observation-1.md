@@ -1,10 +1,6 @@
-# PatientKimMusterperson-Observation-1 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Kim Musterperson: CT 2022-04-20, no thoracic metastases - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **PatientKimMusterperson-Observation-1**
-
-## Example Observation: PatientKimMusterperson-Observation-1
+## Example Observation: Kim Musterperson: CT 2022-04-20, no thoracic metastases
 
 -------
 

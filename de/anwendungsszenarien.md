@@ -1,10 +1,8 @@
-# Anwendungsszenarien - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Anleitung**](guidance.md)
-* **Anwendungsszenarien**
+# Anwendungsszenarien - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Anwendungsszenarien
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 ### Disclaimer
 
@@ -13,6 +11,12 @@ Der [Therapieverlauf](#therapieverlauf) entspricht einer möglichen Therapie, Da
 ### Kurzfassung
 
 [Patientin Kim Musterperson, geb. 14.03.1956, wurde mit der Diagnose Bauchfellkrebs vorgestellt und zunächst operativ (atypische Lebersegmentresektion) sowie bildgebend (CT) beurteilt. Sie erhielt daraufhin eine begleitende Erhaltungstherapie mit Niraparib.](https://simplifier.net/guide/mii-ig-modul-onkologie-2024-de/MIIIGModulOnkologie/AnwendungsflleInformationsmodell/BeschreibungvonSzenarienfrdieAnwendungderModule.page.md?version=current) In regelmäßigen CT-Kontrollen und Tumorboard-Besprechungen zeigte sich zunächst ein stabiler Verlauf, bis sich ein Lokalrezidiv, zunehmender Aszites und lymphonodale Metastasierungen manifestierten. Aufgrund der Progression erfolgte eine platinbasierte Erstlinien-Chemotherapie (Carboplatin plus pegliposomales Doxorubicin) gemäß Leitlinienempfehlungen. Nach histologischer Bestätigung der malignen Zellen wurde im molekularen Tumorboard – an zwei Vorstellungen – eine gezielte Therapie erörtert. Hierbei wurde als erste priorisierte Empfehlung die Umstellung auf Mirvetuximab soravtansine beschlossen, was nach positiver Krankenkassengenehmigung umgesetzt wurde.
+
+### Verlauf im Überblick
+
+Der Fall in fünf Phasen, darunter jeweils die FHIR-Profile, mit denen die Phase abgebildet wird (Farben wie in den [UML-Diagrammen](uml-diagrams.md)).
+
+![](MII_MTB_Anwendungsszenario_de.svg)
 
 ### Langfassung
 

@@ -1,18 +1,6 @@
-# MII PR MTB Therapieempfehlung Kombinationstherapie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MTB Therapieempfehlung Kombinationstherapie**
+# MII PR MTB Therapieempfehlung Kombinationstherapie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Ressourcenprofil: MII PR MTB Therapieempfehlung Kombinationstherapie 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_PR_MTB_Therapieempfehlung_Kombination |
-
- 
-Therapieempfehlung für eine medikamentöse Kombinationstherapie 
 
 -------
 
@@ -31,23 +19,6 @@ Die Statusangabe einer Kombinationstherapie-Empfehlung bezieht sich auf deren Um
 | `completed` | Abgeschlossen oder abgebrochen (Patient verstorben) |
 
 **Hinweis: Die Statusangabe sollte mit der des beschlossenen Therapieplans (siehe [Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md)) semantisch abgestimmt sein.**
-
-### Inhalt
-
-Mapping Datensatz zu FHIR
-
-TODO: FHIR LM für Kombinationstherapie
-
-**Suchparameter**
-
-Folgende Suchparameter sind für dieses Modul relevant, auch in Kombination:
-
-1. Der Suchparameter "_id" MUSS unterstützt werden:Beispiele:`GET [base]/RequestGroup?_id=12345`Anwendungshinweise: Weitere Informationen zur Suche nach "_id" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. Der Suchparameter "_profile" MUSS unterstützt werden:Beispiele:`GET [base]/RequestGroup?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung`Anwendungshinweise: Weitere Informationen zur Suche nach "_profile" finden sich in der [FHIR-Basisspezifikation - Abschnitt "token"](https://hl7.org/fhir/R4/search.html#token).
-1. Der Suchparameter "identifier" MUSS unterstützt werden:Beispiele:`GET [base]/RequestGroup?identifier=urn:fdc:medizininformatik-initiative.de:mtb-medications|0001`Anwendungshinweise: Weitere Informationen zur Suche nach "identifier" finden sich in der [FHIR-Basisspezifikation - Abschnitt "token"](https://hl7.org/fhir/R4/search.html#token).
-1. Der Suchparameter "intent" MUSS unterstützt werden:Beispiele:`GET [base]/RequestGroup?intent=final`Anwendungshinweise: Weitere Informationen zur Suche nach "intent" finden sich in der [FHIR-Basisspezifikation - Abschnitt "token"](https://hl7.org/fhir/R4/search.html#token).
-1. Der Suchparameter "subject" MUSS unterstützt werden:Beispiele:`GET [base]/RequestGroup?subject=Patient/example`Anwendungshinweise: Weitere Informationen zur Suche nach "subject" finden sich in der [FHIR-Basisspezifikation - Abschnitt "reference"](https://hl7.org/fhir/R4/search.html#reference).
-1. Der Suchparameter "action-resource" MUSS unterstützt werden:Beispiele:`GET [base]/RequestGroup?action-resource=MedicationRequest/example`Anwendungshinweise: Weitere Informationen zur Suche nach "action-resource" finden sich in der [FHIR-Basisspezifikation - Abschnitt "reference"](https://hl7.org/fhir/R4/search.html#reference).
 
 **Beispiele**
 
@@ -69,9 +40,9 @@ Siehe auch: [TherapieempfehlungKombination](StructureDefinition-mii-pr-mtb-thera
 
 **Usages:**
 
-* Refer to this Profile: [MII PR MTB Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md)
-* Examples for this Profile: [RequestGroup/mii-exa-mtb-request-group-adavosertib-carboplatin](RequestGroup-mii-exa-mtb-request-group-adavosertib-carboplatin.md), [RequestGroup/mii-exa-mtb-request-group-lunresertib-camonsertib](RequestGroup-mii-exa-mtb-request-group-lunresertib-camonsertib.md) and [RequestGroup/mii-exa-mtb-therapieempfehlung-kombinationstherapie](RequestGroup-mii-exa-mtb-therapieempfehlung-kombinationstherapie.md)
-* CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
+* Refer to this Profil: [MII PR MTB Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md)
+* Examples for this Profil: [RequestGroup/mii-exa-mtb-request-group-adavosertib-carboplatin](RequestGroup-mii-exa-mtb-request-group-adavosertib-carboplatin.md), [RequestGroup/mii-exa-mtb-request-group-lunresertib-camonsertib](RequestGroup-mii-exa-mtb-request-group-lunresertib-camonsertib.md) and [RequestGroup/mii-exa-mtb-therapieempfehlung-kombinationstherapie](RequestGroup-mii-exa-mtb-therapieempfehlung-kombinationstherapie.md)
+* CapabilityStatements using this Profil: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-therapieempfehlung-kombination.json)
 
@@ -89,33 +60,13 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Onko_Therapieempfehlung_Kombinationstherapie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-therapieempfehlung-kombinationstherapie.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Onko_Therapieempfehlung_Kombinationstherapie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0/StructureDefinition-mii-pr-onko-therapieempfehlung-kombinationstherapie.html) 
 
 #### Terminology Bindings
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Onko_Therapieempfehlung_Kombinationstherapie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-therapieempfehlung-kombinationstherapie.html) 
-
-** Summary **
-
-Mandatory: 2 elements
- Must-Support: 5 elements
- Prohibited: 1 element
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR MTB Therapieempfehlung Systemische Therapie (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung)](StructureDefinition-mii-pr-mtb-therapieempfehlung.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-prioritaet](StructureDefinition-mii-ex-mtb-empfehlung-prioritaet.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-evidenzgraduierung](StructureDefinition-mii-ex-mtb-empfehlung-evidenzgraduierung.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-publikation](StructureDefinition-mii-ex-mtb-empfehlung-publikation.md)
+Diese Struktur ist abgeleitet von [MII_PR_Onko_Therapieempfehlung_Kombinationstherapie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0/StructureDefinition-mii-pr-onko-therapieempfehlung-kombinationstherapie.html) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -125,7 +76,7 @@ This structure refers to these extensions:
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [MII_PR_Onko_Therapieempfehlung_Kombinationstherapie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-therapieempfehlung-kombinationstherapie.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Onko_Therapieempfehlung_Kombinationstherapie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0/StructureDefinition-mii-pr-onko-therapieempfehlung-kombinationstherapie.html) 
 
  **Snapshot-AnsichtView** 
 
@@ -133,27 +84,7 @@ Diese Struktur ist abgeleitet von [MII_PR_Onko_Therapieempfehlung_Kombinationsth
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Onko_Therapieempfehlung_Kombinationstherapie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-therapieempfehlung-kombinationstherapie.html) 
-
-** Summary **
-
-Mandatory: 2 elements
- Must-Support: 5 elements
- Prohibited: 1 element
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR MTB Therapieempfehlung Systemische Therapie (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung)](StructureDefinition-mii-pr-mtb-therapieempfehlung.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-prioritaet](StructureDefinition-mii-ex-mtb-empfehlung-prioritaet.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-evidenzgraduierung](StructureDefinition-mii-ex-mtb-empfehlung-evidenzgraduierung.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-publikation](StructureDefinition-mii-ex-mtb-empfehlung-publikation.md)
+Diese Struktur ist abgeleitet von [MII_PR_Onko_Therapieempfehlung_Kombinationstherapie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0/StructureDefinition-mii-pr-onko-therapieempfehlung-kombinationstherapie.html) 
 
  
 
@@ -184,6 +115,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-t
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -263,7 +195,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-t
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-29"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -272,11 +204,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-t
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MTB_Therapieempfehlung_Kombination",
   "title" : "MII PR MTB Therapieempfehlung Kombinationstherapie",
   "status" : "active",
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -285,7 +217,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-t
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Therapieempfehlung für eine medikamentöse Kombinationstherapie",
+  "description" : "Recommendation of the molecular tumour board for a drug-based combination therapy. Based on the profile MII PR Onkologie Therapieempfehlung Kombinationstherapie of the oncology module.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Empfehlung des Molekularen Tumorboards für eine medikamentöse Kombinationstherapie. Basiert auf dem Profil MII PR Onkologie Therapieempfehlung Kombinationstherapie des Onkologie-Moduls."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

@@ -1,17 +1,6 @@
-# MII EX MTB Antrag GenomicsStudyAnalysis Metrics - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EX MTB Antrag GenomicsStudyAnalysis Metrics**
+# MII EX MTB Antrag GenomicsStudyAnalysis Metrics - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Extension: MII EX MTB Antrag GenomicsStudyAnalysis Metrics 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-genomic-study-analysis-qc | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_EX_MTB_GenomicStudyAnalysis_QC |
-
-Sequenzierbezogenen Metriken der Genomic Study Analysis
 
 **Context of Use**
 
@@ -30,7 +19,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 *  [Differential-Tabelle](#tabs-diff) 
 *  [Snapshot-Tabelle](#tabs-snap) 
 *  [Statistiken/Referenzen](#tabs-summ) 
-*  [AlleAll](#tabs-all) 
+*  [Alle](#tabs-all) 
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
 
@@ -38,11 +27,7 @@ Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibili
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
 
-** Summary **
-
-Complex Extension: Sequenzierbezogenen Metriken der Genomic Study Analysis
-
- **Differential-AnsichtDifferential View** 
+ **Differential-Ansicht** 
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
 
@@ -51,10 +36,6 @@ Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibili
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
-
-** Summary **
-
-Complex Extension: Sequenzierbezogenen Metriken der Genomic Study Analysis
 
  
 
@@ -69,11 +50,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-g
   "resourceType" : "StructureDefinition",
   "id" : "mii-ex-mtb-genomic-study-analysis-qc",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-genomic-study-analysis-qc",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_EX_MTB_GenomicStudyAnalysis_QC",
   "title" : "MII EX MTB Antrag GenomicsStudyAnalysis Metrics",
   "status" : "active",
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -82,7 +63,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-g
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Sequenzierbezogenen Metriken der Genomic Study Analysis",
+  "description" : "Sequencing-related metrics of the Genomic Study Analysis.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Sequenzierbezogene Metriken der Genomic Study Analysis."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -105,7 +99,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-g
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX MTB Antrag GenomicsStudyAnalysis Metrics",
-      "definition" : "Sequenzierbezogenen Metriken der Genomic Study Analysis"
+      "definition" : "Sequencing-related metrics of the Genomic Study Analysis."
     },
     {
       "id" : "Extension.extension:read-depth",

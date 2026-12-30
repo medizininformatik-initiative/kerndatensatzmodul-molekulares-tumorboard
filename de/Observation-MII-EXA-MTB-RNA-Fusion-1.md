@@ -1,8 +1,4 @@
-# Beispiel RNA-Fusion - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel RNA-Fusion**
+# Beispiel RNA-Fusion - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Beispiel Observation: Beispiel RNA-Fusion
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB RNA Fusion](StructureDefinition-mii-pr-mtb-rna-fusion.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB RNA Fusion](StructureDefinition-mii-pr-mtb-rna-fusion.md) version: 2027.0.0
 
 **status**: Final
 
@@ -57,7 +53,7 @@ Profile: [MII PR MTB RNA Fusion](StructureDefinition-mii-pr-mtb-rna-fusion.md) v
   "resourceType" : "Observation",
   "id" : "MII-EXA-MTB-RNA-Fusion-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-rna-fusion|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-rna-fusion|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

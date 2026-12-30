@@ -4,12 +4,23 @@
     <description>FHIR packages published by the Medical Informatics Initiative</description>
     <link>https://medizininformatik-initiative.github.io/kerndatensatzmodul-molekulares-tumorboard</link>
     <generator>Medical Informatics Initiative (MII)</generator>
-    <lastBuildDate>Tue, 15 Sep 2026 05:39:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:30:05 +0000</lastBuildDate>
     <atom:link href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-molekulares-tumorboard/package-feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Tue, 15 Sep 2026 05:39:31 +0000</pubDate>
+    <pubDate>Wed, 30 Dec 2026 18:30:05 +0000</pubDate>
     <language>en</language>
     <ttl>600</ttl>
   
+    <item>
+      <title>de.medizininformatikinitiative.kerndatensatz.mtb#2027.0.0</title>
+      <description>Release 2027.0.0 der 2027er Linie: Ergebnis der Ballotierung, alle MII-Abhaengigkeiten auf den veroeffentlichten 2027er Staenden (meta, base, medikation, onkologie, patho, studie 2027.0.0, molgen 2027.0.2), Biobank-Abhaengigkeit entfernt, Studien-Identifier und Studieneinschluss-Anfrage am Modul Studie ausgerichtet, Variantenprofile mit verpflichtendem DNA-Change-Type.</description>
+      <link>https://medizininformatik-initiative.github.io/kerndatensatzmodul-molekulares-tumorboard/2027.0.0/package.tgz</link>
+      <guid isPermaLink="true">https://medizininformatik-initiative.github.io/kerndatensatzmodul-molekulares-tumorboard/2027.0.0/package.tgz</guid>
+      <dc:creator>Medical Informatics Initiative (MII)</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Wed, 30 Dec 2026 18:30:05 +0000</pubDate>
+      <fhir:details>Publication run at 30/12/2026 by runner using Version 3.0.11 (Git# faaea65c941a). Built 2026-12-09T22:18:56.871Z (20 days old) source id Unknown (todo)</fhir:details>
+    </item>
     <item>
       <title>de.medizininformatikinitiative.kerndatensatz.mtb#2027.0.0-ballot.1</title>
       <description>Ballot-Version der 2027er Linie auf dem MII-KDS-Modul-Template: alle MII-Dependencies auf den finalen 2027.0.0-ballot-Staenden (molgen/onkologie ballot.1), Consent-Dependency entfernt, IG-id mii-ig-mtb, Panel-Katalog (DeviceDefinition-Templates + HGNC-Genlisten), QA-Bereinigung (1.387 -&gt; 55 Fehler auf SU-TermServ).</description>

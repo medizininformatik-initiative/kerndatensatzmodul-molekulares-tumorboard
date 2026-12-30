@@ -1,24 +1,12 @@
-# MII PR MTB Therapieplan - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MTB Therapieplan**
+# MII PR MTB Therapieplan - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Resource Profile: MII PR MTB Therapieplan 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_PR_MTB_Therapieplan |
-
- 
-Therapieplan gemäß Beschluss des Molekularen Tumorboards 
 
 -------
 
 ### Content
 
-This profile describes a Therapieplan (therapy plan) according to the decision of the Molekulares Tumorboard (molecular tumor board).
+This profile describes a therapy plan according to the decision of the molecular tumor board (MTB).
 
 In terms of content, it is based on the tumor board profile of the Oncology module, in which therapy decisions could already be coded according to the categories of the oBDS. However, since a follow-up monitoring is planned within the scope of the Molekulares Tumorboard, among other things to check the status of the therapy recommendations, the recommendations were modeled here as individual data elements so that they in turn are individually referenceable.
 
@@ -36,32 +24,6 @@ The status of a Therapieplan refers to the implementation state of all contained
 
 **Note: The status of a Therapieplan should be semantically consistent with the contained recommendations (the `status` fields).**
 
-### Content
-
-Mapping dataset to FHIR
-
-**Search parameters**
-
-The following search parameters are relevant for this module, also in combination:
-
-1. The search parameter "_id" MUST be supported:Examples:`GET [base]/CarePlan?_id=12345`Usage notes: Further information on searching for "_id" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. The search parameter "_profile" MUST be supported:Examples:`GET [base]/CarePlan?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan`Usage notes: Further information on searching for "_profile" can be found in the [FHIR base specification - section "Token Search"](https://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "identifier" MUST be supported:Examples:`GET [base]/CarePlan?identifier=123456`Usage notes: Further information on searching for "identifier" can be found in the [FHIR base specification - section "Token Search"](https://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "status" MUST be supported:Examples:`GET [base]/CarePlan?status=active`Usage notes: Further information on searching for "status" can be found in the [FHIR base specification - section "Token Search"](https://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "intent" MUST be supported:Examples:`GET [base]/CarePlan?intent=proposal`Usage notes: Further information on searching for "intent" can be found in the [FHIR base specification - section "Token Search"](https://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "category" MUST be supported:Examples:`GET [base]/CarePlan?category=https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapieplanung-typ|praeth`Usage notes: Further information on searching for "category" can be found in the [FHIR base specification - section "Token Search"](https://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "description" MUST be supported:Examples:`GET [base]/CarePlan?description=contains:Musterperson`Usage notes: Further information on searching for "description" can be found in the [FHIR base specification - section "String Search"](https://hl7.org/fhir/R4/search.html#string).
-1. The search parameter "subject" MUST be supported:Examples:`GET [base]/CarePlan?subject=Patient/example`Usage notes: Further information on searching for "subject" can be found in the [FHIR base specification - section "Reference Search"](https://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "encounter" MUST be supported:Examples:`GET [base]/CarePlan?encounter=Encounter/example`Usage notes: Further information on searching for "encounter" can be found in the [FHIR base specification - section "Reference Search"](https://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "created" MUST be supported:Examples:`GET [base]/CarePlan?created=eq2021-06-10`Usage notes: Further information on searching for "created" can be found in the [FHIR base specification - section "Date Search"](https://hl7.org/fhir/R4/search.html#date).
-1. The search parameter "contributor" MUST be supported:Examples:`GET [base]/CarePlan?contributor=Practitioner/example`Usage notes: Further information on searching for "contributor" can be found in the [FHIR base specification - section "Reference Search"](https://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "condition" MUST be supported:Examples:`GET [base]/CarePlan?condition=Condition/example`Usage notes: Further information on searching for "condition" can be found in the [FHIR base specification - section "Reference Search"](https://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "activity-reference" MUST be supported:Examples:`GET [base]/CarePlan?activity-reference=MedicationRequest/example`Usage notes: Further information on searching for "activity-reference" can be found in the [FHIR base specification - section "Reference Search"](https://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "activity-code" MUST be supported:Examples:`GET [base]/CarePlan?activity-code=https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-typ|CH`Usage notes: Further information on searching for "activity-code" can be found in the [FHIR base specification - section "Token Search"](https://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "outcome-reference" MUST be supported:Examples:`GET [base]/CarePlan?outcome-reference=MedicationStatement/example`Usage notes: Further information on searching for "outcome-reference" can be found in the [FHIR base specification - section "Reference Search"](https://hl7.org/fhir/R4/search.html#reference).
-
-TODO: SP CarePlan.supportingInfo
-
 **Examples**
 
 Example: decision on the MTB case for Kim Musterperson dated 2023-03-28 (see [scenarios](guidance.md))
@@ -78,7 +40,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -109,6 +71,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-therap
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -188,7 +151,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-therap
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-29"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -197,11 +160,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-therap
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MTB_Therapieplan",
   "title" : "MII PR MTB Therapieplan",
   "status" : "active",
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -210,7 +173,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-therap
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Therapieplan gemäß Beschluss des Molekularen Tumorboards",
+  "description" : "Therapy plan according to the decision of the molecular tumour board; bundles therapy and study recommendations and requests (rebiopsy, histology re-evaluation, human genetic counselling). Based on the profile MII PR Onkologie Tumorkonferenz of the oncology module.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Therapieplan gemäß Beschluss des Molekularen Tumorboards; bündelt Therapie- und Studienempfehlungen sowie Aufträge (Rebiopsie, Histologie-Reevaluation, humangenetische Beratung). Basiert auf dem Profil MII PR Onkologie Tumorkonferenz des Onkologie-Moduls."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -415,82 +391,6 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-therap
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       }
-    },
-    {
-      "id" : "CarePlan.supportingInfo",
-      "path" : "CarePlan.supportingInfo",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "type",
-          "path" : "$this"
-        }],
-        "description" : "Slice für weitere Informationen",
-        "ordered" : false,
-        "rules" : "open"
-      }
-    },
-    {
-      "id" : "CarePlan.supportingInfo:Behandlungsepisode",
-      "path" : "CarePlan.supportingInfo",
-      "sliceName" : "Behandlungsepisode",
-      "short" : "Behandlungsepisode",
-      "_short" : {
-        "extension" : [{
-          "extension" : [{
-            "url" : "lang",
-            "valueCode" : "de-DE"
-          },
-          {
-            "url" : "content",
-            "valueString" : "Behandlungsepisode"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        },
-        {
-          "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "Treatment Episode"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
-      },
-      "definition" : "Aktueller Krankheitszustand und bisherige Behandlungsmaßnahmen",
-      "_definition" : {
-        "extension" : [{
-          "extension" : [{
-            "url" : "lang",
-            "valueCode" : "de-DE"
-          },
-          {
-            "url" : "content",
-            "valueString" : "Aktueller Krankheitszustand und bisherige Behandlungsmaßnahmen"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        },
-        {
-          "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "Current disease status and previous treatment measures"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
-      },
-      "min" : 0,
-      "max" : "1",
-      "type" : [{
-        "code" : "Reference",
-        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode",
-        "http://hl7.org/fhir/StructureDefinition/ClinicalImpression"]
-      }],
-      "mustSupport" : true
     },
     {
       "id" : "CarePlan.activity:extended/Therapieempfehlung",

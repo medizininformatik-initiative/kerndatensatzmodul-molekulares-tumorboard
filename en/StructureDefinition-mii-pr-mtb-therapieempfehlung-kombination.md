@@ -1,18 +1,6 @@
-# MII PR MTB Therapieempfehlung Kombinationstherapie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MTB Therapieempfehlung Kombinationstherapie**
+# MII PR MTB Therapieempfehlung Kombinationstherapie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Resource Profile: MII PR MTB Therapieempfehlung Kombinationstherapie 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_PR_MTB_Therapieempfehlung_Kombination |
-
- 
-Therapieempfehlung für eine medikamentöse Kombinationstherapie 
 
 -------
 
@@ -30,24 +18,7 @@ The status of a combination therapy recommendation refers to its implementation 
 | `active` | Being implemented |
 | `completed` | Completed or discontinued (patient deceased) |
 
-**Note: The status should be semantically aligned with that of the decided Therapieplan (therapy plan) (see [Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md)).**
-
-### Content
-
-Mapping dataset to FHIR
-
-TODO: FHIR LM for combination therapy
-
-**Search parameters**
-
-The following search parameters are relevant for this module, including in combination:
-
-1. The search parameter "_id" MUST be supported:Examples:`GET [base]/RequestGroup?_id=12345`Usage notes: Further information on searching by "_id" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. The search parameter "_profile" MUST be supported:Examples:`GET [base]/RequestGroup?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung`Usage notes: Further information on searching by "_profile" can be found in the [FHIR base specification - section "token"](https://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "identifier" MUST be supported:Examples:`GET [base]/RequestGroup?identifier=urn:fdc:medizininformatik-initiative.de:mtb-medications|0001`Usage notes: Further information on searching by "identifier" can be found in the [FHIR base specification - section "token"](https://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "intent" MUST be supported:Examples:`GET [base]/RequestGroup?intent=final`Usage notes: Further information on searching by "intent" can be found in the [FHIR base specification - section "token"](https://hl7.org/fhir/R4/search.html#token).
-1. The search parameter "subject" MUST be supported:Examples:`GET [base]/RequestGroup?subject=Patient/example`Usage notes: Further information on searching by "subject" can be found in the [FHIR base specification - section "reference"](https://hl7.org/fhir/R4/search.html#reference).
-1. The search parameter "action-resource" MUST be supported:Examples:`GET [base]/RequestGroup?action-resource=MedicationRequest/example`Usage notes: Further information on searching by "action-resource" can be found in the [FHIR base specification - section "reference"](https://hl7.org/fhir/R4/search.html#reference).
+**Note: The status should be semantically aligned with that of the decided therapy plan (see [Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md)).**
 
 **Examples**
 
@@ -77,7 +48,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -108,6 +79,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-therap
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -187,7 +159,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-therap
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-15"
+    "valueDate" : "2026-12-29"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -196,11 +168,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-therap
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MTB_Therapieempfehlung_Kombination",
   "title" : "MII PR MTB Therapieempfehlung Kombinationstherapie",
   "status" : "active",
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -209,7 +181,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-therap
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Therapieempfehlung für eine medikamentöse Kombinationstherapie",
+  "description" : "Recommendation of the molecular tumour board for a drug-based combination therapy. Based on the profile MII PR Onkologie Therapieempfehlung Kombinationstherapie of the oncology module.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Empfehlung des Molekularen Tumorboards für eine medikamentöse Kombinationstherapie. Basiert auf dem Profil MII PR Onkologie Therapieempfehlung Kombinationstherapie des Onkologie-Moduls."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

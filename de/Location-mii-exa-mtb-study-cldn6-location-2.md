@@ -1,10 +1,6 @@
-# NCT04503278 L2 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# NCT04503278 S2 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **NCT04503278 L2**
-
-## Beispiel Location: NCT04503278 L2
+## Beispiel Location: NCT04503278 S2
 
 -------
 
@@ -12,16 +8,14 @@
 
 -------
 
-**name**: Universitätsklinikum Erlangen - Hämatologie & Intrinsische Onkologie - Medizinische Klinik 5
+Universitätsklinikum Erlangen - Hämatologie & Intrinsische Onkologie - Medizinische Klinik 5
 
-**address**: Erlangen 91054 Germany 
+-------
 
-### Positions
-
-| | | |
-| :--- | :--- | :--- |
-| - | **Longitude** | **Latitude** |
-| * | 11.00783 | 49.59099 |
+| | |
+| :--- | :--- |
+| Address: | Erlangen 91054 Germany |
+| Position: | 49.59099, 11.00783 |
 
 
 

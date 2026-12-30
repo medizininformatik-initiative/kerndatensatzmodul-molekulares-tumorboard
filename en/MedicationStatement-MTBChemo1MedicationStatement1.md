@@ -1,10 +1,6 @@
-# MTBChemo1MedicationStatement1 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Kim Musterperson: Carboplatin/Doxorubicin cycle 1 (2023-01-04) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MTBChemo1MedicationStatement1**
-
-## Example MedicationStatement: MTBChemo1MedicationStatement1
+## Example MedicationStatement: Kim Musterperson: Carboplatin/Doxorubicin cycle 1 (2023-01-04)
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Medikation MedicationStatement](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot/StructureDefinition-mii-pr-medikation-medication-statement.html)
+Profile: [MII PR Medikation MedicationStatement](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0/StructureDefinition-mii-pr-medikation-medication-statement.html)
 
 **partOf**: [Procedure Chemotherapy](Procedure-MTBChemo1Procedure.md)
 

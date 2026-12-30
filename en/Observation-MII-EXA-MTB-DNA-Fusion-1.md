@@ -1,10 +1,6 @@
-# Beispiel DNA-Fusion - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Example DNA fusion - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Beispiel DNA-Fusion**
-
-## Example Observation: Beispiel DNA-Fusion
+## Example Observation: Example DNA fusion
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB DNA Fusion](StructureDefinition-mii-pr-mtb-dna-fusion.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MTB DNA Fusion](StructureDefinition-mii-pr-mtb-dna-fusion.md) version: 2027.0.0
 
 **status**: Final
 
@@ -45,7 +41,7 @@ Profile: [MII PR MTB DNA Fusion](StructureDefinition-mii-pr-mtb-dna-fusion.md) v
   "resourceType" : "Observation",
   "id" : "MII-EXA-MTB-DNA-Fusion-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-dna-fusion|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-dna-fusion|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

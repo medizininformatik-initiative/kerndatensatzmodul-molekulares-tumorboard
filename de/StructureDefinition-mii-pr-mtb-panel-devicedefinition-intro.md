@@ -1,4 +1,3 @@
-<!-- DERIVED:suggestion source=none gate=B -->
 > **Written during migration - review before release.** Neuer
 > Modellierungsvorschlag (2026-09-14): der Panel-Produktkatalog als
 > DeviceDefinition-Templates, generiert aus dem Panel-Metadaten-Inventar des
@@ -24,3 +23,5 @@ WGS, generisches WGS, FusionPlex Archer Lung V2, TCM NGS, Basic-NGS, TruSight
 Oncology 500) mit neun Genlisten-ValueSets (17–602 Gene, kodiert mit stabilen
 HGNC-IDs; Displays sind die aktuellen Approved-Symbole, veraltete
 Quellsymbole wurden gemappt und annotiert).
+
+<!-- DERIVED:suggestion source=none gate=B -->

@@ -1,17 +1,6 @@
-# MII EX MTB Leitlinie Dokumentation - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX MTB Leitlinie Dokumentation**
+# MII EX MTB Leitlinie Dokumentation - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Extension: MII EX MTB Leitlinie Dokumentation 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-leitlinie-dokumentation | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_EX_MTB_Leitlinie_Dokumentation |
-
-Dokumentation zur Leitlinien-konformen Umsetzung der Prozedur
 
 **Context of Use**
 
@@ -40,7 +29,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -55,11 +44,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-leitli
   "resourceType" : "StructureDefinition",
   "id" : "mii-ex-mtb-leitlinie-dokumentation",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-leitlinie-dokumentation",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_EX_MTB_Leitlinie_Dokumentation",
   "title" : "MII EX MTB Leitlinie Dokumentation",
   "status" : "active",
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -68,7 +57,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-leitli
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Dokumentation zur Leitlinien-konformen Umsetzung der Prozedur",
+  "description" : "Documentation of the guideline-conformant conduct of the procedure.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dokumentation zur leitlinienkonformen Umsetzung der Prozedur."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -91,7 +93,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-leitli
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX MTB Leitlinie Dokumentation",
-      "definition" : "Dokumentation zur Leitlinien-konformen Umsetzung der Prozedur"
+      "definition" : "Documentation of the guideline-conformant conduct of the procedure."
     },
     {
       "id" : "Extension.extension:Therapielinie",

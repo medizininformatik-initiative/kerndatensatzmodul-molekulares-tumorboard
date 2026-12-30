@@ -1,10 +1,8 @@
-# Anleitung für Implementierende - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Anleitung**](guidance.md)
-* **Anleitung für Implementierende**
+# Anleitung für Implementierende - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Anleitung für Implementierende
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Technische Hinweise für DIZ-Implementierende zur Umsetzung der Profile des Moduls **Molekulares Tumorboard** (ETL aus Primärsystemen, FHIR-API, Validierung).
 
@@ -16,9 +14,9 @@ Die folgende Übersicht zeigt die Profile des Moduls, ihre Inhalte und ihre Vere
 
 ### Profile: Beziehungen und Referenzen
 
-Die folgende Übersicht stellt die Referenzen der Ressourcen untereinander dar. Die Bilddatei kann zur besseren Darstellung [einzeln](MII-Kerndatensatz-Molekulares-Tumorboard-Beziehungen-und-Referenzen.svg) betrachtet und heruntergeladen werden (Bereitstellung als `.svg`).
+Die folgende Übersicht zeigt, welches Profil auf welches andere Profil verweist (die in den Profilen eingeschränkten Referenzziele), eingefärbt nach Herkunftsmodul wie das Diagramm des logischen Modells. Die Bilddatei kann zur besseren Darstellung [einzeln](MII_MTB_References.svg) betrachtet und heruntergeladen werden (Bereitstellung als `.svg`).
 
-![](MII-Kerndatensatz-Molekulares-Tumorboard-Beziehungen-und-Referenzen.svg)
+![](MII_MTB_References.svg)
 
 ### QA und Validierung
 
@@ -28,9 +26,9 @@ Diese Seite dokumentiert den aktuellen Stand der FHIR-Validierung für das MII M
 
 Das Modul wird kontinuierlich gegen den FHIR R4 Standard und die definierten Profile validiert. Da Simplifier keinen öffentlichen QA-Report bereitstellt wie bei klassischen FHIR IG Publisher Builds, dokumentieren wir hier transparent den Validierungsstatus.
 
-#### Bekannte Befunde des Template-Builds (Stand 2026-09, aktualisiert nach dem 2027-Ballot-Re-Pin)
+#### Bekannte Befunde des Template-Builds (Stand 2026-12, Release 2027.0.0)
 
-**Welche Zahl von welchem Terminologieserver stammt, ist hier entscheidend.** Der CI-Build validiert über das Client-Zertifikat der Organisation (der Proxy-Mechanismus des Templates) gegen den **MII-Terminologieserver (SU-TermServ)** und meldet aktuell **55 Fehler** (alle Abhängigkeiten auf ihren finalen 2027.0.0-ballot-Versionen). Ein Build ohne dieses Zertifikat — z. B. lokal — fällt auf den öffentlichen HL7-Server (tx.fhir.org) zurück und meldet rund **107 Fehler**: die Differenz ist **eine Familie — tx.fhir.org hält die deutschen Terminologie-Inhalte nicht vor, gegen die dieses Modul validiert.** Die Tabelle unten beschreibt diese Nur-Public-TX- Familie; auf dem SU-TermServ tritt nichts davon auf.
+**Welche Zahl von welchem Terminologieserver stammt, ist hier entscheidend.** Der CI-Build validiert über das Client-Zertifikat der Organisation (der Proxy-Mechanismus des Templates) gegen den **MII-Terminologieserver (SU-TermServ)** und meldet aktuell **1 Fehler** (alle Abhängigkeiten auf ihren veröffentlichten 2027er Versionen): einen Hinweis, dass das transitive Paket `hl7.fhir.uv.subscriptions-backport.r4#1.1.0` FHIR 4.0.0 deklariert, dieser Leitfaden aber 4.0.1; er stammt nicht aus diesem Modul. Ein Build ohne dieses Zertifikat — z. B. lokal — fällt auf den öffentlichen HL7-Server (tx.fhir.org) zurück und meldet mehr Fehler (rund **107** beim Ballot-Build; für dieses Release nicht neu gemessen): die Differenz ist **eine Familie — tx.fhir.org hält die deutschen Terminologie-Inhalte nicht vor, gegen die dieses Modul validiert.** Die Tabelle unten beschreibt diese Nur-Public-TX- Familie; auf dem SU-TermServ tritt nichts davon auf.
 
 | | | |
 | :--- | :--- | :--- |
@@ -176,14 +174,13 @@ Die folgenden SNOMED CT Codes sind korrekt, aber neuer als die auf dem Terminolo
 
 | | | |
 | :--- | :--- | :--- |
-| `de.medizininformatikinitiative.kerndatensatz.meta` | 2027.0.0-ballot | MII Kerndatensatz Meta |
-| `de.medizininformatikinitiative.kerndatensatz.base` | 2027.0.0-ballot | MII Kerndatensatz Basis |
-| `de.medizininformatikinitiative.kerndatensatz.onkologie` | 2027.0.0-ballot.1 | MII Modul Onkologie |
-| `de.medizininformatikinitiative.kerndatensatz.molgen` | 2027.0.0-ballot.1 | MII Modul Molekulargenetik |
-| `de.medizininformatikinitiative.kerndatensatz.patho` | 2027.0.0-ballot | MII Modul Pathologie |
-| `de.medizininformatikinitiative.kerndatensatz.medikation` | 2027.0.0-ballot | MII Modul Medikation |
-| `de.medizininformatikinitiative.kerndatensatz.biobank` | 2027.0.0-ballot | MII Modul Biobank |
-| `de.medizininformatikinitiative.kerndatensatz.studie` | 2027.0.0-ballot | MII Modul Studie |
+| `de.medizininformatikinitiative.kerndatensatz.meta` | 2027.0.0 | MII Kerndatensatz Meta |
+| `de.medizininformatikinitiative.kerndatensatz.base` | 2027.0.0 | MII Kerndatensatz Basis |
+| `de.medizininformatikinitiative.kerndatensatz.onkologie` | 2027.0.0 | MII Modul Onkologie |
+| `de.medizininformatikinitiative.kerndatensatz.molgen` | 2027.0.2 | MII Modul Molekulargenetik |
+| `de.medizininformatikinitiative.kerndatensatz.patho` | 2027.0.0 | MII Modul Pathologie |
+| `de.medizininformatikinitiative.kerndatensatz.medikation` | 2027.0.0 | MII Modul Medikation |
+| `de.medizininformatikinitiative.kerndatensatz.studie` | 2027.0.0 | MII Modul Studie |
 | `hl7.fhir.uv.genomics-reporting` | 3.0.0 | HL7 Genomics Reporting IG |
 
 Die frühere Abhängigkeit auf `de.medizininformatikinitiative.kerndatensatz.consent` wurde entfernt: Kein Artefakt dieses Moduls konsumiert das Consent-Paket — das Aufklärungs-Profil des Moduls (`mii-pr-mtb-consent-given`) leitet direkt von `Observation` ab.

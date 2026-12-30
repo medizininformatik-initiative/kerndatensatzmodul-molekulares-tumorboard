@@ -1,0 +1,221 @@
+{
+  "codeSystems" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-antrag-kostenuebernahme-antragsstadium",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_CS_MTB_Antrag_Kostenuebernahme_Antragsstadium",
+    "title" : "MII CS Antrag Kostenuebernahme Antragsstadium",
+    "description" : "Code system for the stage of a cost coverage request according to DNPM.",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-mtb-antrag-kostenuebernahme-antragsstadium.html" : "MII VS Antrag Kostenuebernahme Antragsstadium"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-antwort-kostenuebernahme-ablehnungsgrund",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_CS_MTB_Antwort_Kostenuebernahme_Ablehnungsgrund",
+    "title" : "MII CS Kostenuebernahme Ablehnungsgrund",
+    "description" : "Code system for the reason a cost coverage request was rejected according to DNPM.",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-mtb-antwort-kostenuebernahme-ablehnungsgrund.html" : "MII VS Kostenuebernahme Ablehnungsgrund"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-antwort-kostenuebernahme-entscheidung",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_CS_MTB_Antwort_Kostenuebernahme_Entscheidung",
+    "title" : "MII CS Antwort Kostenuebernahme Entscheidung",
+    "description" : "Code system for the decision on a cost coverage request according to DNPM.",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-mtb-antwort-kostenuebernahme-entscheidung.html" : "MII VS Antwort Kostenuebernahme Entscheidung"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-auftrag-begruendung",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_CS_MTB_AuftragBegruendung",
+    "title" : "MII CS Human-genetische Beratung Auftrag Begründung",
+    "description" : "Rationale for a request for (renewed) human genetic counselling.",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-mtb-auftrag-begruendung.html" : "MII VS Auftrag Begründung"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-bestimmungsmethode-tumorzellgehalt",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_CS_MTB_BestimmungsmethodeTumorzellgehalt",
+    "title" : "MII CS Bestimmungsmethode Tumorzellgehalt",
+    "description" : "Method used to determine the tumor cell content.",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-mtb-bestimmungsmethode-tumorzellgehalt.html" : "MII VS Bestimmungsmethode Tumorzellgehalt"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-dosisdichte",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_CS_MTB_Dosisdichte",
+    "title" : "MII CS Dosisdichte",
+    "description" : "Code system for the dose density of a medication administration.",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-mtb-dosisdichte.html" : "MII VS Dosisdichte"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-empfehlung-evidenzgrad",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_CS_MTB_Empfehlung_Evidenzgrad",
+    "title" : "MII CS Empfehlung Evidenzgrad",
+    "description" : "Level of evidence of a recommendation.",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-mtb-empfehlung-evidenzgrad.html" : "MII VS Empfehlung Evidenzgrad"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-empfehlung-evidenzgrad-zusatzverweis",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_CS_MTB_Empfehlung_EvidenzgradZusatzverweis",
+    "title" : "MII CS Empfehlung Evidenzgrad Zusatzverweis",
+    "description" : "Addendum to the level of evidence of a recommendation.",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-mtb-empfehlung-evidenzgrad-zusatzverweis.html" : "MII VS Empfehlung Evidenzgrad Zusatzverweis"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-empfehlung-status-begruendung",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_CS_MTB_Empfehlung_StatusBegruendung",
+    "title" : "MII CS Empfehlung Status Begründung",
+    "description" : "Rationale when the tumor board decision contains no recommendation.",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-mtb-empfehlung-status-begruendung.html" : "MII VS Empfehlung Status Begründung"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-follow-up-status",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_CS_MTB_Follow_Up_Status",
+    "title" : "MII CS Follow-Up Status",
+    "description" : "Code system for the follow-up status.",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-mtb-follow-up-status.html" : "MII VS Follow-Up Status"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-genomic-analysis-method-type",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_CS_MTB_Genomic_Analysis_Method_Type",
+    "title" : "MII CS Genomic Analysis Method Type",
+    "description" : "Code system listing the NGS methods used, at a high level, according to the DNPM coding.",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-mtb-genomic-analysis-method-type.html" : "MII VS Genomic Analysis Method Type"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-genomicanalysis-devicefunction",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_CS_MTB_GenomicStudyAnalysis_DeviceFunction",
+    "title" : "MII CS GenomicAnalysis DeviceType",
+    "description" : "Code system with the kinds of devices and products used in an NGS analysis."
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-leitlinienbehandlung-status",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_CS_MTB_Leitlinienbehandlung_Status",
+    "title" : "MII CS Leitlinienbehandlung Status",
+    "description" : "Status of the treatment according to the clinical guideline.",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-mtb-leitlinienbehandlung-status.html" : "MII VS Leitlinienbehandlung Status"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-molekulare-biomarker",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_CS_MTB_Molekulare_Biomarker",
+    "title" : "MII CS Molekulare Biomarker",
+    "description" : "Code system with molecular biomarkers that are not covered by other open semantic standards such as LOINC or SNOMED CT.",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-mtb-molekulare-biomarker.html" : "MII VS Molekulare Biomarker"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-msi-method-type",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_CS_MTB_MSI_Method_Type",
+    "title" : "MII CS MSI Method Type",
+    "description" : "Code system listing the method used to determine microsatellite instability according to the DNPM coding.",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-mtb-msi-method-type.html" : "MII VS MSI Method Type"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-panel-capability",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_CS_MTB_Panel_Capability",
+    "title" : "MII CS MTB Panel Capability",
+    "description" : "Analytical capabilities of a sequencing panel, derived from the panel metadata catalog.",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-mtb-panel-capability.html" : "MII VS MTB Panel Capability"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-response-befund-beurteilung",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_CS_MTB_Response_Befund_Beurteilung",
+    "title" : "MII CS Response Befund Beurteilung",
+    "description" : "Code system for the assessment in a response finding.",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-mtb-response-befund-beurteilung.html" : "MII VS Response Befund Beurteilung"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-response-befund-beurteilungsmethode",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_CS_MTB_Response_Befund_Beurteilungsmethode",
+    "title" : "MII CS Response Befund Beurteilungsmethode",
+    "description" : "Code system for the assessment method of a response finding.",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-mtb-response-befund-beurteilungsmethode.html" : "MII VS MTB Response Befund Beurteilungsmethode"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_CS_MTB_Therapiestatusgrund",
+    "title" : "MII CS Therapiestatusgrund",
+    "description" : "Code system for the status reason of a systemic therapy according to DNPM.",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-mtb-therapiestatusgrund.html" : "MII VS Therapiestatusgrund",
+    "ConceptMap-mii-cm-mtb-therapiestatusgrund-sct.html" : "MII CM MTB Therapiestatusgrund SNOMED CT Mapping",
+    "ConceptMap-mii-cm-mtb-therapiestatusgrund-obds.html" : "MII CM MTB Therapiestatusgrund oBDS Mapping"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-zulassungsstatus",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_CS_MTB_Zulassungsstatus",
+    "title" : "MII CS Zulassungsstatus",
+    "description" : "Approval status.",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-mtb-zulassungsstatus.html" : "MII VS Zulassungsstatus"
+  }]
+}

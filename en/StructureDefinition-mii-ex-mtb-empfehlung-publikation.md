@@ -1,25 +1,12 @@
-# MII EX MTB Empfehlung Publikation - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX MTB Empfehlung Publikation**
+# MII EX MTB Empfehlung Publikation - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Extension: MII EX MTB Empfehlung Publikation 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-publikation | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_EX_MTB_Empfehlung_Publikation |
-
-Verweis auf Publikation der (einzelnen) Empfehlung
 
 **Context of Use**
 
 ### Content
 
-This extension can be used to specify sources that support the stated level of evidence of a recommendation of the Molekulares Tumorboard (molecular tumor board). Where possible, these sources should be given as a DOI or a PubMed ID.
-
-### Content
+This extension can be used to specify sources that support the stated level of evidence of a recommendation of the molecular tumor board (MTB). Where possible, these sources should be given as a DOI or a PubMed ID.
 
 -------
 
@@ -34,7 +21,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -49,11 +36,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-empfeh
   "resourceType" : "StructureDefinition",
   "id" : "mii-ex-mtb-empfehlung-publikation",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-publikation",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_EX_MTB_Empfehlung_Publikation",
   "title" : "MII EX MTB Empfehlung Publikation",
   "status" : "active",
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -62,7 +49,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-empfeh
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Verweis auf Publikation der (einzelnen) Empfehlung",
+  "description" : "Reference to a publication supporting the (individual) recommendation.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Verweis auf eine Publikation zur (einzelnen) Empfehlung."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -93,7 +93,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-empfeh
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX MTB Empfehlung Publikation",
-      "definition" : "Verweis auf Publikation der (einzelnen) Empfehlung"
+      "definition" : "Reference to a publication supporting the (individual) recommendation."
     },
     {
       "id" : "Extension.extension",

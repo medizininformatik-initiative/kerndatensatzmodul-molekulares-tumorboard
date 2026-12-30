@@ -1,18 +1,6 @@
-# MII PR MTB Antrag Kostenuebernahme - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MTB Antrag Kostenuebernahme**
+# MII PR MTB Antrag Kostenuebernahme - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Ressourcenprofil: MII PR MTB Antrag Kostenuebernahme 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_PR_MTB_Antrag_Kostenuebernahme |
-
- 
-Antrag Kostenübernahme 
 
 -------
 
@@ -24,34 +12,13 @@ Dieses Profil beschreibt die Antwort auf den Antrag zur Kostenuebernahme (`MII_P
 
 Das Element "prescription" verweist auf die MedicationRequest, im besten Fall also auf das Profil MII_PR_Medikation_MedicationRequest.
 
-### Inhalt
-
-Mapping Datensatz zu FHIR
-
-**Suchparameter**
-
-Folgende Suchparameter sind für das Modul Onkologie relevant, auch in Kombination:
-
-1. Der Suchparameter "_id" MUSS unterstützt werden:Beispiele:`GET [base]/Claim?_id=12345`Anwendungshinweise: Weitere Informationen zur Suche nach "_id" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. Der Suchparameter "_profile" MUSS unterstützt werden:Beispiele:`GET [base]/Claim?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme`Anwendungshinweise: Weitere Informationen zur Suche nach "_profile" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. Der Suchparameter "claim-type" MUSS unterstützt werden:Beispiele:`GET [base]/Claim?claim-type=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-antrag-kostenuebernahme`Anwendungshinweise: Weitere Informationen zur Suche nach "Claim.type" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Token Search"](http://hl7.org/fhir/R4/search.html#token).
-1. Der Suchparameter "use" MUSS unterstützt werden:Beispiele:`GET [base]/Claim?use=claim`Anwendungshinweise: Weitere Informationen zur Suche nach "Claim.use" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Token Search"](http://hl7.org/fhir/R4/search.html#token).
-1. Der Suchparameter "patient" MUSS unterstützt werden:Beispiele:`GET [base]/Claim?patient=Patient/example`Anwendungshinweise: Weitere Informationen zur Suche nach "Claim.patient" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Reference Search"](http://hl7.org/fhir/R4/search.html#reference).
-1. Der Suchparameter "created" MUSS unterstützt werden:Beispiele:`GET [base]/Claim?created=eq2022-01-01`Anwendungshinweise: Weitere Informationen zur Suche nach "Claim.created" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Date Search"](http://hl7.org/fhir/R4/search.html#date).
-1. Der Suchparameter "provider" MUSS unterstützt werden:Beispiele:`GET [base]/Claim?provider=Practicioner/example`Anwendungshinweise: Weitere Informationen zur Suche nach "Claim.provider" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Reference Search"](http://hl7.org/fhir/R4/search.html#reference).
-1. Der Suchparameter "claim-related" MUSS unterstützt werden:Beispiele:`GET [base]/Claim?claim-related=Claim/example`Anwendungshinweise: Weitere Informationen zur Suche nach "Claim.related.claim" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Reference Search"](http://hl7.org/fhir/R4/search.html#reference).
-1. Der Suchparameter "claim-related-relationship" MUSS unterstützt werden:Beispiele:`GET [base]/Claim?claim-related-relationship=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-antrag-kostenuebernahme-antragsstadium#accepted`Anwendungshinweise: Weitere Informationen zur Suche nach "Claim.related.claim" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Reference Search"](http://hl7.org/fhir/R4/search.html#reference).
-1. Der Suchparameter "claim-related-relationship" MUSS unterstützt werden:Beispiele:`GET [base]/Claim?claim-related-relationship=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-antrag-kostenuebernahme-antragsstadium#accepted`Anwendungshinweise: Weitere Informationen zur Suche nach "Claim.related.relationship.coding" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Token Search"](http://hl7.org/fhir/R4/search.html#token).
-
-**Beispiele**
-
 -------
 
 **Usages:**
 
-* Refer to this Profile: [MII PR MTB Antrag Kostenuebernahme](StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.md) and [MII PR MTB Anwort Kostenuebernahme](StructureDefinition-mii-pr-mtb-antwort-kostenuebernahme.md)
-* Examples for this Profile: [Claim/MII-EXA-MTB-Antrag-Kostenuebernahme-1](Claim-MII-EXA-MTB-Antrag-Kostenuebernahme-1.md) and [Claim/MII-EXA-MTB-Antrag-Kostenuebernahme-Beispiel-1](Claim-MII-EXA-MTB-Antrag-Kostenuebernahme-Beispiel-1.md)
-* CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
+* Refer to this Profil: [MII PR MTB Antrag Kostenuebernahme](StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.md) and [MII PR MTB Anwort Kostenuebernahme](StructureDefinition-mii-pr-mtb-antwort-kostenuebernahme.md)
+* Examples for this Profil: [Claim/MII-EXA-MTB-Antrag-Kostenuebernahme-1](Claim-MII-EXA-MTB-Antrag-Kostenuebernahme-1.md) and [Claim/MII-EXA-MTB-Antrag-Kostenuebernahme-Beispiel-1](Claim-MII-EXA-MTB-Antrag-Kostenuebernahme-Beispiel-1.md)
+* CapabilityStatements using this Profil: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.json)
 
@@ -79,24 +46,6 @@ Diese Struktur ist abgeleitet von [Claim](http://hl7.org/fhir/R4/claim.html)
 
 Diese Struktur ist abgeleitet von [Claim](http://hl7.org/fhir/R4/claim.html) 
 
-** Summary **
-
-Mandatory: 3 elements(2 nested mandatory elements)
- Must-Support: 24 elements
- Fixed: 1 element
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR MTB Antrag Kostenuebernahme (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme)](StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Claim.careTeam
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -117,24 +66,6 @@ Diese Struktur ist abgeleitet von [Claim](http://hl7.org/fhir/R4/claim.html)
 
 Diese Struktur ist abgeleitet von [Claim](http://hl7.org/fhir/R4/claim.html) 
 
-** Summary **
-
-Mandatory: 3 elements(2 nested mandatory elements)
- Must-Support: 24 elements
- Fixed: 1 element
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR MTB Antrag Kostenuebernahme (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme)](StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Claim.careTeam
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.csv), [Excel](../StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.xlsx), [Schematron](../StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.sch) 
@@ -148,11 +79,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-a
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-mtb-antrag-kostenuebernahme",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MTB_Antrag_Kostenuebernahme",
   "title" : "MII PR MTB Antrag Kostenuebernahme",
   "status" : "active",
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -161,7 +92,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-a
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Antrag Kostenübernahme",
+  "description" : "Cost coverage request to a payer.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Antrag auf Kostenübernahme an einen Kostenträger."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

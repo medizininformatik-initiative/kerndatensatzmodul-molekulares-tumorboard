@@ -1,10 +1,6 @@
-# PatientKimMusterperson-Observation-9 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Kim Musterperson: CT 2022-10-22, regressive fluid collection at the liver margin - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **PatientKimMusterperson-Observation-9**
-
-## Example Observation: PatientKimMusterperson-Observation-9
+## Example Observation: Kim Musterperson: CT 2022-10-22, regressive fluid collection at the liver margin
 
 -------
 

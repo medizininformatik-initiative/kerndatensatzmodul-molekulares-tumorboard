@@ -1,10 +1,6 @@
-# 24.06.2023 - 12.10.2023 Mirvetuximab soravtansine - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Kim Musterperson: MTB-Therapie Mirvetuximab soravtansine (24.06.2023 bis 12.10.2023) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **24.06.2023 - 12.10.2023 Mirvetuximab soravtansine**
-
-## Beispiel Procedure: 24.06.2023 - 12.10.2023 Mirvetuximab soravtansine
+## Beispiel Procedure: Kim Musterperson: MTB-Therapie Mirvetuximab soravtansine (24.06.2023 bis 12.10.2023)
 
 -------
 
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR MTB Systemische Therapie](StructureDefinition-mii-pr-mtb-systemische-therapie.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Systemische Therapie](StructureDefinition-mii-pr-mtb-systemische-therapie.md) version: 2027.0.0
 
-**MII EX Onko Systemische Therapie Intention**: kurativ
+**MII EX Onkologie Systemische Therapie Intention**: kurativ
 
 **basedOn**: [CarePlan: status = active; intent = plan; category = prätherapeutische Tumorkonferenz (Festlegung der Therapiestrategie); created = 2023-03-28](CarePlan-mii-exa-mtb-kim-musterperson-therapieplan.md)
 
@@ -39,7 +35,7 @@ Profile: [MII PR MTB Systemische Therapie](StructureDefinition-mii-pr-mtb-system
   "resourceType" : "Procedure",
   "id" : "MII-EXA-MTB-Systemische-Therapie-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-systemische-therapie-intention",

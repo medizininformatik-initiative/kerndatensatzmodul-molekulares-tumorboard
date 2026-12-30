@@ -1,17 +1,6 @@
-# MII EX MTB Leitlinienbehandlung Status - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX MTB Leitlinienbehandlung Status**
+# MII EX MTB Leitlinienbehandlung Status - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Extension: MII EX MTB Leitlinienbehandlung Status 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-leitlinienbehandlung-status | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_EX_MTB_Leitlinienbehandlung_Status |
-
-Status der Behandlung nach Leitlinie
 
 **Context of Use**
 
@@ -21,7 +10,7 @@ This extension describes the status of guideline-based treatment. It is a classi
 
 The exhaustion of therapies is, for example, a criterion for inclusion in the Modellvorhaben Genomsequenzierung (model project on genome sequencing) under SGB V §64e.
 
-### Content
+### Terminology
 
 [mii-cs-mtb-leitlinienbehandlung-status](CodeSystem-mii-cs-mtb-leitlinienbehandlung-status.md)
 
@@ -36,7 +25,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -51,11 +40,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-leitli
   "resourceType" : "StructureDefinition",
   "id" : "mii-ex-mtb-leitlinienbehandlung-status",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-leitlinienbehandlung-status",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_EX_MTB_Leitlinienbehandlung_Status",
   "title" : "MII EX MTB Leitlinienbehandlung Status",
   "status" : "active",
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -64,7 +53,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-leitli
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Status der Behandlung nach Leitlinie",
+  "description" : "Status of the treatment according to the clinical guideline.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Status der Behandlung nach Leitlinie."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -87,7 +89,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-leitli
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX MTB Leitlinienbehandlung Status",
-      "definition" : "Status der Behandlung nach Leitlinie"
+      "definition" : "Status of the treatment according to the clinical guideline."
     },
     {
       "id" : "Extension.extension",

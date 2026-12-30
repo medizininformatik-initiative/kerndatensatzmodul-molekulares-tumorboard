@@ -1,18 +1,6 @@
-# MII VS Genomic Analysis Method Type - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Genomic Analysis Method Type**
+# MII VS Genomic Analysis Method Type - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## ValueSet: MII VS Genomic Analysis Method Type 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-genomic-analysis-method-type | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_VS_MTB_Genomic_Analysis_Method_Type |
-
- 
-ValueSet, dass die ursprünglich vom HL7 Clinical Genomics vorgeschlagenen Antwortmöglichkeiten für Genomic Study Analysis Method Type mit dem vom dnpm dekalrierten Antwortspektrum vereint 
 
  **References** 
 
@@ -38,12 +26,12 @@ ValueSet, dass die ursprünglich vom HL7 Clinical Genomics vorgeschlagenen Antwo
   "id" : "mii-vs-mtb-genomic-analysis-method-type",
   "language" : "de-DE",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-genomic-analysis-method-type",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_VS_MTB_Genomic_Analysis_Method_Type",
   "title" : "MII VS Genomic Analysis Method Type",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -52,7 +40,20 @@ ValueSet, dass die ursprünglich vom HL7 Clinical Genomics vorgeschlagenen Antwo
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "ValueSet, dass die ursprünglich vom HL7 Clinical Genomics vorgeschlagenen Antwortmöglichkeiten für Genomic Study Analysis Method Type mit dem vom dnpm dekalrierten Antwortspektrum vereint",
+  "description" : "ValueSet that combines the answers originally proposed by HL7 Clinical Genomics for the Genomic Study Analysis method type with the answers declared by DNPM.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "ValueSet, das die ursprünglich von HL7 Clinical Genomics vorgeschlagenen Antwortmöglichkeiten für den Genomic Study Analysis Method Type mit dem vom DNPM deklarierten Antwortspektrum vereint."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

@@ -1,18 +1,6 @@
-# MII VS Bestimmungsmethode Tumorzellgehalt - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Bestimmungsmethode Tumorzellgehalt**
+# MII VS Bestimmungsmethode Tumorzellgehalt - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## ValueSet: MII VS Bestimmungsmethode Tumorzellgehalt 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-bestimmungsmethode-tumorzellgehalt | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_VS_MTB_BestimmungsmethodeTumorzellgehalt |
-
- 
-ValueSet für Angewandte Methode zur Bestimmung des Tumorzellgehalts 
 
  **References** 
 
@@ -38,12 +26,12 @@ ValueSet für Angewandte Methode zur Bestimmung des Tumorzellgehalts
   "id" : "mii-vs-mtb-bestimmungsmethode-tumorzellgehalt",
   "language" : "de-DE",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-bestimmungsmethode-tumorzellgehalt",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_VS_MTB_BestimmungsmethodeTumorzellgehalt",
   "title" : "MII VS Bestimmungsmethode Tumorzellgehalt",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -52,7 +40,20 @@ ValueSet für Angewandte Methode zur Bestimmung des Tumorzellgehalts
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "ValueSet für Angewandte Methode zur Bestimmung des Tumorzellgehalts",
+  "description" : "ValueSet for the method used to determine the tumor cell content.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "ValueSet für die angewandte Methode zur Bestimmung des Tumorzellgehalts."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

@@ -1,18 +1,6 @@
-# MII PR MTB NGS-Bericht - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR MTB NGS-Bericht**
+# MII PR MTB NGS-Bericht - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Ressourcenprofil: MII PR MTB NGS-Bericht 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ngs-bericht | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_PR_MTB_NGS_Bericht |
-
- 
-NGS-Bericht zu einer Probe 
 
 -------
 
@@ -20,29 +8,13 @@ NGS-Bericht zu einer Probe
 
 Dieses Profil beschreibt den NGS-Bericht, welcher auf Patient und Probe verweist und mehrere Observations als result-Elemente beinhaltet. Die Metadaten des Berichts (Geräte, Kits, Library) werden über GenomicStudy / GenomicStudyAnalysis kodiert.
 
-### Inhalt
-
-Mapping Datensatz zu FHIR
-
-**Suchparameter**
-
-Folgende Suchparameter sind für das Modul Onkologie relevant, auch in Kombination:
-
-1. Der Suchparameter "_id" MUSS unterstützt werden:Beispiele:`GET [base]/DiagnosticReport?_id=1234`Anwendungshinweise: Weitere Informationen zur Suche nach "_id" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. Der Suchparameter "_profile" MUSS unterstützt werden:Beispiele:`GET [base]/DiagnosticReport?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ngs-bericht`Anwendungshinweise: Weitere Informationen zur Suche nach "_profile" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. Der Suchparameter "subject" MUSS unterstützt werden:Beispiele:`GET [base]/DiagnosticReport?subject=Patient/example-mii-mtb-patient`Anwendungshinweise: Weitere Informationen zur Suche nach "subject" finden sich in der [FHIR-Basisspezifikation - Abschnitt "reference"](https://hl7.org/fhir/R4/search.html#reference).
-1. Der Suchparameter "issued" MUSS unterstützt werden:Beispiele:`GET [base]/DiagnosticReport?issued=2022-07-13`Anwendungshinweise: Weitere Informationen zur Suche nach "issued" finden sich in der [FHIR-Basisspezifikation - Abschnitt "date"](https://hl7.org/fhir/R4/search.html#date).
-1. Der Suchparameter "specimen" MUSS unterstützt werden:Beispiele:`GET [base]/DiagnosticReport?specimen=Specimen/example-mii-mtb-specimen`Anwendungshinweise: Weitere Informationen zur Suche nach "specimen" finden sich in der [FHIR-Basisspezifikation - Abschnitt "reference"](https://hl7.org/fhir/R4/search.html#reference).
-1. Der Suchparameter "result" MUSS unterstützt werden:Beispiele:`GET [base]/DiagnosticReport?result=Observation/example-mii-mtb-variante-1`Anwendungshinweise: Weitere Informationen zur Suche nach "result" finden sich in der [FHIR-Basisspezifikation - Abschnitt "reference"](https://hl7.org/fhir/R4/search.html#reference).
-
-**Beispiele**
-
 -------
 
 **Usages:**
 
-* Refer to this Profile: [MII PR MTB Behandlungsepisode](StructureDefinition-mii-pr-mtb-behandlungsepisode.md)
-* Examples for this Profile: [DiagnosticReport/mii-exa-mtb-kim-musterperson-ngs-bericht](DiagnosticReport-mii-exa-mtb-kim-musterperson-ngs-bericht.md)
+* Refer to this Profil: [MII PR MTB Behandlungsepisode](StructureDefinition-mii-pr-mtb-behandlungsepisode.md)
+* Examples for this Profil: [DiagnosticReport/mii-exa-mtb-kim-musterperson-ngs-bericht](DiagnosticReport-mii-exa-mtb-kim-musterperson-ngs-bericht.md)
+* CapabilityStatements using this Profil: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-ngs-bericht.json)
 
@@ -68,36 +40,6 @@ Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diag
 
 Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diagnosticreport.html) 
 
-** Summary **
-
-Must-Support: 18 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Specimen (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-specimen)](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-specimen.html)
-* [MII PR Patho Specimen (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen)](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.patho@2027.0.0-ballot&canonical=https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen)
-* [MII PR Biobank Specimen Bioprobe Core (https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore)](file:///home/runner/work/kerndatensatzmodul-biobank/kerndatensatzmodul-biobank/output/StructureDefinition-mii-pr-biobank-specimen-core.html)
-* [MII PR MTB Mutationslast (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mutationslast)](StructureDefinition-mii-pr-mtb-mutationslast.md)
-* [MII PR MTB Mikrosatelliteninstabilität (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mikrosatelliteninstabilitaet)](StructureDefinition-mii-pr-mtb-mikrosatelliteninstabilitaet.md)
-* [MII PR MTB Ploidie (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ploidie)](StructureDefinition-mii-pr-mtb-ploidie.md)
-* [MII PR MTB HRD Score (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score)](StructureDefinition-mii-pr-mtb-hrd-score.md)
-* [MII PR MTB BRCAness (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-brcaness)](StructureDefinition-mii-pr-mtb-brcaness.md)
-* [MII PR MTB Einfache Variante (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante)](StructureDefinition-mii-pr-mtb-einfache-variante.md)
-* [MII PR MTB Copy Number Variant (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant)](StructureDefinition-mii-pr-mtb-copy-number-variant.md)
-* [MII PR MTB DNA Fusion (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-dna-fusion)](StructureDefinition-mii-pr-mtb-dna-fusion.md)
-* [MII PR MTB RNA Fusion (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-rna-fusion)](StructureDefinition-mii-pr-mtb-rna-fusion.md)
-* [MII PR MTB RNA Seq (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-rna-seq)](StructureDefinition-mii-pr-mtb-rna-seq.md)
-* [MII PR Biomarker Her2 Status (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biomarker-her2-status)](StructureDefinition-mii-pr-mtb-biomarker-her2-status.md)
-* [MII PR MTB Molekularer Biomarker (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-molekularer-biomarker)](StructureDefinition-mii-pr-mtb-molekularer-biomarker.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of DiagnosticReport.result
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -116,36 +58,6 @@ Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diag
 
 Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diagnosticreport.html) 
 
-** Summary **
-
-Must-Support: 18 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Onkologie Specimen (https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-specimen)](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-specimen.html)
-* [MII PR Patho Specimen (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen)](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.patho@2027.0.0-ballot&canonical=https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen)
-* [MII PR Biobank Specimen Bioprobe Core (https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore)](file:///home/runner/work/kerndatensatzmodul-biobank/kerndatensatzmodul-biobank/output/StructureDefinition-mii-pr-biobank-specimen-core.html)
-* [MII PR MTB Mutationslast (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mutationslast)](StructureDefinition-mii-pr-mtb-mutationslast.md)
-* [MII PR MTB Mikrosatelliteninstabilität (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mikrosatelliteninstabilitaet)](StructureDefinition-mii-pr-mtb-mikrosatelliteninstabilitaet.md)
-* [MII PR MTB Ploidie (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ploidie)](StructureDefinition-mii-pr-mtb-ploidie.md)
-* [MII PR MTB HRD Score (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score)](StructureDefinition-mii-pr-mtb-hrd-score.md)
-* [MII PR MTB BRCAness (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-brcaness)](StructureDefinition-mii-pr-mtb-brcaness.md)
-* [MII PR MTB Einfache Variante (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante)](StructureDefinition-mii-pr-mtb-einfache-variante.md)
-* [MII PR MTB Copy Number Variant (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant)](StructureDefinition-mii-pr-mtb-copy-number-variant.md)
-* [MII PR MTB DNA Fusion (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-dna-fusion)](StructureDefinition-mii-pr-mtb-dna-fusion.md)
-* [MII PR MTB RNA Fusion (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-rna-fusion)](StructureDefinition-mii-pr-mtb-rna-fusion.md)
-* [MII PR MTB RNA Seq (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-rna-seq)](StructureDefinition-mii-pr-mtb-rna-seq.md)
-* [MII PR Biomarker Her2 Status (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biomarker-her2-status)](StructureDefinition-mii-pr-mtb-biomarker-her2-status.md)
-* [MII PR MTB Molekularer Biomarker (https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-molekularer-biomarker)](StructureDefinition-mii-pr-mtb-molekularer-biomarker.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of DiagnosticReport.result
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-ngs-bericht.csv), [Excel](../StructureDefinition-mii-pr-mtb-ngs-bericht.xlsx), [Schematron](../StructureDefinition-mii-pr-mtb-ngs-bericht.sch) 
@@ -159,11 +71,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-n
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-mtb-ngs-bericht",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ngs-bericht",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MTB_NGS_Bericht",
   "title" : "MII PR MTB NGS-Bericht",
   "status" : "active",
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -172,7 +84,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-n
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "NGS-Bericht zu einer Probe",
+  "description" : "NGS report on a specimen.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "NGS-Bericht zu einer Probe."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -1078,8 +1003,62 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-n
       "id" : "DiagnosticReport.result:Tumorzellgehalt",
       "path" : "DiagnosticReport.result",
       "sliceName" : "Tumorzellgehalt",
+      "short" : "Tumorzellgehalt",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Tumorzellgehalt"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Tumor cell content"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "definition" : "Verweis auf den Tumorzellgehalt",
+      "_definition" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Verweis auf den Tumorzellgehalt"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Reference to the tumor cell content"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "min" : 0,
       "max" : "1",
+      "type" : [{
+        "code" : "Reference",
+        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorzellgehalt"]
+      }],
       "mustSupport" : true
     }]
   }

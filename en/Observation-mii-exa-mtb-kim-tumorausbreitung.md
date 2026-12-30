@@ -1,10 +1,6 @@
-# Lokale Tumorausbreitung - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Local tumor spread - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Lokale Tumorausbreitung**
-
-## Example Observation: Lokale Tumorausbreitung
+## Example Observation: Local tumor spread
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Tumorausbreitung](StructureDefinition-mii-pr-mtb-tumorausbreitung.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MTB Tumorausbreitung](StructureDefinition-mii-pr-mtb-tumorausbreitung.md) version: 2027.0.0
 
 **status**: Final
 
@@ -35,7 +31,7 @@ Profile: [MII PR MTB Tumorausbreitung](StructureDefinition-mii-pr-mtb-tumorausbr
   "resourceType" : "Observation",
   "id" : "mii-exa-mtb-kim-tumorausbreitung",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorausbreitung|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorausbreitung|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

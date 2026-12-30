@@ -1,10 +1,6 @@
-# TP53 Diagnostische Implikation - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# TP53 diagnostic implication - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **TP53 Diagnostische Implikation**
-
-## Example Observation: TP53 Diagnostische Implikation
+## Example Observation: TP53 diagnostic implication
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Diagnostische Implikation](StructureDefinition-mii-pr-mtb-diagnostische-implikation.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MTB Diagnostische Implikation](StructureDefinition-mii-pr-mtb-diagnostische-implikation.md) version: 2027.0.0
 
 **status**: Final
 
@@ -40,7 +36,7 @@ Profile: [MII PR MTB Diagnostische Implikation](StructureDefinition-mii-pr-mtb-d
   "resourceType" : "Observation",
   "id" : "mii-exa-mtb-kim-musterperson-DiagnostischeImplikation-TP53",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnostische-implikation|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnostische-implikation|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

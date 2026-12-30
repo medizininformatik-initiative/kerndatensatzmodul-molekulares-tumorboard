@@ -1,10 +1,6 @@
-# PatientKimMusterperson-Observation-11 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Kim Musterperson: CT 22.10.2022, kein Aszites - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PatientKimMusterperson-Observation-11**
-
-## Beispiel Observation: PatientKimMusterperson-Observation-11
+## Beispiel Observation: Kim Musterperson: CT 22.10.2022, kein Aszites
 
 -------
 

@@ -1,17 +1,6 @@
-# MII EX MTB NGS Bericht Metadaten - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX MTB NGS Bericht Metadaten**
+# MII EX MTB NGS Bericht Metadaten - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Extension: MII EX MTB NGS Bericht Metadaten 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-ngs-bericht-genomic-study | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_EX_MTB_NGS_Bericht_Genomic_Study |
-
-Metadaten des NGS-Berichts
 
 **Context of Use**
 
@@ -25,7 +14,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -40,11 +29,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-ngs-be
   "resourceType" : "StructureDefinition",
   "id" : "mii-ex-mtb-ngs-bericht-genomic-study",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-ngs-bericht-genomic-study",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_EX_MTB_NGS_Bericht_Genomic_Study",
   "title" : "MII EX MTB NGS Bericht Metadaten",
   "status" : "active",
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -53,7 +42,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-ngs-be
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Metadaten des NGS-Berichts",
+  "description" : "Metadata of the NGS report.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Metadaten des NGS-Berichts."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -76,7 +78,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-ngs-be
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX MTB NGS Bericht Metadaten",
-      "definition" : "Metadaten des NGS-Berichts"
+      "definition" : "Metadata of the NGS report."
     },
     {
       "id" : "Extension.extension",

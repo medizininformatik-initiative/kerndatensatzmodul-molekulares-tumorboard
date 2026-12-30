@@ -1,10 +1,6 @@
-# Follow-Up Prozess zur Überprüfung der durchgeführten Therapien & Kostenübernahmen - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Kim Musterperson: follow-up (2023-10-22) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* ****Follow-Up Prozess zur Überprüfung der durchgeführten Therapien & Kostenübernahmen/b>
-
-## Example ClinicalImpression: Follow-Up Prozess zur Überprüfung der durchgeführten Therapien & Kostenübernahmen
+## Example ClinicalImpression: Kim Musterperson: follow-up (2023-10-22)
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Clinical Impresssion](StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MTB Clinical Impresssion](StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.md) version: 2027.0.0
 
 **status**: Completed
 
@@ -46,7 +42,7 @@ Profile: [MII PR MTB Clinical Impresssion](StructureDefinition-mii-pr-mtb-follow
   "resourceType" : "ClinicalImpression",
   "id" : "MII-EXA-MTB-Follow-Up-ClinicalImpression-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression|2027.0.0"]
   },
   "status" : "completed",
   "code" : {

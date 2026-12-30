@@ -1,18 +1,6 @@
-# MII PR MTB Biopsie Auftrag - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR MTB Biopsie Auftrag**
+# MII PR MTB Biopsie Auftrag - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Resource Profile: MII PR MTB Biopsie Auftrag 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biopsie-auftrag | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_PR_MTB_Biopsie_Auftrag |
-
- 
-Auftrag zur (erneuten) Biopsie 
 
 -------
 
@@ -22,7 +10,7 @@ This profile describes a recommendation for a rebiopsy.
 
 A frequent reason is a tumor cell content that is too low in the original sample, or the age of the sample. This new biopsy can subsequently be examined again by molecular pathology and/or by next generation sequencing. Each of these results in an additional `DiagnosticReport`.
 
-It is open for discussion whether a rebiopsy that is performed during the diagnostic process within the scope of the Molekulares Tumorboard (molecular tumor board) is part of the final therapy recommendations, or is merely tracked as an additional rebiopsy request on the Behandlungsepisode (treatment episode).
+It is open for discussion whether a rebiopsy that is performed during the diagnostic process within the scope of the molecular tumor board (MTB) is part of the final therapy recommendations, or is merely tracked as an additional rebiopsy request on the treatment episode.
 
 ### Status
 
@@ -34,21 +22,7 @@ The status of a rebiopsy request refers to its state of implementation. It is re
 | `active` | Biopsy |
 | `completed` | Completed |
 
-**Note: The status should be semantically aligned with that of the decided Therapieplan (therapy plan) (see [Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md)).**
-
-### Content
-
-Mapping of the data set to FHIR
-
-**Search parameters**
-
-The following search parameters are relevant for this module, including in combination:
-
-1. The search parameter "_id" MUST be supported:Examples:`GET [base]/ServiceRequest?_id=12345`Usage notes: Further information on searching by "_id" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. The search parameter "_profile" MUST be supported:Examples:`GET [base]/ServiceRequest?_profile=https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biopsie-auftrag`Usage notes: Further information on searching by "_profile" can be found in the [FHIR base specification - section "Parameters for all resources"](http://hl7.org/fhir/R4/search.html#all).
-1. The search parameter "code" MUST be supported:Examples:`GET [base]/ServiceRequest?code=http://snomed.info/sct|86273004`Usage notes: Further information on searching by "code" can be found in the [FHIR base specification - section "Token Search"](http://hl7.org/fhir/R4/search.html#token)
-1. The search parameter "reason-reference" MUST be supported:Examples:`GET [base]/ServiceRequest?reason-reference=Observation/example`Usage notes: Further information on searching by "reason-reference" can be found in the [FHIR base specification - section "Reference Search"](http://hl7.org/fhir/R4/search.html#reference)
-1. The search parameter "specimen" MUST be supported:Examples:`GET [base]/ServiceRequest?specimen=Specimen/example`Usage notes: Further information on searching by "specimen" can be found in the [FHIR base specification - section "Reference Search"](http://hl7.org/fhir/R4/search.html#reference)
+**Note: The status should be semantically aligned with that of the decided therapy plan (see [Therapieplan](StructureDefinition-mii-pr-mtb-therapieplan.md)).**
 
 **Examples**
 
@@ -66,7 +40,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -81,11 +55,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-biopsi
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-mtb-biopsie-auftrag",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biopsie-auftrag",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_MTB_Biopsie_Auftrag",
   "title" : "MII PR MTB Biopsie Auftrag",
   "status" : "active",
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -94,7 +68,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-biopsi
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Auftrag zur (erneuten) Biopsie",
+  "description" : "Request for a (renewed) biopsy.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Auftrag zur (erneuten) Biopsie."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

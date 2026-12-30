@@ -1,10 +1,6 @@
-# Beispiel fuer eine Antwort auf den Antrag auf Kostenuebernahme - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Beispiel Antwort auf Antrag auf Kostenübernahme - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel fuer eine Antwort auf den Antrag auf Kostenuebernahme**
-
-## Beispiel ClaimResponse: Beispiel fuer eine Antwort auf den Antrag auf Kostenuebernahme
+## Beispiel ClaimResponse: Beispiel Antwort auf Antrag auf Kostenübernahme
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Anwort Kostenuebernahme](StructureDefinition-mii-pr-mtb-antwort-kostenuebernahme.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Anwort Kostenuebernahme](StructureDefinition-mii-pr-mtb-antwort-kostenuebernahme.md) version: 2027.0.0
 
 **MII EX MTB Antwort Kostenuebernahme Entscheidung**: Abgelehnt
 
@@ -28,7 +24,7 @@ Profile: [MII PR MTB Anwort Kostenuebernahme](StructureDefinition-mii-pr-mtb-ant
 
 **created**: 2024-07-07
 
-**insurer**: [Organization Example Health Insurance Co.](Organization-MyInsurer.md)
+**insurer**: [Example Health Insurance Co. (Insurance Company)](Organization-MyInsurer.md)
 
 **request**: [Claim: status = active; type = institutional; use = claim; created = 2024-07-07; priority = Normal](Claim-MII-EXA-MTB-Antrag-Kostenuebernahme-Beispiel-1.md)
 
@@ -43,7 +39,7 @@ Profile: [MII PR MTB Anwort Kostenuebernahme](StructureDefinition-mii-pr-mtb-ant
   "resourceType" : "ClaimResponse",
   "id" : "MII-EXA-MTB-Antwort-Kostenuebernahme-Beispiel-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antwort-kostenuebernahme|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antwort-kostenuebernahme|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-antwort-kostenuebernahme-entscheidung",

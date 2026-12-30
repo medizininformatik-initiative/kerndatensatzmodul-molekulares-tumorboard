@@ -1,23 +1,10 @@
-# MII VS MTB Interpretation High/Low - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS MTB Interpretation High/Low**
+# MII VS MTB Interpretation High/Low - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## ValueSet: MII VS MTB Interpretation High/Low 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-interpretation-high-low | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_VS_MTB_Interpretation_High_Low |
-
- 
-Interpretation qualitativer Biomarker-Ergebnisse als hoch/niedrig (High/Low aus HL7 v3 ObservationInterpretation). Ersetzt das in Genomics Reporting STU3 entfallene high-low-codes-vs (STU2). 
 
  **References** 
 
 * [MII PR MTB BRCAness](StructureDefinition-mii-pr-mtb-brcaness.md)
-* [MII PR MTB HRD Score](StructureDefinition-mii-pr-mtb-hrd-score.md)
 * [MII PR MTB Mutationslast](StructureDefinition-mii-pr-mtb-mutationslast.md)
 * [MII PR MTB Ploidie](StructureDefinition-mii-pr-mtb-ploidie.md)
 
@@ -41,12 +28,12 @@ Interpretation qualitativer Biomarker-Ergebnisse als hoch/niedrig (High/Low aus 
   "id" : "mii-vs-mtb-interpretation-high-low",
   "language" : "de-DE",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-interpretation-high-low",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_VS_MTB_Interpretation_High_Low",
   "title" : "MII VS MTB Interpretation High/Low",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -55,7 +42,20 @@ Interpretation qualitativer Biomarker-Ergebnisse als hoch/niedrig (High/Low aus 
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Interpretation qualitativer Biomarker-Ergebnisse als hoch/niedrig (High/Low aus HL7 v3 ObservationInterpretation). Ersetzt das in Genomics Reporting STU3 entfallene high-low-codes-vs (STU2).",
+  "description" : "Interpretation of qualitative biomarker results as high or low (High/Low from HL7 v3 ObservationInterpretation). Replaces high-low-codes-vs (STU2), which was dropped in Genomics Reporting STU3.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Interpretation qualitativer Biomarker-Ergebnisse als hoch oder niedrig (High/Low aus HL7 v3 ObservationInterpretation). Ersetzt das in Genomics Reporting STU3 entfallene high-low-codes-vs (STU2)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

@@ -1,18 +1,6 @@
-# MII VS MTB Panel Capability - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS MTB Panel Capability**
+# MII VS MTB Panel Capability - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## ValueSet: MII VS MTB Panel Capability 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-panel-capability | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_VS_MTB_Panel_Capability |
-
- 
-Analytische Faehigkeiten eines Sequenzier-Panels. 
 
  **References** 
 
@@ -39,12 +27,12 @@ Analytische Faehigkeiten eines Sequenzier-Panels.
   "id" : "mii-vs-mtb-panel-capability",
   "language" : "de-DE",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-panel-capability",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_VS_MTB_Panel_Capability",
   "title" : "MII VS MTB Panel Capability",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -53,7 +41,20 @@ Analytische Faehigkeiten eines Sequenzier-Panels.
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Analytische Faehigkeiten eines Sequenzier-Panels.",
+  "description" : "Analytical capabilities of a sequencing panel.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Analytische Fähigkeiten eines Sequenzier-Panels."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

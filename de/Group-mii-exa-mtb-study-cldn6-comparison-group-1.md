@@ -1,10 +1,6 @@
-# NCT04503278 Comparison Group: Part 2 Vaccine-modulated - CLDN6 uRNA-LPX/CLDN6 modRNA-LPX - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# NCT04503278 Vergleichsgruppe: Teil 2 impfstoffmoduliert - CLDN6 uRNA-LPX/CLDN6 modRNA-LPX - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **NCT04503278 Comparison Group: Part 2 Vaccine-modulated - CLDN6 uRNA-LPX/CLDN6 modRNA-LPX**
-
-## Beispiel Group: NCT04503278 Comparison Group: Part 2 Vaccine-modulated - CLDN6 uRNA-LPX/CLDN6 modRNA-LPX
+## Beispiel Group: NCT04503278 Vergleichsgruppe: Teil 2 impfstoffmoduliert - CLDN6 uRNA-LPX/CLDN6 modRNA-LPX
 
 -------
 
@@ -12,16 +8,11 @@
 
 -------
 
-**type**: Person
-
-**actual**: false
-
-### Characteristics
-
-| | | | |
-| :--- | :--- | :--- | :--- |
-| - | **Code** | **Value[x]** | **Exclude** |
-| * | Exposed to | [Biological: CLDN6 uRNA-LPX/CLDN6 modRNA-LPX](EvidenceVariable-mii-exa-mtb-study-cldn6-evidence-variable-1.md) | false |
+* Metadata: Type
+  * ?: Person
+* Metadata: Actual
+  * ?: false
+* Metadata: Generated using version 0.5.8 of the sample-content-ig Liquid templates
 
 
 

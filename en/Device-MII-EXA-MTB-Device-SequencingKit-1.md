@@ -1,10 +1,6 @@
-# Beispiel für ein SequencingKit - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Example sequencing kit - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Beispiel für ein SequencingKit**
-
-## Example Device: Beispiel für ein SequencingKit
+## Example Device: Example sequencing kit
 
 -------
 

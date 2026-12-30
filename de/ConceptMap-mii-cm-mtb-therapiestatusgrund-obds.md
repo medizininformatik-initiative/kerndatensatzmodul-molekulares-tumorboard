@@ -1,18 +1,6 @@
-# MII CM MTB Therapiestatusgrund oBDS Mapping - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CM MTB Therapiestatusgrund oBDS Mapping**
+# MII CM MTB Therapiestatusgrund oBDS Mapping - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## ConceptMap: MII CM MTB Therapiestatusgrund oBDS Mapping 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ConceptMap/mii-cm-mtb-therapiestatusgrund-obds | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2025-05-01 | *Maschinenlesbarer Name*:MII CM MTB Therapiestatusgrund oBDS Mapping |
-
- 
-Mapping der Codes zur Begründung des Therapiestatus nach oBDS 
 
 
 
@@ -23,7 +11,7 @@ Mapping der Codes zur Begründung des Therapiestatus nach oBDS
   "resourceType" : "ConceptMap",
   "id" : "mii-cm-mtb-therapiestatusgrund-obds",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ConceptMap/mii-cm-mtb-therapiestatusgrund-obds",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII CM MTB Therapiestatusgrund oBDS Mapping",
   "title" : "MII CM MTB Therapiestatusgrund oBDS Mapping",
   "status" : "active",
@@ -37,7 +25,20 @@ Mapping der Codes zur Begründung des Therapiestatus nach oBDS
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Mapping der Codes zur Begründung des Therapiestatus nach oBDS",
+  "description" : "Mapping of the therapy status reason codes to oBDS.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Mapping der Codes zur Begründung des Therapiestatus nach oBDS."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

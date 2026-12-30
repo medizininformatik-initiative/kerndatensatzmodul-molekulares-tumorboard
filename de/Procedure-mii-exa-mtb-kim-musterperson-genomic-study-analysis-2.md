@@ -1,10 +1,6 @@
-# MTB-NGS-Bericht Kim Musterperson HLA Status - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# MTB-NGS-Bericht Kim Musterperson: Analyse HLA-Status - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MTB-NGS-Bericht Kim Musterperson HLA Status**
-
-## Beispiel Procedure: MTB-NGS-Bericht Kim Musterperson HLA Status
+## Beispiel Procedure: MTB-NGS-Bericht Kim Musterperson: Analyse HLA-Status
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Genomic Study Analysis](StructureDefinition-mii-pr-mtb-genomic-study-analysis.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Genomic Study Analysis](StructureDefinition-mii-pr-mtb-genomic-study-analysis.md) version: 2027.0.0
 
 **status**: Completed
 
@@ -29,7 +25,7 @@ Profile: [MII PR MTB Genomic Study Analysis](StructureDefinition-mii-pr-mtb-geno
   "resourceType" : "Procedure",
   "id" : "mii-exa-mtb-kim-musterperson-genomic-study-analysis-2",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis|2027.0.0"]
   },
   "status" : "completed",
   "category" : {

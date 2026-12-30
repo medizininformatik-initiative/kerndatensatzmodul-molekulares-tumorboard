@@ -1,10 +1,6 @@
-# Beispiel fuer einen GenomicStudyAnalysis - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Example GenomicStudyAnalysis - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Beispiel fuer einen GenomicStudyAnalysis**
-
-## Example Procedure: Beispiel fuer einen GenomicStudyAnalysis
+## Example Procedure: Example GenomicStudyAnalysis
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Genomic Study Analysis](StructureDefinition-mii-pr-mtb-genomic-study-analysis.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MTB Genomic Study Analysis](StructureDefinition-mii-pr-mtb-genomic-study-analysis.md) version: 2027.0.0
 
 **Genomic Study Analysis Method Type**: Next-Generation (NGS)/Massively parallel sequencing (MPS)
 
@@ -47,7 +43,7 @@ Profile: [MII PR MTB Genomic Study Analysis](StructureDefinition-mii-pr-mtb-geno
   "resourceType" : "Procedure",
   "id" : "MII-EXA-MTB-GenomicStudyAnalysis-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/uv/genomics-reporting/StructureDefinition/genomic-study-analysis-method-type",

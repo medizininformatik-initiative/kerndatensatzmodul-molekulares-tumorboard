@@ -1,10 +1,6 @@
-# Beispiel Mutationslast in Tumorprobe (MTB) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Example tumor mutational burden in a tumor specimen - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Beispiel Mutationslast in Tumorprobe (MTB)**
-
-## Example Observation: Beispiel Mutationslast in Tumorprobe (MTB)
+## Example Observation: Example tumor mutational burden in a tumor specimen
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Mutationslast](StructureDefinition-mii-pr-mtb-mutationslast.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MTB Mutationslast](StructureDefinition-mii-pr-mtb-mutationslast.md) version: 2027.0.0
 
 **status**: Final
 
@@ -37,7 +33,7 @@ Profile: [MII PR MTB Mutationslast](StructureDefinition-mii-pr-mtb-mutationslast
   "resourceType" : "Observation",
   "id" : "MII-EXA-MTB-Mutationslast-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mutationslast|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mutationslast|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

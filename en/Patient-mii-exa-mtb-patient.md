@@ -1,10 +1,6 @@
-# mii-exa-mtb-patient - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Example patient (Dabrafenib/Trametinib scenario) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-mtb-patient**
-
-## Example Patient: mii-exa-mtb-patient
+## Example Patient: Example patient (Dabrafenib/Trametinib scenario)
 
 -------
 

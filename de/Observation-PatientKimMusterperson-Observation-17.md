@@ -1,10 +1,6 @@
-# PatientKimMusterperson-Observation-17 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Kim Musterperson: CT 19.12.2022, zunehmende unregelmäßige KM-Aufnahme des Peritonealblatts - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PatientKimMusterperson-Observation-17**
-
-## Beispiel Observation: PatientKimMusterperson-Observation-17
+## Beispiel Observation: Kim Musterperson: CT 19.12.2022, zunehmende unregelmäßige KM-Aufnahme des Peritonealblatts
 
 -------
 

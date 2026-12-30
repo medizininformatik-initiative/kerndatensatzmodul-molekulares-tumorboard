@@ -1,25 +1,14 @@
-# MII EX MTB Antrag Kostenuebernahme Antragsstadium - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX MTB Antrag Kostenuebernahme Antragsstadium**
+# MII EX MTB Antrag Kostenuebernahme Antragsstadium - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Extension: MII EX MTB Antrag Kostenuebernahme Antragsstadium 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-antrag-kostenuebernahme-antragsstadium | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_EX_MTB_Antrag_Kostenuebernahme_Antragsstadium |
-
-Stadium des Antrags zur Kostenuebernahme
 
 **Context of Use**
 
 ### Content
 
-This extension indicates which stage an application for Kostenübernahme (cost coverage) submitted to the insurance carrier corresponds to.
+This extension indicates which stage an application for cost coverage submitted to the insurance carrier corresponds to.
 
-### Content
+### Terminology
 
 [mii-cs-mtb-antrag-kostenuebernahme-antragsstadium](CodeSystem-mii-cs-mtb-antrag-kostenuebernahme-antragsstadium.md)
 
@@ -33,7 +22,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -48,11 +37,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-antrag
   "resourceType" : "StructureDefinition",
   "id" : "mii-ex-mtb-antrag-kostenuebernahme-antragsstadium",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-antrag-kostenuebernahme-antragsstadium",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_EX_MTB_Antrag_Kostenuebernahme_Antragsstadium",
   "title" : "MII EX MTB Antrag Kostenuebernahme Antragsstadium",
   "status" : "active",
-  "date" : "2026-09-15T18:08:27+00:00",
+  "date" : "2026-12-30T18:46:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -61,7 +50,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-antrag
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Stadium des Antrags zur Kostenuebernahme",
+  "description" : "Stage of the cost coverage request.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Stadium des Antrags auf Kostenübernahme."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -84,7 +86,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-antrag
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX MTB Antrag Kostenuebernahme Antragsstadium",
-      "definition" : "Stadium des Antrags zur Kostenuebernahme"
+      "definition" : "Stage of the cost coverage request."
     },
     {
       "id" : "Extension.extension",

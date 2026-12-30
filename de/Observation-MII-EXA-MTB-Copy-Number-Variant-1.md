@@ -1,10 +1,6 @@
-# Beispiel fuer Copy Number Variant - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Beispiel Copy Number Variant - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel fuer Copy Number Variant**
-
-## Beispiel Observation: Beispiel fuer Copy Number Variant
+## Beispiel Observation: Beispiel Copy Number Variant
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Copy Number Variant](StructureDefinition-mii-pr-mtb-copy-number-variant.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Copy Number Variant](StructureDefinition-mii-pr-mtb-copy-number-variant.md) version: 2027.0.0
 
 **status**: Final
 
@@ -25,6 +21,8 @@ Profile: [MII PR MTB Copy Number Variant](StructureDefinition-mii-pr-mtb-copy-nu
 > **component****code**: Chromosome [Identifier] in Blood or Tissue by Molecular genetics method**value**: Chromosome 17
 
 > **component****code**: Genomic allele start-end**value**: 43044295-43125364
+
+> **component****code**: DNA change type**value**: copy_number_gain
 
 > **component****code**: Genomic structural variant copy number**value**: 3 1 (Details: UCUM code1 = '1')
 
@@ -51,7 +49,7 @@ Profile: [MII PR MTB Copy Number Variant](StructureDefinition-mii-pr-mtb-copy-nu
   "resourceType" : "Observation",
   "id" : "MII-EXA-MTB-Copy-Number-Variant-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant|2027.0.0"]
   },
   "status" : "final",
   "category" : [{
@@ -106,6 +104,22 @@ Profile: [MII PR MTB Copy Number Variant](StructureDefinition-mii-pr-mtb-copy-nu
       "high" : {
         "value" : 43125364
       }
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "http://loinc.org",
+        "code" : "48019-4",
+        "display" : "DNA change type"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://www.sequenceontology.org",
+        "code" : "SO:0001742",
+        "display" : "copy_number_gain"
+      }]
     }
   },
   {

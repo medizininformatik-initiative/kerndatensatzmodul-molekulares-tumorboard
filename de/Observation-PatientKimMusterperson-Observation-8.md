@@ -1,10 +1,6 @@
-# PatientKimMusterperson-Observation-8 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Kim Musterperson: CT 15.07.2022, diskrete Milchglastrübung im linken Oberlappen, kein Hinweis auf thorakale Filiae - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PatientKimMusterperson-Observation-8**
-
-## Beispiel Observation: PatientKimMusterperson-Observation-8
+## Beispiel Observation: Kim Musterperson: CT 15.07.2022, diskrete Milchglastrübung im linken Oberlappen, kein Hinweis auf thorakale Filiae
 
 -------
 

@@ -1,4 +1,3 @@
-<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Extensions/Leitliniendokumentation-Extension.page.md). TODO:REVIEW -->
 ### Inhalt
 
 Diese Erweiterung wird genutzt, um Vortherapien mit dem entsprechenden *Therapielinie* und *Zulassungsstatus* annotieren zu können. 
@@ -17,3 +16,5 @@ Dies erfordert übergreifende Abstimmungen, an die sich die MII mit ihrer Erfahr
 -->
 
 [mii-cs-mtb-zulassungsstatus](CodeSystem-mii-cs-mtb-zulassungsstatus.html)
+
+<!-- Migriert aus dem Simplifier-IG (Quelle(n): MIIIGModulMTB/TechnischeImplementierung/FHIRProfile/Behandlungsepisode/Extensions/Leitliniendokumentation-Extension.page.md). TODO:REVIEW -->

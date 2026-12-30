@@ -1,10 +1,6 @@
-# PatientKimMusterperson-MolecularPathologyReport-1 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Kim Musterperson: molecular pathology report - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **PatientKimMusterperson-MolecularPathologyReport-1**
-
-## Example DiagnosticReport: PatientKimMusterperson-MolecularPathologyReport-1
+## Example DiagnosticReport: Kim Musterperson: molecular pathology report
 
 -------
 
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR MTB Molecular Pathology Report](StructureDefinition-mii-pr-mtb-molecular-pathology-report.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MTB Molecular Pathology Report](StructureDefinition-mii-pr-mtb-molecular-pathology-report.md) version: 2027.0.0
 
-## Pathology synoptic report 
+### Pathology synoptic report 
 
 | | |
 | :--- | :--- |
@@ -35,7 +31,7 @@ Profile: [MII PR MTB Molecular Pathology Report](StructureDefinition-mii-pr-mtb-
   "resourceType" : "DiagnosticReport",
   "id" : "PatientKimMusterperson-MolecularPathologyReport-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-molecular-pathology-report|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-molecular-pathology-report|2027.0.0"]
   },
   "status" : "final",
   "code" : {

@@ -1,10 +1,6 @@
-# Beispiel fuer eine Follow-Up Clinical Impression - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Example follow-up - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Beispiel fuer eine Follow-Up Clinical Impression **
-
-## Example ClinicalImpression: Beispiel fuer eine Follow-Up Clinical Impression 
+## Example ClinicalImpression: Example follow-up
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Clinical Impresssion](StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MTB Clinical Impresssion](StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.md) version: 2027.0.0
 
 **status**: Completed
 
@@ -46,7 +42,7 @@ Profile: [MII PR MTB Clinical Impresssion](StructureDefinition-mii-pr-mtb-follow
   "resourceType" : "ClinicalImpression",
   "id" : "MII-EXA-MTB-Follow-Up-ClinicalImpression-Beispiel-1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression|2027.0.0"]
   },
   "status" : "completed",
   "code" : {

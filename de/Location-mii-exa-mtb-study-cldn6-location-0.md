@@ -1,10 +1,6 @@
-# NCT04503278 L0 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# NCT04503278 S0 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **NCT04503278 L0**
-
-## Beispiel Location: NCT04503278 L0
+## Beispiel Location: NCT04503278 S0
 
 -------
 
@@ -12,16 +8,14 @@
 
 -------
 
-**name**: Peter MacCallum Cancer Centre
+Peter MacCallum Cancer Centre
 
-**address**: Melbourne Victoria 3000 Australia 
+-------
 
-### Positions
-
-| | | |
-| :--- | :--- | :--- |
-| - | **Longitude** | **Latitude** |
-| * | 144.96332 | -37.814 |
+| | |
+| :--- | :--- |
+| Address: | Melbourne Victoria 3000 Australia |
+| Position: | -37.814, 144.96332 |
 
 
 

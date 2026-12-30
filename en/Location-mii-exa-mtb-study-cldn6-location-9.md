@@ -1,8 +1,4 @@
-# NCT04503278 L9 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **NCT04503278 L9**
+# NCT04503278 L9 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Example Location: NCT04503278 L9
 
@@ -12,16 +8,14 @@
 
 -------
 
-**name**: He Nederlands Kanker Instituut (The Netherlands Cancer Institute) - Antoni van Leeuwenhoek Ziekenhuis (NKI-AVL)
+He Nederlands Kanker Instituut (The Netherlands Cancer Institute) - Antoni van Leeuwenhoek Ziekenhuis (NKI-AVL)
 
-**address**: Amsterdam 1066 Netherlands 
+-------
 
-### Positions
-
-| | | |
-| :--- | :--- | :--- |
-| - | **Longitude** | **Latitude** |
-| * | 4.88969 | 52.37403 |
+| | |
+| :--- | :--- |
+| Address: | Amsterdam 1066 Netherlands |
+| Position: | 52.37403, 4.88969 |
 
 
 

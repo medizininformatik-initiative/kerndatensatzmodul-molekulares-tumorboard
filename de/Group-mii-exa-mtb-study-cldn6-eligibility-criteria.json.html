@@ -6,10 +6,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
-  <head>
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>NCT04503278 Eligibility Criteria - JSON Representation - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1</title>
+    <title>NCT04503278 Einschlusskriterien - JSON Representation - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -23,9 +24,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -50,6 +51,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -65,13 +67,14 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"17.244"}
-    h3,h4,h5,h6{--heading-prefix:"17.244"}</style>
+    <style type="text/css">h2{--heading-prefix:"17.296"}
+    h3,h4,h5,h6{--heading-prefix:"17.296"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -141,10 +144,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Kerndatensatz-Modul Molekulares Tumorboard</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.1 - 
+            <span style="display:inline-block;">2027.0.0 - release
 
 
 
@@ -157,7 +160,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -246,18 +249,20 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/Group-mii-exa-mtb-study-cldn6-eligibility-criteria.json.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/Group-mii-exa-mtb-study-cldn6-eligibility-criteria.json.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
+
 
 
 
@@ -268,10 +273,10 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
-          <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><a href='artifacts.html'><b>Artefaktübersicht</b></a></li><li><b>NCT04503278 Eligibility Criteria</b></li>
+          <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><a href='artifacts.html'><b>Artefaktübersicht</b></a></li><li><b>NCT04503278 Einschlusskriterien</b></li>
 
         </ul>
       </div>  <!-- /container -->
@@ -285,7 +290,8 @@
 
 <!-- layouts\layout-instance-format -->
 <div style="counter-reset: section 8" class="col-12">
-<!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Molecular Tumor Board (v2027.0.0-ballot.1: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-molekulares-tumorboard/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+<!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Molecular Tumor Board (v2027.0.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-molekulares-tumorboard/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+
 
 
 
@@ -327,7 +333,7 @@
 
 
 
-<h2 id="root">: NCT04503278 Eligibility Criteria</h2>
+<h2 id="root">: NCT04503278 Einschlusskriterien</h2>
 
 
 <p><a href="Group-mii-exa-mtb-study-cldn6-eligibility-criteria.json" no-download="true">Raw json</a> | <a href="Group-mii-exa-mtb-study-cldn6-eligibility-criteria.json" download>Download</a></p>
@@ -337,13 +343,13 @@
 
 
 
-  <pre class="json" data-fhir="generated" style="white-space: pre; text-wrap: nowrap; width: auto;"><code style="white-space: pre; text-wrap: nowrap;">{
+  <pre class="json" data-fhir="generated" style="white-space: pre; text-wrap: nowrap; width: auto;"><code class="language-json" style="white-space: pre; text-wrap: nowrap;">{
   "<a href="http://hl7.org/fhir/R4/group.html#Group">resourceType</a>" : "Group",
-  "<a href="http://hl7.org/fhir/R4/resource.html#Group.id">id</a>" : "mii-exa-mtb-study-cldn6-eligibility-criteria",
-  "<a href="http://hl7.org/fhir/R4/resource.html#Group.language">language</a>" : "de",
-  "<a href="http://hl7.org/fhir/R4/domainresource.html#Group.text">text</a>" : {
-    "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
-    "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;de\&quot; lang=\&quot;de\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;German&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Group mii-exa-mtb-study-cldn6-eligibility-criteria&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;de-mii-exa-mtb-study-cldn6-eligibility-criteria\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;de-hcmii-exa-mtb-study-cldn6-eligibility-criteria\&quot;&gt; &lt;/a&gt;&lt;p&gt;&lt;b&gt;type&lt;/b&gt;: Person&lt;/p&gt;&lt;p&gt;&lt;b&gt;actual&lt;/b&gt;: false&lt;/p&gt;&lt;p&gt;&lt;b&gt;quantity&lt;/b&gt;: 145&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;b&gt;characteristic&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Codes:\&quot;&gt;Eligibility Criteria&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;value&lt;/b&gt;: Inclusion Criteria:\n\n* Each patient enrolled in the trial must have CLDN6-positive tumor regardless of tumor histology defined as ≥ 50% of tumor cells expressing ≥ 2+ CLDN6 protein using a semi-quantitative immunohistochemistry (IHC) assay in a central laboratory for specific detection of CLDN6 protein expression in formalin-fixed, paraffin-embedded (FFPE) neoplastic tissues.\n* Availability of a FFPE tumor tissue sample. FFPE can be from an archival tumor tissue sample, and it should be from the most recent tumor tissue obtained. If this is not available, patient must be biopsied for CLDN6 staining.\n* Must have histological documentation of the original primary tumor via a pathology report.\n* Must have measurable disease per RECIST 1.1 (except for germ cell tumors, where patients can be evaluated according to Cancer-Antigen (CA)-125, Alpha-fetoprotein or human chorionic gonadotropin \\[as applicable\\] or ovarian cancer, where patients can be evaluated according to CA-125. The pre-treatment sample must be at least twice the upper limit of normal).\n* Must have a histologically confirmed solid tumor that is metastatic or unresectable and for which there is no available standard therapy likely to confer clinical benefit, or patient who is not a candidate for such available therapy.\n* Must be ≥ 18 years of age at the time the pre-screening informed consent is signed.\n* Must sign an informed consent form (ICF) indicating that he or she understands the purpose of and procedures required for the trial and are willing to participate in the trial prior to any trial-related assessments or procedures.\n* Must have an Eastern Cooperative Oncology Group performance status of 0 to 1.\n* Must have adequate coagulation function at screening as defined in the protocol.\n* Must have adequate hematologic function at screening as defined in the protocol.\n* Must have adequate hepatic function at screening as defined in the protocol.\n* Must have adequate renal function at screening as defined in the protocol.\n* Must be able to attend trial visits as required by the protocol.\n* Women of childbearing potential (WOCBP) must have a negative serum (beta-human chorionic gonadotropin) test/value at screening. Patients who are post-menopausal or permanently sterilized can be considered as not having reproductive potential.\n* WOCBP must agree not to donate eggs (ova, oocytes) for the purposes of assisted reproduction during the entire trial and thereafter.\n* WOCBP and men that are sexually active with a WOCBP and have not had a vasectomy must agree to use highly effective birth control method(s), as defined in the protocol. True abstinence is an acceptable alternative to the use of contraception.\n* Men must agree not to father a child or donate sperm, and WOCBP must agree not to become pregnant during the trial and for at least 12 months after the CLDN6 CAR-T infusion or CLDN6 RNA-LPX treatment.\n\nFor Part 2 only:\n\n* Histologically or cytologically confirmed solid tumor fulfilling inclusion criteria 1-4 that is metastatic or unresectable, and for whom there is no available standard therapy likely to confer clinical benefit, or patient who is not a candidate for such available therapy.\n\nExclusion Criteria:\n\n* Has received prior CAR-T therapy, except CLDN6 CAR-T therapy.\n* Has received vaccination with live virus vaccines within 6 weeks prior to the start of lymphodepletion (LD).\n* Receives concurrent systemic (oral or i.v.) steroid therapy \\&amp;gt; 10 mg prednisolone daily, or its equivalent, for an underlying condition.\n* Has side effects of any prior therapy or procedures for any medical condition not recovered to national cancer institute common terminology criteria for adverse events (CTCAE v.5) Grade ≤ 1.\n\nMedical conditions:\n\n* Current evidence of new or growing brain or spinal metastases during screening. Patients with known brain or spinal metastases may be eligible if they:\n\n  1. Have had radiotherapy or another appropriate therapy for the brain or spinal metastases,\n  2. Have no neurological symptoms,\n  3. Have stable brain or spinal disease on the computer tomography or magnetic resonance imaging scan within 4 weeks before signing of the ICF,\n  4. Are not undergoing acute corticosteroid therapy or steroid taper. Chronic steroid therapy is acceptable provided that the dose is stable for the last 14 days prior to screening (≤ 10 mg prednisolone daily or equivalent),\n  5. Do not require steroid therapy within 7 days before the first dose of CLDN6 CAR-T,\n  6. Do not have anticipated imminent fracture or cord compression due to spinal bone metastases.\n* Has history of epilepsy. Isolated seizures in the past or febrile seizures in childhood are permitted; has a history of a cerebrovascular accident or transient ischemic attack less than 6 months ago.\n* Pericardial effusion requiring any drainage is excluded.\n* Has an active autoimmune disease including but not limited to inflammatory bowel disease, systemic lupus erythematosus, ankylosing spondylitis, scleroderma, or multiple sclerosis. Has any active immunologic disorder requiring immunosuppression with steroids or other immunosuppressive agents with the exception of patients with isolated vitiligo, resolved childhood asthma or atopic dermatitis, controlled hypoadrenalism or hypopituitarism, and euthyroid patients with a history of Grave's disease. Patients with controlled hyperthyroidism must be negative for thyroglobulin, thyroid peroxidase antibodies, and thyroid-stimulating immunoglobulin prior to trial drug administration.\n* Seropositivity for human immunodeficiency virus.\n* Known history/positive serology for hepatitis B requiring active antiviral therapy (unless immune due to vaccination or resolved natural infection or unless passive immunization due to immunoglobulin therapy). Patients with positive serology must have hepatitis B virus viral load below the limit of quantification.\n* Active hepatitis C virus (HCV) infection; patients who have completed curative antiviral treatment with HCV viral load below the limit of quantification are allowed.\n* Has a known hypersensitivity to a component of CLDN6 CAR-T or CLDN6 RNA-LPX cancer vaccine drug product, or another similar compound.\n* Only for patients recruited for Part 2 with LD chemotherapy (CLDN6 CAR-T + CLDN6 RNA-LPX with LD chemotherapy): history of severe immediate hypersensitivity reaction to LD chemotherapy consisting of cyclophosphamide or fludarabine.\n* Has a history of another primary cancer within the 2 years prior to enrollment except for the following: Non-melanoma skin cancer, cervical carcinoma in situ, superficial bladder cancer, prostate cancer with currently undetectable prostate specific antigen, or other non-metastatic carcinoma that has been in complete remission without treatment for more than 2 years.\n* Receipt of allogenic stem cell transplantation in the 5 years prior to enrollment into the trial.\n* Patients with acute or chronic graft versus host disease.\n\nOther comorbidities:\n\n* Has abnormal electrocardiograms that are clinically significant, such as QT prolongation.\n* In the opinion of the Investigator, has any concurrent conditions that could pose an undue medical hazard or interfere with the interpretation of the trial results; these conditions include, but are not limited to:\n\n  1. Ongoing or active infection requiring antibiotic/antiviral/antifungal therapy\n  2. Concurrent congestive heart failure (New York Heart Association Functional Classification Class III or IV)\n  3. Concurrent unstable angina\n  4. Concurrent cardiac arrhythmia requiring treatment (excluding asymptomatic atrial fibrillation)\n  5. Acute coronary syndrome within the previous 6 months\n  6. Significant pulmonary disease (shortness of breath at rest or on mild exertion) for example due concurrent severe obstructive pulmonary disease.\n* Has a cognitive, psychological or psychosocial impediment that would impair the ability of the patient to receive therapy according to the protocol or adversely affect the ability of the patient to comply with the informed consent process, protocol, or protocol-required visits and procedures.\n* Is pregnant or breastfeeding&lt;/p&gt;&lt;p&gt;&lt;b&gt;exclude&lt;/b&gt;: false&lt;/p&gt;&lt;/blockquote&gt;&lt;blockquote&gt;&lt;p&gt;&lt;b&gt;characteristic&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Codes:\&quot;&gt;Accepts Healthy Volunteers&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;value&lt;/b&gt;: false&lt;/p&gt;&lt;p&gt;&lt;b&gt;exclude&lt;/b&gt;: false&lt;/p&gt;&lt;/blockquote&gt;&lt;blockquote&gt;&lt;p&gt;&lt;b&gt;characteristic&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Codes:\&quot;&gt;Age&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;value&lt;/b&gt;: 18-? year&lt;/p&gt;&lt;p&gt;&lt;b&gt;exclude&lt;/b&gt;: false&lt;/p&gt;&lt;/blockquote&gt;&lt;blockquote&gt;&lt;p&gt;&lt;b&gt;characteristic&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Codes:\&quot;&gt;Age Group&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;value&lt;/b&gt;: &lt;a href=\&quot;Group-mii-exa-mtb-study-cldn6-eligibility-criteria-age-groups.html\&quot;&gt;Group: type = person; actual = false&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;exclude&lt;/b&gt;: false&lt;/p&gt;&lt;/blockquote&gt;&lt;/div&gt;"
+  "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-mtb-study-cldn6-eligibility-criteria",
+  "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+  "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
+    "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "extensions",
+    "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;de\&quot; lang=\&quot;de\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;German&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;\n  &lt;table class=\&quot;narrative-table\&quot;&gt;\n    &lt;tbody&gt;\n&lt;tr&gt;\n\n\n&lt;th colspan=\&quot;2\&quot; scope=\&quot;row\&quot; class=\&quot;row-header\&quot;&gt;&lt;a name=\&quot;metadata\&quot;&gt; &lt;/a&gt;Metadata&lt;/th&gt;\n\n\n&lt;/tr&gt;\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n&lt;tr&gt;\n\n\n&lt;th scope=\&quot;row\&quot; class=\&quot;row-header\&quot;&gt;Type&lt;/th&gt;\n\n\n\n&lt;td class=\&quot;content-container\&quot;&gt;Person&lt;/td&gt;\n\n\n&lt;/tr&gt;\n\n\n&lt;tr&gt;\n\n\n&lt;th scope=\&quot;row\&quot; class=\&quot;row-header\&quot;&gt;Actual&lt;/th&gt;\n\n\n\n&lt;td class=\&quot;content-container\&quot;&gt;false&lt;/td&gt;\n\n\n&lt;/tr&gt;\n\n\n\n\n\n&lt;tr&gt;\n\n\n&lt;th scope=\&quot;row\&quot; class=\&quot;row-header\&quot;&gt;Quantity&lt;/th&gt;\n\n\n\n&lt;td class=\&quot;content-container\&quot;&gt;145&lt;/td&gt;\n\n\n&lt;/tr&gt;\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n&lt;tr&gt;\n  &lt;th colspan=\&quot;2\&quot; scope=\&quot;row\&quot; class=\&quot;row-header\&quot;&gt;Generated using version 0.5.8 of the sample-content-ig Liquid templates&lt;/th&gt;\n&lt;/tr&gt;\n\n    &lt;/tbody&gt;\n  &lt;/table&gt;\n&lt;/div&gt;"
   },
   "<a href="http://hl7.org/fhir/R4/group.html#Group.type">type</a>" : "person",
   "<a href="http://hl7.org/fhir/R4/group.html#Group.actual">actual</a>" : false,
@@ -384,7 +390,7 @@
         "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.text">text</a>" : "Age Group"
       },
       "<a href="http://hl7.org/fhir/R4/group.html#Group.characteristic.value_x_">valueReference</a>" : {
-        <a href="Group-mii-exa-mtb-study-cldn6-eligibility-criteria-age-groups.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Group/mii-exa-mtb-study-cldn6-eligibility-criteria-age-groups"
+        <a href="Group-mii-exa-mtb-study-cldn6-eligibility-criteria-age-groups.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Group/mii-exa-mtb-study-cldn6-eligibility-criteria-age-groups"
       },
       "<a href="http://hl7.org/fhir/R4/group.html#Group.characteristic.exclude">exclude</a>" : false
     }
@@ -408,9 +414,11 @@
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -418,8 +426,12 @@
 
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.mtb#2027.0.0-ballot.1 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Tue, Sep 15, 2026 18:08+0000">2026-09-15</span>
+          Package de.medizininformatikinitiative.kerndatensatz.mtb#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Erstellt 
+  <span title="2026-12-30 18:46:00 +0000">
+    2026-12-30
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -429,9 +441,8 @@
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -442,10 +453,25 @@
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

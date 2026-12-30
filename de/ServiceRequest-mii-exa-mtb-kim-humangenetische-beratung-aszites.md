@@ -1,10 +1,6 @@
-# Empfehlung Human-genetische Beratung - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Empfehlung humangenetische Beratung - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Empfehlung Human-genetische Beratung**
-
-## Beispiel ServiceRequest: Empfehlung Human-genetische Beratung
+## Beispiel ServiceRequest: Empfehlung humangenetische Beratung
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Human-genetische Beratung Auftrag](StructureDefinition-mii-pr-mtb-humangenetische-beratung-auftrag.md) version: 2027.0.0-ballot.1
+Profil: [MII PR MTB Human-genetische Beratung Auftrag](StructureDefinition-mii-pr-mtb-humangenetische-beratung-auftrag.md) version: 2027.0.0
 
 **status**: Completed
 
@@ -35,7 +31,7 @@ Profile: [MII PR MTB Human-genetische Beratung Auftrag](StructureDefinition-mii-
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-mtb-kim-humangenetische-beratung-aszites",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-humangenetische-beratung-auftrag|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-humangenetische-beratung-auftrag|2027.0.0"]
   },
   "status" : "completed",
   "intent" : "proposal",

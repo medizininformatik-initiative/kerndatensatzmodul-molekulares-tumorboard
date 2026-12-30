@@ -1,10 +1,6 @@
-# Beispiel-Probe (Tumorgewebe) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Example specimen (tumor tissue) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Beispiel-Probe (Tumorgewebe)**
-
-## Example Specimen: Beispiel-Probe (Tumorgewebe)
+## Example Specimen: Example specimen (tumor tissue)
 
 -------
 

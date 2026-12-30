@@ -1,10 +1,6 @@
-# NCT04503278 L8 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# NCT04503278 S8 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **NCT04503278 L8**
-
-## Beispiel Location: NCT04503278 L8
+## Beispiel Location: NCT04503278 S8
 
 -------
 
@@ -12,16 +8,14 @@
 
 -------
 
-**name**: Universitätsklinikum Regensburg - Klinik und Poliklinik für Innere Medizin III
+Universitätsklinikum Regensburg - Klinik und Poliklinik für Innere Medizin III
 
-**address**: Regensburg 93053 Germany 
+-------
 
-### Positions
-
-| | | |
-| :--- | :--- | :--- |
-| - | **Longitude** | **Latitude** |
-| * | 12.10161 | 49.01513 |
+| | |
+| :--- | :--- |
+| Address: | Regensburg 93053 Germany |
+| Position: | 49.01513, 12.10161 |
 
 
 

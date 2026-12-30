@@ -1,8 +1,4 @@
-# BioNTech Cell & Gene Therapies GmbH - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* ****BioNTech Cell & Gene Therapies GmbH/b>
+# BioNTech Cell & Gene Therapies GmbH - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
 ## Example Organization: BioNTech Cell & Gene Therapies GmbH
 
@@ -12,9 +8,13 @@
 
 -------
 
-**type**: Clinical Research Sponsor
+BioNTech Cell & Gene Therapies GmbH (Clinical Research Sponsor)
 
-**name**: BioNTech Cell & Gene Therapies GmbH
+-------
+
+| | |
+| :--- | :--- |
+| Type: | Clinical Research Sponsor |
 
 
 

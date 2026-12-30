@@ -1,10 +1,6 @@
-# CCNE1 Einfache Variante 2 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# CCNE1 copy number variant - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **CCNE1 Einfache Variante 2**
-
-## Example Observation: CCNE1 Einfache Variante 2
+## Example Observation: CCNE1 copy number variant
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR MTB Copy Number Variant](StructureDefinition-mii-pr-mtb-copy-number-variant.md) version: 2027.0.0-ballot.1
+Profile: [MII PR MTB Copy Number Variant](StructureDefinition-mii-pr-mtb-copy-number-variant.md) version: 2027.0.0
 
 **status**: Final
 
@@ -25,6 +21,8 @@ Profile: [MII PR MTB Copy Number Variant](StructureDefinition-mii-pr-mtb-copy-nu
 **value**: Present
 
 > **component****code**: Gene studied [ID]**value**: CCNE1
+
+> **component****code**: DNA change type**value**: copy_number_gain
 
 > **component****code**: type**value**: high-level-gain
 
@@ -39,7 +37,7 @@ Profile: [MII PR MTB Copy Number Variant](StructureDefinition-mii-pr-mtb-copy-nu
   "resourceType" : "Observation",
   "id" : "mii-exa-mtb-kim-musterperson-CNVariante-CCNE1",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant|2027.0.0-ballot.1"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant|2027.0.0"]
   },
   "status" : "final",
   "category" : [{
@@ -85,6 +83,22 @@ Profile: [MII PR MTB Copy Number Variant](StructureDefinition-mii-pr-mtb-copy-nu
         "system" : "http://www.genenames.org/geneId",
         "code" : "HGNC:1589",
         "display" : "CCNE1"
+      }]
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "http://loinc.org",
+        "code" : "48019-4",
+        "display" : "DNA change type"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://www.sequenceontology.org",
+        "code" : "SO:0001742",
+        "display" : "copy_number_gain"
       }]
     }
   },

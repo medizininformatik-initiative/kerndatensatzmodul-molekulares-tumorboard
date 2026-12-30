@@ -1,10 +1,6 @@
-# MyHospital - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Beispiel-Krankenhaus - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MyHospital**
-
-## Beispiel Organization: MyHospital
+## Beispiel Organization: Beispiel-Krankenhaus
 
 -------
 
@@ -12,11 +8,14 @@
 
 -------
 
-**type**: Healthcare Provider
+Example General Hospital (Healthcare Provider)
 
-**name**: Example General Hospital
+-------
 
-**address**: 1234 Health St Medicity CareState 12345 DE 
+| | |
+| :--- | :--- |
+| Type: | Healthcare Provider |
+| Contact Detail | 1234 Health St Medicity CareState 12345 DE |
 
 
 

@@ -1,10 +1,6 @@
-# PatientKimMusterperson-SystemicTherapy-1 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0-ballot.1
+# Kim Musterperson: neoadjuvante Chemotherapie (05.07.2021 bis 05.09.2021) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PatientKimMusterperson-SystemicTherapy-1**
-
-## Beispiel Procedure: PatientKimMusterperson-SystemicTherapy-1
+## Beispiel Procedure: Kim Musterperson: neoadjuvante Chemotherapie (05.07.2021 bis 05.09.2021)
 
 -------
 
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR Onkologie Systemische Therapie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0-ballot.1/StructureDefinition-mii-pr-onko-systemische-therapie.html)
+Profil: [MII PR Onkologie Systemische Therapie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/2027.0.0/StructureDefinition-mii-pr-onko-systemische-therapie.html)
 
-**MII EX Onko Systemische Therapie Intention**: kurativ
+**MII EX Onkologie Systemische Therapie Intention**: kurativ
 
-**MII EX Onko Systemische Therapie Stellung zur OP**: neoadjuvant
+**MII EX Onkologie Systemische Therapie Stellung zur OP**: neoadjuvant
 
 **status**: Completed
 
