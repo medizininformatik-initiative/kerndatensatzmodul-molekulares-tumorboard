@@ -1,7 +1,7 @@
 Profile: MII_PR_MTB_IMMUNOHISTOCHEMISTRY_HER2
 Parent: MII_PR_MTB_Immunohistochemistry // 
 Id: mii-pr-mtb-immunohistochemistry-her2
-Title: "MII PR MTB Immunohistochemistry"
+Title: "MII PR MTB Immunohistochemistry HER2"
 Description: "Immunhistrchemistry report"
 * insert PR_Header
 
