@@ -1,0 +1,17 @@
+{
+  "resourceType" : "Organization",
+  "id" : "mii-exa-mtb-study-sponsor-biontech",
+  "language" : "de",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xml:lang=\"de\" lang=\"de\"><hr/><p><b>German</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: Organization mii-exa-mtb-study-sponsor-biontech</b></p><a name=\"de-mii-exa-mtb-study-sponsor-biontech\"> </a><a name=\"de-hcmii-exa-mtb-study-sponsor-biontech\"> </a><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">BioNTech Cell &amp; Gene Therapies GmbH (Clinical Research Sponsor)</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"The kind(s) of organization that this is\">Type:</td><td colspan=\"3\"><span title=\"Codes:{http://terminology.hl7.org/CodeSystem/organization-type crs}\">Clinical Research Sponsor</span></td></tr></table></div>"
+  },
+  "type" : [{
+    "coding" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/organization-type",
+      "code" : "crs",
+      "display" : "Clinical Research Sponsor"
+    }]
+  }],
+  "name" : "BioNTech Cell & Gene Therapies GmbH"
+}
