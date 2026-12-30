@@ -103,12 +103,14 @@ Ergebnis der Ballotierung 2027. Diese Version enthält Breaking Changes gegenüb
 - **SNOMED-CT-Pin auf die German Edition 2026-11-15 umgestellt** (`http://snomed.info/sct/11000274103/version/20261115`, basiert auf International 2026-10-01; vorher: International 2025-07-01) im Expansions-Manifest und im `$sct`-Alias, gemäß der MII Terminology Version Policy für v2027.
 - Das Beispiel der Studienbeteiligten nennt das Profil `MII_PR_Studie_Rolle_Beteiligte_Person` (in Studie 2027.0.0 umbenannt, Canonical unverändert).
 - Logical-Model-UML an Logical Model und Profile angeglichen (Panel-Katalog, Farben nach Herkunftsmodul).
+- **Beschreibungen auf Englisch mit deutscher Übersetzung.** Jedes Profil, jede Extension, jedes Logical Model, ValueSet, CodeSystem und jede ConceptMap trägt eine englische `description` und den deutschen Text als `translation`-Extension; Beispiele und Panel-Templates haben englische Titel und Beschreibungen, die deutsche Fassung steht in der deutschen Artefaktliste. Die Beschreibungen der Profile zu Immunhistochemie, In-situ-Hybridisierung, MSI und HER2 sagen, was gemessen wird, und nennen die verwandten Profile; Profile, die von einem Profil des Moduls Onkologie ableiten, nennen ihr Elternprofil.
 
 **Entfernt**
 - NamingSystem `mii-ns-mtb-nct` (siehe NCT-Identifier oben) sowie die Kopien von `mii-ns-studie-drks` und `mii-ns-studie-eudract`; das Modul Studie 2027.0.0 definiert die beiden letzteren unter derselben ID und URI.
 - Abhängigkeit `de.medizininformatikinitiative.kerndatensatz.biobank`: Das einzige daraus referenzierte Artefakt, `MII_PR_Biobank_Specimen_Bioprobe_Core`, wird mit dem Basismodul 2027.0.0 ausgeliefert.
 
 **Behoben**
+- Titel, die mehrere Ressourcen trugen, sind jetzt eindeutig, zum Beispiel die Immunhistochemie-Profile HER2 und PD-L1 und das ValueSet `mii-vs-mtb-response-befund-beurteilungsmethode`. Geändert sind nur die Titel; IDs, Namen und Canonicals bleiben gleich.
 - Einleitungstexte der Artefaktseiten: Reste der früheren Simplifier-Seiten, Suchparameter-Listen und Tippfehler bereinigt; Einleitungshinweise beginnen nicht mehr mit einem HTML-Kommentar.
 
 
