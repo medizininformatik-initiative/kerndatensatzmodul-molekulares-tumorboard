@@ -53,12 +53,12 @@ IG until you do:
 
 | Placeholder | Where |
 |---|---|
-| `2027.0.0-ballot.1` | `version.fsh`, `meta-profile.fsh`, `cps-rules.fsh` |
+| `2027.0.0` | `version.fsh`, `meta-profile.fsh`, `cps-rules.fsh` |
 | `mtb` | `version.fsh` (package id + canonical of the package source) |
-| `2026` | `version.fsh` (`resource-effectivePeriod.start`) |
+| `2027` | `version.fsh` (`resource-effectivePeriod.start`) |
 | `2024` | `crmi.fsh` (`artifact-copyrightLabel`) |
 | `thomas.debertshaeuser@charite.de` | `crmi.fsh` (`artifact-author`) |
-| `2026-03-30` | passed in at the call site: `insert CRMIApprovalDate(2026-03-30)` |
+| `2026-12-30` | passed in at the call site: `insert CRMIApprovalDate(2026-12-30)` |
 | `C3262` | passed in at the call site: `insert CRMIArtifactTopic(…, C3262)` |
 
 `input/fsh/profiles/example-patient.fsh` and

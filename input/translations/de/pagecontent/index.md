@@ -30,8 +30,8 @@ Das Modul Molekulares Tumorboard ist explizit
 
 | Veröffentlichung |               |
 |------------------|---------------|
-| Datum            | 2026-03-30 |
-| Version          | 2026.0.1 (CalVer `JJJJ.n.n`) |
+| Datum            | 2026-12-30 |
+| Version          | 2027.0.0 (CalVer `JJJJ.n.n`) |
 | Status           | active        |
 | Realm            | DE            |
 
