@@ -1,0 +1,17 @@
+{
+   "package-id": "de.medizininformatikinitiative.kerndatensatz.mtb",
+   "version": "2027.0.0",
+   "path": "https://medizininformatik-initiative.github.io/kerndatensatzmodul-molekulares-tumorboard/2027.0.0",
+   "mode": "milestone",
+   "status": "release",
+   "sequence": "2027",
+   "desc": "Release 2027.0.0 der 2027er Linie: Ergebnis der Ballotierung, alle MII-Abhaengigkeiten auf den veroeffentlichten 2027er Staenden (meta, base, medikation, onkologie, patho, studie 2027.0.0, molgen 2027.0.2), Biobank-Abhaengigkeit entfernt, Studien-Identifier und Studieneinschluss-Anfrage am Modul Studie ausgerichtet, Variantenprofile mit verpflichtendem DNA-Change-Type.",
+   "first": false,
+   "title": "MII Implementation Guide Molecular Tumor Board",
+   "ci-build": "https://medizininformatik-initiative.github.io/kerndatensatzmodul-molekulares-tumorboard/branches/dev/",
+   "category": "Research",
+   "introduction": "FHIR profiles for molecular tumor board (MTB) documentation based on the DNPM dataset (Deutsches Netzwerk für Personalisierte Medizin), complementing the MII core dataset oncology module.",
+   "registry-description": "Medizininformatik Initiative - Modul Molekulares Tumorboard",
+   "registry-country": "de",
+   "registry-authority": "Medical Informatics Initiative (MII)"
+}

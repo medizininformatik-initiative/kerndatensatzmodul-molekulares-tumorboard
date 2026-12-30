@@ -1,0 +1,36 @@
+.DS_Store
+_preprocessed
+fhirpkg.lock.json
+Thumbs.db
+/input-cache
+/output
+/temp
+/template
+fhirpkg.lock.json
+.idea/
+kerndatensatzmodul-molekulares-tumorboard.iml
+.inflator.json
+validator_cli.jar
+
+# Auto-generated SUSHI files that cause merge conflicts
+fsh-generated/fsh-index.txt
+fsh-generated/fsh-index.json
+fsh-generated/data/fsh-index.json
+fsh-generated/includes/fsh-link-references.md*.bak
+publisher.jar
+node_modules/
+*.log
+
+# IG Publisher build artifacts written into the repo root
+/Requirements-fromNarrative.json
+/translations/
+# but the migration evidence trail IS committed (mii-ig-migration guardrail 7)
+!migration-log/*.log
+
+# Laufzeit-Artefakte der Validierungs-Workflows — nie einchecken (stale
+# Kopien kollidieren mit dem frischen Report und wurden als aktueller Stand
+# fehlinterpretiert):
+validation.json
+validation.html
+validation-output/
+.validation-history/

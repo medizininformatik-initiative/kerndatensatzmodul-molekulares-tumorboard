@@ -1,0 +1,24 @@
+Instance: MII-EXA-MTB-BRCAness-1
+InstanceOf: MII_PR_MTB_BRCAness
+Usage: #example
+Title: "Example BRCAness analysis"
+Description: "This example describes a BRCAness analysis, which represents the behaviour of a tumor with regard to BRCA-like properties."
+
+* insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-brcaness)
+* status = #final
+
+* category[labCategory].coding.system = $fhir-observation-category
+* category[labCategory].coding.code = #laboratory "Laboratory"
+* category[geCategory].coding.system = $hl7-v2-0074
+* category[geCategory].coding.code = #GE "Genetic Test"
+
+* code = $mii-cs-mtb-molekulare-biomarker#brcaness "BRCAness"
+
+* subject = Reference(Patient/mii-exa-mtb-patient)
+* specimen = Reference(Specimen/mii-exa-mtb-specimen)
+
+* interpretation = http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation#H "High"
+// Components
+* component[gene-studied].code.coding.system = $LNC
+* component[gene-studied].code.coding.code = $LNC#48018-6 "Gene studied [ID]"
+* component[gene-studied].valueCodeableConcept = #HGNC:1100 "BRCA1"

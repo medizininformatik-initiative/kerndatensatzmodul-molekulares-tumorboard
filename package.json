@@ -1,0 +1,45 @@
+{
+  "name": "de.medizininformatikinitiative.kerndatensatz.mtb",
+  "version": "2027.0.0",
+  "description": "Medizininformatik Initiative - Modul Molekulares Tumorboard. Version 2027.0.0. Release Notes: https://medizininformatik-initiative.github.io/kerndatensatzmodul-molekulares-tumorboard/changes.html",
+  "keywords": [
+    "MII",
+    "KDS",
+    "MTB",
+    "Molekulares Tumorboard"
+  ],
+  "license": "CC0-1.0",
+  "canonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ImplementationGuide/mii-ig-mtb-de",
+  "url": "https://simplifier.net/mii-erweiterungsmodul-molekulares-tumorboard",
+  "title": "MII IG Molekulares Tumorboard",
+  "author": "Medizininformatik Initiative",
+  "jurisdiction": "http://unstats.un.org/unsd/methods/m49/m49.htm#276",
+  "fhirVersions": [
+    "4.0.1"
+  ],
+  "language": "de-DE",
+  "homepage": "https://www.medizininformatik-initiative.de",
+  "maintainers": [
+    {
+      "name": "Medizininformatik Initiative"
+    }
+  ],
+  "bugs": {
+    "url": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-molekulares-tumorboard/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-molekulares-tumorboard.git"
+  },
+  "dependencies": {
+    "de.basisprofil.r4": "1.6.0",
+    "de.medizininformatikinitiative.kerndatensatz.base": "2027.0.0",
+    "de.medizininformatikinitiative.kerndatensatz.medikation": "2027.0.0",
+    "de.medizininformatikinitiative.kerndatensatz.meta": "2027.0.0",
+    "de.medizininformatikinitiative.kerndatensatz.molgen": "2027.0.2",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie": "2027.0.0",
+    "de.medizininformatikinitiative.kerndatensatz.patho": "2027.0.0",
+    "de.medizininformatikinitiative.kerndatensatz.studie": "2027.0.0",
+    "hl7.fhir.uv.genomics-reporting": "3.0.0"
+  }
+}

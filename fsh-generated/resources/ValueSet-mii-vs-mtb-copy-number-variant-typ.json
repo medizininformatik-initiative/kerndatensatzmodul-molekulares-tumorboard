@@ -1,0 +1,61 @@
+{
+  "resourceType": "ValueSet",
+  "status": "active",
+  "name": "MII_VS_MTB_Copy_Number_Variant_Typ",
+  "id": "mii-vs-mtb-copy-number-variant-typ",
+  "title": "MII VS MTB Copy Number Variant Typ",
+  "description": "DNA change types of a copy number variant (Sequence Ontology): copy number variation and its two directions.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "DNA-Change-Types eines Copy Number Variant (Sequence Ontology): Copy Number Variation und ihre beiden Richtungen."
+          }
+        ]
+      }
+    ]
+  },
+  "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-copy-number-variant-typ",
+  "version": "2027.0.0",
+  "publisher": "Medizininformatik Initiative",
+  "contact": [
+    {
+      "telecom": [
+        {
+          "system": "url",
+          "value": "https://www.medizininformatik-initiative.de"
+        }
+      ]
+    }
+  ],
+  "experimental": false,
+  "language": "de-DE",
+  "compose": {
+    "include": [
+      {
+        "system": "http://www.sequenceontology.org",
+        "concept": [
+          {
+            "code": "SO:0001019",
+            "display": "copy_number_variation"
+          },
+          {
+            "code": "SO:0001742",
+            "display": "copy_number_gain"
+          },
+          {
+            "code": "SO:0001743",
+            "display": "copy_number_loss"
+          }
+        ]
+      }
+    ]
+  }
+}

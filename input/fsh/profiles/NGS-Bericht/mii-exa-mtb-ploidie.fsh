@@ -1,0 +1,10 @@
+Instance: MII-EXA-MTB-Ploidie-1
+InstanceOf: MII_PR_MTB_Ploidie
+Usage: #example
+Title: "Example ploidy"
+Description: "Example of the overall ploidy of the tumor."
+
+* insert Example_Header(https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ploidie)
+* status = #registered
+* valueQuantity.value = 2.4
+* interpretation = $hl7-v3-observation-interpretation#H "High"

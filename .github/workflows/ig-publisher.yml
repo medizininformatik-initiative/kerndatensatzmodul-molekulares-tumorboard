@@ -1,0 +1,40 @@
+# IG build + GitHub Pages branch preview.
+#
+# Thin caller of the reusable build in mii-kds-module-template
+# (.github/workflows/ci_build.yml). Steps, toolchain pins and the preview
+# layout (gh-pages/branches/<branch>/) live there; this file says when to
+# build and which module-specific hooks run. Dependabot proposes a new SHA
+# with each template release (docs/adr/0006 in the template).
+name: IG build and preview
+
+on:
+  push:
+    branches:
+      - "**"
+      - "!main"
+      - "!gh-pages"
+      - "!fsh-generated"
+  workflow_dispatch:
+
+permissions:
+  contents: write # push previews to the gh-pages branch
+  pages: write # PAGES_ACTIONS_ENABLED deploy path
+  id-token: write # deploy-pages OIDC
+  pull-requests: write # upsert the preview-URL PR comment
+  issues: write # PR comments go through the issues API
+
+concurrency:
+  # Serialize every writer of the gh-pages branch (previews, cleanup and the
+  # formal go-publish share this group). Queue, never cancel.
+  group: gh-pages-writes
+  cancel-in-progress: false
+
+jobs:
+  build:
+    uses: medizininformatik-initiative/mii-kds-module-template/.github/workflows/ci_build.yml@24fb6aeb5fddf946405ec79d662286adc3ec95cc # v1.0.3
+    with:
+      # full-ig.zip is about 120 MB for this module; GitHub rejects files over
+      # 100 MB, so the preview push to gh-pages fails with it. Remove once the
+      # template drops heavy files itself (mii-kds-module-template#92).
+      post-build-command: rm -f output/full-ig.zip
+    secrets: inherit

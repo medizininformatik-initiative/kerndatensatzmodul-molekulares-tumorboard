@@ -1,0 +1,62 @@
+{
+  "resourceType": "CodeSystem",
+  "status": "active",
+  "content": "complete",
+  "name": "MII_CS_MTB_GenomicStudyAnalysis_DeviceFunction",
+  "id": "mii-cs-mtb-genomicanalysis-devicefunction",
+  "title": "MII CS GenomicAnalysis DeviceType",
+  "description": "Code system with the kinds of devices and products used in an NGS analysis.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Codesystem mit den Arten von Geräten und Produkten, die im Rahmen einer NGS-Analyse genutzt werden."
+          }
+        ]
+      }
+    ]
+  },
+  "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-genomicanalysis-devicefunction",
+  "concept": [
+    {
+      "code": "sequencing-device",
+      "display": "Sequenziergerät"
+    },
+    {
+      "code": "sequencing-kit",
+      "display": "Sequenzier-Kit"
+    },
+    {
+      "code": "library-preparation-kit",
+      "display": "Library-Preparation Kit"
+    },
+    {
+      "code": "gene-panel",
+      "display": "Genpanel",
+      "definition": "Sequenzier-Panel-Produkt (Genpanel) — Katalogebene via DeviceDefinition-Template. TODO:REVIEW (2026-09-14 ergaenzt fuer den Panel-Katalog)"
+    }
+  ],
+  "version": "2027.0.0",
+  "publisher": "Medizininformatik Initiative",
+  "contact": [
+    {
+      "telecom": [
+        {
+          "system": "url",
+          "value": "https://www.medizininformatik-initiative.de"
+        }
+      ]
+    }
+  ],
+  "experimental": false,
+  "language": "de-DE",
+  "caseSensitive": true,
+  "count": 4
+}

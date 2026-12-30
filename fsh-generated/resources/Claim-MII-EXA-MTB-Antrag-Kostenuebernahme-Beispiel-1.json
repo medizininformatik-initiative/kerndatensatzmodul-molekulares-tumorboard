@@ -1,0 +1,65 @@
+{
+  "resourceType": "Claim",
+  "id": "MII-EXA-MTB-Antrag-Kostenuebernahme-Beispiel-1",
+  "meta": {
+    "profile": [
+      "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme|2027.0.0"
+    ]
+  },
+  "insurance": [
+    {
+      "focal": true,
+      "sequence": 1,
+      "coverage": {
+        "reference": "Coverage/MyCoverage"
+      }
+    }
+  ],
+  "careTeam": [
+    {
+      "sequence": 1,
+      "provider": {
+        "reference": "Organization/MyHospital"
+      },
+      "responsible": true
+    }
+  ],
+  "related": [
+    {
+      "relationship": {
+        "coding": [
+          {
+            "code": "initial-claim"
+          }
+        ]
+      }
+    }
+  ],
+  "status": "active",
+  "priority": {
+    "coding": [
+      {
+        "code": "normal",
+        "system": "http://terminology.hl7.org/CodeSystem/processpriority"
+      }
+    ]
+  },
+  "type": {
+    "coding": [
+      {
+        "code": "institutional"
+      }
+    ]
+  },
+  "use": "claim",
+  "patient": {
+    "reference": "Patient/mii-exa-mtb-patient"
+  },
+  "created": "2024-07-07",
+  "provider": {
+    "reference": "Organization/MyHospital"
+  },
+  "prescription": {
+    "reference": "MedicationRequest/mii-exa-mtb-therapieempfehlung-dabrafenib"
+  }
+}

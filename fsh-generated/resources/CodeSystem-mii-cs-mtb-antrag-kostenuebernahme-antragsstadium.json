@@ -1,0 +1,61 @@
+{
+  "resourceType": "CodeSystem",
+  "status": "active",
+  "content": "complete",
+  "name": "MII_CS_MTB_Antrag_Kostenuebernahme_Antragsstadium",
+  "id": "mii-cs-mtb-antrag-kostenuebernahme-antragsstadium",
+  "title": "MII CS Antrag Kostenuebernahme Antragsstadium",
+  "description": "Code system for the stage of a cost coverage request according to DNPM.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Codesystem zum Stadium des Antrags auf Kostenübernahme nach DNPM."
+          }
+        ]
+      }
+    ]
+  },
+  "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-antrag-kostenuebernahme-antragsstadium",
+  "concept": [
+    {
+      "code": "initial-claim",
+      "display": "Erstantrag"
+    },
+    {
+      "code": "revocation",
+      "display": "Widerspruch"
+    },
+    {
+      "code": "follow-up-claim",
+      "display": "Folgeantrag"
+    },
+    {
+      "code": "unknown",
+      "display": "Unbekannt"
+    }
+  ],
+  "version": "2027.0.0",
+  "publisher": "Medizininformatik Initiative",
+  "contact": [
+    {
+      "telecom": [
+        {
+          "system": "url",
+          "value": "https://www.medizininformatik-initiative.de"
+        }
+      ]
+    }
+  ],
+  "experimental": false,
+  "language": "de-DE",
+  "caseSensitive": true,
+  "count": 4
+}
