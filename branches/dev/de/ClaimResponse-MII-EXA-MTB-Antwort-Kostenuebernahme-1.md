@@ -1,6 +1,6 @@
-# 01.05.2023 Krankenkassenantrag Mirvetuximab soravtansine genehmigt - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: Kostenübernahme Mirvetuximab soravtansine genehmigt (01.05.2023) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel ClaimResponse: 01.05.2023 Krankenkassenantrag Mirvetuximab soravtansine genehmigt
+## Beispiel ClaimResponse: Kim Musterperson: Kostenübernahme Mirvetuximab soravtansine genehmigt (01.05.2023)
 
 -------
 

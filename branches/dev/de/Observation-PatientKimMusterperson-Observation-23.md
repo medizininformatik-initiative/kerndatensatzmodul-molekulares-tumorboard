@@ -1,6 +1,6 @@
-# PatientKimMusterperson-Observation-23 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: CT 20.03.2023, keine neue metastasensuspekte Läsion - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Observation: PatientKimMusterperson-Observation-23
+## Beispiel Observation: Kim Musterperson: CT 20.03.2023, keine neue metastasensuspekte Läsion
 
 -------
 

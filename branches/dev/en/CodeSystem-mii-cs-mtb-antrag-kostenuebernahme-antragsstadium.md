@@ -25,7 +25,7 @@ This Code system is referenced in the definition of the following value sets:
   "title" : "MII CS Antrag Kostenuebernahme Antragsstadium",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -34,7 +34,20 @@ This Code system is referenced in the definition of the following value sets:
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Codesystem zum Stadium des Antrags zur Kostenuebernahme nach DNPM",
+  "description" : "Code system for the stage of a cost coverage request according to DNPM.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Codesystem zum Stadium des Antrags auf Kostenübernahme nach DNPM."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

@@ -1,6 +1,6 @@
-# mii-exa-mtb-kim-musterperson-bundle - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: transaction bundle of the MTB case - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Bundle: mii-exa-mtb-kim-musterperson-bundle
+## Example Bundle: Kim Musterperson: transaction bundle of the MTB case
 
 
 

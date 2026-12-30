@@ -1,6 +1,6 @@
-# PatientKimMusterperson-Observation-5 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: CT 2022-07-15, constant fluid collection after liver resection, probably postoperative - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: PatientKimMusterperson-Observation-5
+## Example Observation: Kim Musterperson: CT 2022-07-15, constant fluid collection after liver resection, probably postoperative
 
 -------
 

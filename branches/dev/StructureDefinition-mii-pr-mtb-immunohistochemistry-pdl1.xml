@@ -225,7 +225,7 @@
   <name value="MII_PR_MTB_Immunohistochemistry_PDL1"/>
   <title value="MII PR MTB Immunohistochemistry PD-L1"/>
   <status value="active"/>
-  <date value="2026-12-30T13:45:15+00:00"/>
+  <date value="2026-12-30T15:54:13+00:00"/>
   <publisher value="Medizininformatik-Initiative"/>
   <contact>
     <name value="Medizininformatik-Initiative"/>
@@ -234,7 +234,16 @@
       <value value="https://www.medizininformatik-initiative.de"/>
     </telecom>
   </contact>
-  <description value="Immunhistorchemistry report"/>
+  <description value="Immunohistochemistry PD-L1: expression of PD-L1 on tumour and immune cells with the scores TPS, CPS, IC and TC as components.">
+    <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+      <extension url="lang">
+        <valueCode value="de-DE"/>
+      </extension>
+      <extension url="content">
+        <valueString value="Immunhistochemie PD-L1: Expression von PD-L1 auf Tumor- und Immunzellen mit den Scores TPS, CPS, IC und TC als Komponenten."/>
+      </extension>
+    </extension>
+  </description>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>

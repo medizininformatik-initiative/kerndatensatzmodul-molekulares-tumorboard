@@ -20,6 +20,7 @@ This profile describes the RNA-Seq in the NGS report. The comprehensive represen
 **Usages:**
 
 * Refer to this Profile: [MII PR MTB NGS-Bericht](StructureDefinition-mii-pr-mtb-ngs-bericht.md)
+* CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-rna-seq.json)
 
@@ -149,7 +150,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-rna-se
   "name" : "MII_PR_MTB_RNA_Seq",
   "title" : "MII PR MTB RNA Seq",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -158,7 +159,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-rna-se
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "RNA Seq",
+  "description" : "Result of an RNA sequencing analysis (gene expression); carries no DNA change type.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Ergebnis einer RNA-Sequenzierung (Genexpression); trägt keinen DNA-Change-Type."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

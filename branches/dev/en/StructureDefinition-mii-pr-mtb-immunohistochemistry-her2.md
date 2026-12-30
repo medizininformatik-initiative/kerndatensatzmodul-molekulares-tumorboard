@@ -12,6 +12,7 @@ This profile describes the human epidermal growth factor receptor 2 (HER2) in th
 
 **Usages:**
 
+* CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 * This Profile is not used by any profiles in this Specification
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-immunohistochemistry-her2.json)
@@ -142,7 +143,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-immuno
   "name" : "MII_PR_MTB_IMMUNOHISTOCHEMISTRY_HER2",
   "title" : "MII PR MTB Immunohistochemistry HER2",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -151,7 +152,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-immuno
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Immunhistrchemistry report",
+  "description" : "Immunohistochemistry HER2 (ERBB2): score 0, 1+, 2+, 3+ or indeterminate (LOINC 18474-7). For HER2 amplification by FISH see In Situ Hybridization HER2, for the summarising HER2 status see Biomarker HER2 Status. The oncology module has no HER2 IHC profile of its own but carries the IHC score as a component of its Her2neu status (breast).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Immunhistochemie HER2 (ERBB2): Score 0, 1+, 2+, 3+ oder nicht bestimmbar (LOINC 18474-7). Für die HER2-Amplifikation per FISH siehe In Situ Hybridization HER2, für den zusammenfassenden HER2-Status siehe Biomarker HER2 Status. Das Onkologie-Modul hat kein eigenes HER2-IHC-Profil, führt den IHC-Score aber als Komponente seines Her2neu-Status (Mamma)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

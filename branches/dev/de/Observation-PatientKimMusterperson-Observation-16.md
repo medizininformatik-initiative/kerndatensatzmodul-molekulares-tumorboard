@@ -1,6 +1,6 @@
-# PatientKimMusterperson-Observation-16 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: CT 19.12.2022, progredienter Aszites (ca. 700 ml) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Observation: PatientKimMusterperson-Observation-16
+## Beispiel Observation: Kim Musterperson: CT 19.12.2022, progredienter Aszites (ca. 700 ml)
 
 -------
 

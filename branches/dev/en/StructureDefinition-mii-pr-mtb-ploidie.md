@@ -14,6 +14,7 @@ This profile describes the ploidy. It describes the overall ploidy of the tumor.
 
 * Refer to this Profile: [MII PR MTB NGS-Bericht](StructureDefinition-mii-pr-mtb-ngs-bericht.md)
 * Examples for this Profile: [Observation/MII-EXA-MTB-Ploidie-1](Observation-MII-EXA-MTB-Ploidie-1.md)
+* CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-ploidie.json)
 
@@ -143,7 +144,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-ploidi
   "name" : "MII_PR_MTB_Ploidie",
   "title" : "MII PR MTB Ploidie",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -152,7 +153,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-ploidi
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Beschreibt die Gesamtploidie des Tumors. Die Ploidie ist ein Indikator für die Tumorproliferation und die Tumoraggressivität.",
+  "description" : "Describes the overall ploidy of the tumor. Ploidy is an indicator of tumor proliferation and tumor aggressiveness.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Beschreibt die Gesamtploidie des Tumors. Die Ploidie ist ein Indikator für die Tumorproliferation und die Tumoraggressivität."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

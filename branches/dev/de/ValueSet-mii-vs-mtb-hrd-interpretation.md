@@ -31,7 +31,7 @@
   "title" : "MII VS MTB HRD Interpretation",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -40,7 +40,20 @@
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Interpretation des HRD-Scores als hoch, intermediär oder niedrig (H/I/L aus HL7 v3 ObservationInterpretation).",
+  "description" : "Interpretation of the HRD score as high, intermediate or low (H/I/L from HL7 v3 ObservationInterpretation).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Interpretation des HRD-Scores als hoch, intermediär oder niedrig (H/I/L aus HL7 v3 ObservationInterpretation)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

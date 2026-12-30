@@ -1,6 +1,6 @@
-# MTBChemo1MedicationStatement5-2 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: pegylated liposomal Doxorubicin cycle 5 (2023-04-26) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example MedicationStatement: MTBChemo1MedicationStatement5-2
+## Example MedicationStatement: Kim Musterperson: pegylated liposomal Doxorubicin cycle 5 (2023-04-26)
 
 -------
 

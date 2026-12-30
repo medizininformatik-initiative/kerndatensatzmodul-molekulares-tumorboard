@@ -1,6 +1,6 @@
-# PatientKimMusterperson-Procedure-4a - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: surgery intraperitoneal tissue resection (2021-09-30) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Procedure: PatientKimMusterperson-Procedure-4a
+## Example Procedure: Kim Musterperson: surgery intraperitoneal tissue resection (2021-09-30)
 
 -------
 

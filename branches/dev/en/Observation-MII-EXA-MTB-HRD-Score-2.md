@@ -1,6 +1,6 @@
-# Beispiel HRD-Score (intermediär) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Example HRD score (intermediate) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: Beispiel HRD-Score (intermediär)
+## Example Observation: Example HRD score (intermediate)
 
 -------
 

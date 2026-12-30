@@ -34,7 +34,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-panel-
   "name" : "MII_EX_MTB_Panel_Gene_List",
   "title" : "MII EX MTB Panel Gene List",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -43,7 +43,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-panel-
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Genliste eines Sequenzier-Panels als Kanonische Referenz auf ein ValueSet mit HGNC-Genen, optional nach analytischem Scope (SNV/Fusion) unterschieden.",
+  "description" : "Gene list of a sequencing panel as a canonical reference to a ValueSet of HGNC genes, optionally distinguished by analytical scope (SNV/fusion).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Genliste eines Sequenzier-Panels als kanonische Referenz auf ein ValueSet mit HGNC-Genen, optional nach analytischem Scope (SNV/Fusion) unterschieden."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -66,7 +79,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-panel-
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX MTB Panel Gene List",
-      "definition" : "Genliste eines Sequenzier-Panels als Kanonische Referenz auf ein ValueSet mit HGNC-Genen, optional nach analytischem Scope (SNV/Fusion) unterschieden."
+      "definition" : "Gene list of a sequencing panel as a canonical reference to a ValueSet of HGNC genes, optionally distinguished by analytical scope (SNV/fusion)."
     },
     {
       "id" : "Extension.extension",

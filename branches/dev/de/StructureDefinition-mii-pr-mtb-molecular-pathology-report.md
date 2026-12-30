@@ -14,6 +14,7 @@ Dieses Profil beschreibt den Molekular-Pathologie-Befund.
 
 * Refer to this Profil: [MII PR MTB Behandlungsepisode](StructureDefinition-mii-pr-mtb-behandlungsepisode.md)
 * Examples for this Profil: [DiagnosticReport/PatientKimMusterperson-MolecularPathologyReport-1](DiagnosticReport-PatientKimMusterperson-MolecularPathologyReport-1.md)
+* CapabilityStatements using this Profil: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-molecular-pathology-report.json)
 
@@ -74,7 +75,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-m
   "name" : "MII_PR_MTB_Molecular_Pathology_Report",
   "title" : "MII PR MTB Molecular Pathology Report",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -83,7 +84,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-m
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Molecular pathology report",
+  "description" : "Molecular pathology report: report of the pathology institute (LOINC 60568-3) that bundles the individual immunohistochemistry and in situ hybridization findings of a specimen.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Molekularpathologie-Befund: Bericht des Pathologie-Instituts (LOINC 60568-3), der die Einzelbefunde der Immunhistochemie und In Situ Hybridization einer Probe bündelt."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

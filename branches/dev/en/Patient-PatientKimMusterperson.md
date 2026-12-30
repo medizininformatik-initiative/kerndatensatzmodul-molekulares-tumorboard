@@ -1,6 +1,6 @@
-# PatientKimMusterperson - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: patient - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Patient: PatientKimMusterperson
+## Example Patient: Kim Musterperson: patient
 
 -------
 

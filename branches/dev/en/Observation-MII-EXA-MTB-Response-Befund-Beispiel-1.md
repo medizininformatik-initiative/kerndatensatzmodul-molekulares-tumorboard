@@ -1,6 +1,6 @@
-# Beispiel fuer einen Response Befund - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Example response assessment - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: Beispiel fuer einen Response Befund
+## Example Observation: Example response assessment
 
 -------
 

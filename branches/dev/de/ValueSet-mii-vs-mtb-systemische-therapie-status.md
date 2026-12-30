@@ -31,7 +31,7 @@
   "title" : "MII VS MTB Systemtherapie Status",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -40,7 +40,20 @@
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Einschränkung der Status für Systemtherapie",
+  "description" : "Restriction of the status values for a systemic therapy.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Einschränkung der Status für die systemische Therapie."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

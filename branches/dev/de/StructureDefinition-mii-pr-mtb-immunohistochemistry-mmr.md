@@ -12,6 +12,7 @@ Dieses Profil beschreibt die DNA-Mismatch-Reparatur (MMR) und Mikrosatellitenins
 
 **Usages:**
 
+* CapabilityStatements using this Profil: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 * This Profil is not used by any profiles in this Specification
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-immunohistochemistry-mmr.json)
@@ -182,7 +183,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-i
   "name" : "MII_PR_MTB_Immunohistochemistry_MMR",
   "title" : "MII PR MTB Immunohistochemistry Mismatch Repair Status",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -191,7 +192,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-i
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Immunhistorchemistry report",
+  "description" : "Immunohistochemistry mismatch repair (MMR): expression of the MMR proteins MLH1, MSH2, MSH6 and PMS2 (optionally MSH3, MLH3) as components and the resulting MMR status (proficient/deficient).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Immunhistochemie Mismatch-Reparatur (MMR): Expression der MMR-Proteine MLH1, MSH2, MSH6 und PMS2 (optional MSH3, MLH3) als Komponenten und daraus der MMR-Status (profizient/defizient)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

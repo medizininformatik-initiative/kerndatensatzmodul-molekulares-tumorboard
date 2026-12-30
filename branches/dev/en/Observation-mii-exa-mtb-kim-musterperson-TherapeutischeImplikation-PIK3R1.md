@@ -1,6 +1,6 @@
-# PIK3R1 Therapeutische Implikation - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# PIK3R1 therapeutic implication - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: PIK3R1 Therapeutische Implikation
+## Example Observation: PIK3R1 therapeutic implication
 
 -------
 

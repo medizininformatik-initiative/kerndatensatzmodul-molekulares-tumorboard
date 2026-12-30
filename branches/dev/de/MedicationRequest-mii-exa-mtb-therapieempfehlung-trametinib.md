@@ -1,6 +1,6 @@
-# mii-exa-mtb-therapieempfehlung-trametinib - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Therapieempfehlung Trametinib - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel MedicationRequest: mii-exa-mtb-therapieempfehlung-trametinib
+## Beispiel MedicationRequest: Therapieempfehlung Trametinib
 
 -------
 

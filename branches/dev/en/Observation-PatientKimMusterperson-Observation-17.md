@@ -1,6 +1,6 @@
-# PatientKimMusterperson-Observation-17 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: CT 2022-12-19, increasing irregular contrast enhancement of the peritoneum - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: PatientKimMusterperson-Observation-17
+## Example Observation: Kim Musterperson: CT 2022-12-19, increasing irregular contrast enhancement of the peritoneum
 
 -------
 

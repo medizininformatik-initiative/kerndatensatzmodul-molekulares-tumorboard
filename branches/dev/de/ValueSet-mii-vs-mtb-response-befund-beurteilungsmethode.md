@@ -1,6 +1,6 @@
-# MII VS Response Befund Beurteilungsmethode - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# MII VS MTB Response Befund Beurteilungsmethode - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## ValueSet: MII VS Response Befund Beurteilungsmethode 
+## ValueSet: MII VS MTB Response Befund Beurteilungsmethode 
 
  **References** 
 
@@ -28,10 +28,10 @@
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-response-befund-beurteilungsmethode",
   "version" : "2027.0.0",
   "name" : "MII_VS_MTB_Beurteilungsmethode",
-  "title" : "MII VS Response Befund Beurteilungsmethode",
+  "title" : "MII VS MTB Response Befund Beurteilungsmethode",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -40,7 +40,20 @@
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "ValueSet Beurteilungsmethode eines Response Befunds",
+  "description" : "ValueSet for the assessment method of a response finding.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "ValueSet für die Beurteilungsmethode eines Response-Befunds."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

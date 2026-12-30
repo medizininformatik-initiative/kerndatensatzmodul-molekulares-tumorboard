@@ -11,6 +11,7 @@ Specialized profile for HER2 in-situ hybridization (ISH/FISH).
 **Usages:**
 
 * Examples for this Profile: [Observation/PatientKimMusterperson-MolecularPathologyObs-FISH-0a-Her2neu-](Observation-PatientKimMusterperson-MolecularPathologyObs-FISH-0a-Her2neu-.md)
+* CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-insituhybridization-her2.json)
 
@@ -140,7 +141,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-insitu
   "name" : "MII_PR_MTB_INSITUHYBRIDIZATION_HER2",
   "title" : "MII PR MTB In Situ Hybridization HER2",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -149,7 +150,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-insitu
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "HER2/ERBB2 In Situ Hybridization (FISH) Bericht. Basiert auf LOINC Panel 74885-5.",
+  "description" : "In Situ Hybridization HER2 (ERBB2): HER2/CEP17 ratio and target and reference signals per nucleus by FISH (LOINC panel 74885-5). For the IHC score see Immunohistochemistry HER2.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "In Situ Hybridization HER2 (ERBB2): HER2/CEP17-Ratio sowie Ziel- und Referenzsignale pro Zellkern per FISH (LOINC-Panel 74885-5). Für den IHC-Score siehe Immunohistochemistry HER2."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

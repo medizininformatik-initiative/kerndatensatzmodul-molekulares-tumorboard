@@ -1,6 +1,6 @@
-# Beispiel fuer BRAF Mutation MTB Diagnostische Implikation - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Example diagnostic implication of a BRAF mutation - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: Beispiel fuer BRAF Mutation MTB Diagnostische Implikation
+## Example Observation: Example diagnostic implication of a BRAF mutation
 
 -------
 

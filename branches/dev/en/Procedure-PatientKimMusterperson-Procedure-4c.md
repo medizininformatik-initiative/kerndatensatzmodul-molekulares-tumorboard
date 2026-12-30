@@ -1,6 +1,6 @@
-# PatientKimMusterperson-Procedure-4c - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: surgery salpingectomy (2021-09-30) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Procedure: PatientKimMusterperson-Procedure-4c
+## Example Procedure: Kim Musterperson: surgery salpingectomy (2021-09-30)
 
 -------
 

@@ -1,6 +1,6 @@
-# Empfehlung Biopsie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Recommendation: biopsy - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example ServiceRequest: Empfehlung Biopsie
+## Example ServiceRequest: Recommendation: biopsy
 
 -------
 

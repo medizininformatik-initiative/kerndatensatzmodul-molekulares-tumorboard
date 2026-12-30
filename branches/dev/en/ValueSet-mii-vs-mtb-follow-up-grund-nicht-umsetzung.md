@@ -33,7 +33,7 @@ No Expansion for this valueset (Unknown Code System)
   "title" : "MII VS Follow-Up Grund Nicht-Umsetzung",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -42,7 +42,20 @@ No Expansion for this valueset (Unknown Code System)
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "ValueSet zum Follow-Up Grund Nicht-Umsetzung des Therapieplans. Abgeleitet von mii-cs-mtb-systemische-therapie-status-grund",
+  "description" : "ValueSet for the reason the therapy plan was not implemented, as recorded at follow-up. Derived from mii-cs-mtb-systemische-therapie-status-grund.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "ValueSet zum Grund der Nicht-Umsetzung des Therapieplans im Follow-up. Abgeleitet von mii-cs-mtb-systemische-therapie-status-grund."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

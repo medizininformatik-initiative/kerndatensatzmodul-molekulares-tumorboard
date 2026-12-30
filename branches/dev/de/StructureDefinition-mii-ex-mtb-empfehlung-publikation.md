@@ -65,7 +65,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-e
   "name" : "MII_EX_MTB_Empfehlung_Publikation",
   "title" : "MII EX MTB Empfehlung Publikation",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -74,7 +74,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-e
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Verweis auf Publikation der (einzelnen) Empfehlung",
+  "description" : "Reference to a publication supporting the (individual) recommendation.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Verweis auf eine Publikation zur (einzelnen) Empfehlung."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -105,7 +118,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-e
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX MTB Empfehlung Publikation",
-      "definition" : "Verweis auf Publikation der (einzelnen) Empfehlung"
+      "definition" : "Reference to a publication supporting the (individual) recommendation."
     },
     {
       "id" : "Extension.extension",

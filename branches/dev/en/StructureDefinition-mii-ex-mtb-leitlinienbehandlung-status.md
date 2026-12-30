@@ -44,7 +44,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-leitli
   "name" : "MII_EX_MTB_Leitlinienbehandlung_Status",
   "title" : "MII EX MTB Leitlinienbehandlung Status",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -53,7 +53,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-leitli
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Status der Behandlung nach Leitlinie",
+  "description" : "Status of the treatment according to the clinical guideline.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Status der Behandlung nach Leitlinie."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -76,7 +89,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-leitli
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX MTB Leitlinienbehandlung Status",
-      "definition" : "Status der Behandlung nach Leitlinie"
+      "definition" : "Status of the treatment according to the clinical guideline."
     },
     {
       "id" : "Extension.extension",

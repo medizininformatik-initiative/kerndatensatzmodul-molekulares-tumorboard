@@ -1,6 +1,6 @@
-# MTBChemo2Procedure - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: Vortherapie Mirvetuximab soravtansine (24.06.2023 bis 12.10.2023) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Procedure: MTBChemo2Procedure
+## Beispiel Procedure: Kim Musterperson: Vortherapie Mirvetuximab soravtansine (24.06.2023 bis 12.10.2023)
 
 -------
 

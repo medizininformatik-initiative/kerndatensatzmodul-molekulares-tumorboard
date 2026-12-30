@@ -1,6 +1,6 @@
-# PatientKimMusterperson-Observation-19 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: CT 19.12.2022, V. a. Lokalrezidiv im kleinen Becken - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Observation: PatientKimMusterperson-Observation-19
+## Beispiel Observation: Kim Musterperson: CT 19.12.2022, V. a. Lokalrezidiv im kleinen Becken
 
 -------
 

@@ -1,6 +1,6 @@
-# PatientKimMusterperson-Observation-26 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: CT 2023-10-22, minor ascites in the lesser pelvis - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: PatientKimMusterperson-Observation-26
+## Example Observation: Kim Musterperson: CT 2023-10-22, minor ascites in the lesser pelvis
 
 -------
 

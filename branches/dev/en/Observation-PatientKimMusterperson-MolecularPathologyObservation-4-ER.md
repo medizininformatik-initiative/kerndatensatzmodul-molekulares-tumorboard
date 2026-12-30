@@ -1,6 +1,6 @@
-# PatientKimMusterperson-MolecularPathologyObservation-4-ER - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: IHC oestrogen receptor - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: PatientKimMusterperson-MolecularPathologyObservation-4-ER
+## Example Observation: Kim Musterperson: IHC oestrogen receptor
 
 -------
 

@@ -1,6 +1,6 @@
-# Beispiel fuer eine Follow-Up Clinical Impression - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Beispiel Follow-up - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel ClinicalImpression: Beispiel fuer eine Follow-Up Clinical Impression 
+## Beispiel ClinicalImpression: Beispiel Follow-up
 
 -------
 

@@ -1,6 +1,6 @@
-# PatientKimMusterperson-PrimaryDiagnosis-2 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: primary diagnosis C48.2 (peritoneum) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Condition: PatientKimMusterperson-PrimaryDiagnosis-2
+## Example Condition: Kim Musterperson: primary diagnosis C48.2 (peritoneum)
 
 -------
 

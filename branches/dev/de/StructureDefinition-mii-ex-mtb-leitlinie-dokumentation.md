@@ -77,7 +77,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-l
   "name" : "MII_EX_MTB_Leitlinie_Dokumentation",
   "title" : "MII EX MTB Leitlinie Dokumentation",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -86,7 +86,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-l
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Dokumentation zur Leitlinien-konformen Umsetzung der Prozedur",
+  "description" : "Documentation of the guideline-conformant conduct of the procedure.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Dokumentation zur leitlinienkonformen Umsetzung der Prozedur."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -109,7 +122,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-l
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX MTB Leitlinie Dokumentation",
-      "definition" : "Dokumentation zur Leitlinien-konformen Umsetzung der Prozedur"
+      "definition" : "Documentation of the guideline-conformant conduct of the procedure."
     },
     {
       "id" : "Extension.extension:Therapielinie",

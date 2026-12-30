@@ -1,6 +1,6 @@
-# PatientKimMusterperson-AscitesSpecimen-2 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: Aszitesprobe (01.02.2023) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Specimen: PatientKimMusterperson-AscitesSpecimen-2
+## Beispiel Specimen: Kim Musterperson: Aszitesprobe (01.02.2023)
 
 -------
 

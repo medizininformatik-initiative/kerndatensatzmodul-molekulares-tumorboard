@@ -1,6 +1,6 @@
-# mii-exa-mtb-therapieempfehlung-kombinationstherapie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Therapieempfehlung Kombinationstherapie Dabrafenib/Trametinib - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel RequestGroup: mii-exa-mtb-therapieempfehlung-kombinationstherapie
+## Beispiel RequestGroup: Therapieempfehlung Kombinationstherapie Dabrafenib/Trametinib
 
 -------
 

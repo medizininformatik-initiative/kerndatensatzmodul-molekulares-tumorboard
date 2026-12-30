@@ -33,7 +33,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-ngs-be
   "name" : "MII_EX_MTB_NGS_Bericht_Genomic_Study",
   "title" : "MII EX MTB NGS Bericht Metadaten",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -42,7 +42,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-ngs-be
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Metadaten des NGS-Berichts",
+  "description" : "Metadata of the NGS report.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Metadaten des NGS-Berichts."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -65,7 +78,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-ngs-be
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX MTB NGS Bericht Metadaten",
-      "definition" : "Metadaten des NGS-Berichts"
+      "definition" : "Metadata of the NGS report."
     },
     {
       "id" : "Extension.extension",

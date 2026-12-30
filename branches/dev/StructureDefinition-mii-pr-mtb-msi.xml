@@ -125,9 +125,9 @@
   <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-msi"/>
   <version value="2027.0.0"/>
   <name value="MII_PR_MTB_Immunohistochemistry_MSI"/>
-  <title value="MII PR MTB Immunohistochemistry Microsatellite Instability"/>
+  <title value="MII PR MTB Immunohistochemistry MSI"/>
   <status value="active"/>
-  <date value="2026-12-30T13:45:15+00:00"/>
+  <date value="2026-12-30T15:54:13+00:00"/>
   <publisher value="Medizininformatik-Initiative"/>
   <contact>
     <name value="Medizininformatik-Initiative"/>
@@ -136,7 +136,16 @@
       <value value="https://www.medizininformatik-initiative.de"/>
     </telecom>
   </contact>
-  <description value="Immunhistorchemistry report"/>
+  <description value="Microsatellite instability (MSI) as a single result inferred from immunohistochemistry (LOINC 62862-8). Derived from the MSI profile of the molecular genetics module (MII PR MolGen Mikrosatelliteninstabilität). Immunohistochemistry does not measure MSI directly but detects the loss of mismatch repair (MMR) proteins; the results per protein (MLH1, MSH2, MSH6, PMS2) and the MMR status are recorded in Immunohistochemistry Mismatch Repair Status. Mikrosatelliteninstabilität also records MSI determined by immunohistochemistry, PCR or sequencing.">
+    <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+      <extension url="lang">
+        <valueCode value="de-DE"/>
+      </extension>
+      <extension url="content">
+        <valueString value="Mikrosatelliteninstabilität (MSI) als zusammenfassendes Ergebnis aus der Immunhistochemie (LOINC 62862-8). Abgeleitet vom MSI-Profil des Molekulargenetik-Moduls (MII PR MolGen Mikrosatelliteninstabilität). Die Immunhistochemie misst MSI nicht direkt, sondern weist den Verlust von Mismatch-Reparatur-Proteinen (MMR) nach; die Ergebnisse je Protein (MLH1, MSH2, MSH6, PMS2) und der MMR-Status stehen in Immunohistochemistry Mismatch Repair Status. Auch Mikrosatelliteninstabilität erfasst MSI aus Immunhistochemie, PCR oder Sequenzierung."/>
+      </extension>
+    </extension>
+  </description>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>

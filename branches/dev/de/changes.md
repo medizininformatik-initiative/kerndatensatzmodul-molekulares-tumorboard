@@ -61,6 +61,9 @@ Ergebnis der Ballotierung 2027. Diese Version enthält Breaking Changes gegenüb
 * **SNOMED-CT-Pin auf die German Edition 2026-11-15 umgestellt** (`http://snomed.info/sct/11000274103/version/20261115`, basiert auf International 2026-10-01; vorher: International 2025-07-01) im Expansions-Manifest und im `$sct`-Alias, gemäß der MII Terminology Version Policy für v2027.
 * Das Beispiel der Studienbeteiligten nennt das Profil `MII_PR_Studie_Rolle_Beteiligte_Person` (in Studie 2027.0.0 umbenannt, Canonical unverändert).
 * Logical-Model-UML an Logical Model und Profile angeglichen (Panel-Katalog, Farben nach Herkunftsmodul).
+* **Beschreibungen auf Englisch mit deutscher Übersetzung.** Jedes Profil, jede Extension, jedes Logical Model, ValueSet, CodeSystem und jede ConceptMap trägt eine englische `description` und den deutschen Text als `translation`-Extension; Beispiele und Panel-Templates haben englische Titel und Beschreibungen, die deutsche Fassung steht in der deutschen Artefaktliste. Die Beschreibungen der Profile zu Immunhistochemie, In-situ-Hybridisierung, MSI und HER2 sagen, was gemessen wird, und nennen die verwandten Profile; Profile, die von einem Profil des Moduls Onkologie ableiten, nennen ihr Elternprofil.
+* **CapabilityStatement an die Profile angeglichen.** Es führt alle 50 Profile des Moduls auf (vorher 22), ergänzt die Ressourcentypen `Device` und `DeviceDefinition` und korrigiert drei Profil-URLs, die nicht auflösbar waren (MedicationStatement der systemischen Therapie, Tumorkonferenz des Moduls Onkologie). Server, die Konformität erklären, müssen die ergänzten Profile unterstützen.
+* **CapabilityStatement: Suchparameter ohne Definition entfernt.** 38 Suchparameter verwiesen auf `SearchParameter`-Ressourcen, die es weder in diesem Modul noch in einer Abhängigkeit gibt (darunter `prioritaet`, `evidenzgraduierung`, `publikation`, die Kostenübernahme-Parameter an `Claim` und `ClaimResponse` und die HRD-Komponenten). Sie werden nicht mehr verlangt; ihre Definitionen folgen mit einer Fix-Version (2027.0.x). Vier Parameter verweisen jetzt auf die vorhandenen Definitionen des Moduls MolGen (`method-type`, `specimen`, `device` der Genomic Study Analysis) und des Moduls Meta (`supporting-info` am `CarePlan`, vorher `supportingInfo`). Ergänzt sind die Parameter, die die Elternmodule für die Profile verlangen, von denen dieses Modul ableitet, jeweils mit der Definition des Elternmoduls, sodass ein zusammengeführtes CapabilityStatement über die Canonical deduplizieren kann: Onkologie (`Condition`, `CarePlan`, `Procedure`), MolGen (`Observation`, `Procedure`) und Studie (`ResearchStudy`, `ServiceRequest`), zusammen mit `identifier` an `Claim` und `ClaimResponse` und `insurer` am `Claim` insgesamt 55. Parameter der Strahlentherapie-, Operations- und TNM-Profile des Moduls Onkologie sind nicht enthalten.
 
 **Entfernt**
 
@@ -69,6 +72,7 @@ Ergebnis der Ballotierung 2027. Diese Version enthält Breaking Changes gegenüb
 
 **Behoben**
 
+* Titel, die mehrere Ressourcen trugen, sind jetzt eindeutig, zum Beispiel die Immunhistochemie-Profile HER2 und PD-L1 und das ValueSet `mii-vs-mtb-response-befund-beurteilungsmethode`. Geändert sind nur die Titel; IDs, Namen und Canonicals bleiben gleich.
 * Einleitungstexte der Artefaktseiten: Reste der früheren Simplifier-Seiten, Suchparameter-Listen und Tippfehler bereinigt; Einleitungshinweise beginnen nicht mehr mit einem HTML-Kommentar.
 
 #### Version 2027.0.0-ballot.1 (2026-09-15) — Ballot

@@ -1360,7 +1360,7 @@
   <name value="DNPM_LM_PatientRecord"/>
   <title value="DNPM Patient Record"/>
   <status value="active"/>
-  <date value="2026-12-30T13:45:15+00:00"/>
+  <date value="2026-12-30T15:54:13+00:00"/>
   <publisher value="Medizininformatik-Initiative"/>
   <contact>
     <name value="Medizininformatik-Initiative"/>
@@ -1369,7 +1369,16 @@
       <value value="https://www.medizininformatik-initiative.de"/>
     </telecom>
   </contact>
-  <description value="Logical Model for the DNPM DIP MTB Patient Record JSON structure (all 19 top-level keys)"/>
+  <description value="Logical Model for the DNPM DIP MTB Patient Record JSON structure (all 19 top-level keys)">
+    <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+      <extension url="lang">
+        <valueCode value="de-DE"/>
+      </extension>
+      <extension url="content">
+        <valueString value="Logisches Modell für die JSON-Struktur des DNPM-DIP-MTB-Patientendatensatzes (alle 19 Schlüssel der obersten Ebene)"/>
+      </extension>
+    </extension>
+  </description>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>

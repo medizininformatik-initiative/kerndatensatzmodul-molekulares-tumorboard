@@ -1,6 +1,6 @@
-# Beispiel fuer einen GenomicStudyAnalysis - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Beispiel GenomicStudyAnalysis - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Procedure: Beispiel fuer einen GenomicStudyAnalysis
+## Beispiel Procedure: Beispiel GenomicStudyAnalysis
 
 -------
 

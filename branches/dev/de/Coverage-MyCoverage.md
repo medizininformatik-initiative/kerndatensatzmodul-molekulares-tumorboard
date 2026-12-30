@@ -1,6 +1,6 @@
-# MyCoverage - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: Versicherungsverhältnis - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Coverage: MyCoverage
+## Beispiel Coverage: Kim Musterperson: Versicherungsverhältnis
 
 -------
 

@@ -1,6 +1,6 @@
-# PatientKimMusterperson-Procedure-4d - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: OP Atypische Leberresektion (30.09.2021) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Procedure: PatientKimMusterperson-Procedure-4d
+## Beispiel Procedure: Kim Musterperson: OP Atypische Leberresektion (30.09.2021)
 
 -------
 

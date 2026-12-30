@@ -13,6 +13,7 @@ This profile describes the devices, laboratory materials, and software pipelines
 **Usages:**
 
 * Examples for this Profile: [Device/MII-EXA-MTB-Device-Sequencer-1](Device-MII-EXA-MTB-Device-Sequencer-1.md)
+* CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-genomic-study-device.json)
 
@@ -37,7 +38,7 @@ Other representations of profile: [CSV](../StructureDefinition-genomic-study-dev
   "name" : "MII_PR_MTB_Genomic_Study_Device",
   "title" : "Genomic Study Device",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -46,7 +47,20 @@ Other representations of profile: [CSV](../StructureDefinition-genomic-study-dev
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Profil für die Abbildung von Geräten, Labormaterialien und Pipelines, die in der Genomic Study Analysis verwendet werden.",
+  "description" : "Profile for devices, laboratory materials and pipelines used in the Genomic Study Analysis.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Profil für die Abbildung von Geräten, Labormaterialien und Pipelines, die in der Genomic Study Analysis verwendet werden."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

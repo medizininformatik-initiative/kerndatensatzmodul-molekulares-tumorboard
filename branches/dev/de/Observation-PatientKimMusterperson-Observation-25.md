@@ -1,6 +1,6 @@
-# PatientKimMusterperson-Observation-25 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: CT 20.08.2023, fast vollständig regredientes Lokalrezidiv ohne KM-Aufnahme - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Observation: PatientKimMusterperson-Observation-25
+## Beispiel Observation: Kim Musterperson: CT 20.08.2023, fast vollständig regredientes Lokalrezidiv ohne KM-Aufnahme
 
 -------
 

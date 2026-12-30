@@ -47,7 +47,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-oncotr
   "name" : "MII_PR_MTB_Oncotree",
   "title" : "MII PR MTB Oncotree Klassifikation",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -56,7 +56,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-oncotr
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Grad des Tumors nach MSKCC Oncotree Klassifikation",
+  "description" : "Classification of the tumor according to MSKCC OncoTree.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Klassifikation des Tumors nach MSKCC OncoTree."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

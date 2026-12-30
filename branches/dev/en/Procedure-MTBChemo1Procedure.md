@@ -1,6 +1,6 @@
-# MTBChemo1Procedure - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Procedure: MTBChemo1Procedure
+## Example Procedure: Kim Musterperson: prior therapy Carboplatin/pegylated liposomal Doxorubicin (2023-01-04 to 2023-05-24)
 
 -------
 

@@ -1,6 +1,6 @@
-# MTBChemo1MedicationStatement1-2 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: pegliposomales Doxorubicin Zyklus 1 (04.01.2023) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel MedicationStatement: MTBChemo1MedicationStatement1-2
+## Beispiel MedicationStatement: Kim Musterperson: pegliposomales Doxorubicin Zyklus 1 (04.01.2023)
 
 -------
 

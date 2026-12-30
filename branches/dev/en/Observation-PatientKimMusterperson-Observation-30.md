@@ -1,6 +1,6 @@
-# PatientKimMusterperson-Observation-30 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: CT 2023-10-22, mediastinal lymph nodes without contrast enhancement - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: PatientKimMusterperson-Observation-30
+## Example Observation: Kim Musterperson: CT 2023-10-22, mediastinal lymph nodes without contrast enhancement
 
 -------
 

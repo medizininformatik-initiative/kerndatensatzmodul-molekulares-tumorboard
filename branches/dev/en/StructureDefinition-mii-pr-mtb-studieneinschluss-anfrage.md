@@ -199,7 +199,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-studie
   "name" : "MII_PR_MTB_Studieneinschluss_Anfrage",
   "title" : "MII PR MTB Studieneinschluss Anfrage",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -208,7 +208,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-studie
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Anfrage zum Studieneinschluss",
+  "description" : "Request for enrolment in a study; derives from the corresponding profile of the Studie module.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Anfrage zum Studieneinschluss; leitet vom entsprechenden Profil des Moduls Studie ab."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

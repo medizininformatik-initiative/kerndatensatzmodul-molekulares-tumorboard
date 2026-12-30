@@ -681,14 +681,21 @@
       "StructureDefinition.snapshot.element"
     ],
     "http://hl7.org/fhir/StructureDefinition/translation": [
+      "CapabilityStatement.description",
+      "CodeSystem.description",
+      "ConceptMap.description",
       "ImplementationGuide.definition.page.page.page.title",
       "ImplementationGuide.definition.page.page.title",
       "ImplementationGuide.definition.page.title",
+      "ImplementationGuide.definition.resource.description",
+      "ImplementationGuide.definition.resource.name",
+      "StructureDefinition.description",
       "StructureDefinition.differential.element.definition",
       "StructureDefinition.differential.element.short",
       "StructureDefinition.snapshot.element.comment",
       "StructureDefinition.snapshot.element.definition",
-      "StructureDefinition.snapshot.element.short"
+      "StructureDefinition.snapshot.element.short",
+      "ValueSet.description"
     ],
     "http://hl7.org/fhir/StructureDefinition/workflow-relatedArtifact": [
       "Observation"

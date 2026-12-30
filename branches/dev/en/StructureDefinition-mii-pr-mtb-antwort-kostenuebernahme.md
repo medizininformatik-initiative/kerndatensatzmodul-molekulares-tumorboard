@@ -48,7 +48,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-antwor
   "name" : "MII_PR_MTB_Antwort_Kostenuebernahme",
   "title" : "MII PR MTB Anwort Kostenuebernahme",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -57,7 +57,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-antwor
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Antwort auf Antrag Kostenübernahme",
+  "description" : "Response to a cost coverage request.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Antwort auf einen Antrag auf Kostenübernahme."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

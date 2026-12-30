@@ -1,6 +1,6 @@
-# Lokale Tumorausbreitung - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Local tumor spread - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: Lokale Tumorausbreitung
+## Example Observation: Local tumor spread
 
 -------
 

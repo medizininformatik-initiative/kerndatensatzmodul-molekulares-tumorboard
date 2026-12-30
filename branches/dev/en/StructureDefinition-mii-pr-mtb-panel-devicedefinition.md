@@ -15,6 +15,7 @@ The shipped catalog covers eleven products (Oncomine Focus/Focus Plus, Qiagen DH
 **Usages:**
 
 * Examples for this Profile: [DeviceDefinition/mii-dd-mtb-panel-archer-lung-v2](DeviceDefinition-mii-dd-mtb-panel-archer-lung-v2.md), [DeviceDefinition/mii-dd-mtb-panel-basic-ngs](DeviceDefinition-mii-dd-mtb-panel-basic-ngs.md), [DeviceDefinition/mii-dd-mtb-panel-cgp](DeviceDefinition-mii-dd-mtb-panel-cgp.md), [DeviceDefinition/mii-dd-mtb-panel-dhs-3501z](DeviceDefinition-mii-dd-mtb-panel-dhs-3501z.md)... Show 7 more, [DeviceDefinition/mii-dd-mtb-panel-master](DeviceDefinition-mii-dd-mtb-panel-master.md), [DeviceDefinition/mii-dd-mtb-panel-mh600plus](DeviceDefinition-mii-dd-mtb-panel-mh600plus.md), [DeviceDefinition/mii-dd-mtb-panel-ofa-plus](DeviceDefinition-mii-dd-mtb-panel-ofa-plus.md), [DeviceDefinition/mii-dd-mtb-panel-ofa](DeviceDefinition-mii-dd-mtb-panel-ofa.md), [DeviceDefinition/mii-dd-mtb-panel-tcm-ngs](DeviceDefinition-mii-dd-mtb-panel-tcm-ngs.md), [DeviceDefinition/mii-dd-mtb-panel-tso-500](DeviceDefinition-mii-dd-mtb-panel-tso-500.md) and [DeviceDefinition/mii-dd-mtb-panel-wgs](DeviceDefinition-mii-dd-mtb-panel-wgs.md)
+* CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-panel-devicedefinition.json)
 
@@ -39,7 +40,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-panel-
   "name" : "MII_PR_MTB_Panel_DeviceDefinition",
   "title" : "MII PR MTB Panel DeviceDefinition",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -48,7 +49,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-panel-
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Katalog-Template eines Sequenzier-Panel-Produkts (Genpanel): Hersteller, Produktname/Version, analytische Faehigkeiten und Genliste(n). Konkrete Geraete/Kits einer Einrichtung verweisen via Device.definition auf ihr Template.",
+  "description" : "Catalog template of a sequencing panel product (gene panel): manufacturer, product name and version, analytical capabilities and gene list(s). The concrete devices or kits of a site refer to their template via Device.definition.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Katalog-Template eines Sequenzier-Panel-Produkts (Genpanel): Hersteller, Produktname und Version, analytische Fähigkeiten und Genliste(n). Konkrete Geräte oder Kits einer Einrichtung verweisen über Device.definition auf ihr Template."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

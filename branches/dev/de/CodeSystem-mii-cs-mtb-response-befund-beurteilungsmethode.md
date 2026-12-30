@@ -4,7 +4,7 @@
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 
-* [MII VS Response Befund Beurteilungsmethode](ValueSet-mii-vs-mtb-response-befund-beurteilungsmethode.md)
+* [MII VS MTB Response Befund Beurteilungsmethode](ValueSet-mii-vs-mtb-response-befund-beurteilungsmethode.md)
 
 -------
 
@@ -25,7 +25,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "title" : "MII CS Response Befund Beurteilungsmethode",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -34,7 +34,20 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Codesystem für die Beurteilungsmethode eines Response Befunds",
+  "description" : "Code system for the assessment method of a response finding.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Codesystem für die Beurteilungsmethode eines Response-Befunds."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

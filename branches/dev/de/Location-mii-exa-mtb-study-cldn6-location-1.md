@@ -1,6 +1,6 @@
-# NCT04503278 L1 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# NCT04503278 S1 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Location: NCT04503278 L1
+## Beispiel Location: NCT04503278 S1
 
 -------
 

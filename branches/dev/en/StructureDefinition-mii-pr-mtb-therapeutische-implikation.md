@@ -15,6 +15,7 @@ Therapeutic implications are knowledge artifacts that can change with the curren
 **Usages:**
 
 * Examples for this Profile: [Observation/mii-exa-mtb-kim-musterperson-TherapeutischeImplikation-PIK3R1](Observation-mii-exa-mtb-kim-musterperson-TherapeutischeImplikation-PIK3R1.md)
+* CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-therapeutische-implikation.json)
 
@@ -144,7 +145,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-therap
   "name" : "MII_PR_MTB_Therapeutische_Implikation",
   "title" : "MII PR MTB Therapeutische Implikation",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -153,7 +154,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-therap
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Das Profil beschreibt den möglichen Einfluss genetischer Merkmale auf eine medikamentöse oder nicht-medikamentöse Therapie.",
+  "description" : "The profile describes the possible influence of genetic characteristics on a drug or non-drug therapy.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Das Profil beschreibt den möglichen Einfluss genetischer Merkmale auf eine medikamentöse oder nicht medikamentöse Therapie."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

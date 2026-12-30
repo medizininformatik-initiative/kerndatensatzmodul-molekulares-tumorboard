@@ -65,7 +65,7 @@
   <name value="MII_PR_MTB_Follow_Up_ClinicalImpression"/>
   <title value="MII PR MTB Clinical Impresssion"/>
   <status value="active"/>
-  <date value="2026-12-30T13:45:15+00:00"/>
+  <date value="2026-12-30T15:54:13+00:00"/>
   <publisher value="Medizininformatik-Initiative"/>
   <contact>
     <name value="Medizininformatik-Initiative"/>
@@ -74,7 +74,16 @@
       <value value="https://www.medizininformatik-initiative.de"/>
     </telecom>
   </contact>
-  <description value="Follow-Up als Prozess des Einholens von Informationen über durchgeführte Therapien &amp; Kostenuebernahmen"/>
+  <description value="Follow-up as the process of collecting information on therapies carried out and on cost coverage.">
+    <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+      <extension url="lang">
+        <valueCode value="de-DE"/>
+      </extension>
+      <extension url="content">
+        <valueString value="Follow-up als Prozess des Einholens von Informationen über durchgeführte Therapien und Kostenübernahmen."/>
+      </extension>
+    </extension>
+  </description>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>

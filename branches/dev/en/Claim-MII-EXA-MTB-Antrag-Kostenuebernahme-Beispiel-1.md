@@ -1,6 +1,6 @@
-# Beispiel fuer einen Antrag auf Kostenuebernahme - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Example cost coverage request - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Claim: Beispiel fuer einen Antrag auf Kostenuebernahme
+## Example Claim: Example cost coverage request
 
 -------
 

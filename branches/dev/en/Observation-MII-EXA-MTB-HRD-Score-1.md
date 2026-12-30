@@ -1,6 +1,6 @@
-# Beispiel HRD-Score - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Example HRD score - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: Beispiel HRD-Score
+## Example Observation: Example HRD score
 
 -------
 

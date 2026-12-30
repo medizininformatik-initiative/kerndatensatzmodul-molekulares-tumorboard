@@ -1,6 +1,6 @@
-# PatientKimMusterperson-SystemicTherapy-3 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: adjuvant chemotherapy (from 2022-01-25) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Procedure: PatientKimMusterperson-SystemicTherapy-3
+## Example Procedure: Kim Musterperson: adjuvant chemotherapy (from 2022-01-25)
 
 -------
 

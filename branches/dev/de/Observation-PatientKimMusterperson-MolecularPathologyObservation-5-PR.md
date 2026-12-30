@@ -1,6 +1,6 @@
-# PatientKimMusterperson-MolecularPathologyObservation-5-PR - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: IHC Progesteronrezeptor - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Observation: PatientKimMusterperson-MolecularPathologyObservation-5-PR
+## Beispiel Observation: Kim Musterperson: IHC Progesteronrezeptor
 
 -------
 

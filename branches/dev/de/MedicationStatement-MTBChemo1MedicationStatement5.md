@@ -1,6 +1,6 @@
-# MTBChemo1MedicationStatement5 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: Carboplatin/Doxorubicin Zyklus 5 (26.04.2023) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel MedicationStatement: MTBChemo1MedicationStatement5
+## Beispiel MedicationStatement: Kim Musterperson: Carboplatin/Doxorubicin Zyklus 5 (26.04.2023)
 
 -------
 

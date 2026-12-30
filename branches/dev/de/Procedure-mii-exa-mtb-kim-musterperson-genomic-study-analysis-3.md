@@ -1,6 +1,6 @@
-# MTB-NGS-Bericht Kim Musterperson Analyse Immunhistochemie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# MTB-NGS-Bericht Kim Musterperson: Analyse Immunhistochemie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Procedure: MTB-NGS-Bericht Kim Musterperson Analyse Immunhistochemie
+## Beispiel Procedure: MTB-NGS-Bericht Kim Musterperson: Analyse Immunhistochemie
 
 -------
 

@@ -1,6 +1,6 @@
-# PatientKimMusterperson-MolecularPathologyInterpret-0a-Her2neu - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: HER2-Interpretation HER2-low - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Observation: PatientKimMusterperson-MolecularPathologyInterpret-0a-Her2neu
+## Beispiel Observation: Kim Musterperson: HER2-Interpretation HER2-low
 
 -------
 

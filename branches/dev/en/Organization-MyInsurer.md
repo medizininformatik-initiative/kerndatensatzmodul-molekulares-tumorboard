@@ -1,6 +1,6 @@
-# MyInsurer - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Example health insurer - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Organization: MyInsurer
+## Example Organization: Example health insurer
 
 -------
 

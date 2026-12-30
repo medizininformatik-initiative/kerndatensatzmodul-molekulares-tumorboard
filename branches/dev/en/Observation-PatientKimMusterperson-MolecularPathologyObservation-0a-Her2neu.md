@@ -1,6 +1,6 @@
-# PatientKimMusterperson-MolecularPathologyObservation-0a-Her2neu - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: IHC HER2 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: PatientKimMusterperson-MolecularPathologyObservation-0a-Her2neu
+## Example Observation: Kim Musterperson: IHC HER2
 
 -------
 

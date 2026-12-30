@@ -1,6 +1,6 @@
-# mii-exa-onko-allgemeiner-leistungszustand-ecog - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: ECOG performance status 2 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: mii-exa-onko-allgemeiner-leistungszustand-ecog
+## Example Observation: Kim Musterperson: ECOG performance status 2
 
 -------
 

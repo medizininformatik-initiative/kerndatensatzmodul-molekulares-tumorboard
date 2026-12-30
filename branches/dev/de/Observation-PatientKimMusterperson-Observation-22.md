@@ -1,6 +1,6 @@
-# PatientKimMusterperson-Observation-22 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: CT 20.03.2023, regrediente KM-Aufnahme der mediastinalen Lymphknoten - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Observation: PatientKimMusterperson-Observation-22
+## Beispiel Observation: Kim Musterperson: CT 20.03.2023, regrediente KM-Aufnahme der mediastinalen Lymphknoten
 
 -------
 

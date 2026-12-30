@@ -29,7 +29,7 @@ Other representations of profile: [CSV](../StructureDefinition-dnpm-lm-ngs-repor
   "name" : "DNPM_LM_NGSReport",
   "title" : "DNPM NGS Report",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -39,6 +39,19 @@ Other representations of profile: [CSV](../StructureDefinition-dnpm-lm-ngs-repor
     }]
   }],
   "description" : "Logical Model for a single entry in the DNPM DIP MTB Patient Record ngsReports array",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Logisches Modell für einen einzelnen Eintrag im Array ngsReports des DNPM-DIP-MTB-Patientendatensatzes"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

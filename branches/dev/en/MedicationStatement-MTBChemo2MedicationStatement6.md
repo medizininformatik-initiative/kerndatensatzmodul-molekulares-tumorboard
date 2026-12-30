@@ -1,6 +1,6 @@
-# MTBChemo2MedicationStatement6 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 6 (2023-10-12) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example MedicationStatement: MTBChemo2MedicationStatement6
+## Example MedicationStatement: Kim Musterperson: prior therapy Mirvetuximab soravtansine cycle 6 (2023-10-12)
 
 -------
 

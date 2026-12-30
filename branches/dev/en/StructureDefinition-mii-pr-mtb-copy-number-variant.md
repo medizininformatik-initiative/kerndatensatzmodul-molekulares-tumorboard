@@ -21,6 +21,7 @@ This profile describes the copy number variant. A CNV can encompass only a singl
 
 * Refer to this Profile: [MII PR MTB NGS-Bericht](StructureDefinition-mii-pr-mtb-ngs-bericht.md)
 * Examples for this Profile: [Observation/MII-EXA-MTB-Copy-Number-Variant-1](Observation-MII-EXA-MTB-Copy-Number-Variant-1.md) and [Observation/mii-exa-mtb-kim-musterperson-CNVariante-CCNE1](Observation-mii-exa-mtb-kim-musterperson-CNVariante-CCNE1.md)
+* CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-copy-number-variant.json)
 
@@ -150,7 +151,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-copy-n
   "name" : "MII_PR_MTB_Copy_Number_Variant",
   "title" : "MII PR MTB Copy Number Variant",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -159,7 +160,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-copy-n
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Copy Number Variant (CNV)",
+  "description" : "Copy number variant (CNV) with a mandatory DNA change type (copy number variation, gain or loss).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Copy Number Variant (CNV) mit verpflichtendem DNA-Change-Type (Copy Number Variation, Gain oder Loss)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

@@ -1,6 +1,6 @@
-# PatientKimMusterperson-MolecularPathologyObservation-1-CA125 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: IHC CA125 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Observation: PatientKimMusterperson-MolecularPathologyObservation-1-CA125
+## Beispiel Observation: Kim Musterperson: IHC CA125
 
 -------
 

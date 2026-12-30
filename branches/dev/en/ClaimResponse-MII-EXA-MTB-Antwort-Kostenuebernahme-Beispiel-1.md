@@ -1,6 +1,6 @@
-# Beispiel fuer eine Antwort auf den Antrag auf Kostenuebernahme - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Example cost coverage response - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example ClaimResponse: Beispiel fuer eine Antwort auf den Antrag auf Kostenuebernahme
+## Example ClaimResponse: Example cost coverage response
 
 -------
 

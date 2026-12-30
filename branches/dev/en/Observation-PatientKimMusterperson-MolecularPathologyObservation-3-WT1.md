@@ -1,6 +1,6 @@
-# PatientKimMusterperson-MolecularPathologyObservation-3-WT1 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: IHC WT1 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: PatientKimMusterperson-MolecularPathologyObservation-3-WT1
+## Example Observation: Kim Musterperson: IHC WT1
 
 -------
 

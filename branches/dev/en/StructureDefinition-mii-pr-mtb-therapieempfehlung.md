@@ -191,7 +191,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-therap
   "name" : "MII_PR_MTB_Therapieempfehlung",
   "title" : "MII PR MTB Therapieempfehlung Systemische Therapie",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -200,7 +200,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-therap
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Therapieempfehlung für eine medikamentöse Systemische Therapie",
+  "description" : "Recommendation of the molecular tumour board for a drug-based systemic therapy, with priority, level of evidence and reference to the underlying variants. Based on the profile MII PR Onkologie Therapieempfehlung Medikation of the oncology module.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Empfehlung des Molekularen Tumorboards für eine medikamentöse systemische Therapie, mit Priorität, Evidenzgrad und Bezug auf die zugrunde liegenden Varianten. Basiert auf dem Profil MII PR Onkologie Therapieempfehlung Medikation des Onkologie-Moduls."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

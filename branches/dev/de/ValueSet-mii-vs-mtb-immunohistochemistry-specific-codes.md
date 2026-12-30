@@ -1,6 +1,6 @@
-# MII VS MTB Immunhistochemistry Specific Codes - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# MII VS MTB Immunohistochemistry Specific Codes - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## ValueSet: MII VS MTB Immunhistochemistry Specific Codes 
+## ValueSet: MII VS MTB Immunohistochemistry Specific Codes 
 
  **References** 
 
@@ -28,10 +28,10 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-immunohistochemistry-specific-codes",
   "version" : "2027.0.0",
   "name" : "MII_VS_MTB_Immunhistochemistry_Specific_Codes",
-  "title" : "MII VS MTB Immunhistochemistry Specific Codes",
+  "title" : "MII VS MTB Immunohistochemistry Specific Codes",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -40,7 +40,20 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Spezifische LOINC und SNOMED Codes für immunhistochemische Untersuchungen. Diese Codes werden für das Slice 'spezifisch' im Immunohistochemistry Profil verwendet.",
+  "description" : "Specific LOINC and SNOMED CT codes for immunohistochemical examinations. These codes are used for the slice 'spezifisch' of the Immunohistochemistry profile.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Spezifische LOINC- und SNOMED-CT-Codes für immunhistochemische Untersuchungen. Diese Codes werden für den Slice 'spezifisch' im Profil Immunohistochemistry verwendet."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

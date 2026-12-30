@@ -1,6 +1,6 @@
-# MII PR MTB Immunohistochemistry Microsatellite Instability - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# MII PR MTB Immunohistochemistry MSI - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Resource Profile: MII PR MTB Immunohistochemistry Microsatellite Instability 
+## Resource Profile: MII PR MTB Immunohistochemistry MSI 
 
 -------
 
@@ -10,6 +10,7 @@ Profile for microsatellite instability (MSI) determination using molecular metho
 
 **Usages:**
 
+* CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 * This Profile is not used by any profiles in this Specification
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-msi.json)
@@ -138,9 +139,9 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-msi.cs
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-msi",
   "version" : "2027.0.0",
   "name" : "MII_PR_MTB_Immunohistochemistry_MSI",
-  "title" : "MII PR MTB Immunohistochemistry Microsatellite Instability",
+  "title" : "MII PR MTB Immunohistochemistry MSI",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -149,7 +150,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-msi.cs
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Immunhistorchemistry report",
+  "description" : "Microsatellite instability (MSI) as a single result inferred from immunohistochemistry (LOINC 62862-8). Derived from the MSI profile of the molecular genetics module (MII PR MolGen Mikrosatelliteninstabilität). Immunohistochemistry does not measure MSI directly but detects the loss of mismatch repair (MMR) proteins; the results per protein (MLH1, MSH2, MSH6, PMS2) and the MMR status are recorded in Immunohistochemistry Mismatch Repair Status. Mikrosatelliteninstabilität also records MSI determined by immunohistochemistry, PCR or sequencing.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Mikrosatelliteninstabilität (MSI) als zusammenfassendes Ergebnis aus der Immunhistochemie (LOINC 62862-8). Abgeleitet vom MSI-Profil des Molekulargenetik-Moduls (MII PR MolGen Mikrosatelliteninstabilität). Die Immunhistochemie misst MSI nicht direkt, sondern weist den Verlust von Mismatch-Reparatur-Proteinen (MMR) nach; die Ergebnisse je Protein (MLH1, MSH2, MSH6, PMS2) und der MMR-Status stehen in Immunohistochemistry Mismatch Repair Status. Auch Mikrosatelliteninstabilität erfasst MSI aus Immunhistochemie, PCR oder Sequenzierung."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

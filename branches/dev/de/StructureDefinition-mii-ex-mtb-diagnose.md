@@ -54,7 +54,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-d
   "name" : "MII_EX_MTB_Diagnose",
   "title" : "MII EX MTB Diagnose",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -63,7 +63,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-d
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Onkologische Diagnose",
+  "description" : "Oncological diagnosis a study refers to.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Onkologische Diagnose, auf die sich eine Studie bezieht."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -86,7 +99,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-d
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX MTB Diagnose",
-      "definition" : "Onkologische Diagnose"
+      "definition" : "Oncological diagnosis a study refers to."
     },
     {
       "id" : "Extension.extension",

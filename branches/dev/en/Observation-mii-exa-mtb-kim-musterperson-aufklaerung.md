@@ -1,6 +1,6 @@
-# Einwilligung zur MTB-Besprechung Kim Musterperson - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Consent to tumor board discussion, Kim Musterperson - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: Einwilligung zur MTB-Besprechung Kim Musterperson
+## Example Observation: Consent to tumor board discussion, Kim Musterperson
 
 -------
 

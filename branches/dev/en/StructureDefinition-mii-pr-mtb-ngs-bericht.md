@@ -14,6 +14,7 @@ This profile describes the NGS report, which references the patient and the spec
 
 * Refer to this Profile: [MII PR MTB Behandlungsepisode](StructureDefinition-mii-pr-mtb-behandlungsepisode.md)
 * Examples for this Profile: [DiagnosticReport/mii-exa-mtb-kim-musterperson-ngs-bericht](DiagnosticReport-mii-exa-mtb-kim-musterperson-ngs-bericht.md)
+* CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-ngs-bericht.json)
 
@@ -38,7 +39,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-ngs-be
   "name" : "MII_PR_MTB_NGS_Bericht",
   "title" : "MII PR MTB NGS-Bericht",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -47,7 +48,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-ngs-be
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "NGS-Bericht zu einer Probe",
+  "description" : "NGS report on a specimen.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "NGS-Bericht zu einer Probe."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

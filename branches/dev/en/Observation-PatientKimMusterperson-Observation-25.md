@@ -1,6 +1,6 @@
-# PatientKimMusterperson-Observation-25 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: CT 2023-08-20, almost completely regressed local recurrence without contrast enhancement - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: PatientKimMusterperson-Observation-25
+## Example Observation: Kim Musterperson: CT 2023-08-20, almost completely regressed local recurrence without contrast enhancement
 
 -------
 

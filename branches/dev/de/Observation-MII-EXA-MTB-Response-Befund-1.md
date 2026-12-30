@@ -1,6 +1,6 @@
-# 20.08.2023 CT T/A - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: Response-Befund CT Thorax/Abdomen (20.08.2023) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Observation: 20.08.2023 CT T/A
+## Beispiel Observation: Kim Musterperson: Response-Befund CT Thorax/Abdomen (20.08.2023)
 
 -------
 

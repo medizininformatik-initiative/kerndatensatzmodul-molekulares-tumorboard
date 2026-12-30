@@ -1,6 +1,6 @@
-# PatientKimMusterperson-MolecularPathologyObservation-6-p53 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: IHC p53 (1) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: PatientKimMusterperson-MolecularPathologyObservation-6-p53
+## Example Observation: Kim Musterperson: IHC p53 (1)
 
 -------
 

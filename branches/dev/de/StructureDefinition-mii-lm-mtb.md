@@ -50,7 +50,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-mtb.c
   "name" : "MII_LM_MTB",
   "title" : "MII LM Molekulares Tumorboard",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -59,7 +59,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-mtb.c
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "MII Logical Model Modul Molekulares Tumorboard",
+  "description" : "Logical model of the MII module Molecular Tumor Board.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Logisches Modell des MII-Moduls Molekulares Tumorboard."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -83,7 +96,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-mtb.c
       "id" : "mii-lm-mtb",
       "path" : "mii-lm-mtb",
       "short" : "MII LM Molekulares Tumorboard",
-      "definition" : "MII Logical Model Modul Molekulares Tumorboard"
+      "definition" : "Logical model of the MII module Molecular Tumor Board."
     },
     {
       "id" : "mii-lm-mtb.Behandlungsepisode",

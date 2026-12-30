@@ -12,8 +12,9 @@ This abstract profile describes a molecular biomarker in the NGS report. In term
 
 **Usages:**
 
-* Derived from this Profile: [MII PR Biomarker Her2 Status](StructureDefinition-mii-pr-mtb-biomarker-her2-status.md), [MII PR MTB BRCAness](StructureDefinition-mii-pr-mtb-brcaness.md), [MII PR MTB HRD Score](StructureDefinition-mii-pr-mtb-hrd-score.md), [MII PR MTB Immunohistochemistry Mismatch Repair Status](StructureDefinition-mii-pr-mtb-immunohistochemistry-mmr.md)... Show 5 more, [MII PR MTB Immunohistochemistry](StructureDefinition-mii-pr-mtb-immunohistochemistry.md), [MII PR MTB In Situ Hybridization](StructureDefinition-mii-pr-mtb-insituhybridization.md), [MII PR MTB Mikrosatelliteninstabilität](StructureDefinition-mii-pr-mtb-mikrosatelliteninstabilitaet.md), [MII PR MTB Mutationslast](StructureDefinition-mii-pr-mtb-mutationslast.md) and [MII PR MTB Ploidie](StructureDefinition-mii-pr-mtb-ploidie.md)
+* Derived from this Profile: [MII PR MTB Biomarker HER2 Status](StructureDefinition-mii-pr-mtb-biomarker-her2-status.md), [MII PR MTB BRCAness](StructureDefinition-mii-pr-mtb-brcaness.md), [MII PR MTB HRD Score](StructureDefinition-mii-pr-mtb-hrd-score.md), [MII PR MTB Immunohistochemistry Mismatch Repair Status](StructureDefinition-mii-pr-mtb-immunohistochemistry-mmr.md)... Show 5 more, [MII PR MTB Immunohistochemistry](StructureDefinition-mii-pr-mtb-immunohistochemistry.md), [MII PR MTB In Situ Hybridization](StructureDefinition-mii-pr-mtb-insituhybridization.md), [MII PR MTB Mikrosatelliteninstabilität](StructureDefinition-mii-pr-mtb-mikrosatelliteninstabilitaet.md), [MII PR MTB Mutationslast](StructureDefinition-mii-pr-mtb-mutationslast.md) and [MII PR MTB Ploidie](StructureDefinition-mii-pr-mtb-ploidie.md)
 * Refer to this Profile: [MII PR MTB NGS-Bericht](StructureDefinition-mii-pr-mtb-ngs-bericht.md)
+* CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-molekularer-biomarker.json)
 
@@ -143,7 +144,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-moleku
   "name" : "MII_PR_MTB_Molekularer_Biomarker",
   "title" : "MII PR MTB Molekularer Biomarker",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -152,7 +153,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-moleku
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Stellt einen gefundenden Biomarker dar. Das Profil ist auf Basis von https://build.fhir.org/ig/HL7/genomics-reporting/StructureDefinition-molecular-biomarker.html nachgebaut.",
+  "description" : "Represents a detected biomarker. The profile is modelled on the Molecular Biomarker profile of HL7 Genomics Reporting (https://build.fhir.org/ig/HL7/genomics-reporting/StructureDefinition-molecular-biomarker.html).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Stellt einen gefundenen Biomarker dar. Das Profil ist dem Profil Molecular Biomarker aus HL7 Genomics Reporting nachgebildet (https://build.fhir.org/ig/HL7/genomics-reporting/StructureDefinition-molecular-biomarker.html)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

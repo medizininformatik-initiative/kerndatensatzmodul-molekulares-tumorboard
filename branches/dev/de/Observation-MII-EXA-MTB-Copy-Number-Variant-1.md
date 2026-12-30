@@ -1,6 +1,6 @@
-# Beispiel fuer Copy Number Variant - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Beispiel Copy Number Variant - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Observation: Beispiel fuer Copy Number Variant
+## Beispiel Observation: Beispiel Copy Number Variant
 
 -------
 

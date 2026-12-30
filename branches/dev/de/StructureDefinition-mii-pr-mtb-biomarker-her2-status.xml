@@ -129,9 +129,9 @@
   <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biomarker-her2-status"/>
   <version value="2027.0.0"/>
   <name value="MII_PR_MTB_BIOMARKER_HER2_STATUS"/>
-  <title value="MII PR Biomarker Her2 Status"/>
+  <title value="MII PR MTB Biomarker HER2 Status"/>
   <status value="active"/>
-  <date value="2026-12-30T13:45:15+00:00"/>
+  <date value="2026-12-30T15:54:13+00:00"/>
   <publisher value="Medizininformatik-Initiative"/>
   <contact>
     <name value="Medizininformatik-Initiative"/>
@@ -140,7 +140,7 @@
       <value value="https://www.medizininformatik-initiative.de"/>
     </telecom>
   </contact>
-  <description value="..."/>
+  <description value="Summarising HER2 status (positive, weakly positive, negative; LOINC 48676-1), derived from immunohistochemistry and in situ hybridization. Same code as MII PR Onkologie Her2neu Status of the oncology module (breast), which holds the IHC score and ISH result as components; this profile is not entity-specific and records IHC and ISH as separate findings (Immunohistochemistry HER2, In Situ Hybridization HER2)."/>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>

@@ -1,6 +1,6 @@
-# TP53 Einfache Variante - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# TP53 simple variant - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: TP53 Einfache Variante
+## Example Observation: TP53 simple variant
 
 -------
 

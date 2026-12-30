@@ -1,6 +1,6 @@
-# Beispiel Systemische Therapie Medikation: 24.06.2023 Z1 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Beispiel MedicationStatement MTB-Therapie (Mirvetuximab soravtansine) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel MedicationStatement: Beispiel Systemische Therapie Medikation: 24.06.2023 Z1 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22
+## Beispiel MedicationStatement: Beispiel MedicationStatement MTB-Therapie (Mirvetuximab soravtansine)
 
 -------
 

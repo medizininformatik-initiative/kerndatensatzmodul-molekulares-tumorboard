@@ -1,6 +1,6 @@
-# PatientKimMusterperson-MolecularPathologyObservation-2-Pax8 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: IHC PAX8 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Observation: PatientKimMusterperson-MolecularPathologyObservation-2-Pax8
+## Beispiel Observation: Kim Musterperson: IHC PAX8
 
 -------
 

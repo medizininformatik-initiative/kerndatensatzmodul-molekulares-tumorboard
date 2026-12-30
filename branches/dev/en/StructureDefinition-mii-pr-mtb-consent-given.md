@@ -18,6 +18,7 @@ In order to provide a basis for calculating the consent rate, the consent has fo
 
 * Refer to this Profile: [MII PR MTB Behandlungsepisode](StructureDefinition-mii-pr-mtb-behandlungsepisode.md)
 * Examples for this Profile: [Observation/mii-exa-mtb-kim-musterperson-aufklaerung](Observation-mii-exa-mtb-kim-musterperson-aufklaerung.md)
+* CapabilityStatements using this Profile: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-consent-given.json)
 
@@ -42,7 +43,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-consen
   "name" : "MII_PR_MTB_Consent_Given",
   "title" : "MII PR MTB Consent",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -51,7 +52,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-consen
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Beschreibt, ob und wann der Consent zum Einschluss ins MTB gegeben wurde.",
+  "description" : "Describes whether and when consent to inclusion in the molecular tumor board was given.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Beschreibt, ob und wann der Consent zum Einschluss ins MTB gegeben wurde."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

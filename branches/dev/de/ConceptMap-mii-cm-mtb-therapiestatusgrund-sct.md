@@ -25,7 +25,20 @@
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Mapping der Codes zur Begründung des Therapiestatus nach SNOMED CT",
+  "description" : "Mapping of the therapy status reason codes to SNOMED CT.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Mapping der Codes zur Begründung des Therapiestatus nach SNOMED CT."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

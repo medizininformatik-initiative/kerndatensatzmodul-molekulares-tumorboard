@@ -116,7 +116,7 @@
   "name" : "MII_PR_MTB_Therapeutische_Implikation",
   "title" : "MII PR MTB Therapeutische Implikation",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -125,7 +125,7 @@
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Das Profil beschreibt den möglichen Einfluss genetischer Merkmale auf eine medikamentöse oder nicht-medikamentöse Therapie.",
+  "description" : "The profile describes the possible influence of genetic characteristics on a drug or non-drug therapy.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -870,7 +870,7 @@
       "path" : "Observation.extension",
       "sliceName" : "Evidenzgraduierung",
       "short" : "MII EX MTB Empfehlung Evidenzgraduierung",
-      "definition" : "Evidenzgraduierung der (einzelnen) Empfehlung",
+      "definition" : "Evidence grading of the (individual) recommendation.",
       "min" : 0,
       "max" : "1",
       "base" : {

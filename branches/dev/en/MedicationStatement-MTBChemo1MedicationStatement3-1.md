@@ -1,6 +1,6 @@
-# MTBChemo1MedicationStatement3-1 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: Carboplatin cycle 3 (2023-03-01) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example MedicationStatement: MTBChemo1MedicationStatement3-1
+## Example MedicationStatement: Kim Musterperson: Carboplatin cycle 3 (2023-03-01)
 
 -------
 

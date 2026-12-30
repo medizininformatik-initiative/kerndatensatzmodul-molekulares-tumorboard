@@ -1,6 +1,6 @@
-# Ploidie Beispiel - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Beispiel Ploidie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Observation: Ploidie Beispiel
+## Beispiel Observation: Beispiel Ploidie
 
 -------
 

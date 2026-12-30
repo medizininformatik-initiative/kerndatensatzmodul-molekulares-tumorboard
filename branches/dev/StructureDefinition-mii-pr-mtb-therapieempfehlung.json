@@ -134,7 +134,7 @@
   "name" : "MII_PR_MTB_Therapieempfehlung",
   "title" : "MII PR MTB Therapieempfehlung Systemische Therapie",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -143,7 +143,20 @@
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Therapieempfehlung für eine medikamentöse Systemische Therapie",
+  "description" : "Recommendation of the molecular tumour board for a drug-based systemic therapy, with priority, level of evidence and reference to the underlying variants. Based on the profile MII PR Onkologie Therapieempfehlung Medikation of the oncology module.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Empfehlung des Molekularen Tumorboards für eine medikamentöse systemische Therapie, mit Priorität, Evidenzgrad und Bezug auf die zugrunde liegenden Varianten. Basiert auf dem Profil MII PR Onkologie Therapieempfehlung Medikation des Onkologie-Moduls."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -750,7 +763,7 @@
       "path" : "MedicationRequest.extension",
       "sliceName" : "Prioritaet",
       "short" : "MII EX MTB Empfehlung Priorität",
-      "definition" : "Priorität der (einzelnen) Empfehlung",
+      "definition" : "Priority of the (individual) recommendation.",
       "min" : 0,
       "max" : "1",
       "base" : {
@@ -788,7 +801,7 @@
       "path" : "MedicationRequest.extension",
       "sliceName" : "Evidenzgraduierung",
       "short" : "MII EX MTB Empfehlung Evidenzgraduierung",
-      "definition" : "Evidenzgraduierung der (einzelnen) Empfehlung",
+      "definition" : "Evidence grading of the (individual) recommendation.",
       "min" : 0,
       "max" : "1",
       "base" : {
@@ -826,7 +839,7 @@
       "path" : "MedicationRequest.extension",
       "sliceName" : "Publikation",
       "short" : "MII EX MTB Empfehlung Publikation",
-      "definition" : "Verweis auf Publikation der (einzelnen) Empfehlung",
+      "definition" : "Reference to a publication supporting the (individual) recommendation.",
       "min" : 0,
       "max" : "*",
       "base" : {

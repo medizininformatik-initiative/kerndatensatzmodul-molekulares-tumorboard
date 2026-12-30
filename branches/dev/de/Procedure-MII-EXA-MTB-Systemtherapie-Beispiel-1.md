@@ -1,6 +1,6 @@
-# Beispiel fuer eine Systemtherapie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Beispiel MTB-Systemtherapie - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Procedure: Beispiel fuer eine Systemtherapie
+## Beispiel Procedure: Beispiel MTB-Systemtherapie
 
 -------
 

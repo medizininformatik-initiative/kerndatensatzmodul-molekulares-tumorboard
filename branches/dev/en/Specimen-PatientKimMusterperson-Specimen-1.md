@@ -1,6 +1,6 @@
-# PatientKimMusterperson-Specimen-1 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: histology specimen Z 230201/23 (2023-01-02) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Specimen: PatientKimMusterperson-Specimen-1
+## Example Specimen: Kim Musterperson: histology specimen Z 230201/23 (2023-01-02)
 
 -------
 

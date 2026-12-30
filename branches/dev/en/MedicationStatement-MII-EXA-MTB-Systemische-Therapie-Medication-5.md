@@ -1,6 +1,6 @@
-# 20.09.2023 Z5 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: Mirvetuximab soravtansine cycle 5 (2023-09-20) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example MedicationStatement: 20.09.2023 Z5 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22
+## Example MedicationStatement: Kim Musterperson: Mirvetuximab soravtansine cycle 5 (2023-09-20)
 
 -------
 

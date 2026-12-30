@@ -71,7 +71,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-a
   "name" : "MII_EX_MTB_Antwort_Kostenuebernahme_Ablehnungsgrund",
   "title" : "MII EX MTB Antwort Kostenuebernahme Ablehnungsgrund",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -80,7 +80,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-a
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Ablehnungsgrund des Antrags auf Kostenuebernahme",
+  "description" : "Reason for rejecting the cost coverage request.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Ablehnungsgrund des Antrags auf Kostenübernahme."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -103,7 +116,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-a
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX MTB Antwort Kostenuebernahme Ablehnungsgrund",
-      "definition" : "Ablehnungsgrund des Antrags auf Kostenuebernahme"
+      "definition" : "Reason for rejecting the cost coverage request."
     },
     {
       "id" : "Extension.extension",

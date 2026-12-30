@@ -1,6 +1,6 @@
-# Beispiel für ein Library Preparation Kit - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Example library preparation kit - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Device: Beispiel für ein Library Preparation Kit
+## Example Device: Example library preparation kit
 
 -------
 

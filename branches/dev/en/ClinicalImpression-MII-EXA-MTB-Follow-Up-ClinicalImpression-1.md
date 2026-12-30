@@ -1,6 +1,6 @@
-# Follow-Up Prozess zur Überprüfung der durchgeführten Therapien & Kostenübernahmen - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: follow-up (2023-10-22) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example ClinicalImpression: Follow-Up Prozess zur Überprüfung der durchgeführten Therapien & Kostenübernahmen
+## Example ClinicalImpression: Kim Musterperson: follow-up (2023-10-22)
 
 -------
 

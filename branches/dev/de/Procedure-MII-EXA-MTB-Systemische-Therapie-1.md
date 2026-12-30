@@ -1,6 +1,6 @@
-# 24.06.2023 - 12.10.2023 Mirvetuximab soravtansine - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: MTB-Therapie Mirvetuximab soravtansine (24.06.2023 bis 12.10.2023) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Procedure: 24.06.2023 - 12.10.2023 Mirvetuximab soravtansine
+## Beispiel Procedure: Kim Musterperson: MTB-Therapie Mirvetuximab soravtansine (24.06.2023 bis 12.10.2023)
 
 -------
 

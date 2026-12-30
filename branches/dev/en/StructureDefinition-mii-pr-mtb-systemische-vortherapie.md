@@ -154,7 +154,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-system
   "name" : "MII_PR_MTB_Systemische_Vortherapie",
   "title" : "MII PR MTB Systemische Vortherapie",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -163,7 +163,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-mtb-system
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Systemische Vortherapie zum Molekularen Tumorboard",
+  "description" : "Prior systemic therapy before presentation at the molecular tumour board, supplemented by line of therapy and approval status. Based on the profile MII PR Onkologie Systemische Therapie of the oncology module.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Systemische Vortherapie vor der Vorstellung im Molekularen Tumorboard, ergänzt um Therapielinie und Zulassungsstatus. Basiert auf dem Profil MII PR Onkologie Systemische Therapie des Onkologie-Moduls."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

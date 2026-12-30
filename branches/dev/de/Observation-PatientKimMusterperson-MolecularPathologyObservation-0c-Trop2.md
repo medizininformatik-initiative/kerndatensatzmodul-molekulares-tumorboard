@@ -1,6 +1,6 @@
-# PatientKimMusterperson-MolecularPathologyObservation-0c-Trop2 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: IHC TROP2 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Observation: PatientKimMusterperson-MolecularPathologyObservation-0c-Trop2
+## Beispiel Observation: Kim Musterperson: IHC TROP2
 
 -------
 

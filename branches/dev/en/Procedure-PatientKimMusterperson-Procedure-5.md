@@ -1,6 +1,6 @@
-# PatientKimMusterperson-Procedure-5 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: CT thorax/abdomen (2023-03-20) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Procedure: PatientKimMusterperson-Procedure-5
+## Example Procedure: Kim Musterperson: CT thorax/abdomen (2023-03-20)
 
 -------
 

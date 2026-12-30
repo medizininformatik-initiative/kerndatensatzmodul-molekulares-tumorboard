@@ -1,6 +1,6 @@
-# MyHospital - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Beispiel-Krankenhaus - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Organization: MyHospital
+## Beispiel Organization: Beispiel-Krankenhaus
 
 -------
 

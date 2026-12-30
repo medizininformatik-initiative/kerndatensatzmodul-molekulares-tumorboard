@@ -1,6 +1,6 @@
-# PatientKimMusterperson-Observation-12 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: CT 2022-10-22, no local recurrence - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: PatientKimMusterperson-Observation-12
+## Example Observation: Kim Musterperson: CT 2022-10-22, no local recurrence
 
 -------
 

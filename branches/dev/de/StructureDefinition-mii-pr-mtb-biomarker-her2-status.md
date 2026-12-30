@@ -1,6 +1,6 @@
-# MII PR Biomarker Her2 Status - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# MII PR MTB Biomarker HER2 Status - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Ressourcenprofil: MII PR Biomarker Her2 Status 
+## Ressourcenprofil: MII PR MTB Biomarker HER2 Status 
 
 -------
 
@@ -11,6 +11,7 @@ Kombiniertes Biomarker-Profil für HER2-Status mit Integration von IHC- und ISH-
 **Usages:**
 
 * Refer to this Profil: [MII PR MTB NGS-Bericht](StructureDefinition-mii-pr-mtb-ngs-bericht.md)
+* CapabilityStatements using this Profil: [MII CPS MTB CapabilityStatement](CapabilityStatement-mii-cps-mtb-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.mtb|current/StructureDefinition/StructureDefinition-mii-pr-mtb-biomarker-her2-status.json)
 
@@ -178,9 +179,9 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-b
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biomarker-her2-status",
   "version" : "2027.0.0",
   "name" : "MII_PR_MTB_BIOMARKER_HER2_STATUS",
-  "title" : "MII PR Biomarker Her2 Status",
+  "title" : "MII PR MTB Biomarker HER2 Status",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -189,7 +190,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-b
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "...",
+  "description" : "Summarising HER2 status (positive, weakly positive, negative; LOINC 48676-1), derived from immunohistochemistry and in situ hybridization. Same code as MII PR Onkologie Her2neu Status of the oncology module (breast), which holds the IHC score and ISH result as components; this profile is not entity-specific and records IHC and ISH as separate findings (Immunohistochemistry HER2, In Situ Hybridization HER2).",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Zusammenfassender HER2-Status (positiv, schwach positiv, negativ; LOINC 48676-1), abgeleitet aus Immunhistochemie und In Situ Hybridization. Gleicher Code wie MII PR Onkologie Her2neu Status des Onkologie-Moduls (Mamma), der IHC-Score und ISH-Ergebnis als Komponenten enthält; dieses Profil ist entitätsübergreifend und führt IHC und ISH als eigene Befunde (Immunohistochemistry HER2, In Situ Hybridization HER2)."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

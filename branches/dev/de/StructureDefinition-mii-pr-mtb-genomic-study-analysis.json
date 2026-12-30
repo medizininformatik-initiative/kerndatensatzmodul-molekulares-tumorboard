@@ -116,7 +116,7 @@
   "name" : "MII_PR_MTB_Genomic_Study_Analysis",
   "title" : "MII PR MTB Genomic Study Analysis",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -125,7 +125,7 @@
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Die Genomic Study Analysis beschreibt die Methodik einer bestimmten molekulargenetischen Untersuchung.",
+  "description" : "The Genomic Study Analysis describes the methodology of one particular molecular genetic examination.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -1328,7 +1328,7 @@
       "path" : "Procedure.extension",
       "sliceName" : "qc",
       "short" : "MII EX MTB Antrag GenomicsStudyAnalysis Metrics",
-      "definition" : "Sequenzierbezogenen Metriken der Genomic Study Analysis",
+      "definition" : "Sequencing-related metrics of the Genomic Study Analysis.",
       "min" : 0,
       "max" : "1",
       "base" : {

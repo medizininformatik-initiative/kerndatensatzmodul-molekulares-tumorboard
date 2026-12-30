@@ -1,6 +1,6 @@
-# 10.03.2023 Krankenkassenantrag gestellt Mirvetuximab soravtansine - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: cost coverage request Mirvetuximab soravtansine (2023-03-10) - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Claim: 10.03.2023 Krankenkassenantrag gestellt Mirvetuximab soravtansine
+## Example Claim: Kim Musterperson: cost coverage request Mirvetuximab soravtansine (2023-03-10)
 
 -------
 

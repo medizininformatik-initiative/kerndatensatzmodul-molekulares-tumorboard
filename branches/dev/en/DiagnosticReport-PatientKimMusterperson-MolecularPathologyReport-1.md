@@ -1,6 +1,6 @@
-# PatientKimMusterperson-MolecularPathologyReport-1 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Kim Musterperson: molecular pathology report - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example DiagnosticReport: PatientKimMusterperson-MolecularPathologyReport-1
+## Example DiagnosticReport: Kim Musterperson: molecular pathology report
 
 -------
 

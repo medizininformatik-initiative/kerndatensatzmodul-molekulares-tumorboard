@@ -61,7 +61,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-e
   "name" : "MII_EX_MTB_Empfehlung_Prioritaet",
   "title" : "MII EX MTB Empfehlung Priorität",
   "status" : "active",
-  "date" : "2026-12-30T13:45:15+00:00",
+  "date" : "2026-12-30T15:54:13+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -70,7 +70,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-e
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Priorität der (einzelnen) Empfehlung",
+  "description" : "Priority of the (individual) recommendation.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Priorität der (einzelnen) Empfehlung."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -101,7 +114,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-mtb-e
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX MTB Empfehlung Priorität",
-      "definition" : "Priorität der (einzelnen) Empfehlung"
+      "definition" : "Priority of the (individual) recommendation."
     },
     {
       "id" : "Extension.extension",

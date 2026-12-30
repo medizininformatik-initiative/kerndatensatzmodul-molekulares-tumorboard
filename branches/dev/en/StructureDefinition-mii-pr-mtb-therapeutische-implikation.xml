@@ -108,7 +108,7 @@
   <name value="MII_PR_MTB_Therapeutische_Implikation"/>
   <title value="MII PR MTB Therapeutische Implikation"/>
   <status value="active"/>
-  <date value="2026-12-30T13:45:15+00:00"/>
+  <date value="2026-12-30T15:54:13+00:00"/>
   <publisher value="Medizininformatik-Initiative"/>
   <contact>
     <name value="Medizininformatik-Initiative"/>
@@ -117,7 +117,7 @@
       <value value="https://www.medizininformatik-initiative.de"/>
     </telecom>
   </contact>
-  <description value="Das Profil beschreibt den möglichen Einfluss genetischer Merkmale auf eine medikamentöse oder nicht-medikamentöse Therapie."/>
+  <description value="The profile describes the possible influence of genetic characteristics on a drug or non-drug therapy."/>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>
@@ -833,7 +833,7 @@
       <path value="Observation.extension"/>
       <sliceName value="Evidenzgraduierung"/>
       <short value="MII EX MTB Empfehlung Evidenzgraduierung"/>
-      <definition value="Evidenzgraduierung der (einzelnen) Empfehlung"/>
+      <definition value="Evidence grading of the (individual) recommendation."/>
       <min value="0"/>
       <max value="1"/>
       <base>

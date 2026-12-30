@@ -1,6 +1,6 @@
-# Tumorzellgehalt Aszites - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Tumor cell content, ascites - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Observation: Tumorzellgehalt Aszites
+## Example Observation: Tumor cell content, ascites
 
 -------
 
