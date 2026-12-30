@@ -808,16 +808,6 @@
         <valueString value="MedicationStatement"/>
       </extension>
       <reference>
-        <reference value="MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1"/>
-      </reference>
-      <name value="24.06.2023 Z1 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="MedicationStatement"/>
-      </extension>
-      <reference>
         <reference value="MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-4"/>
       </reference>
       <name value="29.08.2023 Z4 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22"/>
@@ -1071,6 +1061,27 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="MedicationStatement"/>
+      </extension>
+      <reference>
+        <reference value="MedicationStatement/MII-EXA-MTB-Systemische-Therapie-Medication-Beispiel-1"/>
+      </reference>
+      <name value="Beispiel Systemische Therapie Medikation: 24.06.2023 Z1 Mirvetuximab soravtansine 6mg/kg KG, Wdh d22"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-mtb-who-grad-tumor-zns-1"/>
+      </reference>
+      <name value="Beispiel WHO Grad Tumor ZNS"/>
+      <description value="Beispiel für WHO Grad Tumor"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-who-grad-tumor-zns"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="Specimen"/>
       </extension>
       <reference>
@@ -1222,17 +1233,6 @@
       <name value="CCNE1"/>
       <description value="Studie: CCNE1 ampl. OvCA"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="ServiceRequest"/>
-      </extension>
-      <reference>
-        <reference value="ServiceRequest/mii-exa-mtb-study-request-ccne1"/>
-      </reference>
-      <name value="CCNE1"/>
-      <description value="Studieneinschlussempfehlung: CCNE1 ampl. OvCA"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -2074,19 +2074,8 @@
       <reference>
         <reference value="StructureDefinition/mii-pr-mtb-immunohistochemistry-her2"/>
       </reference>
-      <name value="MII PR MTB Immunohistochemistry"/>
+      <name value="MII PR MTB Immunohistochemistry HER2"/>
       <description value="Immunhistrchemistry report"/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:resource"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/mii-pr-mtb-immunohistochemistry-pdl1"/>
-      </reference>
-      <name value="MII PR MTB Immunohistochemistry"/>
-      <description value="Immunhistorchemistry report"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -2108,6 +2097,17 @@
         <reference value="StructureDefinition/mii-pr-mtb-immunohistochemistry-mmr"/>
       </reference>
       <name value="MII PR MTB Immunohistochemistry Mismatch Repair Status"/>
+      <description value="Immunhistorchemistry report"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-mtb-immunohistochemistry-pdl1"/>
+      </reference>
+      <name value="MII PR MTB Immunohistochemistry PD-L1"/>
       <description value="Immunhistorchemistry report"/>
       <exampleBoolean value="false"/>
     </resource>
@@ -2396,17 +2396,6 @@
       <name value="MII PR MTB WHO Grad Tumor ZNS"/>
       <description value="Grad des Tumors nach WHO Klassifikation der Tumoren des zentralen Nervensystems (ZNS)"/>
       <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/mii-exa-mtb-who-grad-tumor-zns-1"/>
-      </reference>
-      <name value="MII PR MTB WHO Grad Tumor ZNS"/>
-      <description value="Beispiel für WHO Grad Tumor"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-who-grad-tumor-zns"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -2820,10 +2809,10 @@
         <valueString value="ValueSet"/>
       </extension>
       <reference>
-        <reference value="ValueSet/mii-vs-mtb-response-befund-beurteilungsmethode"/>
+        <reference value="ValueSet/mii-vs-mtb-response-befund-beurteilung"/>
       </reference>
       <name value="MII VS Response Befund Beurteilung"/>
-      <description value="ValueSet Beurteilungsmethode eines Response Befunds"/>
+      <description value="ValueSet Response Befund Beurteilung"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -2831,10 +2820,10 @@
         <valueString value="ValueSet"/>
       </extension>
       <reference>
-        <reference value="ValueSet/mii-vs-mtb-response-befund-beurteilung"/>
+        <reference value="ValueSet/mii-vs-mtb-response-befund-beurteilungsmethode"/>
       </reference>
-      <name value="MII VS Response Befund Beurteilung"/>
-      <description value="ValueSet Response Befund Beurteilung"/>
+      <name value="MII VS Response Befund Beurteilungsmethode"/>
+      <description value="ValueSet Beurteilungsmethode eines Response Befunds"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -3015,11 +3004,11 @@
         <valueString value="Procedure"/>
       </extension>
       <reference>
-        <reference value="Procedure/mii-exa-mtb-kim-musterperson-genomic-study"/>
+        <reference value="Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-3"/>
       </reference>
-      <name value="MTB-NGS-Bericht Kim Musterperson"/>
-      <description value="Details zur Durchführung NGS-Bericht von Kim Musterperson"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study"/>
+      <name value="MTB-NGS-Bericht Kim Musterperson Analyse Immunhistochemie"/>
+      <description value="Diagnostische Prozeduren - MolPatho-Bericht von Kim Musterperson - Immunhistochemie"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -3028,7 +3017,7 @@
       <reference>
         <reference value="Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-1"/>
       </reference>
-      <name value="MTB-NGS-Bericht Kim Musterperson"/>
+      <name value="MTB-NGS-Bericht Kim Musterperson Analyse TSO500"/>
       <description value="Details zur Analyse NGS-Bericht von Kim Musterperson - TSO500"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis"/>
     </resource>
@@ -3037,11 +3026,11 @@
         <valueString value="Procedure"/>
       </extension>
       <reference>
-        <reference value="Procedure/mii-exa-mtb-kim-musterperson-genomic-study-analysis-3"/>
+        <reference value="Procedure/mii-exa-mtb-kim-musterperson-genomic-study"/>
       </reference>
-      <name value="MTB-NGS-Bericht Kim Musterperson"/>
-      <description value="Diagnostische Prozeduren - MolPatho-Bericht von Kim Musterperson - Immunhistochemie"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis"/>
+      <name value="MTB-NGS-Bericht Kim Musterperson Genomic Study"/>
+      <description value="Details zur Durchführung NGS-Bericht von Kim Musterperson"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -4264,6 +4253,28 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ServiceRequest"/>
+      </extension>
+      <reference>
+        <reference value="ServiceRequest/mii-exa-mtb-study-request-ccne1"/>
+      </reference>
+      <name value="Studieneinschluss-Anfrage CCNE1"/>
+      <description value="Studieneinschlussempfehlung: CCNE1 ampl. OvCA"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ServiceRequest"/>
+      </extension>
+      <reference>
+        <reference value="ServiceRequest/mii-exa-mtb-study-request-tedova"/>
+      </reference>
+      <name value="Studieneinschluss-Anfrage TEDOVA"/>
+      <description value="Studieeinschlussempfehlung: TEDOVA - OSE2101 (Neo-Epitop-Vakzin)+/- Pembrolizumab vs. BSC in Platin-sensitiven rez. Ov-CA"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="DeviceDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
@@ -4300,17 +4311,6 @@
       <name value="TEDOVA"/>
       <description value="Studie: TEDOVA - OSE2101 (Neo-Epitop-Vakzin)+/- Pembrolizumab vs. BSC in Platin-sensitiven rez. Ov-CA"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="ServiceRequest"/>
-      </extension>
-      <reference>
-        <reference value="ServiceRequest/mii-exa-mtb-study-request-tedova"/>
-      </reference>
-      <name value="TEDOVA"/>
-      <description value="Studieeinschlussempfehlung: TEDOVA - OSE2101 (Neo-Epitop-Vakzin)+/- Pembrolizumab vs. BSC in Platin-sensitiven rez. Ov-CA"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">

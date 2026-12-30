@@ -1,6 +1,6 @@
-# MTB-NGS-Bericht Kim Musterperson - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# MTB-NGS-Bericht Kim Musterperson Genomic Study - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example Procedure: MTB-NGS-Bericht Kim Musterperson
+## Example Procedure: MTB-NGS-Bericht Kim Musterperson Genomic Study
 
 -------
 

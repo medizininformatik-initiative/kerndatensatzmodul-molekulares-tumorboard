@@ -1,6 +1,6 @@
-# MII PR MTB WHO Grad Tumor ZNS - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Beispiel WHO Grad Tumor ZNS - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Beispiel Observation: MII PR MTB WHO Grad Tumor ZNS
+## Beispiel Observation: Beispiel WHO Grad Tumor ZNS
 
 -------
 

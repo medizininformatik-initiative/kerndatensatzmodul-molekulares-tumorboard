@@ -1,6 +1,6 @@
-# CCNE1 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# Studieneinschluss-Anfrage CCNE1 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Example ServiceRequest: CCNE1
+## Example ServiceRequest: Studieneinschluss-Anfrage CCNE1
 
 -------
 

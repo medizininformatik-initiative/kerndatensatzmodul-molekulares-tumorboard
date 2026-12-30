@@ -33,7 +33,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-mtb-ngs-be
   "name" : "MII_EX_MTB_NGS_Bericht_Genomic_Study",
   "title" : "MII EX MTB NGS Bericht Metadaten",
   "status" : "active",
-  "date" : "2026-12-30T12:11:50+00:00",
+  "date" : "2026-12-30T13:09:33+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

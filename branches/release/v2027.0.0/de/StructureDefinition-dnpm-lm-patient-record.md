@@ -50,7 +50,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-dnpm-lm-pati
   "name" : "DNPM_LM_PatientRecord",
   "title" : "DNPM Patient Record",
   "status" : "active",
-  "date" : "2026-12-30T12:11:50+00:00",
+  "date" : "2026-12-30T13:09:33+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

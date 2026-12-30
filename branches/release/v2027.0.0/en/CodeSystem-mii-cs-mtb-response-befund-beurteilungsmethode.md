@@ -4,7 +4,7 @@
 
 This Code system is referenced in the definition of the following value sets:
 
-* [MII VS Response Befund Beurteilung](ValueSet-mii-vs-mtb-response-befund-beurteilungsmethode.md)
+* [MII VS Response Befund Beurteilungsmethode](ValueSet-mii-vs-mtb-response-befund-beurteilungsmethode.md)
 
 -------
 
@@ -25,7 +25,7 @@ This Code system is referenced in the definition of the following value sets:
   "title" : "MII CS Response Befund Beurteilungsmethode",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-30T12:11:50+00:00",
+  "date" : "2026-12-30T13:09:33+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

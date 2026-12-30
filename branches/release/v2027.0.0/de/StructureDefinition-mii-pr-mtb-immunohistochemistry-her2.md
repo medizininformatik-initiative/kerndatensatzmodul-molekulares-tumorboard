@@ -1,6 +1,6 @@
-# MII PR MTB Immunohistochemistry - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
+# MII PR MTB Immunohistochemistry HER2 - MII IG Kerndatensatz-Modul Molekulares Tumorboard v2027.0.0
 
-## Ressourcenprofil: MII PR MTB Immunohistochemistry 
+## Ressourcenprofil: MII PR MTB Immunohistochemistry HER2 
 
 -------
 
@@ -180,9 +180,9 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-mtb-i
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry-her2",
   "version" : "2027.0.0",
   "name" : "MII_PR_MTB_IMMUNOHISTOCHEMISTRY_HER2",
-  "title" : "MII PR MTB Immunohistochemistry",
+  "title" : "MII PR MTB Immunohistochemistry HER2",
   "status" : "active",
-  "date" : "2026-12-30T12:11:50+00:00",
+  "date" : "2026-12-30T13:09:33+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
